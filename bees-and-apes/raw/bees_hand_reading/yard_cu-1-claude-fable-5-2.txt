@@ -1,0 +1,9 @@
+The food most dancers point to is at about compass bearing 163°, roughly south-southeast.
+
+- **Run direction:** the shaking runs travel about 17° clockwise from straight up on the comb. Across 27 clean run segments the median was 16° and the circular mean 22°, with 20 of the 27 falling within 30° either side of straight up.
+- **Bearing:** sun at 146° plus 17° gives 163°.
+- **Dancers agreeing:** about four, judged by where and when the runs occur: one near (515, 210) at 7–21 s, one near (400–415, 100–220) at 29–80 s, one near (368, 135) at 84–88 s, and brief runs near (313, 110) at about 71 s. The split into individual bees is my inference from position and timing, not from tracking each bee.
+- **Minority signal:** a flicker source near (575, 290) and another near (658, 377) drift at about 95–108° from up, which would mean food near bearing 245°. They may be one or two dancers for a different site and are excluded from the answer.
+- **Which way along the axis:** I took the direction from how the 13–15 Hz flicker spot drifts during each run, which is consistently upward. I checked one run (10–13 s) on enlarged frames and the bright body does move up along the fitted arrow. I did not confirm head orientation separately, and only that one run was checked by eye.
+
+{"bearing": 163, "subtitle": "food this way", "confidence": 0.75, "dances_used": 4, "comb_angle": 17, "how": "Detected 13-15 Hz flicker blobs, tracked their forward drift during each shaking run, took the median travel direction of 27 runs from about four dancers (about 17 degrees clockwise from up) and added the sun bearing of 146."}

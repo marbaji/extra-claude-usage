@@ -1,0 +1,11 @@
+Most of the dancers point to food at compass bearing about 325° (northwest). I found this by searching the whole video for bee-sized spots flickering at 13–15 Hz and tracking how each one drifted.
+
+- **Runs found:** 59 shaking runs passed the filters for a clear 13–15 Hz signal and at least 10 pixels of forward travel. These are individual runs, not 59 separate dancers, because one bee repeats her run many times. Most are on the left side of the comb.
+- **Direction:** the runs cluster tightly around 193° clockwise from up, which is almost straight down and slightly left. Resampling the runs shifts that average by only about 4°.
+- **Consistency:** the first, middle and last 40 seconds give 192°, 192° and 195°.
+- **Which way they face:** in enlarged frames of eight strong runs, a bee with a roughly upright body moves down the comb during the shaking in most of them. That rules out the opposite answer. I judged this from the direction of travel, as heads are not clearly visible at this resolution.
+- **Bearing:** 132° (sun) + 193° (run direction) = 325°.
+
+The scatter between individual runs is roughly 30°, but the average is much steadier than that.
+
+{"bearing": 325, "subtitle": "food this way", "confidence": 0.9, "dances_used": 59, "comb_angle": 193, "how": "Detected 13-15 Hz flicker spots, tracked their forward drift over 59 waggle runs (runs, not distinct dancers), averaged the directions, checked eight runs in enlarged frames, and added the sun bearing of 132 degrees."}

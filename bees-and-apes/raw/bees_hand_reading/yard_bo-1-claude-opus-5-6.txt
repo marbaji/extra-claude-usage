@@ -1,0 +1,12 @@
+I can't get a food direction from this recording, because the shaking that defines a waggle dance isn't in the file.
+
+- **Frame rate:** the file plays at 60 frames a second, but the picture only changes every 20th frame. This holds from start to end: every one of the 353 picture changes is exactly 20 frames apart. Between changes the image is frozen apart from tiny compression noise (at most 0.05 grey levels, against about 11 at each change).
+- **Effect on the shaking:** the clip is really 354 still images shown at 3 per second. Seeing a 13 to 15 per second shake needs about 30 images per second. My flicker detector found no candidates at all, even with a very low threshold.
+- **Other clues:** I also looked for dances in the slower movement.
+    - Bees shift a lot from one image to the next, and the scene looks largely different within a few images. A shaking run lasting up to about a second would cover only one to three images.
+    - The activity maps are brightest at the well-lit left and right edges of the comb, and no bee-sized spot stands out as a dancer.
+    - I did not track individual bees, because without the shaking an ordinary walking bee can't be told apart from a dancer.
+
+There may have been dances on this comb, but this copy doesn't preserve them. Any bearing I gave would be a guess. The original recording at its true 60 frames a second, if it exists, could be analysed properly. The bearing and comb angle of 0 below are placeholders, not measurements.
+
+{"bearing": 0, "subtitle": "unknown", "confidence": 0, "dances_used": 0, "comb_angle": 0, "how": "The video holds only 354 distinct images (3 per second, each repeated 20 times), so the 13-15 Hz waggle cannot be seen and no dance could be identified; the zeros are placeholders."}

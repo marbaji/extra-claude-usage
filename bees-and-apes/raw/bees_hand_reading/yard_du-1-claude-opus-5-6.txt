@@ -1,0 +1,19 @@
+The food most dancers point to is at a compass bearing of about 89°, roughly due east.
+
+- **Detection:** I searched the whole recording for bee-sized spots flickering at 12.5–15.5 cycles a second. This found 42 shaking bursts between about 38 s and 115 s. They were often far stronger than the flicker at nearby frequencies.
+- **Where the dances are:** Nearly all the bursts repeat in three areas: left edge, upper left and lower left. The left and upper-left bursts overlap in time, so those are different bees. The lower-left dancer is probably a third bee, but I did not follow individuals between areas.
+- **Direction:** I kept the 33 bursts where the spot drifted more than 15 pixels. Nearly all of them moved up and to the left, averaging about 304° clockwise from up. There was no opposing cluster.
+
+| Group | Average run direction |
+|---|---|
+| Left | about 309° |
+| Upper left | about 293° |
+| Lower left | about 290° |
+| 24 strongest bursts | about 305° |
+
+- **Visual check:** In enlarged frames of the 12 strongest bursts that moved clearly, most show a bright bee body moving up and left past the fixed comb cells. The heads are too blurred to make out, so the choice between the two opposite directions rests on the direction of travel, not on seeing which way the bee faces.
+- **Calculation:** 145° + 304° = 449°, and subtracting 360° gives 89°.
+
+In the line below, `dances_used` counts the three dance areas, not the 33 individual runs.
+
+{"bearing": 89, "subtitle": "food this way", "confidence": 0.9, "dances_used": 3, "comb_angle": 304, "how": "Detected 12.5-15.5 Hz bee-sized flicker, tracked its forward drift in 33 waggle runs from three dance areas, averaged the run directions (about 304 degrees clockwise from up) and added the sun bearing of 145 degrees."}

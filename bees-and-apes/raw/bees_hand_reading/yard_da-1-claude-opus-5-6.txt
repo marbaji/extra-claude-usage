@@ -1,0 +1,18 @@
+The food most likely lies at a compass bearing of about 193°, roughly south-southwest. This rests on only two readable dances, so I hold it with moderate confidence.
+
+**Dance 1** (lower left of the picture, about 1.3 to 6 s):
+- She shakes in repeated bursts at roughly 12 to 15 Hz.
+- The spot drifts steadily down and slightly right, at about 153° clockwise from up.
+- Her side-to-side shaking axis is about 63°, which independently gives a body line near 153°.
+
+**Dance 2** (right side of the picture, about 62.5 to 63.5 s):
+- This is a single short run at the same shaking rate.
+- She moves downward, with drift and body line both pointing to about 180 to 190°.
+
+**Which way they face:** Both dancers travel down the comb while shaking. In enlarged frames, dancer 1's dark, notched end points down. In most of the clear sample crops of ordinary walking bees, that notched end leads, though a few looked reversed. This rules out the opposite answer (about 13°) reasonably well, but not with certainty.
+
+**Other flickers:** The remaining flickers were brief and weak, so I did not count them as dances.
+
+**Result:** The two runs average about 167° clockwise from up on the comb. Adding the sun's bearing of 26° gives 193°. The two dances differ by about 30°, so the true direction could be off by 15 to 20°.
+
+{"bearing": 193, "subtitle": "food this way", "confidence": 0.65, "dances_used": 2, "comb_angle": 167, "how": "Found 12-15 Hz flicker spots, measured forward drift and body axis of two shaking bees (about 153 and 185 degrees from up), checked facing in enlarged frames, and added the 26 degree sun bearing."}

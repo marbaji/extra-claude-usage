@@ -1,0 +1,9 @@
+The food most of the dancers point to lies at a compass bearing of about 154°, roughly south-southeast.
+
+- **Detection:** I searched for spots flickering at 12.5–15.5 Hz and found about 15 clear, strong shaking runs lasting roughly 1.4 to 4.6 seconds each.
+- **Where they are:** Twelve runs are clustered in the upper right, repeating about every 8 seconds, as one dancer circling back would do. Two more are at the lower left and one at the upper left. That makes about three separate dances, judged by position; I did not track individual bees.
+- **Direction:** In all 15 runs the shaking spot drifted left. Individual runs ranged from about 210° to 317° clockwise from up, and their average is about 261°. All three locations agree on leftward.
+- **Which way the dancer faces:** Enlarged frames from 10 of the runs mostly show a bee-sized body lying roughly left–right. I could not clearly tell head from tail, so the choice of left over right rests on the consistent forward drift during shaking.
+- **Compass bearing:** 253° + 261° = 514°, which is 154° after subtracting 360°.
+
+{"bearing": 154, "subtitle": "food this way", "confidence": 0.88, "dances_used": 3, "comb_angle": 261, "how": "Detected 12.5-15.5 Hz flicker spots, averaged the forward drift of 15 waggle runs at three dance sites (all leftward, about 261 degrees clockwise from up), checked body axis in enlarged frames, and added the sun bearing of 253 degrees."}

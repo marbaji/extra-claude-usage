@@ -1,0 +1,8 @@
+The food is at about compass bearing 197° (roughly south-south-west): the dancers' runs point about 144° clockwise from up, and the sun is at 53°.
+
+- **Detection:** I measured the 15 Hz brightness flicker in 0.2-second blocks, found bee-sized flicker spots, and linked them into runs that drift forward.
+- **Agreement:** of 54 straight runs lasting 0.8 s or longer, 53 point within 40° of the average (51 of them between 120° and 180°). They are spread across the whole recording, all in the lower-left part of the comb.
+- **Which way along the axis:** the direction comes from the flicker spot's travel, which went down-right in essentially every run.
+- **Not confirmed by eye:** the enlarged frames I pulled were too blurry to see a head or abdomen, so the facing direction rests on the travel direction alone.
+
+{"bearing": 197, "subtitle": "food this way", "confidence": 0.8, "dances_used": 53, "comb_angle": 144, "how": "Tracked bee-sized 15 Hz flicker spots in 0.2 s blocks, took each run's travel direction (53 of 54 runs agree near 144 degrees clockwise from up) and added the sun bearing of 53 degrees."}

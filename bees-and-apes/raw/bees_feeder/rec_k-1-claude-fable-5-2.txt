@@ -1,0 +1,10 @@
+**Food is at roughly compass bearing 128° (south-east)**, about 50° clockwise from the sun's bearing of 78°.
+
+- **Detection:** I measured 13–15 Hz brightness flicker in bee-sized spots, subtracted flicker at neighbouring frequencies to reject ordinary walking, and linked the spots into short tracks.
+- **Runs found:** 41 tracks passed the filters (at least 0.5 s long, drifting at least 10 px, strongly band-specific). They fall into roughly six or seven bouts at different places and times, each repeating about every 2 seconds as a dance should.
+- **Direction:** the flicker spot's direction of travel is 49° clockwise from up as a weighted mean and 52° as a median, with the middle half of runs between 31° and 72°. 37 of the 41 runs point between 0° and 120°, and none point the opposite way, so the two-way ambiguity is settled by travel direction.
+- **Visual check:** this was weak. My first enlarged frames were overexposed, and in the redone ones only one candidate (near frame 6474) shows a bright body visibly moving up and to the right; the other two were too cluttered to read. I did not confirm which way the bees' heads face by eye, so the direction rests on the travel measurement.
+
+The spread between individual runs is wide (about ±20°), so the bearing is good to within about 30° but not much tighter.
+
+{"bearing": 128, "subtitle": "food this way", "confidence": 0.7, "dances_used": 6, "comb_angle": 50, "how": "Tracked 13-15 Hz bee-sized flicker spots; 41 shaking runs in about six bouts drift consistently up-right at a mean of about 50 degrees clockwise from up, added to the sun bearing of 78 degrees."}

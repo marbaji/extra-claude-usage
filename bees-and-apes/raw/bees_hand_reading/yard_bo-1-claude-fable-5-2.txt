@@ -1,0 +1,9 @@
+I could not find a readable waggle dance in this recording, so I can't give a food direction.
+
+Three flicker detectors over the full 118 seconds found no bee-sized spot where 13–15 Hz brightness flicker stood out above the neighbouring frequencies. The few weak detections did not link into a drifting run, so there was no run direction to measure.
+
+This is a weak negative rather than proof of no dances:
+- **No visual check:** I ran out of time before looking at any enlarged frames.
+- **Coarse detector:** it worked on a half-resolution image with short time windows, so a faint or brief dance could have been missed.
+
+{"bearing": 0, "subtitle": "unknown", "confidence": 0, "dances_used": 0, "comb_angle": 0, "how": "Per-pixel temporal FFT over sliding windows found no bee-sized 13-15 Hz flicker exceeding neighbouring bands anywhere in the video, so no waggle run direction could be measured."}

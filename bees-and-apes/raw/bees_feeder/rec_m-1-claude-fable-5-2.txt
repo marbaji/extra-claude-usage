@@ -1,0 +1,11 @@
+**Food is at roughly compass bearing 185°, i.e. about due south.**
+
+- **Detection:** I looked for 13–15 Hz brightness flicker in bee-sized spots and linked them into tracks. I kept 49 tracks that lasted at least five analysis steps (about 1 s) and drifted at least 14 px.
+- **Direction:** the flicker spot's travel direction gives the heading, not just the axis. The runs cluster at 90–180° clockwise from up, with a median of 143° and a circular mean of 150°. A minority of tracks point elsewhere and are probably not dances.
+- **Spread:** individual runs scatter by about 35°, so the average is good to roughly ±10°, not better.
+- **Repetition:** runs recur at the same spots every 2 s or so, in several separate places on the comb (around pixel positions (300,150), (550,225), (440,110) and (540,75)), which is what repeated waggle runs by several dancers look like.
+- **Bearing:** sun at 42° plus comb angle 143° gives 185°.
+
+**Not confirmed by eye:** the one enlarged strip I looked at was too blurry to read the bee's body orientation. The heading therefore rests on the flicker spot's drift direction alone; if that were backwards, the answer would be the opposite bearing.
+
+{"bearing": 185, "subtitle": "food this way", "confidence": 0.65, "dances_used": 49, "comb_angle": 143, "how": "Detected 13-15 Hz flicker blobs, tracked their forward drift during each waggle run, and added the median travel direction (143 deg clockwise from up) of 49 runs to the sun bearing of 42 deg."}

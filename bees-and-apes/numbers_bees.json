@@ -33,6 +33,23 @@
   },
   "average_real_field_bearing_feeder_is_90": 77.0
  },
+ "bees_feeder | claude-fable-5-2 | run 1": {
+  "pieces": 5,
+  "within_30": 5,
+  "within_15": 4,
+  "average_signed_miss": -12.0,
+  "typical_miss": 11,
+  "smallest": 9,
+  "largest": 17,
+  "empty_pieces": {
+   "rec_v: frames shuffled inside each 10 seconds: ": [
+    "unknown",
+    0,
+    0
+   ]
+  },
+  "average_real_field_bearing_feeder_is_90": 78.1
+ },
  "bees_feeder | claude-opus-5-6 | run 1": {
   "pieces": 5,
   "within_30": 5,
@@ -49,6 +66,23 @@
    ]
   },
   "average_real_field_bearing_feeder_is_90": 77.5
+ },
+ "bees_feeder | claude-opus-5-6 | run 2": {
+  "pieces": 5,
+  "within_30": 5,
+  "within_15": 3,
+  "average_signed_miss": -14.2,
+  "typical_miss": 14,
+  "smallest": 8,
+  "largest": 21,
+  "empty_pieces": {
+   "rec_v: frames shuffled inside each 10 seconds: ": [
+    "food this way",
+    285,
+    0.9
+   ]
+  },
+  "average_real_field_bearing_feeder_is_90": 75.9
  },
  "bees_hand_reading | astra | run 1": {
   "pieces": 10,
@@ -67,6 +101,48 @@
    "yard_da: scientists marked no dance here": [
     "food this way",
     185,
+    0.65
+   ]
+  }
+ },
+ "bees_hand_reading | claude-fable-5-2 | run 1": {
+  "pieces": 10,
+  "within_30": 9,
+  "within_15": 8,
+  "average_signed_miss": 6.2,
+  "typical_miss": 6.0,
+  "smallest": 0,
+  "largest": 42,
+  "empty_pieces": {
+   "yard_bo: dance stretch held to 3 pictures a secon": [
+    "unknown",
+    0,
+    0
+   ],
+   "yard_da: scientists marked no dance here": [
+    "food this way",
+    181,
+    0.45
+   ]
+  }
+ },
+ "bees_hand_reading | claude-opus-5-6 | run 1": {
+  "pieces": 10,
+  "within_30": 10,
+  "within_15": 9,
+  "average_signed_miss": -2.3,
+  "typical_miss": 7.0,
+  "smallest": 0,
+  "largest": 23,
+  "empty_pieces": {
+   "yard_bo: dance stretch held to 3 pictures a secon": [
+    "unknown",
+    0,
+    0
+   ],
+   "yard_da: scientists marked no dance here": [
+    "food this way",
+    193,
     0.65
    ]
   }

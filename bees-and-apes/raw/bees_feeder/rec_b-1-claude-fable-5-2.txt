@@ -1,0 +1,10 @@
+**The food is at roughly compass bearing 317° (north-west).** The dancers' shaking runs point almost straight down the comb, about 185° clockwise from up, and 132° + 185° = 317°.
+
+- **Detection:** I looked for bee-sized spots flickering at about 14 cycles a second and tracked each spot for a third of a second or longer. That gave 72 shaking runs across the recording.
+- **Direction:** I took the way each flickering spot travelled, which settles the two-opposite-answers problem. The runs average 185° (median 183°), and 58 of the 72 fall within 30° of that. The 33 longest runs give the same answer (186°).
+- **Agreement:** The runs come from several separate places on the comb, often repeating in the same spot about every two seconds, which is the pattern of a dancer circling back and repeating.
+- **Visual check:** I enlarged frames from three of the runs, but they were too blurry to make out which way the bee's head pointed. The direction therefore rests on the travel measurement alone, not on a visual confirmation.
+
+The runs are individual shaking runs, not separate dancers; I did not count how many distinct bees they came from.
+
+{"bearing": 317, "subtitle": "food this way", "confidence": 0.75, "dances_used": 58, "comb_angle": 185, "how": "Tracked bee-sized 14 Hz flicker spots and averaged their travel direction over 58 agreeing shaking runs (about 185 degrees clockwise from up), then added the sun bearing of 132 degrees."}

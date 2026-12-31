@@ -1,0 +1,8 @@
+Most of the dancers point about 11° clockwise from straight up on the comb, which puts the food at about compass bearing 157° (146° + 11°).
+
+- **Main group:** I found nine sustained shaking runs, lasting about 3 to 6 seconds each, spread from 2 to 89 seconds into the video. The flicker was in the 12–16 Hz band. Their fitted directions were 14, 10, 17, 358, 18, 10, 16, 14 and 4 degrees clockwise from up, averaging about 11°.
+- **Which way they face:** In each run the shaking spot drifted steadily up the comb, by roughly 25 to 55 pixels. Enlarged frames from four of these runs show a bee-shaped body moving upward with the flicker. That settles the choice between the two opposite directions.
+- **Second group:** A few shorter runs (around 54, 66, 87 and 96 seconds) drift to the right, at about 75 to 110°. They probably point to a different food source. I left them out because they are fewer and shorter.
+- **Limits:** I counted runs, not individual bees, so some of the nine are probably repeat runs by the same dancer.
+
+{"bearing": 157, "subtitle": "food this way", "confidence": 0.88, "dances_used": 9, "comb_angle": 11, "how": "Detected 12-16 Hz flicker spots, tracked their steady forward drift over nine long waggle runs (mean 11 degrees clockwise from up), checked enlarged frames of four of them, and added the sun bearing of 146 degrees."}

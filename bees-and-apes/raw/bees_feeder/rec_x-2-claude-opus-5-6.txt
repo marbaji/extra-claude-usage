@@ -1,0 +1,11 @@
+The food that most dancers point to is at about compass bearing 14°, just east of north and almost directly toward the sun.
+
+- **Detection:** I looked for bee-sized spots flickering at 12.5–15.5 Hz and followed each one as it drifted. That gave 311 candidate tracks, and 91 of them were clear, lasting runs with steady forward movement.
+- **Direction:** Those 91 runs average 359° clockwise from up and agree closely (0.84 on a scale where 1 is perfect agreement). Stricter and looser filters gave averages of 342° to 357°. Every 20-second stretch of the video averaged between 342° and 15°, and the left and right sides of the comb also agree. I used 358° as the overall value.
+- **Which way the dancer goes:** In enlarged frames from 12 runs, most show a roughly upright bee moving up the comb while shaking, and several then turn aside at the top. Very few tracks move downward, so the opposite answer (about 194°) is ruled out.
+- **Dancers:** The runs come from several places on the comb and repeat over the whole recording. I estimate about 10 separate dancers by eye from the track positions. I did not track individual bees, so that number is approximate.
+- **Bearing:** 16° (sun) + 358° (run direction) = 374°, which is 14°.
+
+A few tracks point elsewhere, mostly to the west, but they are a small minority. They could be false detections or other dances.
+
+{"bearing": 14, "subtitle": "food this way", "confidence": 0.93, "dances_used": 10, "comb_angle": 358, "how": "Tracked bee-sized 12.5-15.5 Hz flicker spots and averaged the drift direction of 91 clear waggle runs from roughly 10 dancers, with upward travel checked in enlarged frames, then added the sun bearing of 16 degrees."}

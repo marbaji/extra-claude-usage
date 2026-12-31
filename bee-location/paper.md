@@ -38,7 +38,7 @@ GPT-6.3 Astra (Codex CLI 0.179.0) and Claude Opus 5.6 (Claude Code 2.1.358), bot
 
 - **Simple guesses:** right distance in a random direction misses by 293 m on average; right direction with a random distance (100 to 1,700 m) by 681 m; the hive by 230 m.
 - **No video, rules only** (three runs): all answered "unknown". Each also filled in an arbitrary number, as the format asked. Our scorer treats "unknown" as no pin; the locked rules did not foresee an "unknown" with a number. Taken as pins, they miss by 443, 637 and 1,909 m.
-- **No dance marked:** Astra twice and Opus once answered "unknown". In the earlier pilot, with a different prompt, Astra gave a direction for this same stretch.
+- **No dance marked:** Astra twice and Opus once answered "unknown". In the direction-only pilot, with a different prompt, both gave a direction for this same stretch.
 - **Leaks:** Opus ran in a sandbox that blocks the project folder. Codex could not, so its full logs were searched for project paths, the study's name and web use. None was found; the search was shown to catch a planted example. One Opus run listed running processes filtered to its own script.
 
 ## 7. Results
@@ -105,6 +105,6 @@ Claude Opus 5.6, directed by Mo, did the design, code, running, scoring and writ
 
 ## 12. Files
 
-`python3 code/rebuild.py` rebuilds `results.csv` and every score from `raw/`. `code/score.py` is the locked original; `rebuild.py` is the same scoring, reading the hand times from a file. The full session logs are not in the bundle. `code/clip_pins.py`, `code/extras.py`, `code/review_numbers.py`, `code/review_endmarks.py` and `code/feasibility.py` need the videos and database from Zenodo.
+`python3 code/rebuild.py` rebuilds `results.csv` and every score from `raw/`. `code/score.py` is the locked original; `rebuild.py` is the same scoring, reading the hand times from a file. The full session logs are not in the bundle. `code/clip_pins.py`, `code/clip_pins2.py`, `code/extras.py`, `code/review_numbers.py`, `code/review_endmarks.py` and `code/feasibility.py` need the videos and database from Zenodo.
 
 **Next step: confirm,** with several hives and several feeder distances unknown to whoever runs the test.

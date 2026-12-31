@@ -1,0 +1,18 @@
+The food is at about compass bearing 266°, almost directly toward the sun.
+
+**Detection.** I looked for spots flickering at about 13.5 cycles a second and tracked how each one drifted. After filtering for strength, duration (at least half a second) and clear forward drift, 74 shaking runs remained. By eye, these cluster at roughly 8 places on the comb, so I take them as about 8 dancers. That count is an estimate, because I did not track individual bees.
+
+**Direction.** The runs agree closely:
+
+| Runs used | Number | Average direction (clockwise from up) | Agreement (1 = perfect) |
+|---|---|---|---|
+| All runs, weighted by duration | 74 | −2° | 0.86 |
+| Longest runs only | 39 | −6° | 0.90 |
+
+For the five 20-second blocks with a usable number of runs, the averages stay between about −8° and +12°. The remaining block, from 80 to 100 seconds, had only two runs.
+
+**Which way they face.** The shaking spots drift up the comb, not down. I checked 12 of the strongest runs in enlarged frames. In the clearest ones (starting at frames 990, 1765 and 2455), a bright, bee-sized body moves upward while shaking, and in the 1765 run it is clearly elongated vertically. Many of the other enlargements were too washed out to judge body direction, so for those I rely on the measured drift.
+
+**Result.** The average run points 358° clockwise from up, so the bearing is 268° + 358° − 360° = 266°.
+
+{"bearing": 266, "subtitle": "food this way", "confidence": 0.9, "dances_used": 8, "comb_angle": 358, "how": "Detected 13.5 Hz flicker spots, tracked their forward drift over 74 waggle runs from roughly 8 dancers, averaged the directions (about 2 degrees left of straight up) and added the sun bearing of 268."}

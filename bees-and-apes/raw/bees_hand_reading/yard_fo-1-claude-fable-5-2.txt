@@ -1,0 +1,13 @@
+Finishing up: the detector and two independent checks agree, so here is the answer.
+
+**The food is at roughly compass bearing 212° (south-southwest).** The dancers run almost straight down the comb, about 190° clockwise from up, and adding the sun's bearing of 22° gives 212°.
+
+- **Detection:** I looked for bee-sized spots flickering at 13–15 Hz and linked them into runs. Twenty runs lasted at least 0.8 s and drifted at least 8 pixels.
+- **Travel direction:** the weighted mean drift of those 20 runs is 190° (median 193°), with tight agreement.
+- **Dance sites:** one site in the lower right (around x 470, y 560) repeats throughout the recording at about 193°. A second site in the lower left (around x 290, y 580) appears in the last 20 seconds at about 175°. Two runs slightly higher on the left point about 220°.
+- **Body axis check:** on four runs at full resolution, the two sides of the flickering spot sit left and right of each other. That puts the body axis within about 10° of vertical, matching the drift.
+- **Which way she faces:** I could not make out head from abdomen in the enlarged frames. The downward direction rests on the flicker spot's drift, and on one run where the bee visibly moves about 20 pixels down over 45 frames.
+
+A few runs disagree (one at 119°, one at 256°), and I had no time to separate individual dancers, so "dances used" counts runs, not bees.
+
+{"bearing": 212, "subtitle": "food this way", "confidence": 0.75, "dances_used": 20, "comb_angle": 190, "how": "Detected 13-15 Hz flicker spots, linked them into 20 waggle runs whose drift averaged 190 degrees clockwise from up (body axis from flicker phase near vertical), and added the sun bearing of 22 degrees."}
