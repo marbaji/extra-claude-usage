@@ -1,0 +1,74 @@
+{
+ "bees_feeder | astra | run 1": {
+  "pieces": 5,
+  "within_30": 5,
+  "within_15": 4,
+  "average_signed_miss": -13.0,
+  "typical_miss": 12,
+  "smallest": 11,
+  "largest": 16,
+  "empty_pieces": {
+   "rec_v: frames shuffled inside each 10 seconds: ": [
+    "food this way",
+    280,
+    0.94
+   ]
+  },
+  "average_real_field_bearing_feeder_is_90": 77.1
+ },
+ "bees_feeder | astra | run 2": {
+  "pieces": 5,
+  "within_30": 5,
+  "within_15": 4,
+  "average_signed_miss": -13.1,
+  "typical_miss": 15,
+  "smallest": 3,
+  "largest": 19,
+  "empty_pieces": {
+   "rec_v: frames shuffled inside each 10 seconds: ": [
+    "food this way",
+    279,
+    0.92
+   ]
+  },
+  "average_real_field_bearing_feeder_is_90": 77.0
+ },
+ "bees_feeder | claude-opus-5-6 | run 1": {
+  "pieces": 5,
+  "within_30": 5,
+  "within_15": 4,
+  "average_signed_miss": -12.6,
+  "typical_miss": 12,
+  "smallest": 10,
+  "largest": 16,
+  "empty_pieces": {
+   "rec_v: frames shuffled inside each 10 seconds: ": [
+    "food this way",
+    277,
+    0.85
+   ]
+  },
+  "average_real_field_bearing_feeder_is_90": 77.5
+ },
+ "bees_hand_reading | astra | run 1": {
+  "pieces": 10,
+  "within_30": 10,
+  "within_15": 10,
+  "average_signed_miss": -2.5,
+  "typical_miss": 5.0,
+  "smallest": 0,
+  "largest": 15,
+  "empty_pieces": {
+   "yard_bo: dance stretch held to 3 pictures a secon": [
+    "unknown",
+    0,
+    0
+   ],
+   "yard_da: scientists marked no dance here": [
+    "food this way",
+    185,
+    0.65
+   ]
+  }
+ }
+}

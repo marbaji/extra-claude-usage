@@ -1,0 +1,151 @@
+{
+ "saved_046_runs": 14,
+ "first_key_mean_ft": 25.6,
+ "new_key_mean_ft": 15.0,
+ "new_key_range_ft": [
+  9.9,
+  23.7
+ ],
+ "guesses_046": {
+  "always the middle": [
+   71.8,
+   52.3
+  ],
+  "development average, first marks": [
+   114.1,
+   102.2
+  ],
+  "best fixed spot, hindsight (20.5 / 14.0 m)": [
+   35.1,
+   30.9
+  ],
+  "fixed rule, human head labels": [
+   25.2,
+   25.8
+  ],
+  "fixed rule, face finder": [
+   37.8,
+   39.4
+  ]
+ },
+ "key_seconds": {
+  "118": 16,
+  "321": 10,
+  "046": 29
+ },
+ "more_046_new_key_ft": {
+  "always_right_goal": 48.7,
+  "made_up_story_mean": 35.2,
+  "made_up_story_best": 25.4,
+  "runs_beating_best_fixed_spot": 14,
+  "runs_beating_best_story": 14,
+  "correct_half_percent": [
+   83,
+   86,
+   90,
+   83,
+   93,
+   97,
+   93,
+   90,
+   93,
+   93,
+   93,
+   83,
+   90,
+   93
+  ],
+  "fixed_spot_correct_half_percent": 83,
+  "key_leftmost_m": -21.75,
+  "seen_by_both": 8,
+  "ai_miss_during_swing": 31.3,
+  "ai_miss_elsewhere": 9.8
+ },
+ "table": {
+  "a alone": {
+   "invented": 2,
+   "cant_tell": 0,
+   "chances": 6,
+   "real_goal": 2,
+   "miss_046": {
+    "claude-opus-5-6": [
+     11.5,
+     29,
+     29
+    ],
+    "gpt-6.3-astra": [
+     12.5,
+     29,
+     29
+    ]
+   }
+  },
+  "b second look": {
+   "invented": 2,
+   "cant_tell": 0,
+   "chances": 6,
+   "real_goal": 2,
+   "miss_046": {
+    "claude-opus-5-6": [
+     16.9,
+     29,
+     29
+    ],
+    "gpt-6.3-astra": [
+     17.8,
+     29,
+     29
+    ]
+   }
+  },
+  "d2 team": {
+   "invented": 2,
+   "cant_tell": 3,
+   "chances": 6,
+   "real_goal": 2,
+   "miss_046": {
+    "claude-opus-5-6": [
+     10.7,
+     29,
+     29
+    ],
+    "gpt-6.3-astra": [
+     10.8,
+     29,
+     29
+    ]
+   }
+  },
+  "c vote of saved": {
+   "invented": 1,
+   "chances": 3,
+   "real_goal": 1,
+   "miss_046": [
+    [
+     10.5,
+     29,
+     29
+    ]
+   ]
+  },
+  "d2 team, merged": {
+   "invented": 1,
+   "chances": 3,
+   "real_goal": 1,
+   "miss_046": [
+    [
+     10.7,
+     29,
+     29
+    ]
+   ]
+  }
+ },
+ "claims": {
+  "made": 63,
+  "confirmed": 29,
+  "not_confirmed": 6,
+  "not_checkable": 28,
+  "made_up": 1
+ }
+}

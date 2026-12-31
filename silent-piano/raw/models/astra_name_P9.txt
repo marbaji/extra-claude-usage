@@ -1,0 +1,1 @@
+{"pieces":[["Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2",85]],"reason":"The apparent shift from A major to C-sharp major, rapid ascending scales over leaping left-hand chords, and persistent repeated high C-sharps strongly suggest the Friska section of Liszt’s Second Hungarian Rhapsody."}

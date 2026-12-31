@@ -1,0 +1,95 @@
+{
+ "claims": [
+  {
+   "kind": "crowd_motion",
+   "a": 16,
+   "b": 17,
+   "box": null,
+   "says": "more",
+   "about": "goal",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "seen",
+   "a": 17,
+   "b": null,
+   "box": [
+    1075,
+    95,
+    150,
+    190
+   ],
+   "says": "(cut: described individual spectators or was free text)",
+   "about": "goal",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "crowd_turn",
+   "a": 16,
+   "b": null,
+   "box": null,
+   "says": "right",
+   "about": "goal",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "crowd_turn",
+   "a": 5,
+   "b": 7,
+   "box": null,
+   "says": "more_left",
+   "about": "position",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "crowd_turn",
+   "a": 8,
+   "b": 10,
+   "box": null,
+   "says": "more_left",
+   "about": "position",
+   "side": "against",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "crowd_turn",
+   "a": 11,
+   "b": 14,
+   "box": null,
+   "says": "more_right",
+   "about": "live",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "seen",
+   "a": 30,
+   "b": null,
+   "box": [
+    840,
+    460,
+    210,
+    135
+   ],
+   "says": "(cut: described individual spectators or was free text)",
+   "about": "live",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "crowd_turn",
+   "a": 22,
+   "b": 30,
+   "box": null,
+   "says": "more_left",
+   "about": "position",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  }
+ ],
+ "own_doubts": "(cut: described individual spectators or was free text)"
+}

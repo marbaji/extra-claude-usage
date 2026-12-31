@@ -1,0 +1,16 @@
+Most of the dancers point to food at about compass bearing 66° (east-northeast), roughly 85 m from the hive. The direction is well supported. The distance is much less certain.
+
+**Is it a dance?** Yes. Enlarged motion traces show clean side-to-side shaking at about 13 to 15 cycles a second, in short bursts. Several bees repeat it throughout the recording.
+
+**Direction:** I kept 114 runs that had a clear flicker and drifted within the main cluster of directions.
+- Their average direction is 227° clockwise from up, which is down and to the left. Individual runs scatter widely, often between about 200° and 250°, as expected for short runs.
+- I took the facing direction from how the bees move while shaking. Nearly all the clear runs drift down-left and very few go the opposite way. I did not separately identify heads in the images.
+- The bearing is 199 + 227 = 426, which is 66°.
+
+**Shaking time:** The automatic measurement averaged 0.44 s over those runs.
+- I checked 12 randomly chosen runs by eye, and 11 were readable. Those averaged about 0.47 s by eye against 0.40 s automatically, so the automatic method cuts off weak starts and ends.
+- Adding that 0.07 s gives about 0.50 s, which is my estimate rather than a direct measurement of all the runs.
+
+**Distance:** 407 × (0.50 − 0.29) ≈ 85 m. The food is close, so an error of 0.05 s in shaking time shifts the distance by about 20 m. That is why the range is wide.
+
+{"bearing": 66, "distance_m": 85, "distance_low": 55, "distance_high": 120, "mean_shaking_s": 0.5, "runs_used": 114, "comb_angle": 227, "pin": "food here", "confidence": 0.8, "how": "Detected 13-15 Hz flicker spots, averaged their drift direction over 114 runs, and timed each run at half amplitude with a +0.07 s correction from by-eye checks of 11 motion traces."}

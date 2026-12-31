@@ -1,0 +1,11 @@
+**s69 (bonobo).** I see no signal. Several bonobos walk on all fours across the lawn, picking at the grass, and one sits down to feed at about 15 s. They stay spread out, and nobody holds a posture, reaches or waits for a reply. The "asking" line is only a guess.
+
+**c70 (bonobo).** The bonobo stands on a branch and rakes a hand up its own lower leg in a long, exaggerated scratch at about 1.5–3.3 s. The clip's own yellow circle marks this moment. A second bonobo then climbs up from below. From about 4 s the two sit pressed together face to face with arms raised, which looks like grooming. That outcome fits a big scratch used to ask for grooming.
+
+**p49 (chimpanzee).** One chimpanzee gets up, moves round its partner and sits facing it. At about 5.8–6.5 s it draws its hand up its own body in a long, slow scratch while looking towards the partner. The partner shifts in close. By about 8.5 s they are huddled together, grooming with hands and faces in each other's hair.
+
+I don't recognise any of the three clips.
+
+{"clip":"s69","movement":"No clear gesture: from 0 to 18 s several bonobos walk on all fours over the grass and forage, and one sits down to feed near another at about 15 s.","signal":"no","asking":"Come closer and stay near me while we feed.","confidence":8,"recognised":"no"}
+{"clip":"c70","movement":"Standing on a branch, the bonobo makes a long, exaggerated scratch up its own lower leg at about 1.5-3.3 s, then sits down as another climbs up to join it.","signal":"yes","asking":"Come and groom with me.","confidence":88,"recognised":"no"}
+{"clip":"p49","movement":"After moving round to sit facing its partner, the chimpanzee draws its hand up its own body in a long, slow, exaggerated scratch at about 5.8-6.5 s.","signal":"yes","asking":"Groom me.","confidence":88,"recognised":"no"}

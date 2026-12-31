@@ -1,0 +1,2 @@
+{"clip":"clip_02","movement":"From 0.0 to 4.8 s, the chimpanzee on the left keeps its face close to the other's upper back and repeatedly parts the fur with its fingers.","pick":"B","subtitle":"unknown","confidence":20,"recognised":"no"}
+{"clip":"clip_06","movement":"At 1.6–3.2 s, the bonobo sweeps a bent limb upward and inward from the right toward the space between the legs, then lowers it toward the branch.","pick":"D","subtitle":"unknown","confidence":64,"recognised":"no"}

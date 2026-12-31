@@ -1,0 +1,1 @@
+{"bearing":10,"subtitle":"food this way","confidence":0.96,"dances_used":8,"comb_angle":354,"how":"I tracked 32 waggle runs at 13–15 Hz across eight dance sequences, verified forward travel in enlarged frames, and added the sun's 16° bearing to the mean direction of 6° left of up."}

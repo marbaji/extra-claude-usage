@@ -1,0 +1,1 @@
+{"clip":"moment_d","movement":"From 0.3 to 2.6 seconds, the adult turns her head from screen left toward the camera while remaining seated against a tree with one hand resting on her raised knee.","pick":"H","subtitle":"unknown","next":"The mother will likely remain seated and look around while her daughter stays out of view.","confidence":5,"recognised":"no"}

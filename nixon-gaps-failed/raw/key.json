@@ -1,0 +1,623 @@
+[
+ {
+  "id": "TEST-741-002-01",
+  "set": "TEST",
+  "conversation": "741-002",
+  "speaker": "HALDEMAN",
+  "before": "that you made on this that exactly what i need from you is on the",
+  "official_words": "Gemstone yeah",
+  "after": "all right fine i understand it all we won't second guess mitchell",
+  "content": [
+   "gemstone"
+  ]
+ },
+ {
+  "id": "TEST-343-036-01",
+  "set": "TEST",
+  "conversation": "343-036",
+  "speaker": "HALDEMAN",
+  "before": "ppesident if it runs back to the bank so what the hell they who knows",
+  "official_words": "maybe Dahlberg's",
+  "after": "contributed to the cia GAP cia gets money as we know cause",
+  "content": [
+   "maybe",
+   "dahlberg's"
+  ]
+ },
+ {
+  "id": "DEV-343-036-01",
+  "set": "DEV",
+  "conversation": "343-036",
+  "speaker": "HALDEMAN",
+  "before": "because they've already got their case as far as the uh charges against these men",
+  "official_words": "which may go up to the President or not",
+  "after": "and uh as they pursue it because they're uncovering some GAP sure",
+  "content": [
+   "may",
+   "go",
+   "up",
+   "president"
+  ]
+ },
+ {
+  "id": "DEV-343-036-02",
+  "set": "DEV",
+  "conversation": "343-036",
+  "speaker": "HALDEMAN",
+  "before": "charges against these men GAP and uh as they pursue it because they're uncovering some",
+  "official_words": "which has been should not be hereafter",
+  "after": "sure enough that's exactly what but we didn't in any way say",
+  "content": [
+   "hereafter"
+  ]
+ },
+ {
+  "id": "TEST-779-002-01",
+  "set": "TEST",
+  "conversation": "779-002",
+  "speaker": "DEAN",
+  "before": "want to believe that we planted that did they get anything on the fingerprints no",
+  "official_words": "latents at all",
+  "after": "there weren't any neither on the telephone or on the uh on",
+  "content": [
+   "latents",
+   "all"
+  ]
+ },
+ {
+  "id": "TEST-779-002-02",
+  "set": "TEST",
+  "conversation": "779-002",
+  "speaker": "PRESIDENT",
+  "before": "reported ours yes we well we have a couple of delinquent state committees out uh",
+  "official_words": "Right but",
+  "after": "it's done huh if they GAP paper committees all reported the three",
+  "content": [
+   "right"
+  ]
+ },
+ {
+  "id": "TEST-779-002-03",
+  "set": "TEST",
+  "conversation": "779-002",
+  "speaker": "PRESIDENT",
+  "before": "been a wall street journal piece that picked it up and carried it and uh",
+  "official_words": "Oh he has never admitted",
+  "after": "that publicly no he hasn't and it's been employed as a tax",
+  "content": [
+   "never",
+   "admitted"
+  ]
+ },
+ {
+  "id": "TEST-779-002-04",
+  "set": "TEST",
+  "conversation": "779-002",
+  "speaker": "PRESIDENT",
+  "before": "going to find down here that's right i know that s the kind of thing",
+  "official_words": "I know",
+  "after": "let the police department GAP that's the kind of thing that you",
+  "content": [
+   "know"
+  ]
+ },
+ {
+  "id": "TEST-779-002-05",
+  "set": "TEST",
+  "conversation": "779-002",
+  "speaker": "PRESIDENT",
+  "before": "that's right i know that s the kind of thing GAP let the police department",
+  "official_words": "go",
+  "after": "that's the kind of thing that you know you what we really",
+  "content": [
+   "go"
+  ]
+ },
+ {
+  "id": "TEST-779-002-06",
+  "set": "TEST",
+  "conversation": "779-002",
+  "speaker": "PRESIDENT",
+  "before": "if you start talking campaign violations here uh what about ford do you think so",
+  "official_words": "Do you think he can",
+  "after": "do anything with patman connally can't be sent up there GAP connally",
+  "content": [
+   "think"
+  ]
+ },
+ {
+  "id": "TEST-779-002-07",
+  "set": "TEST",
+  "conversation": "779-002",
+  "speaker": "DEAN",
+  "before": "anything with patman connally can't be sent up there GAP connally if anybody can do",
+  "official_words": "anything with",
+  "after": "patman but if if ford can get the minority members uh together",
+  "content": [
+   "anything"
+  ]
+ },
+ {
+  "id": "TEST-779-002-08",
+  "set": "TEST",
+  "conversation": "779-002",
+  "speaker": "PRESIDENT",
+  "before": "the thing jerry has really got to lead on this he's got to be really",
+  "official_words": "lead",
+  "after": "jerry should damn it this is exactly the thing he was talking",
+  "content": [
+   "lead"
+  ]
+ },
+ {
+  "id": "TEST-779-002-09",
+  "set": "TEST",
+  "conversation": "779-002",
+  "speaker": "PRESIDENT",
+  "before": "certainly it had no effect on you that's the the good thing it really hasn't",
+  "official_words": "It has or hasn't",
+  "after": "no it hasn't it has been kept away from the white house",
+  "content": [
+   "hasn't"
+  ]
+ },
+ {
+  "id": "TEST-779-002-10",
+  "set": "TEST",
+  "conversation": "779-002",
+  "speaker": "DEAN",
+  "before": "right now they will then turn around and file a new complaint which will be",
+  "official_words": "heard or",
+  "after": "come back to richey again that uh that'll probably happen the twentieth",
+  "content": [
+   "heard"
+  ]
+ },
+ {
+  "id": "DEV-779-002-01",
+  "set": "DEV",
+  "conversation": "779-002",
+  "speaker": "HALDEMAN",
+  "before": "that you that you're going to probably be sued or some damn thing oh god",
+  "official_words": "Now don't say that",
+  "after": "did you put that last bug in yeah due to the fact",
+  "content": [
+   "now",
+   "say"
+  ]
+ },
+ {
+  "id": "DEV-779-002-02",
+  "set": "DEV",
+  "conversation": "779-002",
+  "speaker": "DEAN",
+  "before": "be over some day and they're we shouldn't forget the way that some of them",
+  "official_words": "have treated us",
+  "after": "i want the most i want the most comprehensive notes on all",
+  "content": [
+   "treated"
+  ]
+ },
+ {
+  "id": "DEV-779-002-03",
+  "set": "DEV",
+  "conversation": "779-002",
+  "speaker": "PRESIDENT",
+  "before": "not do anything with regard to the democratic senators who are running and so forth",
+  "official_words": "That'd be",
+  "after": "ridiculous absolutely ridiculous it's not going going to be that way any",
+  "content": [
+   "that'd"
+  ]
+ },
+ {
+  "id": "TEST-886-008-01",
+  "set": "TEST",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "after that we can contact anytime you are through i would like to see whatever",
+  "official_words": "thing",
+  "after": "he has we've got something but i'd like to just see what",
+  "content": [
+   "thing"
+  ]
+ },
+ {
+  "id": "TEST-886-008-02",
+  "set": "TEST",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "throat but uh and that was that was not uh no discussed at the no",
+  "official_words": "other persons",
+  "after": "no not at all and GAP dean uh mitchell mitchell just virtually",
+  "content": [
+   "other",
+   "persons"
+  ]
+ },
+ {
+  "id": "TEST-886-008-03",
+  "set": "TEST",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "a a they had a secretary a secretary and a chauffeur nothing illegal about that",
+  "official_words": "I suppose you're",
+  "after": "now so the information was coming over here and then uh i",
+  "content": [
+   "suppose",
+   "you're"
+  ]
+ },
+ {
+  "id": "TEST-886-008-04",
+  "set": "TEST",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "know i think strachan did know they were going back into the dnc hunt never",
+  "official_words": "entered DNC",
+  "after": "all right so uh those people are in trouble as a result",
+  "content": [
+   "entered",
+   "dnc"
+  ]
+ },
+ {
+  "id": "TEST-886-008-05",
+  "set": "TEST",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "the problem not about the complaint that there's uh the fact of the matter is",
+  "official_words": "He came",
+  "after": "about a job that's right and and and uh i we're is",
+  "content": [
+   "came"
+  ]
+ },
+ {
+  "id": "TEST-886-008-06",
+  "set": "TEST",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "couldn't presume immunity there not really uh criminal charge criminal charge yeah well GAP charge",
+  "official_words": "is mind you",
+  "after": "go ahead right that's a little different clears throat i think that",
+  "content": [
+   "mind"
+  ]
+ },
+ {
+  "id": "TEST-886-008-07",
+  "set": "TEST",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "a he was just in the chain he was he helped push the thing called",
+  "official_words": "him up",
+  "after": "and said we've got a we've got a good plan i don't",
+  "content": [
+   "up"
+  ]
+ },
+ {
+  "id": "DEV-886-008-01",
+  "set": "DEV",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "also and if if liddy were to blow then you've got a problem i was",
+  "official_words": "saying as to",
+  "after": "the criminal liability goes yeah okay i'll go back over that and",
+  "content": [
+   "saying"
+  ]
+ },
+ {
+  "id": "DEV-886-008-02",
+  "set": "DEV",
+  "conversation": "886-008",
+  "speaker": "DEAN",
+  "before": "that they were going to do this bob didn't either GAP oh but you know",
+  "official_words": "you're not the issue",
+  "after": "bob bob he wouldn't bob i don't believe specifically knew they were",
+  "content": [
+   "you're",
+   "issue"
+  ]
+ },
+ {
+  "id": "DEV-886-008-03",
+  "set": "DEV",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "death and uh great sadness the basis as smatter of fact there was some discussion",
+  "official_words": "over there with somebody about",
+  "after": "uh hunt's problems after his wife died and i said of course",
+  "content": [
+   "over",
+   "somebody",
+   "about"
+  ]
+ },
+ {
+  "id": "DEV-886-008-04",
+  "set": "DEV",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "think that's damn soon that is uh i talked to mitchell about that last night",
+  "official_words": "Mitchell",
+  "after": "and and uh i told GAP may after all you've got to",
+  "content": [
+   "mitchell"
+  ]
+ },
+ {
+  "id": "DEV-886-008-05",
+  "set": "DEV",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "uh i talked to mitchell about that last night GAP and and uh i told",
+  "official_words": "Might as well",
+  "after": "may after all you've got to keep the cap on the bottle",
+  "content": [
+   "might"
+  ]
+ },
+ {
+  "id": "DEV-886-008-06",
+  "set": "DEV",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "he helped push the thing called him up and said we've got a we've got",
+  "official_words": "a good plan",
+  "after": "i don't know what the christ he would be doing oh i'll",
+  "content": [
+   "good",
+   "plan"
+  ]
+ },
+ {
+  "id": "DEV-886-008-07",
+  "set": "DEV",
+  "conversation": "886-008",
+  "speaker": "PRESIDENT",
+  "before": "consider my scheme of having y you brief the cabinet just in very general terms",
+  "official_words": "and the leaders",
+  "after": "very general terms and maybe some some very general statement with regard",
+  "content": [
+   "leaders"
+  ]
+ },
+ {
+  "id": "TEST-421-018-01",
+  "set": "TEST",
+  "conversation": "421-018",
+  "speaker": "EHRLICHMAN",
+  "before": "that at all well maybe they maybe they contemplate it but they say there's going",
+  "official_words": "to be some problem",
+  "after": "i know that's right they think that that's already understood yeah uh",
+  "content": [
+   "some",
+   "problem"
+  ]
+ },
+ {
+  "id": "TEST-421-018-02",
+  "set": "TEST",
+  "conversation": "421-018",
+  "speaker": "DEAN",
+  "before": "gordon liddy uh sloan the secretary to uh to jeb magruder sloan chuck colson's secretary",
+  "official_words": "they will undoubtably call her",
+  "after": "before the senate committee and it's not it's not only one forum",
+  "content": [
+   "undoubtably",
+   "call"
+  ]
+ },
+ {
+  "id": "TEST-421-018-03",
+  "set": "TEST",
+  "conversation": "421-018",
+  "speaker": "DEAN",
+  "before": "are all kinds of things they've got going right now that uh would mean uh",
+  "official_words": "we've got to",
+  "after": "hold this thing together and the other thing i must say i've",
+  "content": [
+   "we've",
+   "got"
+  ]
+ },
+ {
+  "id": "TEST-421-018-04",
+  "set": "TEST",
+  "conversation": "421-018",
+  "speaker": "DEAN",
+  "before": "kalmbach has hired himself a lawyer colson has retained a lawyer and now that we've",
+  "official_words": "known enough of these things",
+  "after": "enough to know that self protection is setting in well let's not",
+  "content": [
+   "known",
+   "enough",
+   "these",
+   "things"
+  ]
+ },
+ {
+  "id": "TEST-421-018-05",
+  "set": "TEST",
+  "conversation": "421-018",
+  "speaker": "DEAN",
+  "before": "in a position to say i relied not on dean alone but on corroborated evidence",
+  "official_words": "that Dean",
+  "after": "that's right it also helps with the gray situation because it shows",
+  "content": [
+   "dean"
+  ]
+ },
+ {
+  "id": "TEST-421-018-06",
+  "set": "TEST",
+  "conversation": "421-018",
+  "speaker": "PRESIDENT",
+  "before": "cut it out now is uh is is is uh take a hunt well you",
+  "official_words": "can't just",
+  "after": "knock the hell out of him don't you that's right well if",
+  "content": [
+   "can't"
+  ]
+ },
+ {
+  "id": "TEST-421-018-07",
+  "set": "TEST",
+  "conversation": "421-018",
+  "speaker": "HALDEMAN",
+  "before": "of him don't you that's right well if you take your route and it goes",
+  "official_words": "as a logical one",
+  "after": "you have a certaincy almost of magruder going to jail chapin going",
+  "content": [
+   "logical",
+   "one"
+  ]
+ },
+ {
+  "id": "TEST-421-018-08",
+  "set": "TEST",
+  "conversation": "421-018",
+  "speaker": "DEAN",
+  "before": "is is the we don't have anybody to talk to somebody who understands the process",
+  "official_words": "I mean",
+  "after": "i was talking outside with bob about henry petersen uh we just",
+  "content": [
+   "mean"
+  ]
+ },
+ {
+  "id": "TEST-421-018-09",
+  "set": "TEST",
+  "conversation": "421-018",
+  "speaker": "DEAN",
+  "before": "transaction right well john you uh you uh you must feel that's uh is enough",
+  "official_words": "I don't think it's good",
+  "after": "now let's let's try another let's try another concommitant to that supposing",
+  "content": [
+   "think",
+   "good"
+  ]
+ },
+ {
+  "id": "DEV-421-018-01",
+  "set": "DEV",
+  "conversation": "421-018",
+  "speaker": "PRESIDENT",
+  "before": "to be said and uh and so forth and that under the circumstances that uh",
+  "official_words": "grinds the man",
+  "after": "could he do this to give some weight to that could you",
+  "content": [
+   "grinds",
+   "man"
+  ]
+ },
+ {
+  "id": "DEV-421-018-02",
+  "set": "DEV",
+  "conversation": "421-018",
+  "speaker": "PRESIDENT",
+  "before": "conducted interviews of the following people d d d d uh i'm just trying to",
+  "official_words": "think about it",
+  "after": "huh turn all that into a puzzle absolutely yeah ehrlicrman you were",
+  "content": [
+   "think",
+   "about"
+  ]
+ },
+ {
+  "id": "DEV-421-018-03",
+  "set": "DEV",
+  "conversation": "421-018",
+  "speaker": "DEAN",
+  "before": "and mccord are still out on appeal they may not be sentenced on friday yeah",
+  "official_words": "they still haven't come out the way Yeah Well all right",
+  "after": "then i wouldn't get into that i think you could say that",
+  "content": [
+   "still",
+   "haven't",
+   "come",
+   "out",
+   "way",
+   "all",
+   "right"
+  ]
+ },
+ {
+  "id": "DEV-421-018-04",
+  "set": "DEV",
+  "conversation": "421-018",
+  "speaker": "DEAN",
+  "before": "to swear you to secrecy if he'll take it on that basis is the answer",
+  "official_words": "of course The President has told me never to",
+  "after": "say uh i want to know if you can talk to me",
+  "content": [
+   "course",
+   "president",
+   "told",
+   "never"
+  ]
+ },
+ {
+  "id": "DEV-421-018-05",
+  "set": "DEV",
+  "conversation": "421-018",
+  "speaker": "DEAN",
+  "before": "sentences yeah i think he will charge that he cannot believe the trial was conducted",
+  "official_words": "by the",
+  "after": "government presented a limited case that he is not convinced the case",
+  "content": [
+   "by"
+  ]
+ },
+ {
+  "id": "TEST-422-033-01",
+  "set": "TEST",
+  "conversation": "422-033",
+  "speaker": "HALDEMAN",
+  "before": "whole question of your recommendation of liddy which is the only possible kind of substantive",
+  "official_words": "involvement",
+  "after": "that you could have and and in that you can satisfy one",
+  "content": [
+   "involvement"
+  ]
+ },
+ {
+  "id": "TEST-422-033-02",
+  "set": "TEST",
+  "conversation": "422-033",
+  "speaker": "PRESIDENT",
+  "before": "this sense the precedent for working you can do it in cases in the future",
+  "official_words": "Let's do it in",
+  "after": "executive session and then the privilege can be raised without having uh",
+  "content": [
+   "let's"
+  ]
+ },
+ {
+  "id": "TEST-422-033-03",
+  "set": "TEST",
+  "conversation": "422-033",
+  "speaker": "PRESIDENT",
+  "before": "just in time but the point is that uh i don't there's no need for",
+  "official_words": "him to testify",
+  "after": "i have nothing but intuition but hell i don't know i but",
+  "content": [
+   "testify"
+  ]
+ },
+ {
+  "id": "TEST-423-003-01",
+  "set": "TEST",
+  "conversation": "423-003",
+  "speaker": "PRESIDENT",
+  "before": "damned idea there just isn't a scintilla yeah of hint that dean knew about this",
+  "official_words": "No sir",
+  "after": "dean was pretty good all through that period of time in sharing",
+  "content": [
+   "sir"
+  ]
+ }
+]

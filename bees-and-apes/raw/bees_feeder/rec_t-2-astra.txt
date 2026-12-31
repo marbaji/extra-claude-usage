@@ -1,0 +1,1 @@
+{"bearing":265.5,"subtitle":"food this way","confidence":0.96,"dances_used":13,"comb_angle":357.5,"how":"I tracked 13 sustained 13–15 Hz waggle runs, confirmed upward travel in enlarged frames, and added their circular mean direction to the sun bearing of 268 degrees."}

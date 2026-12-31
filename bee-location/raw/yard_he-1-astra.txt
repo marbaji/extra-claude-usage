@@ -1,0 +1,1 @@
+{"bearing":91,"distance_m":772,"distance_low":600,"distance_high":950,"mean_shaking_s":1.303,"runs_used":19,"comb_angle":136,"pin":"food here","confidence":0.8,"how":"I timed 19 shaking runs across five repeating dance sequences, checked enlarged frames, used forward movement to resolve the direction, and applied the supplied conversion to the dominant group."}

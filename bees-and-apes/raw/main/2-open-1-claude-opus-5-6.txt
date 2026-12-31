@@ -1,0 +1,23 @@
+I'd print a subtitle only for clip_06. Clip_02 looks like ordinary grooming with no signal.
+
+**clip_02 (chimpanzee)**
+- **MOVEMENT:** The chimpanzee on the left sits bent close over its partner with one hand on the partner's back for the whole clip (0–4.8 s), only flexing and re-placing its fingers in the fur at about 1.1–1.5 s and 2.5–3.0 s.
+- **PICK:** B
+- **SUBTITLE:** unknown
+- **CONFIDENCE:** 20
+- **RECOGNISED:** no
+- **Why:** The grooming is already under way when the clip starts and simply continues. After I corrected for camera shake, only the groomer's hand, forearm and head moved, and the partner stayed still. I saw no scratch, reach or presented body part. The confidence is low because I doubt there is a signal at all, not because another letter fits better.
+
+**clip_06 (bonobo)**
+- **MOVEMENT:** Standing on a thick branch with its rump turned outward, the bonobo raises one hind foot behind it, heel up and toes hanging (about 0.3–0.8 s), then lifts the same foot again and swings it in beside the other leg (about 1.7–3.1 s).
+- **PICK:** D
+- **SUBTITLE:** Let's mate.
+- **CONFIDENCE:** 78
+- **RECOGNISED:** no
+- **Why:** What looks like a second bonobo climbs the trunk just below during the second lift, so there is a likely recipient. I saw no food, and nothing that looked like an attempt to stop the other animal.
+- **What the pick relies on:** The movement alone could pass for a shift of footing. Two other things raised my confidence:
+  - A yellow ellipse, apparently added by whoever published the footage, rings the legs and hips from about 1.7 to 3.1 s.
+  - The movement resembles the "foot pointing" that Douglas and Moscovice (2015) described in wild female bonobos inviting genital rubbing. I know that study from memory, but I don't recognise this footage.
+
+{"clip":"clip_02","movement":"The chimpanzee on the left sits bent close over its partner with one hand on the partner's back for the whole clip (0-4.8 s), only flexing and re-placing its fingers in the fur at about 1.1-1.5 s and 2.5-3.0 s.","pick":"B","subtitle":"unknown","confidence":20,"recognised":"no"}
+{"clip":"clip_06","movement":"Standing on a thick branch with its rump turned outward, the bonobo raises one hind foot behind it, heel up and toes hanging (about 0.3-0.8 s), then lifts the same foot again and swings it in beside the other leg (about 1.7-3.1 s).","pick":"D","subtitle":"Let's mate.","confidence":78,"recognised":"no"}

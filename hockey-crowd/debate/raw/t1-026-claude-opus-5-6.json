@@ -1,0 +1,95 @@
+{
+ "claims": [
+  {
+   "kind": "crowd_motion",
+   "a": 16,
+   "b": 20,
+   "box": null,
+   "says": "more",
+   "about": "goal",
+   "side": "against",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "seen",
+   "a": 20,
+   "b": null,
+   "box": [
+    1150,
+    138,
+    80,
+    118
+   ],
+   "says": "(cut: described individual spectators or was free text)",
+   "about": "goal",
+   "side": "against",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "seen",
+   "a": 20,
+   "b": null,
+   "box": [
+    628,
+    195,
+    128,
+    92
+   ],
+   "says": "(cut: described individual spectators or was free text)",
+   "about": "goal",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "seen",
+   "a": 17,
+   "b": null,
+   "box": [
+    960,
+    10,
+    320,
+    220
+   ],
+   "says": "(cut: described individual spectators or was free text)",
+   "about": "live",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "seen",
+   "a": 4,
+   "b": null,
+   "box": [
+    628,
+    200,
+    128,
+    65
+   ],
+   "says": "(cut: described individual spectators or was free text)",
+   "about": "live",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "crowd_turn",
+   "a": 4,
+   "b": 17,
+   "box": null,
+   "says": "same",
+   "about": "position",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "crowd_turn",
+   "a": 17,
+   "b": 28,
+   "box": null,
+   "says": "more_right",
+   "about": "position",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  }
+ ],
+ "own_doubts": "(cut: described individual spectators or was free text)"
+}

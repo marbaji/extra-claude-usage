@@ -1,0 +1,1 @@
+{"bearing":214,"subtitle":"food this way","confidence":0.92,"dances_used":4,"comb_angle":192,"how":"I verified 31 waggle runs across four dance bouts in enlarged frames, combined forward travel with the shaking axis to estimate 192° clockwise from up, and added the sun's 22° bearing."}

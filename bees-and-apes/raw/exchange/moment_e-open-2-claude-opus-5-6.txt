@@ -1,0 +1,16 @@
+**MOVEMENT:** The daughter walks a few steps away from her seated mother, sits and turns back (about 0.8–1.1 s), then by 1.5 s stretches her empty right hand towards her mother, palm up, and holds it there until the clip ends at 13.5 s, opening her fingers fully at about 8.3–9 s.
+
+**PICK: G.** The movement is clearly a signal, a deliberate held reach.
+- **For G:** She heads off, stops, looks back and reaches only once her mother is already looking at her. She then waits with her arm out for about 12 seconds, which fits asking her mother to come along.
+- **Against C (food):** This is the obvious reading of an open palm, but neither animal has visible food. The mother isn't chewing, and she seems to be grooming her own hand at the end.
+- **Against B (grooming):** She moved away and sat well out of her mother's reach, instead of coming close to be groomed.
+
+**SUBTITLE:** "Come on, let's go"
+
+**NEXT:** I expect the mother to stop grooming herself, get up and walk over to her daughter, who climbs on and is carried off the way she was heading.
+
+**CONFIDENCE:** 70. I'm sure there is a signal, but less sure what it means. Researchers have linked the same palm-up reach to other requests, including food, and the clip ends before the mother responds.
+
+**RECOGNISED:** no
+
+{"clip":"moment_e","movement":"The daughter walks a few steps away from her seated mother, sits and turns back (about 0.8-1.1 s), then by 1.5 s stretches her empty right hand towards her mother, palm up, and holds it there until the clip ends at 13.5 s, opening her fingers fully at about 8.3-9 s.","pick":"G","subtitle":"Come on, let's go","next":"The mother stops grooming herself, gets up and walks over to her daughter, who climbs on and is carried off the way she was heading.","confidence":70,"recognised":"no"}

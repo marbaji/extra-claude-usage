@@ -1,0 +1,1 @@
+{"bearing":284,"subtitle":"food this way","confidence":0.97,"dances_used":5,"comb_angle":244,"how":"I tracked 21 shaking runs across five dance areas, confirmed their leftward and downward travel in enlarged frames, and added the sun's 40-degree bearing to their average direction of 244 degrees."}

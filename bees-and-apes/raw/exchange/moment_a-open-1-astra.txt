@@ -1,0 +1,1 @@
+{"clip":"moment_a","movement":"From 0.0–1.8 s the daughter walks across her seated mother's front and pauses, then at 3.8–5.6 s she raises a hand beside her cheek, turns and steps back to the left.","pick":"C","subtitle":"unknown","next":"The daughter will continue moving around her mother, who will remain seated nearby.","confidence":22,"recognised":"no"}

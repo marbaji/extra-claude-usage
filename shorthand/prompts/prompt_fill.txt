@@ -1,0 +1,21 @@
+You are reading a letter in old English shorthand (Gurney's Brachygraphy, in the writer's personal variant).
+
+What is known: in May 1859 Charles Dickens wrote to J. T. Delane, editor of The Times. The Times advertising department had refused an advertisement for number 3 of his new magazine, All The Year Round, because it said that his old magazine, Household Words, would be discontinued by him and its partnership of proprietors dissolved. This is his shorthand copy; the longhand letter is lost. Most of it has been read.
+
+In the current folder:
+- ref/alphabet-*.png, ref/wordlist-*.png, ref/guide-*.png: the key to the system.
+- ref/solved_01.png to solved_17.png, and ref/solved_lines/ with words.json: 129 solved lines by a pupil of his, each word printed under its mark, with x positions.
+- line_01.png to line_15.png: the whole letter, line by line. Words already read are printed under their marks. A red number in brackets stands under each mark, or small group of marks, that you are asked to read. There are 78.
+
+Some of the 78 have in fact been read and are hidden from you as a check on your work. The others nobody has read convincingly. You cannot tell which are which, so treat them all alike and be honest about how sure you are.
+
+How to work:
+- You may use Python (python3 has Pillow and numpy) to crop, enlarge and lay marks side by side. Work only in the current folder. Do not search the web or look for files elsewhere. Do not answer from memory of any published reading of this letter; read the marks.
+- For each number: first write the consonants the strokes give, then the words those consonants allow, then use the sentence to choose. The solved words in this very letter show his own forms; compare with them first. Look for the same mark elsewhere in the letter.
+- A mark may stand for one or two words. Never offer a word the strokes do not support because it would make sense.
+- Give each answer a probability from 0 to 100 that it is exactly right. 90 should mean right nine times in ten.
+
+Finish with exactly one line per number, in order, and nothing after them:
+[1] best word or words | probability | second choice | consonants seen
+[2] ...
+Use _ for the word if you cannot offer any.

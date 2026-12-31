@@ -1,0 +1,1 @@
+{"bearing":95,"distance_m":158,"distance_low":120,"distance_high":200,"mean_shaking_s":0.5471,"runs_used":86,"comb_angle":38,"pin":"food here","confidence":0.86,"how":"I tracked repeated waggle runs with a median flicker frequency of 13.8 Hz, verified forward motion and shaking boundaries in enlarged frames, and applied the supplied sun bearing and distance conversion."}

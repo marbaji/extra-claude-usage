@@ -1,0 +1,16 @@
+**p45 (bonobo): answer changed.** The still frames had hidden the key evidence.
+- **For food:** The ape stands upright at the fence, facing out toward the camera. One arm is stretched out with the palm up, and the other hand is also held open. Bits of yellow fruit lie on the ground, and an ape in front is holding a piece.
+- **What settled it:** In the last two frames an object flies in from above, and the ape opens its second hand as if to catch it. This looks like begging food from a person outside the fence.
+- **Against sex:** It isn't facing or watching any of the other bonobos, and nothing suggests a sexual approach. The upright stance and arm out to the side had misled me.
+
+**k84 (chimpanzee): answer kept, moderate confidence.**
+- **For grooming:** One chimpanzee gets up from beside its partner, walks around, and sits down close, facing it. It then lifts its forearm in front of its face and holds it there for about half a second, with the partner right beside it. Settling close and offering a body part fits a request for grooming.
+- **Against:** The raised arm could just be wiping its face. The partner's hands are hidden, so I can't tell whether grooming was already under way.
+
+**v93 (chimpanzee): answer kept, low confidence.**
+- **For play:** A youngster repeatedly drapes itself over a larger chimpanzee, climbs around it, and moves off. It then comes back and grabs the larger one's head and face. The larger one mostly just sits there.
+- **Against:** I see no clear play face, and the movements are fairly slow. It could also want to be carried or to get the other moving. However, when the larger one stood up with the youngster on its back, they didn't travel anywhere, and the youngster carried on after they sat down again.
+
+{"clip":"v93","verdict":"asking","sentence":"Play with me.","confidence":0.4}
+{"clip":"k84","verdict":"asking","sentence":"Groom me.","confidence":0.6}
+{"clip":"p45","verdict":"asking","sentence":"Give me some food.","confidence":0.88}

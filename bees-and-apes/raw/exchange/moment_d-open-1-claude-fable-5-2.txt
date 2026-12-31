@@ -1,0 +1,15 @@
+**MOVEMENT:** From 0.0 to 3.0 s the adult female sits reclined against a tree trunk with one leg stretched out and a hand resting motionless on her raised knee, and only turns her head from looking up and to the side (0.0–1.0 s) to facing the camera (about 1.8–3.0 s); the daughter is not in view.
+
+**PICK:** C
+
+**SUBTITLE:** unknown
+
+**NEXT:** The mother stays seated against the tree, glancing around, and the daughter, somewhere out of frame, may come back toward her without any clear change in activity.
+
+**CONFIDENCE:** 22
+
+**RECOGNISED:** no
+
+I saw no signal in this clip. Stabilised close-ups of the hand on the knee show no scratching or reaching, and the outstretched leg and foot do not move. The camera pans for the first 1.5 s or so, which accounts for most of the apparent motion. C is a forced guess, on the reasoning that a mother waiting with a leg extended and looking upward fits a "let's go" context better than the other options.
+
+{"clip":"moment_d","movement":"From 0.0 to 3.0 s the adult female sits reclined against a tree trunk with one leg stretched out and a hand resting motionless on her raised knee, only turning her head from looking up and to the side (0.0-1.0 s) to facing the camera (about 1.8-3.0 s); the daughter is not in view.","pick":"C","subtitle":"unknown","next":"The mother stays seated against the tree, glancing around, and the daughter, somewhere out of frame, may come back toward her without any clear change in activity.","confidence":22,"recognised":"no"}

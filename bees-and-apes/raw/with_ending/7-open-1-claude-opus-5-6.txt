@@ -1,0 +1,11 @@
+I viewed all three overview sheets and enlarged the key moments from each clip.
+
+- **r72:** Two chimpanzees sit face to face. The one on the right turns and lowers its head, bringing its shoulder and upper back towards its partner. The partner lifts a hand to that spot and stays there, apparently grooming it. This fits a body part being offered for grooming.
+- **x91:** A youngster sits with one arm stretched out, hand open, towards an adult a few metres away. The adult gets up and comes over. The youngster climbs onto its back and is carried off.
+- **j10:** An adult sits with an arm held out low and hand open towards an infant. The infant leaps over at once, and the adult gathers it against its chest.
+
+I did not recognise any of the footage.
+
+{"clip":"r72","movement":"From about 0.8 to 2.2 s the chimpanzee on the right turns and lowers its head, bringing its shoulder and upper back towards its partner, who puts a hand there and appears to groom the spot.","signal":"yes","asking":"Groom me here.","confidence":68,"recognised":"no"}
+{"clip":"x91","movement":"From 0.0 to about 0.4 s the seated youngster stretches one arm out with an open hand towards the adult, then walks to meet it and by about 5 s has climbed onto its back.","signal":"yes","asking":"Let me climb on you and carry me.","confidence":66,"recognised":"no"}
+{"clip":"j10","movement":"From 0.0 to about 0.5 s the seated adult holds one arm out low with an open hand towards the infant, which leaps to it and is gathered against its chest.","signal":"yes","asking":"Climb onto me.","confidence":74,"recognised":"no"}

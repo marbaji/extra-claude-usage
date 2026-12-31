@@ -1,0 +1,8 @@
+**clip_01 (bonobo)** — A bonobo sits alone on grass behind fence wires, facing the camera with its mouth open. At about 0.3–0.7 s it lifts its right hand and brings it across onto its left hand in a single clap, then keeps the hands together and looks down. A clap aimed at whoever is at the fence reads best as a food request, though a clap can also invite grooming, so this is a moderate-confidence pick.
+
+**clip_14 (chimpanzee)** — A seated adult looks at a juvenile in the bushes to the left. At about 1.6–2.0 s it stretches its left arm out toward the juvenile with the hand open, and holds it there until about 6 s, with a small re-raise near 3.3 s. The juvenile comes out of the bush toward the adult at the end. The juvenile shows no food in hand, so this reads as an adult's reach asking a youngster to come and climb on, rather than begging.
+
+I did not recognise either piece of footage.
+
+{"clip":"clip_01","movement":"Seated facing the camera with mouth open, the bonobo lifts its right hand and claps it onto its left hand at about 0.3-0.7 s, then keeps the hands together.","pick":"A","subtitle":"Give me food.","confidence":55,"recognised":"no"}
+{"clip":"clip_14","movement":"The seated adult extends its left arm with open hand toward the juvenile in the bushes at about 1.6-2.0 s and holds the reach until about 6 s, with a small re-raise near 3.3 s, as the juvenile starts to approach.","pick":"B","subtitle":"Come on, let's go","confidence":65,"recognised":"no"}

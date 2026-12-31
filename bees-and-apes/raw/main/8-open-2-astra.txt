@@ -1,0 +1,2 @@
+{"clip":"clip_05","movement":"At 6.8–7.5 s the youngster slides off the larger chimp's back, then at 16.1–17.0 s climbs back up behind its shoulders and reaches around its head.","pick":"C","subtitle":"Come on, let's go","confidence":82,"recognised":"no"}
+{"clip":"clip_12","movement":"At 0.00–0.40 s the crouching chimp holds its right arm out to the left of the screen, then sweeps it down and inward toward its bent knee by 0.92 s.","pick":"D","subtitle":"unknown","confidence":55,"recognised":"no"}

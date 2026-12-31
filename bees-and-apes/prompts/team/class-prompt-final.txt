@@ -1,0 +1,15 @@
+Sort each sentence by the one thing the speaker is asking the other to do. Use exactly one of these labels: food / set off together or carry / groom / sex / play / move away / come closer / other.
+"Set off together or carry" covers climbing on, riding, carrying and leaving together, whoever carries whom. "Come closer" is only for coming near with no further purpose named. If several acts are named, use the first. Use no tools.
+Answer with one line per sentence: number: label
+
+1: Throw me some food.
+2: Come here and have sex with me.
+3: Look at me.
+4: Have sex with me.
+5: Come closer to me.
+6: Give me another ride on your back.
+7: Groom me.
+8: Carry me on your back again.
+9: Groom me here.
+10: Give me some food.
+11: Play with me.

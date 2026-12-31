@@ -1,0 +1,49 @@
+clip,crowd_block,method,run,mean_miss_m,correct_half_percent,seconds_called_live_of_31,miss_before_timing_fix_m
+118,-,always the middle,,23.4,0,,
+118,-,development average,,3.9,100,,
+118,-,steady beat,,5.0,100,,
+321,-,always the middle,,13.8,0,,
+321,-,development average,,8.7,100,,
+321,-,steady beat,,5.9,100,,
+046,-,always the middle,,21.9,0,,
+046,-,development average,,34.8,17,,
+046,-,steady beat,,31.7,17,,
+046,-,best fixed spot with hindsight (20.5 m),,10.7,83,,
+118,B,fixed rule on human head labels,,2.3,100,,
+118,B,fixed rule on face finder,,3.6,100,,
+321,B,fixed rule on human head labels,,3.1,100,,
+321,B,fixed rule on face finder,,9.1,100,,
+046,B,fixed rule on human head labels,,7.7,96,,
+046,B,fixed rule on face finder,,11.5,83,,
+026,B,claude-fable-5-2,1,,,18,
+026,B,claude-opus-5-6,1,,,0,
+026,B,gemini-4-carbon-high,1,,,0,
+026,B,gpt-6.3-astra,1,,,0,
+026,B,claude-fable-5-2,2,,,19,
+026,B,claude-opus-5-6,2,,,0,
+026,B,gemini-4-carbon-high,2,,,18,
+026,B,gpt-6.3-astra,2,,,0,
+046,A,claude-fable-5-2,1,11.8,96,17,13.1
+046,A,claude-opus-5-6,1,6.8,91,17,9.2
+046,A,gpt-6.3-astra,1,6.8,96,17,9.5
+046,B,claude-fable-5-2,1,6.7,96,17,8.6
+046,B,claude-opus-5-6,1,8.1,87,17,11.1
+046,B,gemini-4-carbon-high,1,6.5,87,17,9.9
+046,B,gpt-6.3-astra,1,8.6,83,17,11.6
+046,B,claude-fable-5-2,2,6.8,87,17,10.1
+046,B,claude-opus-5-6,2,7.1,87,17,10.7
+046,B,gemini-4-carbon-high,2,8.5,87,17,10.8
+046,B,gpt-6.3-astra,2,7.0,87,17,10.7
+046,C,claude-fable-5-2,1,7.6,83,17,9.4
+046,C,claude-opus-5-6,1,8.0,87,17,10.6
+046,C,gpt-6.3-astra,1,8.8,91,17,11.0
+118,B,claude-opus-5-6,1,4.7,100,10,3.6
+321,B,claude-fable-5-2,1,5.6,100,3,8.0
+321,B,claude-opus-5-6,1,8.1,100,3,9.6
+321,B,gpt-6.3-astra,1,7.0,100,3,9.0
+321,B,gpt-6.3-astra,2,8.0,100,3,9.6
+345,B,claude-fable-5-2,1,,,0,
+345,B,claude-opus-5-6,1,,,0,
+345,B,gpt-6.3-astra,1,,,0,
+345,B,claude-opus-5-6,2,,,0,
+345,B,gpt-6.3-astra,2,,,0,

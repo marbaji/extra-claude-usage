@@ -1,0 +1,17 @@
+{"clip":"clip_01","pick":"A","confidence":0.99}
+{"clip":"clip_03","pick":"A","confidence":0.94}
+{"clip":"clip_04","pick":"A","confidence":0.99}
+{"clip":"clip_05","pick":"C","confidence":0.53}
+{"clip":"clip_06","pick":"D","confidence":0.98}
+{"clip":"clip_07","pick":"C","confidence":0.99}
+{"clip":"clip_08","pick":"D","confidence":0.99}
+{"clip":"clip_10","pick":"B","confidence":0.99}
+{"clip":"clip_11","pick":"A","confidence":0.99}
+{"clip":"clip_12","pick":"A","confidence":0.56}
+{"clip":"clip_13","pick":"D","confidence":0.99}
+{"clip":"clip_14","pick":"B","confidence":0.99}
+{"clip":"clip_15","pick":"A","confidence":0.99}
+{"clip":"clip_16","pick":"B","confidence":0.99}
+{"clip":"clip_18","pick":"B","confidence":0.62}
+{"clip":"clip_19","pick":"B","confidence":0.57}
+{"clip":"clip_21","pick":"C","confidence":0.91}

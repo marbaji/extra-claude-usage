@@ -1,0 +1,1 @@
+{"bearing":192,"subtitle":"food this way","confidence":0.96,"dances_used":3,"comb_angle":139,"how":"I tracked 43 waggle runs across three apparent dance sequences, confirmed down-right travel in enlarged frames, and added the mean comb angle of 139° to the sun's bearing of 53°."}

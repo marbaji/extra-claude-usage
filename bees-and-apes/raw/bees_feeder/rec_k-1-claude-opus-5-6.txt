@@ -1,0 +1,10 @@
+The food most dancers point to is at about **compass bearing 129° (southeast)**.
+
+- **Detection:** I filtered the whole video for brightness flicker at about 11.5–16.5 cycles a second and followed bee-sized flickering spots. This gave 190 candidate runs that drifted forward in a nearly straight line.
+- **Run direction:** The 71 strongest runs average 52° clockwise from up and agree closely (concentration 0.84, where 1 is perfect). All 190 candidates average 50°, but with more scatter (0.45), since some are probably not dances.
+- **Separate dances:** I grouped runs by place and time into five clusters. They average 51°, 44°, 49°, 62° and 31°. The clearest is a dancer repeating the run 18 times between about 43 and 82 seconds while moving across the comb, with a concentration of 0.96. The clusters may include some of the same bees, so five is approximate.
+- **Which way along the axis:** The flickering spots drift up and to the right, and very few strong runs go the opposite way. In enlarged frames of six runs, the clearer ones show a body slanted lower-left to upper-right and moving up-right. The heads are not clearly visible, so the choice of direction rests on the movement.
+
+Taking 51° as the average run direction, the bearing is 78° + 51° = 129°.
+
+{"bearing": 129, "subtitle": "food this way", "confidence": 0.9, "dances_used": 5, "comb_angle": 51, "how": "Band-passed the video around 11.5-16.5 Hz, tracked bee-sized flicker spots, averaged the forward drift direction of repeated waggle runs in about five dance clusters, checked enlarged frames, and added the sun bearing of 78 degrees."}

@@ -1,0 +1,64 @@
+{'test': 'angle', 'piece': 'bach', 'view': 'top', 'true': 215, 'read': 222, 'right': 207, 'f1': 94.7, 'found': 96.3, 'invented': 6.8, 'f1_50ms': 93.4, 'guess': np.float64(11.0), 'slid': 4.1, 'shift': -0.14}
+{'test': 'mirror, against flipped notes', 'piece': 'bach', 'view': 'top', 'true': 215, 'read': 188, 'right': 164, 'f1': 81.4, 'found': 76.3, 'invented': 12.8, 'f1_50ms': 78.4, 'guess': np.float64(11.0), 'slid': 3.5}
+{'test': 'mirror, against original notes', 'piece': 'bach', 'view': 'top', 'true': 215, 'read': 188, 'right': 15, 'f1': 7.4, 'found': 7.0, 'invented': 92.0, 'f1_50ms': 6.9, 'guess': np.float64(11.0), 'slid': 2.2}
+bach left camera offset (-0.437, 0.256, 0.046)
+{'test': 'angle', 'piece': 'bach', 'view': 'left', 'true': 215, 'read': 227, 'right': 205, 'f1': 92.8, 'found': 95.3, 'invented': 9.7, 'f1_50ms': 91.4, 'guess': np.float64(11.0), 'slid': 4.0, 'shift': -0.577}
+{'test': 'mirror, against flipped notes', 'piece': 'bach', 'view': 'left', 'true': 215, 'read': 256, 'right': 204, 'f1': 86.6, 'found': 94.9, 'invented': 20.3, 'f1_50ms': 83.7, 'guess': np.float64(11.0), 'slid': 4.2}
+{'test': 'mirror, against original notes', 'piece': 'bach', 'view': 'left', 'true': 215, 'read': 256, 'right': 18, 'f1': 7.6, 'found': 8.4, 'invented': 93.0, 'f1_50ms': 7.2, 'guess': np.float64(11.0), 'slid': 2.4}
+bach right camera offset (-0.349, 0.245, 0.048)
+{'test': 'angle', 'piece': 'bach', 'view': 'right', 'true': 215, 'read': 235, 'right': 206, 'f1': 91.6, 'found': 95.8, 'invented': 12.3, 'f1_50ms': 88.4, 'guess': np.float64(11.0), 'slid': 4.1, 'shift': -0.489}
+{'test': 'mirror, against flipped notes', 'piece': 'bach', 'view': 'right', 'true': 215, 'read': 204, 'right': 183, 'f1': 87.4, 'found': 85.1, 'invented': 10.3, 'f1_50ms': 83.5, 'guess': np.float64(11.0), 'slid': 4.0}
+{'test': 'mirror, against original notes', 'piece': 'bach', 'view': 'right', 'true': 215, 'read': 204, 'right': 15, 'f1': 7.2, 'found': 7.0, 'invented': 92.6, 'f1_50ms': 7.2, 'guess': np.float64(11.0), 'slid': 2.3}
+{'test': 'angle', 'piece': 'schubert', 'view': 'top', 'true': 1018, 'read': 811, 'right': 663, 'f1': 72.5, 'found': 65.1, 'invented': 18.2, 'f1_50ms': 70.0, 'guess': np.float64(10.6), 'slid': 5.2, 'shift': -0.12}
+{'test': 'mirror, against flipped notes', 'piece': 'schubert', 'view': 'top', 'true': 1018, 'read': 652, 'right': 420, 'f1': 50.3, 'found': 41.3, 'invented': 35.6, 'f1_50ms': 48.0, 'guess': np.float64(10.6), 'slid': 4.0}
+{'test': 'mirror, against original notes', 'piece': 'schubert', 'view': 'top', 'true': 1018, 'read': 652, 'right': 81, 'f1': 9.7, 'found': 8.0, 'invented': 87.6, 'f1_50ms': 8.4, 'guess': np.float64(10.6), 'slid': 3.3}
+schubert left camera offset (-0.394, 0.427, 0.097)
+{'test': 'angle', 'piece': 'schubert', 'view': 'left', 'true': 1018, 'read': 835, 'right': 672, 'f1': 72.5, 'found': 66.0, 'invented': 19.5, 'f1_50ms': 71.2, 'guess': np.float64(10.6), 'slid': 5.1, 'shift': -0.514}
+{'test': 'mirror, against flipped notes', 'piece': 'schubert', 'view': 'left', 'true': 1018, 'read': 771, 'right': 546, 'f1': 61.0, 'found': 53.6, 'invented': 29.2, 'f1_50ms': 60.4, 'guess': np.float64(10.6), 'slid': 4.4}
+{'test': 'mirror, against original notes', 'piece': 'schubert', 'view': 'left', 'true': 1018, 'read': 771, 'right': 78, 'f1': 8.7, 'found': 7.7, 'invented': 89.9, 'f1_50ms': 7.6, 'guess': np.float64(10.6), 'slid': 3.2}
+schubert right camera offset (-0.366, 0.4, 0.097)
+{'test': 'angle', 'piece': 'schubert', 'view': 'right', 'true': 1018, 'read': 733, 'right': 576, 'f1': 65.8, 'found': 56.6, 'invented': 21.4, 'f1_50ms': 64.6, 'guess': np.float64(10.6), 'slid': 4.7, 'shift': -0.486}
+{'test': 'mirror, against flipped notes', 'piece': 'schubert', 'view': 'right', 'true': 1018, 'read': 602, 'right': 367, 'f1': 45.3, 'found': 36.1, 'invented': 39.0, 'f1_50ms': 44.6, 'guess': np.float64(10.6), 'slid': 3.5}
+{'test': 'mirror, against original notes', 'piece': 'schubert', 'view': 'right', 'true': 1018, 'read': 602, 'right': 76, 'f1': 9.4, 'found': 7.5, 'invented': 87.4, 'f1_50ms': 8.5, 'guess': np.float64(10.6), 'slid': 2.8}
+{'test': 'angle', 'piece': 'mozart', 'view': 'top', 'true': 517, 'read': 502, 'right': 477, 'f1': 93.6, 'found': 92.3, 'invented': 5.0, 'f1_50ms': 93.6, 'guess': np.float64(10.4), 'slid': 6.4, 'shift': -0.12}
+{'test': 'mirror, against flipped notes', 'piece': 'mozart', 'view': 'top', 'true': 517, 'read': 376, 'right': 325, 'f1': 72.8, 'found': 62.9, 'invented': 13.6, 'f1_50ms': 71.7, 'guess': np.float64(10.4), 'slid': 5.2}
+{'test': 'mirror, against original notes', 'piece': 'mozart', 'view': 'top', 'true': 517, 'read': 376, 'right': 50, 'f1': 11.2, 'found': 9.7, 'invented': 86.7, 'f1_50ms': 10.3, 'guess': np.float64(10.4), 'slid': 3.7}
+mozart left camera offset (0.006, 0.5, 0.114)
+{'test': 'angle', 'piece': 'mozart', 'view': 'left', 'true': 517, 'read': 522, 'right': 480, 'f1': 92.4, 'found': 92.8, 'invented': 8.0, 'f1_50ms': 92.0, 'guess': np.float64(10.4), 'slid': 6.6, 'shift': -0.114}
+{'test': 'mirror, against flipped notes', 'piece': 'mozart', 'view': 'left', 'true': 517, 'read': 541, 'right': 464, 'f1': 87.7, 'found': 89.7, 'invented': 14.2, 'f1_50ms': 86.6, 'guess': np.float64(10.4), 'slid': 6.8}
+{'test': 'mirror, against original notes', 'piece': 'mozart', 'view': 'left', 'true': 517, 'read': 541, 'right': 96, 'f1': 18.1, 'found': 18.6, 'invented': 82.3, 'f1_50ms': 18.0, 'guess': np.float64(10.4), 'slid': 4.4}
+mozart right camera offset (0.005, 0.511, 0.11)
+{'test': 'angle', 'piece': 'mozart', 'view': 'right', 'true': 517, 'read': 514, 'right': 478, 'f1': 92.7, 'found': 92.5, 'invented': 7.0, 'f1_50ms': 91.9, 'guess': np.float64(10.4), 'slid': 6.7, 'shift': -0.115}
+{'test': 'mirror, against flipped notes', 'piece': 'mozart', 'view': 'right', 'true': 517, 'read': 426, 'right': 401, 'f1': 85.0, 'found': 77.6, 'invented': 5.9, 'f1_50ms': 84.4, 'guess': np.float64(10.4), 'slid': 6.4}
+{'test': 'mirror, against original notes', 'piece': 'mozart', 'view': 'right', 'true': 517, 'read': 426, 'right': 81, 'f1': 17.2, 'found': 15.7, 'invented': 81.0, 'f1_50ms': 17.0, 'guess': np.float64(10.4), 'slid': 3.9}
+{'test': 'angle', 'piece': 'chopin', 'view': 'top', 'true': 601, 'read': 575, 'right': 508, 'f1': 86.4, 'found': 84.5, 'invented': 11.7, 'f1_50ms': 85.7, 'guess': np.float64(19.0), 'slid': 6.0, 'shift': -0.15}
+{'test': 'mirror, against flipped notes', 'piece': 'chopin', 'view': 'top', 'true': 601, 'read': 538, 'right': 440, 'f1': 77.3, 'found': 73.2, 'invented': 18.2, 'f1_50ms': 76.2, 'guess': np.float64(19.0), 'slid': 6.0}
+{'test': 'mirror, against original notes', 'piece': 'chopin', 'view': 'top', 'true': 601, 'read': 538, 'right': 44, 'f1': 7.7, 'found': 7.3, 'invented': 91.8, 'f1_50ms': 6.8, 'guess': np.float64(19.0), 'slid': 2.0}
+chopin left camera offset (-0.395, 0.351, 0.075)
+{'test': 'angle', 'piece': 'chopin', 'view': 'left', 'true': 601, 'read': 628, 'right': 543, 'f1': 88.4, 'found': 90.3, 'invented': 13.5, 'f1_50ms': 87.4, 'guess': np.float64(19.0), 'slid': 6.3, 'shift': -0.545}
+{'test': 'mirror, against flipped notes', 'piece': 'chopin', 'view': 'left', 'true': 601, 'read': 644, 'right': 534, 'f1': 85.8, 'found': 88.9, 'invented': 17.1, 'f1_50ms': 85.0, 'guess': np.float64(19.0), 'slid': 6.4}
+{'test': 'mirror, against original notes', 'piece': 'chopin', 'view': 'left', 'true': 601, 'read': 644, 'right': 42, 'f1': 6.7, 'found': 7.0, 'invented': 93.5, 'f1_50ms': 6.4, 'guess': np.float64(19.0), 'slid': 2.0}
+chopin right camera offset (-0.386, 0.316, 0.111)
+{'test': 'angle', 'piece': 'chopin', 'view': 'right', 'true': 601, 'read': 608, 'right': 501, 'f1': 82.9, 'found': 83.4, 'invented': 17.6, 'f1_50ms': 82.1, 'guess': np.float64(19.0), 'slid': 6.2, 'shift': -0.536}
+{'test': 'mirror, against flipped notes', 'piece': 'chopin', 'view': 'right', 'true': 601, 'read': 551, 'right': 437, 'f1': 75.9, 'found': 72.7, 'invented': 20.7, 'f1_50ms': 75.3, 'guess': np.float64(19.0), 'slid': 6.0}
+{'test': 'mirror, against original notes', 'piece': 'chopin', 'view': 'right', 'true': 601, 'read': 551, 'right': 47, 'f1': 8.2, 'found': 7.8, 'invented': 91.5, 'f1_50ms': 7.3, 'guess': np.float64(19.0), 'slid': 1.7}
+POOLED angle top score 83.2 found 78.9 invented 12.1 guess 12.7 | right 1855 true 2351 read 2110
+POOLED mirror, against flipped notes top score 65.7 found 57.4 invented 23.1 guess 12.7 | right 1349 true 2351 read 1754
+POOLED mirror, against original notes top score 9.3 found 8.1 invented 89.2 guess 12.7 | right 190 true 2351 read 1754
+POOLED angle left score 83.3 found 80.8 invented 14.1 guess 12.7 | right 1900 true 2351 read 2212
+POOLED mirror, against flipped notes left score 76.6 found 74.4 invented 21.0 guess 12.7 | right 1748 true 2351 read 2212
+POOLED mirror, against original notes left score 10.3 found 10.0 invented 89.4 guess 12.7 | right 234 true 2351 read 2212
+POOLED angle right score 79.3 found 74.9 invented 15.7 guess 12.7 | right 1761 true 2351 read 2090
+POOLED mirror, against flipped notes right score 67.2 found 59.0 invented 22.2 guess 12.7 | right 1388 true 2351 read 1783
+POOLED mirror, against original notes right score 10.6 found 9.3 invented 87.7 guess 12.7 | right 219 true 2351 read 1783
+{'test': 'film cuts', 'piece': 'bach', 'view': 'left/right', 'true': 215, 'read': 236, 'right': 202, 'f1': 89.6, 'found': 94.0, 'invented': 14.4, 'f1_50ms': 86.5, 'guess': np.float64(11.0), 'slid': 4.0}
+{'test': 'film cuts', 'piece': 'schubert', 'view': 'left/right', 'true': 1018, 'read': 763, 'right': 610, 'f1': 68.5, 'found': 59.9, 'invented': 20.1, 'f1_50ms': 64.5, 'guess': np.float64(10.6), 'slid': 4.9}
+{'test': 'film cuts', 'piece': 'mozart', 'view': 'left/right', 'true': 517, 'read': 530, 'right': 479, 'f1': 91.5, 'found': 92.6, 'invented': 9.6, 'f1_50ms': 89.0, 'guess': np.float64(10.4), 'slid': 6.6}
+{'test': 'film cuts', 'piece': 'chopin', 'view': 'left/right', 'true': 601, 'read': 641, 'right': 514, 'f1': 82.8, 'found': 85.5, 'invented': 19.8, 'f1_50ms': 82.0, 'guess': np.float64(19.0), 'slid': 6.2}
+POOLED film cuts left/right score 79.8 found 76.8 invented 16.8 guess 12.7 | right 1805 true 2351 read 2170
+LINE-UP left 58 of 58 100% (guess 5%)
+LINE-UP right 58 of 58 100% (guess 5%)
+LINE-UP top 58 of 58 100% (guess 5%)
+RESTING top 1 invented in 13.6 s = 0.73 per 10 s
+RESTING left 6 invented in 13.2 s = 4.54 per 10 s
+RESTING right 5 invented in 13.2 s = 3.78 per 10 s

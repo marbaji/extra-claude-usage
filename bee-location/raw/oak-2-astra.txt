@@ -1,0 +1,5 @@
+The food is approximately **200 metres east-southeast of the hive, at compass bearing 111°**.
+
+I measured 128 separate shaking runs, averaging 0.497 seconds. The observed flicker averaged 13.75 Hz, and forward movement confirmed the bees were heading up and right. The distance is less certain than the direction because the shaking endpoints can be difficult to distinguish.
+
+{"bearing":111,"distance_m":198,"distance_low":145,"distance_high":255,"mean_shaking_s":0.4971,"runs_used":128,"comb_angle":50.6,"pin":"food here","confidence":0.86,"how":"I tracked localized 13–15 Hz flicker, confirmed forward travel with optical flow, checked shaking boundaries in enlarged frames, and applied the supplied conversion to 128 repeated runs."}

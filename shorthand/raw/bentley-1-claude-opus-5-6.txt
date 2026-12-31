@@ -1,0 +1,26 @@
+All ten lines are real shorthand, written in ink by a different and more practised writer than the solved pencil lines. They read as one continuous letter, ending "Believe me".
+
+**What the shapes support**
+- **Line 1:** the big C with a dot inside is the key's sign for "consequence". The mark before "to your" traces as r-l-t plus the -ing loop, "relating".
+- **Lines 2–3:** the looped mark after "I have" has the same build as "-just-" in the solved "injustice". That gives "I have just seen your / note".
+- **Lines 3 and 5:** both contain the same mark, ad-ver-t-s-m, "advertisement".
+- **Line 6:** the word after "customary" is i-th-r-t plus a low dot, "hitherto".
+- **Line 10:** the wide arc is the key's sign for "believe".
+
+**Where I am unsure**
+- **Capitals:** B, D, O, T and M look like ordinary longhand initials standing for names or titles. I give the letters only. They might fit Bentley, Dickens, Oliver Twist and the Miscellany, but that is speculation.
+- **Crossed-out marks:** lines 1, 3 and 4 each have what looks like a crossed-out word, given as `_`.
+- **Line 5:** the oval before "more than" could be "nothing" or "no".
+- **Line 7:** the opening words are weak guesses. "Trust" could also be "first".
+- **Line 9:** the last sign looks like a question mark, so I left it out of the words.
+
+LINE 01: in! consequence! of! _ between? Monday? and! Mister? D? that! on? matter? relating? to! your!
+LINE 02: recent? matter? argument? _ someone? to! me! I! have! just! seen! your!
+LINE 03: note? _ no? advertisement! respecting? it? is? a? B?
+LINE 04: to! this! of! course! neither! he! nor! I! see? any! _ use? supposing? which?
+LINE 05: I! am! sure! I! need! scarcely! add! that! the! advertisement! was! nothing? more! than!
+LINE 06: intimation? of? O? T? this! and? the? _ customary! hitherto! in! the! M? _
+LINE 07: were? in? but? see? here? to! trust? to! me? when? sent? for! D? which! will?
+LINE 08: to! bear? this! _ merely? that! of! this! month! the? only? matter? is? it? which? to! insist? further? on?
+LINE 09: to! volunteer!
+LINE 10: believe! me!

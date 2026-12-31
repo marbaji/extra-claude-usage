@@ -1,0 +1,2 @@
+{"clip":"clip_17","movement":"At 1.3–2.2 s, the seated bonobo moves its left hand away from its mouth, spreads its fingers against the approaching bonobo’s back and raises its other hand toward the same area.","pick":"D","subtitle":"Let's groom","confidence":82,"recognised":"no"}
+{"clip":"clip_18","movement":"At 4.2–6.1 s, the chimpanzee’s head and upper back rise above the grey box, move left and dip out of sight, with the crown briefly reappearing around 6.8 s.","pick":"A","subtitle":"unknown","confidence":32,"recognised":"no"}

@@ -1,0 +1,15 @@
+I see no clear signal in this clip, so the subtitle is "unknown"; the letter is a low-confidence guess.
+
+- **MOVEMENT:** The adult female sits behind saplings on the forest floor, looking up and to the right from 0 to about 10 s, then turns to face forward, lowers her head at about 11.3 s and brings one hand up to her mouth or chin at about 11.6 s, holding it there until the clip ends at 13.5 s.
+- **PICK:** G
+- **SUBTITLE:** unknown
+- **NEXT:** The mother stays seated, mouthing or inspecting her hand and glancing back up towards where she had been looking, and the daughter may come to her; a move off together is possible but not indicated by anything visible.
+- **CONFIDENCE:** 20
+- **RECOGNISED:** no
+
+What I could and could not see:
+- **Daughter:** she never appears in the visible part of the picture; the grey box covers most of the right side, so anything she did there is hidden.
+- **Hand at the mouth:** it stays almost still for the last two seconds, with no long scratching strokes, so it reads as feeding or self-directed behaviour rather than a gesture.
+- **Why G:** the only hint is the mother's long upward gaze, which could be her watching the daughter before leaving.
+
+{"clip":"moment_e","movement":"The adult female sits behind saplings looking up and to the right from 0 to about 10 s, then faces forward, lowers her head at about 11.3 s and brings one hand up to her mouth or chin at about 11.6 s, holding it there until the clip ends at 13.5 s; the daughter is not visible.","pick":"G","subtitle":"unknown","next":"The mother stays seated, mouthing or inspecting her hand and glancing back up, and the daughter may come to her; a move off together is possible but not indicated.","confidence":20,"recognised":"no"}

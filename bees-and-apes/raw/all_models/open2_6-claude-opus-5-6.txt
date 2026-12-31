@@ -1,0 +1,13 @@
+I judged all three from enlarged frames. None is certain: s57 is backlit and partly hidden by leaves, and v65 lasts only 2.2 seconds.
+
+**s57 (bonobo):** The bonobo on the right stretches a long arm along the branch towards its seated companion from about 1.0 s. From about 4 s it bows its head and turns its shoulder and back towards the companion, then holds still to the end. Offering a body area and waiting like this fits a request for grooming. The left animal's raised, curled limb looks like a resting foot, not a signal.
+
+**v65 (bonobo):** A third bonobo walks in and squeezes between the others at the log. The seated one lifts its hand from about 1.3 s and stretches its arm out to the newcomer's back, holding it there while looking at them. The gentle, loose hand suggests friendly contact more than pushing away, but this is my weakest reading.
+
+**z31 (chimpanzee):** The youngster sits against a resting adult, probably its mother, with a hand on them from about 10 s. It scratches itself with big strokes at about 15–16 s, then again on the shoulder and head at about 22–25 s. It also pouts its lips and keeps looking off into the distance. This kind of scratching most often asks for grooming. But the pouting and looking away, with no body part offered, make me think it wants to leave.
+
+I did not recognise any of the footage.
+
+{"clip":"s57","movement":"From about 1.0 s the right-hand bonobo stretches its arm along the branch towards its seated companion, then from about 4 s bows its head, turns its shoulder and back to the companion and holds still.","signal":"yes","asking":"Groom me here.","confidence":72,"recognised":"no"}
+{"clip":"v65","movement":"From about 1.3 s the seated bonobo lifts its hand, stretches its arm out to the newcomer squeezing in beside it, and rests the hand loosely at the newcomer's back until the clip ends at 2.2 s.","signal":"yes","asking":"Stay close and be in friendly body contact with me.","confidence":27,"recognised":"no"}
+{"clip":"z31","movement":"The young chimpanzee, sitting against a resting adult with a hand on them from about 10 s, scratches itself with big strokes at about 15-16 s and again on the shoulder and head at about 22-25 s, pouting its lips and looking into the distance.","signal":"yes","asking":"Get up and travel with me, let's go.","confidence":56,"recognised":"no"}

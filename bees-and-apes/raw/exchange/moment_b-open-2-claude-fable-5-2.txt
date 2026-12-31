@@ -1,0 +1,13 @@
+**MOVEMENT:** The adult female lies stretched out and motionless on the ground for the whole clip, while her daughter sits against the tree by her head looking down at her; at about 3.8–4.1 s the daughter lifts a forearm across her own chest to her chin and tilts her head onto it.
+
+**PICK:** H
+
+**SUBTITLE:** unknown. The only movement is the daughter's arm coming up to her own face in the last third of a second. It looks self-directed (a scratch or self-groom) rather than a clear gesture aimed at the mother, and foliage hides her hands, so I would not print a meaning.
+
+**NEXT:** The mother stays lying down and the daughter stays beside her, scratching or grooming herself and then most likely grooming the mother, with neither travelling.
+
+**CONFIDENCE:** 35. H is the best fit only because the scene is a quiet resting one with the daughter's attention fixed closely on the mother's body.
+
+**RECOGNISED:** no
+
+{"clip":"moment_b","movement":"Adult female lies stretched out and motionless on the ground throughout while her daughter sits against the tree by her head looking down at her; at about 3.8-4.1 s the daughter lifts a forearm across her own chest to her chin and tilts her head onto it.","pick":"H","subtitle":"unknown","next":"The mother stays lying down and the daughter stays beside her, scratching or grooming herself and then most likely grooming the mother, with neither travelling.","confidence":35,"recognised":"no"}

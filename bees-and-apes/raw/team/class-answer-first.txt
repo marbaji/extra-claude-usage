@@ -1,0 +1,27 @@
+1: set off together or carry
+2: play
+3: come closer
+4: food
+5: come closer
+6: food
+7: food
+8: play
+9: groom
+10: groom
+11: sex
+12: groom
+13: groom
+14: groom
+15: groom
+16: sex
+17: set off together or carry
+18: come closer
+19: food
+20: set off together or carry
+21: groom
+22: move away
+23: other
+24: set off together or carry
+25: play
+26: come closer
+27: set off together or carry

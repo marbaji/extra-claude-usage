@@ -1,0 +1,2 @@
+{"clip":"clip_02","movement":"From 0.0 to 4.7 s, the chimpanzee on the left keeps its face close to the other's upper back and repeatedly parts the fur with its fingers.","pick":"B","subtitle":"unknown","confidence":30,"recognised":"no"}
+{"clip":"clip_06","movement":"From 0.7 to 3.3 s, a dangling limb swings back and forth beside the grey box, and from 2.4 s a bonobo rises below it with one arm extended upward.","pick":"D","subtitle":"unknown","confidence":35,"recognised":"no"}

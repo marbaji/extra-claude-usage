@@ -1,0 +1,1 @@
+{"clip":"moment_e","movement":"At 1.2 s the chimp behind the grey box extends a hand toward the seated chimp, then at 8–9 s uncurls her fingers and holds her open palm out until the clip ends.","pick":"G","subtitle":"unknown","next":"I expect the two to approach each other and the daughter to climb onto her mother for a ride.","confidence":58,"recognised":"no"}

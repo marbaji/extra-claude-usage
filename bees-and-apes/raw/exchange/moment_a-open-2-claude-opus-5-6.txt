@@ -1,0 +1,21 @@
+I don't see a clear signal in this clip, so the subtitle is "unknown". My pick of A is a weak best guess.
+
+- **MOVEMENT:** From 0.3 to 1.5 s the young daughter walks in front of the seated adult and stops with her rump against the adult, whose hand rests there until about 4.3 s. She holds one forearm out with a loosely curled hand (1.7–3.8 s), lifts that hand once to her neck (3.9 s), then turns round past the adult's face and heads back left (4.2–5.5 s).
+- **PICK:** A
+- **SUBTITLE:** unknown
+- **NEXT:** The daughter moves round to the adult's side, and the adult gets up and leaves with her, either carrying her or with her following.
+- **CONFIDENCE:** 35
+- **RECOGNISED:** no
+
+**Why there is no subtitle**
+- **The adult's hand:** it stays completely still for more than two seconds, with no patting, pulling or grooming.
+- **The daughter's held-out arm:** it points away from the adult, and she never looks back to check for a response. It looks like a resting arm.
+- **The hand to the neck:** this is one quick movement. It could be a short scratch, but scratching is linked to both grooming and travel, so it wouldn't separate A from E.
+- **The leaves near her chest:** they belong to a sapling she pushes aside, so she isn't showing or offering anything.
+- **The dark shape across the adult's face (about 5.0–5.3 s):** this is the daughter's head as she turns, not a hand.
+
+**Why A over E:** nobody grooms, and the daughter keeps moving around the adult instead of settling.
+
+**Outside knowledge affected this pick:** I don't recognise this footage. However, one of the adult's eyes stays shut from 3.2 to 4.2 s while the other is open. That, plus the mother and daughter pairing, reminded me of a published report from Ngogo, Uganda. As I remember it, a mother and daughter there used a hand-on-eye gesture around riding together. I can't confirm these are the same animals, and that gesture isn't visible here, but the memory did push me towards A.
+
+{"clip":"moment_a","movement":"From 0.3 to 1.5 s the young daughter walks in front of the seated adult and stops with her rump against the adult, whose hand rests there until about 4.3 s; she holds one forearm out with a loosely curled hand (1.7-3.8 s), lifts it once to her neck (3.9 s), then turns round past the adult's face and heads back left (4.2-5.5 s).","pick":"A","subtitle":"unknown","next":"The daughter moves round to the adult's side, and the adult gets up and leaves with her, either carrying her or with her following.","confidence":35,"recognised":"no"}

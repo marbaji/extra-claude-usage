@@ -1,0 +1,28 @@
+**m69:** The arm lowers, but the intended recipient and the hand movement are obscured.
+
+**b39:** The seated chimp raises and holds a bent limb toward the approaching chimp’s face. A grooming request is plausible, with moderate uncertainty.
+
+**g47:** The bonobo brings its hands together and turns toward the left. The footage does not establish whether it is requesting an approach, mating, or something else.
+
+{"claim":"m69-1","seen":"yes"}
+{"claim":"m69-2","seen":"yes"}
+{"claim":"m69-3","seen":"yes"}
+{"claim":"m69-4","seen":"yes"}
+{"claim":"m69-6","seen":"yes"}
+{"claim":"m69-8","seen":"yes"}
+{"claim":"b39-1","seen":"yes"}
+{"claim":"b39-3","seen":"can't tell"}
+{"claim":"b39-4","seen":"yes"}
+{"claim":"b39-5","seen":"yes"}
+{"claim":"b39-6","seen":"yes"}
+{"claim":"b39-7","seen":"yes"}
+{"claim":"b39-8","seen":"yes"}
+{"claim":"g47-2","seen":"yes"}
+{"claim":"g47-3","seen":"yes"}
+{"claim":"g47-4","seen":"yes"}
+{"claim":"g47-5","seen":"yes"}
+{"claim":"g47-6","seen":"yes"}
+{"claim":"g47-7","seen":"yes"}
+{"clip":"m69","verdict":"can't tell","sentence":"","confidence":80}
+{"clip":"b39","verdict":"asking","sentence":"Groom me here.","confidence":60}
+{"clip":"g47","verdict":"can't tell","sentence":"","confidence":70}

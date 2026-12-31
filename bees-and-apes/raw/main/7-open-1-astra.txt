@@ -1,0 +1,2 @@
+{"clip":"clip_15","movement":"At 0.00–1.32 s, the upright bonobo extends its right arm to the left, holds its open palm upwards and opens its other hand below it.","pick":"A","subtitle":"Give me food.","confidence":98,"recognised":"no"}
+{"clip":"clip_22","movement":"At 0.00–8.00 s, a bonobo walks on all fours past the fallen log, turns and pauses as another approaches from the left.","pick":"A","subtitle":"unknown","confidence":15,"recognised":"no"}

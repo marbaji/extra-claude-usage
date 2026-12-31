@@ -1,0 +1,464 @@
+[
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r30",
+"true": true,
+"cat": "FOOD",
+"answer": "Throw me that food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p85",
+"true": true,
+"cat": "PLAY",
+"answer": "Play with me!"
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j27",
+"true": true,
+"cat": "MATE",
+"answer": "Come here and touch me in a friendly embrace."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j32",
+"true": false,
+"cat": "MATE",
+"answer": "Give me some food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "b16",
+"true": false,
+"cat": "GROOM",
+"answer": "Come over here, closer to me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "d30",
+"true": false,
+"cat": "MATE",
+"answer": "Throw me some food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r66",
+"true": false,
+"cat": "MATE",
+"answer": "Come and travel this way with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "c62",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "n66",
+"true": false,
+"cat": "PLAY",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r33",
+"true": false,
+"cat": "MATE",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "x91",
+"true": false,
+"cat": "FOOD",
+"answer": "Let me climb on you and carry me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "d60",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "c70",
+"true": false,
+"cat": "PLAY",
+"answer": "Come and groom with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p49",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r33",
+"true": false,
+"cat": "PLAY",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "d27",
+"true": false,
+"cat": "GROOM",
+"answer": "Climb onto me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "w67",
+"true": true,
+"cat": "MATE",
+"answer": "Come and rub your genitals against mine."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p64",
+"true": true,
+"cat": "PLAY",
+"answer": "Stay and play with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r66",
+"true": false,
+"cat": "GROOM",
+"answer": "Come and travel this way with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "q22",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me that food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "w18",
+"true": false,
+"cat": "MATE",
+"answer": "Let me climb on your back and carry me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j10",
+"true": false,
+"cat": "MATE",
+"answer": "Climb onto me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r72",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom me here."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "c70",
+"true": true,
+"cat": "MATE",
+"answer": "Come and groom with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p49",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "d60",
+"true": false,
+"cat": "MATE",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "t20",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Get up and travel with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p64",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Stay and play with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "b16",
+"true": false,
+"cat": "FOOD",
+"answer": "Come over here, closer to me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j27",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come here and touch me in a friendly embrace."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "d30",
+"true": false,
+"cat": "PLAY",
+"answer": "Throw me some food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p85",
+"true": false,
+"cat": "FOOD",
+"answer": "Play with me!"
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "w67",
+"true": false,
+"cat": "PLAY",
+"answer": "Come and rub your genitals against mine."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j27",
+"true": false,
+"cat": "PLAY",
+"answer": "Come here and touch me in a friendly embrace."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p49",
+"true": false,
+"cat": "PLAY",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "d30",
+"true": true,
+"cat": "FOOD",
+"answer": "Throw me some food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r72",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me here."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "c62",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "w18",
+"true": false,
+"cat": "FOOD",
+"answer": "Let me climb on your back and carry me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j32",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me some food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "x91",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Let me climb on you and carry me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "d27",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "n66",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "c62",
+"true": false,
+"cat": "GROOM",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r30",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Throw me that food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "d27",
+"true": false,
+"cat": "MATE",
+"answer": "Climb onto me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p64",
+"true": false,
+"cat": "GROOM",
+"answer": "Stay and play with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j32",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "q22",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me that food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "q22",
+"true": false,
+"cat": "MATE",
+"answer": "Give me that food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "t20",
+"true": false,
+"cat": "FOOD",
+"answer": "Get up and travel with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r33",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "x91",
+"true": false,
+"cat": "MATE",
+"answer": "Let me climb on you and carry me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "c70",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come and groom with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j10",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "n66",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r72",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me here."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "w18",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Let me climb on your back and carry me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "t20",
+"true": false,
+"cat": "PLAY",
+"answer": "Get up and travel with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "d60",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "b16",
+"true": true,
+"cat": "MATE",
+"answer": "Come over here, closer to me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "w67",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come and rub your genitals against mine."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j10",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r66",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come and travel this way with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r30",
+"true": false,
+"cat": "PLAY",
+"answer": "Throw me that food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p85",
+"true": false,
+"cat": "GROOM",
+"answer": "Play with me!"
+}
+]

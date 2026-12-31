@@ -1,0 +1,1 @@
+{"clip":"clip_13","movement":"From 0.00 to 1.40 s, foliage shifts around the grey box, but no bonobo body movement is clearly visible.","pick":"A","subtitle":"unknown","confidence":25,"recognised":"no"}

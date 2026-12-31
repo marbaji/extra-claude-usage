@@ -1,0 +1,20 @@
+**MOVEMENT:** The adult female sits on the ground looking up and to the side while her right forearm, laid across her lap, strokes back and forth five or six times (7.0–10.2 s), then she lowers her head, raises her own right hand palm-up and looks at it (11.6–13.5 s).
+
+**What this is based on**
+- **The strokes are real:** the forearm repeatedly blocks a gap between two stems, about 1.6 times a second. That gap changes far more than the background does, so it is not camera shake.
+- **Scratching is my inference:** slow strokes like these look like scratching her left arm, but a tree trunk hides the spot where her hand would touch.
+- **The daughter is never visible:** I found no sign of her in the lap, behind the mother or around the edges of the grey box. I can't tell whether the mother is looking at her or waiting for an answer.
+
+**PICK: G.** Slow, loud scratching by a mother is a published way of calling her young to come and travel. B is the close rival, because the same scratch is also published as a request to groom. Neither is secure: she never shifts her weight to leave, and looking at her hand afterwards also fits an ordinary itch.
+
+**SUBTITLE:** unknown. I can't confirm this was aimed at anyone, and if it was, two meanings fit.
+
+**NEXT:** The mother stays seated and keeps checking or scratching her hand and arm, while the daughter, if she responds at all, comes over to her.
+
+**CONFIDENCE:** 38
+
+**RECOGNISED:** no. The pick draws on general knowledge of published work on ape scratching, not on knowing this footage.
+
+I left `moment_e` unchanged. My enlarged sheets are in `work` and the scripts are in `scripts_e`.
+
+{"clip":"moment_e","movement":"The adult female sits on the ground looking up and to the side while her right forearm, laid across her lap, strokes back and forth five or six times (7.0-10.2 s), then she lowers her head, raises her own right hand palm-up and looks at it (11.6-13.5 s).","pick":"G","subtitle":"unknown","next":"The mother stays seated and keeps checking or scratching her hand and arm, while the daughter, if she responds at all, comes over to her.","confidence":38,"recognised":"no"}

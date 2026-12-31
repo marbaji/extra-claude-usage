@@ -1,0 +1,61 @@
+{
+ "rec_k": {
+  "answer": 145,
+  "comb_angle": 67,
+  "start": 0,
+  "dur": 119,
+  "turn": 117,
+  "mirror": 0,
+  "told_sun": 78,
+  "true_sun": 140.3
+ },
+ "rec_m": {
+  "answer": 198,
+  "comb_angle": 156,
+  "start": 120,
+  "dur": 119,
+  "turn": 207,
+  "mirror": 0,
+  "told_sun": 42,
+  "true_sun": 141.1
+ },
+ "rec_t": {
+  "answer": 252,
+  "comb_angle": 344,
+  "start": 240,
+  "dur": 119,
+  "turn": 292,
+  "mirror": 1,
+  "told_sun": 268,
+  "true_sun": 142.0
+ },
+ "rec_b": {
+  "answer": 308,
+  "comb_angle": 176,
+  "start": 360,
+  "dur": 119,
+  "turn": 123,
+  "mirror": 1,
+  "told_sun": 132,
+  "true_sun": 143.0
+ },
+ "rec_x": {
+  "answer": 22,
+  "comb_angle": 6,
+  "start": 480,
+  "dur": 118,
+  "turn": 60,
+  "mirror": 0,
+  "told_sun": 16,
+  "true_sun": 143.9
+ },
+ "rec_v": {
+  "answer": null,
+  "start": 240,
+  "dur": 119,
+  "turn": 290,
+  "mirror": 0,
+  "told_sun": 56,
+  "note": "frames shuffled inside each 10 seconds: bees visible, dances unreadable"
+ }
+}

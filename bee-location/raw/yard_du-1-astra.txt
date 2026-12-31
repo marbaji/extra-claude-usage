@@ -1,0 +1,7 @@
+**My best estimate is 1.64 km southeast of the hive, at compass bearing 128°.**
+
+I identified 11 consistent up-left waggle runs averaging 2.388 seconds. Their travel direction and body orientation agreed closely. A smaller group indicated a different destination, so confidence is moderate. I counted readable runs because individual bees were difficult to distinguish in the crowd.
+
+The individual frame measurements are saved in `waggle_runs.csv`.
+
+{"bearing":128,"distance_m":1641,"distance_low":1450,"distance_high":1830,"mean_shaking_s":2.388,"runs_used":11,"comb_angle":316,"pin":"food here","confidence":0.74,"how":"I tracked localized rhythmic flicker, checked enlarged frames for shaking boundaries, verified forward travel against body orientation, and applied the supplied conversion to the largest consistent group of runs."}

@@ -1,0 +1,11 @@
+**k93 (bonobo)** – A bonobo walks up to the fence, stands upright facing the camera side at about 0.6 s, and raises its right arm bent above shoulder height. It holds the arm up, hand open, until the clip ends at 5.0 s, while others nearby eat. I read this as begging for food from whoever is on the near side of the fence.
+
+**b39 (chimpanzee)** – A chimpanzee climbs onto the log and walks up behind another that is lying hunched on it (0–3 s), mouth slightly open. From about 3.4 s it puts a foot up beside the other's rump, then drapes its chest and chin over the other's back and holds on. I read this as a mount-style embrace seeking body contact, though a copulation attempt or simply wanting to get past cannot be ruled out.
+
+**p57 (chimpanzee)** – The left chimpanzee keeps its hand closed over the top of its neighbour's shoulder for the whole clip. The fingers lift and re-grip twice (about 1.0–1.4 s and 2.4–3.0 s), and the hand is otherwise still, with the face held close. The still hand between re-grips looks more like a hold or light pull than grooming strokes, so I call it a signal, but this is the least certain of the three; it could be ordinary grooming.
+
+I did not recognise any of the footage.
+
+{"clip":"k93","movement":"At about 0.6 s the bonobo stands upright at the fence facing the viewer and raises its right arm bent above the shoulder with the hand open, holding it there until the clip ends at 5.0 s.","signal":"yes","asking":"Give me some of that food.","confidence":55,"recognised":"no"}
+{"clip":"b39","movement":"The chimpanzee walks up the log behind a resting companion and from about 3.4 s drapes its chest and chin over the other's back in a mount-like embrace, holding there to the end.","signal":"yes","asking":"Stay there and let me hold on to you.","confidence":35,"recognised":"no"}
+{"clip":"p57","movement":"The left chimpanzee keeps its hand closed over the top of its neighbour's shoulder throughout, lifting and re-gripping the fingers at about 1.0-1.4 s and 2.4-3.0 s as a light pull.","signal":"yes","asking":"Shift your body round this way so I can groom you here.","confidence":30,"recognised":"no"}

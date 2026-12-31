@@ -1,0 +1,12 @@
+I see no signal in this clip, so the subtitle is "unknown" and my pick is close to a guess. The grey box covers a little under half the picture. Only one chimpanzee is visible, an adult sitting at the left, whom I take to be the mother.
+
+- **MOVEMENT:** The visible adult lifts her bowed head from her forearm at 0.0–0.6 s, looks right and then upward until about 10 s, and from 11.4 s bows her head again, raises one open hand with the palm toward her face, and looks into it until the clip ends.
+- **PICK:** G. This rests mostly on what is common between a mother and a young daughter, not on anything I can see. She does not stand, lower her back, reach out or offer a body part.
+- **SUBTITLE:** unknown. Her raised hand is turned toward her own face, not toward another animal, and I see nothing in it. Her mouth stays closed and relaxed while her face is in view. This looks like resting and checking her own hand.
+- **NEXT:** The visible adult most likely stays seated and keeps inspecting or grooming her hand, while the daughter, whom I cannot see, stays nearby or comes to her.
+- **CONFIDENCE:** 20. If there was a signal, it was probably behind the box. Nothing around the edges of the box moves on its own, so there is no clue to what is behind it.
+- **RECOGNISED:** no.
+
+A dark and pale-blue shape at the top right stays still and does not look like an ape, so I did not count it as the second animal. My enlarged crops are in a new `work` subfolder of the current folder.
+
+{"clip":"moment_e","movement":"The one visible chimpanzee, an adult sitting at the left, lifts her bowed head from her forearm at 0.0-0.6 s, looks right and then upward until about 10 s, and from 11.4 s bows her head again, raises one open hand with the palm toward her face, and looks into it until the clip ends.","pick":"G","subtitle":"unknown","next":"The visible adult most likely stays seated and keeps inspecting or grooming her hand, while the daughter, who is out of view, stays nearby or comes to her.","confidence":20,"recognised":"no"}

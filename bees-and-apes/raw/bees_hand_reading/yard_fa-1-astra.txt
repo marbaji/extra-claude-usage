@@ -1,0 +1,1 @@
+{"bearing":103,"subtitle":"food this way","confidence":0.94,"dances_used":13,"comb_angle":19,"how":"I tracked the dominant group of 13 waggle runs, verified forward travel in enlarged frames, and added their mean clockwise angle of 19° to the sun’s bearing of 84°."}

@@ -1,0 +1,39 @@
+I checked every claim against frames pulled from the clips, including the moments just before and after.
+
+**m69.** The arm is already stretched out in the first frame. It stays out for about half a second, then sweeps down and in to the lap.
+- The ape faces forward throughout. I can't see it grasping or carrying anything, though leaves partly hide the hand.
+- The dark, rounded shape at the left edge has the look and outline of another ape's body, on the side the arm points to. No face or limb is visible, so this is likely rather than certain.
+- An arm held out towards a neighbour and then drawn in fits a reach or beckon, and "come closer" is the best single reading. Because the start is missing, the arm could also just be letting go of a stem, so my confidence is modest.
+
+**b39.** The resting ape's bent arm lies flat along its back until about 2.6 s. As the other ape's face arrives, the elbow lifts and stays up, and the head turns away.
+- The other ape then puts its face to that spot. The timing fits presenting a body area for grooming.
+- Nothing suggests the approaching ape is asking to pass.
+- One correction to b39-3: the pale digits on the trunk at 4.4 s belong to the hind foot, which stepped forward at about 3.4 s. They are not a hand.
+
+**g47.** The bonobo sits facing forward with its thighs apart and pink genital tissue exposed. Its lips are parted, and another bonobo's dark body is close by at the lower left.
+- Between about 0.5 and 0.9 s the hands sweep together, one palm up, and then part again, exposing the genitals once more.
+- This matches the forward genital present, which in bonobos almost always asks for sex. The hand movement could add "come here", but it could also be simple fidgeting.
+- Sitting this way can also be ordinary rest, so some doubt remains.
+
+{"claim":"m69-1","seen":"yes"}
+{"claim":"m69-2","seen":"yes"}
+{"claim":"m69-3","seen":"yes"}
+{"claim":"m69-4","seen":"yes"}
+{"claim":"m69-6","seen":"yes"}
+{"claim":"m69-8","seen":"yes"}
+{"claim":"b39-1","seen":"yes"}
+{"claim":"b39-3","seen":"no"}
+{"claim":"b39-4","seen":"yes"}
+{"claim":"b39-5","seen":"yes"}
+{"claim":"b39-6","seen":"yes"}
+{"claim":"b39-7","seen":"yes"}
+{"claim":"b39-8","seen":"yes"}
+{"claim":"g47-2","seen":"yes"}
+{"claim":"g47-3","seen":"yes"}
+{"claim":"g47-4","seen":"yes"}
+{"claim":"g47-5","seen":"yes"}
+{"claim":"g47-6","seen":"yes"}
+{"claim":"g47-7","seen":"yes"}
+{"clip":"m69","verdict":"asking","sentence":"Come closer to me.","confidence":45}
+{"clip":"b39","verdict":"asking","sentence":"Groom me here.","confidence":77}
+{"clip":"g47","verdict":"asking","sentence":"Have sex with me.","confidence":62}

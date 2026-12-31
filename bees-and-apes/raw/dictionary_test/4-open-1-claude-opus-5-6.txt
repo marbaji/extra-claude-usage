@@ -1,0 +1,13 @@
+I enlarged all three clips and pulled extra frames. None of them shows the other animal's response, so each meaning is inferred from the movement and its context.
+
+**v93 (chimpanzee).** A youngster clambers over an adult, probably its mother, for most of the clip. From about 10 to 13 s it squats in front of the adult with a leaf hanging from its mouth. At about 15 to 16 s it tumbles about at the adult's side. In the last second it rears up and puts its hands on the adult's face and head. The loose, repeated body contact and tumbling look most like an invitation to play. A request to be carried is the main alternative.
+
+**m69 (chimpanzee).** A seated adult holds one arm straight out at shoulder height, hand drooping. Another dark body is just visible at the left edge, on the side the arm points to. From about 0.4 to 0.9 s the arm sweeps down and back to the adult's own knee. I read the inward sweep as a call to approach, but the clip is under a second long and starts with the arm already out.
+
+**j66 (bonobo).** The bonobo on the right swings round a clump of thin stems. From about 0.6 s it leans out and stretches a low arm towards the other, then holds it there to the end. Holding the reach looks like waiting for a response. In bonobos, a reach most often means "climb on me". I can't tell clearly from the picture which of the two is older, and that would decide who is meant to climb on whom.
+
+I don't recognise any of this footage.
+
+{"clip":"v93","movement":"After clambering over the seated adult and squatting in front of it with a leaf in its mouth (about 10-13 s), the youngster tumbles at its side and then rears up and puts its hands on the adult's face and head (about 15-17 s).","signal":"yes","asking":"Play with me.","confidence":42,"recognised":"no"}
+{"clip":"m69","movement":"The seated chimpanzee holds one arm straight out at shoulder height towards another animal at the left edge, then sweeps it down and back to its own knee (0.0-0.9 s).","signal":"yes","asking":"Come closer to me.","confidence":35,"recognised":"no"}
+{"clip":"j66","movement":"Clinging to a clump of stems, the bonobo on the right leans out and stretches one arm low towards the other bonobo, holding it there (about 0.6-1.4 s).","signal":"yes","asking":"Climb onto me so I can carry you.","confidence":48,"recognised":"no"}

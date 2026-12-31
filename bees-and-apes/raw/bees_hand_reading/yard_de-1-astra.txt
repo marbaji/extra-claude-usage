@@ -1,0 +1,1 @@
+{"bearing":152,"subtitle":"food this way","confidence":0.93,"dances_used":17,"comb_angle":259,"how":"I tracked 17 waggle runs, verified leftward travel in enlarged frames, and confirmed that both travel and the axis perpendicular to shaking averaged 259°, giving a compass bearing of 152°."}

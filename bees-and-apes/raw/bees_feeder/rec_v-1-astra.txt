@@ -1,0 +1,1 @@
+{"bearing":280,"subtitle":"food this way","confidence":0.94,"dances_used":6,"comb_angle":224,"how":"I reconstructed the shuffled frame order by image similarity, verified 31 waggle runs across six dance sequences in enlarged frames, and added the sun's 56° bearing to their average down-left direction."}

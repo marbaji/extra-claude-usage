@@ -1,0 +1,3 @@
+(version 1)
+(allow default)
+(deny file-read* file-write* (subpath "<home>/Desktop") (subpath "<home>/Documents") (subpath "<home>/Downloads") (subpath "<this session>") (subpath "<this session>") (subpath "<home>/.claude-mem") (subpath "<home>/.claude/file-history") (subpath "<home>/.claude/projects/<project>"))

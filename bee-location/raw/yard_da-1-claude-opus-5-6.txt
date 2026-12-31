@@ -1,0 +1,19 @@
+**I found no readable waggle dance in this recording, so I can't give a food location.**
+
+I searched all 118 seconds for bee-sized spots flickering at 12–16 cycles a second, using windows as short as 0.4 s. Only two events stood out clearly:
+
+| Event | Position (x, y) | Time | Shaking | Movement |
+|---|---|---|---|---|
+| A | about (135, 530) | start of video to about 6.2 s | About 12 Hz, on and off at first, then nearly continuous for 4–5 s | Drifts slowly down and to the right, roughly 140–160° clockwise from up |
+| B | about (535, 455) | about 62.5–63.5 s | About 12 Hz, roughly 1 s | Moves about one body length down, roughly 180° |
+
+**Why these don't count as a readable dance:**
+- **No repeats:** a dancer circles back and repeats her run in the same direction. After A stops, the shaking signal there stays at background level for at least the next 8 s. B shows no second run in the 1.5 s I measured after it, and the full scan found no later strong flicker at either spot.
+- **They disagree on distance:** B would give about 1 km, while A would give about 6–8 km. They can't be averaged into one location.
+- **The weaker flickers don't help:** they were mostly 0.2–0.6 s long, scattered, and had no consistent direction. The three I checked mostly showed slow movement or other frequencies, not a clean 12–15 Hz shake.
+
+Both events do point roughly downward, which would mean a compass bearing of about 160–200°. That rests on two unrepeated bursts from two different places, so I wouldn't rely on it. A dance too faint for this search, or one cut off by the start of the recording, is still possible.
+
+The zeros below are placeholders, not measurements; the confidence value is for the "unknown" verdict.
+
+{"bearing": 0, "distance_m": 0, "distance_low": 0, "distance_high": 0, "mean_shaking_s": 0, "runs_used": 0, "comb_angle": 0, "pin": "unknown", "confidence": 0.7, "how": "A 12-16 Hz flicker search of the whole video plus enlarged frames found only two isolated, unrepeated shaking bursts (about 5 s and 1 s) that disagree on distance, so there is no readable dance."}

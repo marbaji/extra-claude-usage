@@ -1,0 +1,2 @@
+{"clip":"g72","movement":"At 0.4–1.5 s, the central elephant turns sharply left, spreads its ears and thrusts its curled trunk toward the approaching elephant.","signal":"yes","asking":"Back away from me.","confidence":94,"recognised":"no"}
+{"clip":"r96","movement":"At 5.0–8.3 s, the muddy elephant on the right flaps its ears and swings its trunk forward beneath the facing elephant’s tusks before drawing it back.","signal":"yes","asking":"Give me some space.","confidence":76,"recognised":"no"}

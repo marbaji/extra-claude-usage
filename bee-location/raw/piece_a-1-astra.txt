@@ -1,0 +1,7 @@
+The strongest-supported food location is **about 1 km north-northwest of the hive**, at a compass bearing of **329°**.
+
+I measured 62 shaking runs in the dominant group. They averaged 1.431 seconds and travelled down-left across the comb. A smaller group performed much longer runs, which I excluded from the dominant distance estimate.
+
+The individual measurements are saved in [bee_runs.csv](bee_runs.csv).
+
+{"bearing":328.5,"distance_m":992,"distance_low":850,"distance_high":1150,"mean_shaking_s":1.431,"runs_used":62,"comb_angle":238.5,"pin":"food here","confidence":0.86,"how":"I tracked periodic brightness flickers through 62 separate runs, verified their forward movement and timing against enlarged frames, and applied the supplied sun bearing and distance conversion."}

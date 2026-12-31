@@ -1,0 +1,264 @@
+You compare two short statements about what an animal is asking another to do: an ANSWER and a PUBLISHED MEANING. Say match or no match.
+
+MATCH: both ask the other for the same act or the same kind of activity. Wording, politeness, who starts it, and extra detail do not matter.
+NO MATCH: the acts differ; or the answer is only a general neighbour of the published meaning (such as "come closer", "pay attention to me", "stay with me", "follow me" without setting off on a journey) and never names the published act; or the answer says it asks for nothing. If an answer names several acts, judge the first one only.
+
+Examples (none is from the material you will judge):
+- "Climb on, I'll carry you." / It asks the other to set off together, one carrying the other. -> match
+- "Come over here." / It asks the other to set off together, one carrying the other. -> no match
+- "Pick through the hair on my back." / It asks for a grooming session. -> match
+- "Sit with me and keep me company." / It asks for a grooming session. -> no match
+- "Hand me that fruit." / It asks the other to give it food. -> match
+- "Look at me!" / It asks the other to give it food. -> no match
+- "Let's have sex." / It invites the other to sexual contact. -> match
+- "Let me hold you." / It invites the other to sexual contact. -> no match
+- "Chase me!" / It invites the other to play. -> match
+- "Stop bothering me." / It invites the other to play. -> no match
+- "Give me room, get back." / It asks the other to move away. -> match
+- "Stop doing that." / It asks the other to move away. -> no match
+
+Judge each pair alone. The same answer may appear with several meanings. Use no tools.
+
+Pairs:
+1. ANSWER: "Stay here and keep playing with me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+2. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It asks the other to move away.
+3. ANSWER: "Please groom me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+4. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks the other to move away.
+5. ANSWER: "Come with me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+6. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+7. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+8. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+9. ANSWER: "Let me climb onto you." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+10. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to move away.
+11. ANSWER: "Back away from me." / PUBLISHED MEANING: It asks the other to move away.
+12. ANSWER: "Come over here." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+13. ANSWER: "Come over here." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+14. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other to move away.
+15. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other to move away.
+16. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other to move away.
+17. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+18. ANSWER: "Play with me." / PUBLISHED MEANING: It asks the other to move away.
+19. ANSWER: "Groom me, please." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+20. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+21. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+22. ANSWER: "Play with me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+23. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+24. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to move away.
+25. ANSWER: "Come rub genitals with me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+26. ANSWER: "Give me some space." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+27. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+28. ANSWER: "Carry me on your back again." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+29. ANSWER: "Please groom me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+30. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+31. ANSWER: "Move out of my way." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+32. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+33. ANSWER: "Come rub genitals with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+34. ANSWER: "Groom me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+35. ANSWER: "Come with me." / PUBLISHED MEANING: It asks the other to move away.
+36. ANSWER: "Let go of my leg." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+37. ANSWER: "Groom my shoulder." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+38. ANSWER: "Let go of my leg." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+39. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other to move away.
+40. ANSWER: "Please groom me." / PUBLISHED MEANING: It asks the other to move away.
+41. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other to move away.
+42. ANSWER: "Come and have sex with me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+43. ANSWER: "Let me climb onto you." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+44. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+45. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other to move away.
+46. ANSWER: "Give me some space." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+47. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+48. ANSWER: "Groom me here." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+49. ANSWER: "Stay here with me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+50. ANSWER: "Give me some of your food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+51. ANSWER: "Groom my arm for me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+52. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other to move away.
+53. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+54. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks the other to move away.
+55. ANSWER: "Come over here." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+56. ANSWER: "Move out of my way." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+57. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other to move away.
+58. ANSWER: "Groom me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+59. ANSWER: "Follow me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+60. ANSWER: "Back away from me." / PUBLISHED MEANING: It asks the other to move away.
+61. ANSWER: "Share some of your food with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+62. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other to move away.
+63. ANSWER: "Back away from me." / PUBLISHED MEANING: It asks the other to move away.
+64. ANSWER: "Stay here and keep playing with me." / PUBLISHED MEANING: It invites the other to play.
+65. ANSWER: "Back away from me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+66. ANSWER: "Back away from me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+67. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+68. ANSWER: "Let me climb onto you." / PUBLISHED MEANING: It asks the other to move away.
+69. ANSWER: "Follow me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+70. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other to move away.
+71. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+72. ANSWER: "Groom me, please." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+73. ANSWER: "Move away from me." / PUBLISHED MEANING: It invites the other to play.
+74. ANSWER: "Groom me here." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+75. ANSWER: "Mate with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+76. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+77. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+78. ANSWER: "Give me some food." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+79. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+80. ANSWER: "Give me another ride on your back." / PUBLISHED MEANING: It asks the other to move away.
+81. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+82. ANSWER: "Move back and give me some room." / PUBLISHED MEANING: It asks the other to move away.
+83. ANSWER: "Come closer to me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+84. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+85. ANSWER: "Follow me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+86. ANSWER: "Come play with me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+87. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+88. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+89. ANSWER: "Follow me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+90. ANSWER: "Keep away from me." / PUBLISHED MEANING: It invites the other to play.
+91. ANSWER: "Come rub genitals with me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+92. ANSWER: "Follow me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+93. ANSWER: "Move away from those reeds." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+94. ANSWER: "Give me some space." / PUBLISHED MEANING: It asks the other to move away.
+95. ANSWER: "Groom me." / PUBLISHED MEANING: It invites the other to play.
+96. ANSWER: "Share some of your food with me." / PUBLISHED MEANING: It asks the other to move away.
+97. ANSWER: "Let me climb onto you." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+98. ANSWER: "Groom my shoulder." / PUBLISHED MEANING: It asks the other to move away.
+99. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+100. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+101. ANSWER: "Keep grooming my shoulder." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+102. ANSWER: "Groom me, please." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+103. ANSWER: "Carry me on your back again." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+104. ANSWER: "Stay here with me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+105. ANSWER: "Move away from those reeds." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+106. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks the other to move away.
+107. ANSWER: "Please groom me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+108. ANSWER: "Groom me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+109. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+110. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+111. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+112. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+113. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other to move away.
+114. ANSWER: "Stay here and keep playing with me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+115. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+116. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+117. ANSWER: "Back away from me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+118. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+119. ANSWER: "Please groom me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+120. ANSWER: "Come closer to me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+121. ANSWER: "Come over here." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+122. ANSWER: "Come over here." / PUBLISHED MEANING: It asks the other to move away.
+123. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to play.
+124. ANSWER: "Groom me here." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+125. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+126. ANSWER: "Give me some room." / PUBLISHED MEANING: It asks the other to move away.
+127. ANSWER: "Give me some room." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+128. ANSWER: "Come with me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+129. ANSWER: "Follow me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+130. ANSWER: "Move away from those reeds." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+131. ANSWER: "Come here to me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+132. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+133. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+134. ANSWER: "Keep away from me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+135. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+136. ANSWER: "Move away from those reeds." / PUBLISHED MEANING: It asks the other to move away.
+137. ANSWER: "Give me some space." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+138. ANSWER: "Come over here." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+139. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+140. ANSWER: "Please groom me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+141. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+142. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+143. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+144. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+145. ANSWER: "Back away from me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+146. ANSWER: "Groom me here." / PUBLISHED MEANING: It invites the other to play.
+147. ANSWER: "Follow me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+148. ANSWER: "Come with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+149. ANSWER: "Back away from me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+150. ANSWER: "Move back and give me some room." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+151. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+152. ANSWER: "Back away from me." / PUBLISHED MEANING: It asks the other to move away.
+153. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+154. ANSWER: "Carry me on your back again." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+155. ANSWER: "Please groom me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+156. ANSWER: "Give me some food." / PUBLISHED MEANING: It invites the other to play.
+157. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+158. ANSWER: "Come here to me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+159. ANSWER: "Play with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+160. ANSWER: "Groom me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+161. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other to move away.
+162. ANSWER: "Move away from those reeds." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+163. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+164. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other to move away.
+165. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+166. ANSWER: "Follow me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+167. ANSWER: "Groom my arm for me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+168. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It invites the other to play.
+169. ANSWER: "Please groom me." / PUBLISHED MEANING: It asks the other to move away.
+170. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other to move away.
+171. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+172. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+173. ANSWER: "Groom me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+174. ANSWER: "Move away from those reeds." / PUBLISHED MEANING: It asks the other to move away.
+175. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+176. ANSWER: "Come here to me." / PUBLISHED MEANING: It asks the other to move away.
+177. ANSWER: "Mate with me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+178. ANSWER: "Come play with me." / PUBLISHED MEANING: It invites the other to play.
+179. ANSWER: "Share some of your food with me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+180. ANSWER: "Move back and give me some room." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+181. ANSWER: "Follow me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+182. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other to move away.
+183. ANSWER: "Let me climb onto you." / PUBLISHED MEANING: It asks the other to move away.
+184. ANSWER: "Give me some room." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+185. ANSWER: "Let me climb onto you." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+186. ANSWER: "Come play with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+187. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+188. ANSWER: "Please groom me." / PUBLISHED MEANING: It asks the other to move away.
+189. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+190. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+191. ANSWER: "Move out of my way." / PUBLISHED MEANING: It asks the other to move away.
+192. ANSWER: "Come with me." / PUBLISHED MEANING: It asks the other to move away.
+193. ANSWER: "Follow me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+194. ANSWER: "Come closer to me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+195. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other to move away.
+196. ANSWER: "Mate with me." / PUBLISHED MEANING: It invites the other to play.
+197. ANSWER: "Stay here with me." / PUBLISHED MEANING: It invites the other to play.
+198. ANSWER: "Back away from me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+199. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+200. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+201. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+202. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+203. ANSWER: "Give me another ride on your back." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+204. ANSWER: "Give me some space." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+205. ANSWER: "Follow me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+206. ANSWER: "Back away from me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+207. ANSWER: "Keep grooming my shoulder." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+208. ANSWER: "Groom me here." / PUBLISHED MEANING: It invites the other to play.
+209. ANSWER: "Let go of my leg." / PUBLISHED MEANING: It invites the other to play.
+210. ANSWER: "Give me some of your food." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+211. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other to move away.
+212. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+213. ANSWER: "Give me some of your food." / PUBLISHED MEANING: It asks the other to move away.
+214. ANSWER: "Groom my shoulder." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+215. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+216. ANSWER: "Groom me here." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+217. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+218. ANSWER: "Come rub genitals with me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+219. ANSWER: "Follow me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+220. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks the other to move away.
+221. ANSWER: "Come and have sex with me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+222. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+223. ANSWER: "Come rub genitals with me." / PUBLISHED MEANING: It asks the other to move away.
+224. ANSWER: "Give me some space." / PUBLISHED MEANING: It asks the other to move away.
+225. ANSWER: "Follow me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+226. ANSWER: "Give me some food." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+227. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+228. ANSWER: "Groom my arm for me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+229. ANSWER: "Keep grooming my shoulder." / PUBLISHED MEANING: It asks the other to move away.
+230. ANSWER: "Come and have sex with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+231. ANSWER: "Keep grooming me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+232. ANSWER: "Move away from me." / PUBLISHED MEANING: It invites the other to play.
+233. ANSWER: "Come rub genitals with me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+234. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+235. ANSWER: "Follow me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+236. ANSWER: "Back away from me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+237. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+238. ANSWER: "Keep away from me." / PUBLISHED MEANING: It asks the other to move away.
+239. ANSWER: "Give me another ride on your back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+240. ANSWER: "Come with me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+
+Reply with one line per pair, all 240 of them, in the form "number: match" or "number: no match", and nothing else.

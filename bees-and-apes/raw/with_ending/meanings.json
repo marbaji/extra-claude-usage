@@ -1,0 +1,8 @@
+{
+ "FOOD": "It asks the other (here a person) to give it food.",
+ "TRAVEL": "It asks the other to set off together, one carrying the other.",
+ "GROOM": "It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.",
+ "MATE": "It invites the other to sexual contact (mating, or genital rubbing between females).",
+ "PLAY": "It invites the other to play.",
+ "AWAY": "It asks the other to move away."
+}

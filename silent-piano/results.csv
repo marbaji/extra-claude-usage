@@ -1,0 +1,89 @@
+test,item,condition,right,true,read,score,simple_guess,beats_decoys_pct,rank,first,passed
+held-out performances,bach,top,207,215,222,94.7,11.0,,,,
+held-out performances,schubert,top,663,1018,811,72.5,10.6,,,,
+held-out performances,mozart,top,477,517,502,93.6,10.4,,,,
+held-out performances,chopin,top,508,601,575,86.4,19.0,,,,
+held-out performances,bach,left,205,215,227,92.8,11.0,,,,
+held-out performances,schubert,left,672,1018,835,72.5,10.6,,,,
+held-out performances,mozart,left,480,517,522,92.4,10.4,,,,
+held-out performances,chopin,left,543,601,628,88.4,19.0,,,,
+held-out performances,bach,right,206,215,235,91.6,11.0,,,,
+held-out performances,schubert,right,576,1018,733,65.8,10.6,,,,
+held-out performances,mozart,right,478,517,514,92.7,10.4,,,,
+held-out performances,chopin,right,501,601,608,82.9,19.0,,,,
+film line-up,Rubinstein 1,"untaught, first film test",43,638,211,10.1,5.2,99.5,,,True
+film line-up,Rubinstein 2,"untaught, first film test",7,131,72,6.9,7.2,47.0,,,False
+film line-up,Rubinstein 3,"untaught, first film test",54,257,258,21.0,4.9,100.0,,,True
+film line-up,Rubinstein 4,"untaught, first film test",33,290,171,14.3,5.7,99.5,,,True
+film line-up,Rubinstein 5,"untaught, first film test",23,280,129,11.2,6.2,99.5,,,True
+film line-up,Detour 1,"untaught, first film test",18,280,184,7.8,5.5,89.5,,,False
+film line-up,Detour 2,"untaught, first film test",12,226,173,6.0,5.5,59.0,,,False
+film line-up,Rubinstein 1,taught on Rubinstein shots 3 and 4,97,638,176,23.8,2.1,100.0,,,True
+film line-up,Rubinstein 2,taught on Rubinstein shots 3 and 4,12,131,23,15.6,4.1,100.0,,,True
+film line-up,Rubinstein 5,taught on Rubinstein shots 3 and 4,48,280,68,27.6,4.3,100.0,,,True
+film line-up,Rubinstein 1,control: taught with sound moved 7 s,5,638,7,1.6,0.0,93.5,,,False
+film line-up,Rubinstein 2,control: taught with sound moved 7 s,0,131,0,0.0,0.0,0.0,,,False
+film line-up,Rubinstein 5,control: taught with sound moved 7 s,1,280,2,0.7,0.0,70.5,,,False
+film line-up,Detour 2,taught on Rubinstein and Detour 1,1,226,6,0.9,1.1,38.5,,,False
+film line-up,Detour 1,taught on Rubinstein and Detour 2,4,280,12,2.7,0.8,100.0,,,True
+film line-up,Paderewski 1,untaught,212,804,604,30.1,4.4,100.0,,,True
+film line-up,Paderewski 2,untaught,170,371,324,48.9,6.0,100.0,,,True
+film line-up,Paderewski 3,untaught,50,192,141,30.0,3.0,100.0,,,True
+film line-up,Paderewski 4,untaught,20,107,50,25.5,3.6,100.0,,,True
+film line-up,Paderewski 5,untaught,102,308,206,39.7,4.5,100.0,,,True
+film line-up,Paderewski 6,untaught,162,517,428,34.3,5.3,100.0,,,True
+film line-up,Paderewski 7,untaught,71,276,166,32.1,5.0,100.0,,,True
+film line-up,Paderewski 8,untaught,86,387,303,24.9,5.1,100.0,,,True
+film line-up,Paderewski 9,untaught,100,367,341,28.2,3.9,100.0,,,True
+film line-up,Paderewski 3,taught on Paderewski shots 1 and 2,45,192,58,36.0,3.0,100.0,,,True
+film line-up,Paderewski 4,taught on Paderewski shots 1 and 2,15,107,20,23.6,2.1,100.0,,,True
+film line-up,Paderewski 5,taught on Paderewski shots 1 and 2,89,308,125,41.1,4.5,100.0,,,True
+film line-up,Paderewski 6,taught on Paderewski shots 1 and 2,153,517,244,40.2,4.8,100.0,,,True
+film line-up,Paderewski 7,taught on Paderewski shots 1 and 2,62,276,97,33.2,4.1,100.0,,,True
+film line-up,Paderewski 8,taught on Paderewski shots 1 and 2,83,387,217,27.5,5.0,100.0,,,True
+film line-up,Paderewski 9,taught on Paderewski shots 1 and 2,67,367,144,26.2,3.9,100.0,,,True
+film line-up,Paderewski 3,control: taught with sound moved 7 s,0,192,0,0.0,0.0,0.0,,,False
+film line-up,Paderewski 4,control: taught with sound moved 7 s,0,107,0,0.0,0.0,0.0,,,False
+film line-up,Paderewski 5,control: taught with sound moved 7 s,0,308,0,0.0,0.0,0.0,,,False
+film line-up,Paderewski 6,control: taught with sound moved 7 s,0,517,0,0.0,0.0,0.0,,,False
+film line-up,Paderewski 7,control: taught with sound moved 7 s,2,276,2,1.4,0.0,96.5,,,False
+film line-up,Paderewski 8,control: taught with sound moved 7 s,1,387,2,0.5,0.0,64.0,,,False
+film line-up,Paderewski 9,control: taught with sound moved 7 s,0,367,1,0.0,0.0,0.0,,,False
+film line-up,Gimpel 1,untaught,185,438,572,36.6,5.9,100.0,,,True
+film line-up,Gimpel 2,untaught,31,248,264,12.1,6.2,99.5,,,True
+film line-up,Gimpel 3,untaught,15,144,179,9.3,5.8,94.5,,,False
+name the piece (matcher),Paderewski 1,untaught,,,,,,,1,Frédéric Chopin: Polonaise Op. 53 in A-flat Major,True
+name the piece (matcher),Paderewski 2,untaught,,,,,,,1,Frédéric Chopin: Polonaise Op. 53 in A-flat Major,True
+name the piece (matcher),Paderewski 3,untaught,,,,,,,8,"Ludwig van Beethoven: Sonata No. 23 in F Minor, Op. 57 (Complete)",False
+name the piece (matcher),Paderewski 4,untaught,,,,,,,13,Claude Debussy: L'Isle Joyeuse,False
+name the piece (matcher),Paderewski 5,untaught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),Paderewski 6,untaught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),Paderewski 7,untaught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),Paderewski 8,untaught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),Paderewski 9,untaught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),"Paderewski shots 1-2, Chopin op. 53","untaught, pooled",,,,,,,1,,True
+name the piece (matcher),"Paderewski shots 3-9, Liszt Hungarian Rhapsody No. 2","untaught, pooled",,,,,,,1,,True
+name the piece (matcher),Paderewski 3,taught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),Paderewski 4,taught,,,,,,,7,Modest Mussorgsky: Pictures at an Exhibition,False
+name the piece (matcher),Paderewski 5,taught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),Paderewski 6,taught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),Paderewski 7,taught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),Paderewski 8,taught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),Paderewski 9,taught,,,,,,,1,"Franz Liszt: Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2",True
+name the piece (matcher),"Paderewski shots 3-9, Liszt Hungarian Rhapsody No. 2","taught, pooled",,,,,,,1,,True
+name the piece (general model),Rubinstein 3,"gpt-6.3-astra, max effort",,,,,,,,"Frédéric Chopin, Ballade No. 4 in F minor, Op. 52",False
+name the piece (general model),Paderewski 1,"gpt-6.3-astra, max effort",,,,,,,,"Frédéric Chopin, Polonaise in A-flat major, Op. 53 (Heroic)",True
+name the piece (general model),Paderewski 2,"gpt-6.3-astra, max effort",,,,,,,,cannot tell,False
+name the piece (general model),Paderewski 3,"gpt-6.3-astra, max effort",,,,,,,,"Franz Liszt, La Campanella (S. 141 No. 3)",False
+name the piece (general model),Paderewski 4,"gpt-6.3-astra, max effort",,,,,,,,"Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2",True
+name the piece (general model),Paderewski 5,"gpt-6.3-astra, max effort",,,,,,,,"Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2",True
+name the piece (general model),Paderewski 6,"gpt-6.3-astra, max effort",,,,,,,,"Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2 (Friska)",True
+name the piece (general model),Paderewski 6 mirrored,"gpt-6.3-astra, max effort",,,,,,,,cannot tell,True
+name the piece (general model),Paderewski 7,"gpt-6.3-astra, max effort",,,,,,,,cannot tell,False
+name the piece (general model),Paderewski 8,"gpt-6.3-astra, max effort",,,,,,,,cannot tell,False
+name the piece (general model),Paderewski 9,"gpt-6.3-astra, max effort",,,,,,,,"Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2",True
+name the piece (general model),Petzold Minuet in G (modern pianist),"gpt-6.3-astra, max effort",,,,,,,,"Christian Petzold, Minuet in G major, BWV Anh. 114",True
+name the piece (general model),Chopin Prelude op. 28 no. 4 (modern pianist),"gpt-6.3-astra, max effort",,,,,,,,"Frédéric Chopin, Prelude in E minor, Op. 28 No. 4",True
+name the piece (general model),Mozart K. 545 (modern pianist),"gpt-6.3-astra, max effort",,,,,,,,"Wolfgang Amadeus Mozart, Piano Sonata No. 16 in C major, K. 545, I. Allegro",True
+name the piece (general model),Mozart K. 545 mirrored,"gpt-6.3-astra, max effort",,,,,,,,"Wolfgang Amadeus Mozart, Piano Sonata No. 16 in C major, K. 545 (Allegro)",False
+name the piece (general model),Schubert Impromptu op. 90 no. 4 (modern pianist),"gpt-6.3-astra, max effort",,,,,,,,"Franz Schubert, Impromptu in A-flat major, Op. 90 No. 4, D. 899",True

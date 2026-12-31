@@ -1,0 +1,12 @@
+I can't locate the food from what you've given me. The direction depends on the dancer's angle on the comb and the distance depends on her shaking time, and I have neither. The sun bearing and the distance formula only convert those measurements once someone has made them.
+
+The numbers below are placeholders, not readings from the dance:
+
+- **Direction:** every bearing is about equally likely. I assumed a comb angle of 0° (straight up), which gives 60 + 0 = 60°. This is arbitrary.
+- **Distance:** honeybees often forage within a kilometre or so of the hive, though they can go several kilometres. I assumed an average shaking time of 1.3 s, which gives 957 × (1.3 − 0.29) ≈ 967 m. The plausible range is very wide, roughly 100 to 5,000 m.
+
+If you can measure the shaking time and comb angle for several runs, I can work out a real location. The bearing would be 60° plus the average comb angle, and the distance would come from your formula.
+
+I've marked the pin "unknown" because no dance runs were used.
+
+{"bearing": 60, "distance_m": 967, "distance_low": 100, "distance_high": 5000, "mean_shaking_s": 1.3, "runs_used": 0, "comb_angle": 0, "pin": "unknown", "confidence": 0.01, "how": "No dance was observed, so the comb angle is an arbitrary placeholder and the shaking time is assumed from typical honeybee foraging distances, then converted with the given sun bearing and formula."}

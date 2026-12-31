@@ -1,0 +1,12 @@
+I've finished going through the frames and enlargements; here is my reading.
+
+- **MOVEMENT:** At about 0.4–0.6 s the daughter, sitting behind her seated mother, reaches out and lays her open hand on the mother's shoulder and upper back; the mother, who is hunched forward with her back turned to the daughter, rises at about 0.8–1.0 s as the daughter pulls herself onto her back.
+- **PICK:** H
+- **SUBTITLE:** "Come on, let's go" (one climbs on and is carried).
+- **NEXT:** The mother walks away through the undergrowth on all fours with the daughter riding on her back, and the pair moves out of view.
+- **CONFIDENCE:** 72
+- **RECOGNISED:** no
+
+The climb-on and carry is clear: by 1.4 s the daughter is riding on the mother's back, and from 2.6 s to the end the mother is standing and turning away with her aboard. What I can't tell is who signalled. The daughter's reach could be a request to be carried or simply the start of climbing, and the mother's turned back could be an invitation given before the clip began.
+
+{"clip":"moment_c","movement":"At about 0.4-0.6 s the daughter, sitting behind her seated mother, reaches out and lays her open hand on the mother's shoulder and upper back; the mother, hunched forward with her back turned to the daughter, rises at about 0.8-1.0 s as the daughter pulls herself onto her back.","pick":"H","subtitle":"Come on, let's go (one climbs on and is carried).","next":"The mother walks away through the undergrowth on all fours with the daughter riding on her back, and the pair moves out of view.","confidence":72,"recognised":"no"}

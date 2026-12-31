@@ -1,0 +1,1 @@
+{"bearing":286,"subtitle":"food this way","confidence":0.96,"dances_used":17,"comb_angle":175,"how":"I tracked rhythmic side-to-side shaking in 17 waggle runs, confirmed downward travel in enlarged frames, and added the mean run angle of 175° to the sun bearing of 111°."}

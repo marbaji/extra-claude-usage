@@ -1,0 +1,11 @@
+I compared each overview sheet with enlarged crops and extra frames from the clips. None of the footage looked familiar to me.
+
+**p45 (bonobo):** A young bonobo stands upright on two legs. It raises one arm, then lowers it and holds it straight out to the side with the hand open. Its front is exposed and one knee is bent forward. This fits the bipedal stance with an arm out, which in bonobos is mostly a sexual invitation. A hug request or begging for food are real alternatives, because there is food on the ground.
+
+**s67 (bonobo):** A seated bonobo grips the hind foot of a standing one with both hands. It leans back and keeps pulling for the whole clip, while the other strains forward and is drawn back again and again. It looks like a playful tug to stop the other leaving.
+
+**h32 (chimpanzee):** The camera pans to an adult resting against a tree with a hand lying on its raised knee. The only movement I can see is the head turning. The hand does not scratch or reach, so I see no signal. Grooming is only a fallback guess, based on the relaxed sitting posture.
+
+{"clip":"p45","movement":"Standing upright on two legs with its front exposed and one knee bent forward, it raises its right arm at 0.0 s, then lowers it and holds it stretched out to the side with an open hand from about 0.3 to 1.3 s.","signal":"yes","asking":"Come here and have sex with me.","confidence":35,"recognised":"no"}
+{"clip":"s67","movement":"Sitting on the ground, it grips the other bonobo's hind foot with both hands and leans back, pulling repeatedly from 0 to 14.5 s while the other strains forward.","signal":"yes","asking":"Don't leave, stay here and keep playing with me.","confidence":50,"recognised":"no"}
+{"clip":"h32","movement":"It sits leaning against a tree with one hand resting still on its raised knee, only turning its head to look outward between about 1 and 3.4 s.","signal":"no","asking":"Come and groom me.","confidence":20,"recognised":"no"}

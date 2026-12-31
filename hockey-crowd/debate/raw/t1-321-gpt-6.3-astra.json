@@ -1,0 +1,105 @@
+{
+ "claims": [
+  {
+   "kind": "crowd_turn",
+   "a": 0,
+   "b": 2,
+   "box": null,
+   "says": "more_left",
+   "about": "position",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "crowd_turn",
+   "a": 2,
+   "b": null,
+   "box": null,
+   "says": "left",
+   "about": "position",
+   "side": "for",
+   "why_it_matters": "Supports a left-end event."
+  },
+  {
+   "kind": "crowd_motion",
+   "a": 2,
+   "b": 5,
+   "box": null,
+   "says": "more",
+   "about": "live",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "seen",
+   "a": 3,
+   "b": null,
+   "box": [
+    169,
+    58,
+    85,
+    112
+   ],
+   "says": "(cut: described individual spectators or was free text)",
+   "about": "goal",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "seen",
+   "a": 5,
+   "b": null,
+   "box": [
+    102,
+    42,
+    285,
+    119
+   ],
+   "says": "(cut: described individual spectators or was free text)",
+   "about": "goal",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "seen",
+   "a": 5,
+   "b": null,
+   "box": [
+    383,
+    27,
+    388,
+    130
+   ],
+   "says": "(cut: described individual spectators or was free text)",
+   "about": "goal",
+   "side": "against",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "crowd_motion",
+   "a": 5,
+   "b": 29,
+   "box": null,
+   "says": "less",
+   "about": "live",
+   "side": "for",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  },
+  {
+   "kind": "seen",
+   "a": 24,
+   "b": null,
+   "box": [
+    1040,
+    451,
+    133,
+    188
+   ],
+   "says": "(cut: described individual spectators or was free text)",
+   "about": "position",
+   "side": "against",
+   "why_it_matters": "(cut: described individual spectators or was free text)"
+  }
+ ],
+ "own_doubts": "(cut: described individual spectators or was free text)"
+}

@@ -1,0 +1,2 @@
+{"clip":"w18","movement":"At 2.2–3.6 seconds, the adult rises onto all fours and stretches a hind leg sideways toward the youngster, who then climbs onto her back.","signal":"yes","asking":"Climb onto my back.","confidence":98,"recognised":"no"}
+{"clip":"w67","movement":"At 0–1.3 seconds, the lower bonobo lifts and spreads her legs toward the other bonobo, bringing their genitals together before they rub side to side.","signal":"yes","asking":"Let's rub our genitals together.","confidence":94,"recognised":"no"}

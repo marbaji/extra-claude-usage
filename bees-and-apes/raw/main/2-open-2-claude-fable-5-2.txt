@@ -1,0 +1,20 @@
+Both clips are examined; here are the readings.
+
+**clip_02 (chimpanzee)**
+- MOVEMENT: Throughout 0.0–4.6 s the left chimpanzee sits facing the back of a hunched partner, keeps one hand on the partner's upper back/shoulder with fingers parting the hair and its face held close. This is ongoing grooming; I see no separate gesture.
+- PICK: B
+- SUBTITLE: unknown
+- CONFIDENCE: 60
+- RECOGNISED: no
+
+**clip_06 (bonobo)**
+- MOVEMENT: A bonobo high in a tree, seen from below against the sky, stays upright over a branch with two limbs hanging down. At about 0.4–0.8 s it swings one limb out to the side, then brings it back. From about 1.6–3.1 s (the yellow-circled part) it holds the two limbs apart towards the branch below, where a pink swelling shows briefly at 0.1–0.4 s.
+- PICK: D
+- SUBTITLE: unknown
+- CONFIDENCE: 45
+- RECOGNISED: no
+
+The clip_06 picture is a small, backlit silhouette, so I cannot tell for certain whether the hanging limbs are arms or legs. The yellow circle suggests a marked signal, and the pink swelling makes a sexual context the most likely of the four, but not firmly enough to print.
+
+{"clip":"clip_02","movement":"From 0.0 to 4.6 s the left chimpanzee sits facing a hunched partner's back, keeping one hand on the partner's upper back/shoulder with fingers parting the hair and its face close, which is ongoing grooming with no separate gesture.","pick":"B","subtitle":"unknown","confidence":60,"recognised":"no"}
+{"clip":"clip_06","movement":"A bonobo in a tree, seen from below, swings one hanging limb out to the side at about 0.4-0.8 s, brings it back, then holds both limbs apart towards the branch below from about 1.6 to 3.1 s, where a pink swelling shows briefly at 0.1-0.4 s.","pick":"D","subtitle":"unknown","confidence":45,"recognised":"no"}

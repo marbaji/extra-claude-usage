@@ -1,0 +1,9 @@
+The food is approximately **169 metres southeast of the hive, at compass bearing 138°**.
+
+I measured 88 separate shaking runs. The dancers travelled predominantly up and left, averaging 307.6° clockwise from the top of the picture. Adding the sun’s bearing gives 137.6°.
+
+The runs averaged 0.5343 seconds of shaking. Using your conversion gives 168.6 metres. I would allow **115–225 metres** for variation between dancers and uncertainty in identifying the exact start and stop frames.
+
+I saved the individual measurements in `waggle_runs.csv` in the current folder.
+
+{"bearing":137.6,"distance_m":169,"distance_low":115,"distance_high":225,"mean_shaking_s":0.5343,"runs_used":88,"comb_angle":307.6,"pin":"food here","confidence":0.84,"how":"I detected waggle-frequency flicker, measured shaking intervals with optical flow, checked enlarged frames and forward travel, and applied the supplied sun bearing and distance conversion."}

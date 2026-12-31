@@ -1,0 +1,20 @@
+**clip_05 (chimpanzee)**
+- MOVEMENT: A pale-faced juvenile wraps its arms round an older, dark-faced partner's neck and clambers onto its back as the partner rears up (about 1.5–7 s); they tumble down together (7–8 s), then at 15.5–17 s the juvenile jumps back onto the seated partner's shoulders with a hand on its face.
+- PICK: D
+- SUBTITLE: Play with me.
+- CONFIDENCE: 60
+- RECOGNISED: no
+
+The wrestling, the tumble and the repeated climbing onto the head and shoulders read as play. The main alternative is C, since the juvenile does climb on and is briefly lifted, but the partner sits straight back down rather than travelling. Between the two bouts (10–12 s) the juvenile picks up and mouths something red, with no begging or showing.
+
+**clip_12 (chimpanzee)**
+- MOVEMENT: An adult squatting upright with thighs spread and facing forward holds its right arm stretched straight out to the side, hand at a thin stem (0.0–0.6 s), then sweeps the arm down and in and turns its head away (0.6–0.96 s).
+- PICK: D
+- SUBTITLE: unknown
+- CONFIDENCE: 55
+- RECOGNISED: no
+
+There is a clear signal here, but I am not confident of its meaning. The spread-legged squat with an arm stretch, and possibly a tug on the stem, fits a male courtship display. A grooming invitation (A) is the realistic alternative, and the clip is under a second long.
+
+{"clip":"clip_05","movement":"A pale-faced juvenile wraps its arms round an older partner's neck and clambers onto its back as the partner rears up (about 1.5-7 s), they tumble down together (7-8 s), and at 15.5-17 s the juvenile jumps back onto the seated partner's shoulders with a hand on its face.","pick":"D","subtitle":"Play with me.","confidence":60,"recognised":"no"}
+{"clip":"clip_12","movement":"An adult squatting upright with thighs spread and facing forward holds its right arm stretched straight out to the side, hand at a thin stem (0.0-0.6 s), then sweeps the arm down and in and turns its head away (0.6-0.96 s).","pick":"D","subtitle":"unknown","confidence":55,"recognised":"no"}

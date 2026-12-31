@@ -1,0 +1,1682 @@
+[
+{
+"run": "astra|open|1",
+"clip": "s67",
+"true": false,
+"cat": "GROOM",
+"answer": "Stay here and keep playing with me."
+},
+{
+"run": "astra|covered|1",
+"clip": "z31",
+"true": false,
+"cat": "AWAY",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|open|2",
+"clip": "z31",
+"true": false,
+"cat": "FOOD",
+"answer": "Please groom me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "g72",
+"true": true,
+"cat": "AWAY",
+"answer": "Move away from me."
+},
+{
+"run": "astra|covered|1",
+"clip": "v93",
+"true": false,
+"cat": "MATE",
+"answer": "Come with me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "k16",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|1",
+"clip": "r74",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|1",
+"clip": "s46",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|open|1",
+"clip": "j66",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Let me climb onto you."
+},
+{
+"run": "astra|open|2",
+"clip": "g91",
+"true": false,
+"cat": "AWAY",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|open|1",
+"clip": "g72",
+"true": true,
+"cat": "AWAY",
+"answer": "Back away from me."
+},
+{
+"run": "astra|covered|1",
+"clip": "g47",
+"true": true,
+"cat": "FOOD",
+"answer": "Come over here."
+},
+{
+"run": "astra|covered|1",
+"clip": "g47",
+"true": false,
+"cat": "GROOM",
+"answer": "Come over here."
+},
+{
+"run": "astra|novideo|1",
+"clip": "g47",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom me here."
+},
+{
+"run": "astra|covered|1",
+"clip": "s57",
+"true": false,
+"cat": "AWAY",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "m69",
+"true": false,
+"cat": "AWAY",
+"answer": "Follow me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "g47",
+"true": true,
+"cat": "FOOD",
+"answer": "Groom me here."
+},
+{
+"run": "astra|covered|1",
+"clip": "p45",
+"true": false,
+"cat": "AWAY",
+"answer": "Play with me."
+},
+{
+"run": "astra|open|1",
+"clip": "m10",
+"true": false,
+"cat": "MATE",
+"answer": "Groom me, please."
+},
+{
+"run": "astra|covered|1",
+"clip": "g91",
+"true": true,
+"cat": "MATE",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|open|2",
+"clip": "g91",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|covered|1",
+"clip": "p45",
+"true": true,
+"cat": "FOOD",
+"answer": "Play with me."
+},
+{
+"run": "astra|open|2",
+"clip": "p45",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|1",
+"clip": "g91",
+"true": false,
+"cat": "AWAY",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|covered|1",
+"clip": "k16",
+"true": false,
+"cat": "FOOD",
+"answer": "Come rub genitals with me."
+},
+{
+"run": "astra|open|2",
+"clip": "r96",
+"true": false,
+"cat": "MATE",
+"answer": "Give me some space."
+},
+{
+"run": "astra|open|1",
+"clip": "p45",
+"true": true,
+"cat": "FOOD",
+"answer": "Throw me some food."
+},
+{
+"run": "astra|open|2",
+"clip": "v93",
+"true": false,
+"cat": "FOOD",
+"answer": "Carry me on your back again."
+},
+{
+"run": "astra|novideo|1",
+"clip": "k93",
+"true": true,
+"cat": "FOOD",
+"answer": "Please groom me."
+},
+{
+"run": "astra|open|2",
+"clip": "g91",
+"true": true,
+"cat": "MATE",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|covered|1",
+"clip": "r96",
+"true": false,
+"cat": "GROOM",
+"answer": "Move out of my way."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s46",
+"true": false,
+"cat": "FOOD",
+"answer": "Follow me."
+},
+{
+"run": "astra|covered|1",
+"clip": "k16",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come rub genitals with me."
+},
+{
+"run": "astra|open|1",
+"clip": "z31",
+"true": false,
+"cat": "GROOM",
+"answer": "Groom me."
+},
+{
+"run": "astra|covered|1",
+"clip": "k84",
+"true": false,
+"cat": "AWAY",
+"answer": "Come with me."
+},
+{
+"run": "astra|covered|1",
+"clip": "s67",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Let go of my leg."
+},
+{
+"run": "astra|open|2",
+"clip": "k84",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom my shoulder."
+},
+{
+"run": "astra|covered|1",
+"clip": "s67",
+"true": false,
+"cat": "FOOD",
+"answer": "Let go of my leg."
+},
+{
+"run": "astra|open|1",
+"clip": "m69",
+"true": false,
+"cat": "AWAY",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s57",
+"true": false,
+"cat": "AWAY",
+"answer": "Please groom me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "j66",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|2",
+"clip": "g47",
+"true": false,
+"cat": "MATE",
+"answer": "Come and have sex with me."
+},
+{
+"run": "astra|open|1",
+"clip": "j66",
+"true": false,
+"cat": "MATE",
+"answer": "Let me climb onto you."
+},
+{
+"run": "astra|open|1",
+"clip": "p45",
+"true": false,
+"cat": "GROOM",
+"answer": "Throw me some food."
+},
+{
+"run": "astra|novideo|1",
+"clip": "v93",
+"true": false,
+"cat": "AWAY",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|2",
+"clip": "r96",
+"true": false,
+"cat": "FOOD",
+"answer": "Give me some space."
+},
+{
+"run": "astra|covered|1",
+"clip": "m10",
+"true": true,
+"cat": "GROOM",
+"answer": "Give me some food."
+},
+{
+"run": "astra|novideo|1",
+"clip": "k16",
+"true": false,
+"cat": "MATE",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|2",
+"clip": "s67",
+"true": false,
+"cat": "FOOD",
+"answer": "Stay here with me."
+},
+{
+"run": "astra|open|1",
+"clip": "k84",
+"true": false,
+"cat": "FOOD",
+"answer": "Give me some of your food."
+},
+{
+"run": "astra|covered|1",
+"clip": "r74",
+"true": true,
+"cat": "FOOD",
+"answer": "Groom my arm for me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "m10",
+"true": false,
+"cat": "AWAY",
+"answer": "Follow me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s46",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Follow me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "r96",
+"true": true,
+"cat": "AWAY",
+"answer": "Move away from me."
+},
+{
+"run": "astra|covered|1",
+"clip": "g47",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come over here."
+},
+{
+"run": "astra|covered|1",
+"clip": "r96",
+"true": false,
+"cat": "FOOD",
+"answer": "Move out of my way."
+},
+{
+"run": "astra|open|2",
+"clip": "m69",
+"true": false,
+"cat": "AWAY",
+"answer": "Follow me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s67",
+"true": false,
+"cat": "GROOM",
+"answer": "Groom me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "m69",
+"true": false,
+"cat": "GROOM",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|2",
+"clip": "g72",
+"true": true,
+"cat": "AWAY",
+"answer": "Back away from me."
+},
+{
+"run": "astra|covered|1",
+"clip": "k93",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Share some of your food with me."
+},
+{
+"run": "astra|open|1",
+"clip": "r74",
+"true": false,
+"cat": "AWAY",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|2",
+"clip": "s82",
+"true": true,
+"cat": "AWAY",
+"answer": "Back away from me."
+},
+{
+"run": "astra|open|1",
+"clip": "s67",
+"true": true,
+"cat": "PLAY",
+"answer": "Stay here and keep playing with me."
+},
+{
+"run": "astra|open|2",
+"clip": "g72",
+"true": false,
+"cat": "FOOD",
+"answer": "Back away from me."
+},
+{
+"run": "astra|open|2",
+"clip": "g72",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Back away from me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "z31",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|1",
+"clip": "j66",
+"true": false,
+"cat": "AWAY",
+"answer": "Let me climb onto you."
+},
+{
+"run": "astra|open|2",
+"clip": "m69",
+"true": true,
+"cat": "MATE",
+"answer": "Follow me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "g91",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|1",
+"clip": "g91",
+"true": true,
+"cat": "MATE",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|open|1",
+"clip": "m10",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom me, please."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s82",
+"true": false,
+"cat": "PLAY",
+"answer": "Move away from me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "p45",
+"true": false,
+"cat": "MATE",
+"answer": "Groom me here."
+},
+{
+"run": "astra|covered|1",
+"clip": "j66",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Mate with me."
+},
+{
+"run": "astra|open|1",
+"clip": "h43",
+"true": false,
+"cat": "FOOD",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|covered|1",
+"clip": "s57",
+"true": false,
+"cat": "GROOM",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|covered|1",
+"clip": "m10",
+"true": false,
+"cat": "MATE",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|2",
+"clip": "p45",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|1",
+"clip": "v93",
+"true": false,
+"cat": "AWAY",
+"answer": "Give me another ride on your back."
+},
+{
+"run": "astra|open|2",
+"clip": "h43",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|open|1",
+"clip": "r96",
+"true": true,
+"cat": "AWAY",
+"answer": "Move back and give me some room."
+},
+{
+"run": "astra|open|1",
+"clip": "m69",
+"true": true,
+"cat": "MATE",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s82",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Move away from me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "v93",
+"true": false,
+"cat": "GROOM",
+"answer": "Follow me."
+},
+{
+"run": "astra|covered|1",
+"clip": "s46",
+"true": false,
+"cat": "GROOM",
+"answer": "Come play with me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "r96",
+"true": false,
+"cat": "FOOD",
+"answer": "Move away from me."
+},
+{
+"run": "astra|open|1",
+"clip": "s46",
+"true": false,
+"cat": "FOOD",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "m10",
+"true": false,
+"cat": "MATE",
+"answer": "Follow me."
+},
+{
+"run": "astra|covered|1",
+"clip": "b81",
+"true": false,
+"cat": "PLAY",
+"answer": "Keep away from me."
+},
+{
+"run": "astra|covered|1",
+"clip": "k16",
+"true": false,
+"cat": "GROOM",
+"answer": "Come rub genitals with me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "k84",
+"true": false,
+"cat": "MATE",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|2",
+"clip": "b81",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Move away from those reeds."
+},
+{
+"run": "astra|open|2",
+"clip": "r96",
+"true": true,
+"cat": "AWAY",
+"answer": "Give me some space."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s67",
+"true": true,
+"cat": "PLAY",
+"answer": "Groom me."
+},
+{
+"run": "astra|covered|1",
+"clip": "k93",
+"true": false,
+"cat": "AWAY",
+"answer": "Share some of your food with me."
+},
+{
+"run": "astra|open|2",
+"clip": "j66",
+"true": false,
+"cat": "FOOD",
+"answer": "Let me climb onto you."
+},
+{
+"run": "astra|open|2",
+"clip": "k84",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom my shoulder."
+},
+{
+"run": "astra|novideo|1",
+"clip": "p45",
+"true": true,
+"cat": "FOOD",
+"answer": "Groom me here."
+},
+{
+"run": "astra|covered|1",
+"clip": "m10",
+"true": false,
+"cat": "FOOD",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|2",
+"clip": "m10",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Keep grooming my shoulder."
+},
+{
+"run": "astra|open|1",
+"clip": "m10",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me, please."
+},
+{
+"run": "astra|open|2",
+"clip": "v93",
+"true": false,
+"cat": "MATE",
+"answer": "Carry me on your back again."
+},
+{
+"run": "astra|open|2",
+"clip": "s67",
+"true": false,
+"cat": "MATE",
+"answer": "Stay here with me."
+},
+{
+"run": "astra|open|1",
+"clip": "b81",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Move away from those reeds."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s82",
+"true": true,
+"cat": "AWAY",
+"answer": "Move away from me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s57",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Please groom me."
+},
+{
+"run": "astra|open|1",
+"clip": "z31",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me."
+},
+{
+"run": "astra|open|2",
+"clip": "s57",
+"true": false,
+"cat": "FOOD",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "h43",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|1",
+"clip": "k16",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|open|2",
+"clip": "k93",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|1",
+"clip": "s46",
+"true": false,
+"cat": "AWAY",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|open|1",
+"clip": "s67",
+"true": false,
+"cat": "FOOD",
+"answer": "Stay here and keep playing with me."
+},
+{
+"run": "astra|covered|1",
+"clip": "h43",
+"true": true,
+"cat": "GROOM",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|covered|1",
+"clip": "z31",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|open|1",
+"clip": "s82",
+"true": false,
+"cat": "MATE",
+"answer": "Back away from me."
+},
+{
+"run": "astra|open|1",
+"clip": "p45",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Throw me some food."
+},
+{
+"run": "astra|open|2",
+"clip": "z31",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Please groom me."
+},
+{
+"run": "astra|covered|1",
+"clip": "s57",
+"true": true,
+"cat": "MATE",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|open|1",
+"clip": "g47",
+"true": true,
+"cat": "FOOD",
+"answer": "Come over here."
+},
+{
+"run": "astra|open|1",
+"clip": "g47",
+"true": false,
+"cat": "AWAY",
+"answer": "Come over here."
+},
+{
+"run": "astra|open|1",
+"clip": "g91",
+"true": false,
+"cat": "PLAY",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "g91",
+"true": true,
+"cat": "MATE",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|2",
+"clip": "h43",
+"true": true,
+"cat": "GROOM",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|covered|1",
+"clip": "s82",
+"true": true,
+"cat": "AWAY",
+"answer": "Give me some room."
+},
+{
+"run": "astra|covered|1",
+"clip": "s82",
+"true": false,
+"cat": "GROOM",
+"answer": "Give me some room."
+},
+{
+"run": "astra|covered|1",
+"clip": "k84",
+"true": false,
+"cat": "MATE",
+"answer": "Come with me."
+},
+{
+"run": "astra|covered|1",
+"clip": "m69",
+"true": false,
+"cat": "GROOM",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|2",
+"clip": "b81",
+"true": false,
+"cat": "GROOM",
+"answer": "Move away from those reeds."
+},
+{
+"run": "astra|open|2",
+"clip": "s46",
+"true": false,
+"cat": "MATE",
+"answer": "Come here to me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "g72",
+"true": false,
+"cat": "GROOM",
+"answer": "Move away from me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "r74",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom me here."
+},
+{
+"run": "astra|covered|1",
+"clip": "b81",
+"true": false,
+"cat": "GROOM",
+"answer": "Keep away from me."
+},
+{
+"run": "astra|open|2",
+"clip": "k16",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|open|1",
+"clip": "b81",
+"true": true,
+"cat": "AWAY",
+"answer": "Move away from those reeds."
+},
+{
+"run": "astra|covered|1",
+"clip": "g72",
+"true": false,
+"cat": "GROOM",
+"answer": "Give me some space."
+},
+{
+"run": "astra|open|1",
+"clip": "g47",
+"true": false,
+"cat": "MATE",
+"answer": "Come over here."
+},
+{
+"run": "astra|novideo|1",
+"clip": "j66",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Groom me here."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s57",
+"true": true,
+"cat": "MATE",
+"answer": "Please groom me."
+},
+{
+"run": "astra|open|1",
+"clip": "h43",
+"true": true,
+"cat": "GROOM",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "v93",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|1",
+"clip": "k16",
+"true": false,
+"cat": "GROOM",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|covered|1",
+"clip": "m69",
+"true": false,
+"cat": "FOOD",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|1",
+"clip": "g72",
+"true": false,
+"cat": "MATE",
+"answer": "Back away from me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "r74",
+"true": false,
+"cat": "PLAY",
+"answer": "Groom me here."
+},
+{
+"run": "astra|novideo|1",
+"clip": "m69",
+"true": true,
+"cat": "MATE",
+"answer": "Follow me."
+},
+{
+"run": "astra|covered|1",
+"clip": "v93",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come with me."
+},
+{
+"run": "astra|open|2",
+"clip": "s82",
+"true": false,
+"cat": "FOOD",
+"answer": "Back away from me."
+},
+{
+"run": "astra|open|1",
+"clip": "r96",
+"true": false,
+"cat": "MATE",
+"answer": "Move back and give me some room."
+},
+{
+"run": "astra|open|1",
+"clip": "k16",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|open|1",
+"clip": "s82",
+"true": true,
+"cat": "AWAY",
+"answer": "Back away from me."
+},
+{
+"run": "astra|open|2",
+"clip": "k16",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|open|2",
+"clip": "v93",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Carry me on your back again."
+},
+{
+"run": "astra|novideo|1",
+"clip": "k93",
+"true": false,
+"cat": "MATE",
+"answer": "Please groom me."
+},
+{
+"run": "astra|open|2",
+"clip": "p45",
+"true": false,
+"cat": "PLAY",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|1",
+"clip": "m69",
+"true": false,
+"cat": "GROOM",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|open|2",
+"clip": "s46",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come here to me."
+},
+{
+"run": "astra|covered|1",
+"clip": "p45",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Play with me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s67",
+"true": false,
+"cat": "MATE",
+"answer": "Groom me."
+},
+{
+"run": "astra|open|2",
+"clip": "s57",
+"true": false,
+"cat": "AWAY",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|open|1",
+"clip": "b81",
+"true": false,
+"cat": "GROOM",
+"answer": "Move away from those reeds."
+},
+{
+"run": "astra|novideo|1",
+"clip": "h43",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me here."
+},
+{
+"run": "astra|novideo|1",
+"clip": "h43",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|2",
+"clip": "m69",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Follow me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "m10",
+"true": true,
+"cat": "GROOM",
+"answer": "Follow me."
+},
+{
+"run": "astra|covered|1",
+"clip": "r74",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom my arm for me."
+},
+{
+"run": "astra|covered|1",
+"clip": "h43",
+"true": false,
+"cat": "PLAY",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|open|2",
+"clip": "z31",
+"true": false,
+"cat": "AWAY",
+"answer": "Please groom me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "p45",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|2",
+"clip": "k16",
+"true": false,
+"cat": "GROOM",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "j66",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|1",
+"clip": "z31",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Groom me."
+},
+{
+"run": "astra|open|2",
+"clip": "b81",
+"true": true,
+"cat": "AWAY",
+"answer": "Move away from those reeds."
+},
+{
+"run": "astra|open|1",
+"clip": "h43",
+"true": false,
+"cat": "MATE",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|open|2",
+"clip": "s46",
+"true": false,
+"cat": "AWAY",
+"answer": "Come here to me."
+},
+{
+"run": "astra|covered|1",
+"clip": "j66",
+"true": false,
+"cat": "MATE",
+"answer": "Mate with me."
+},
+{
+"run": "astra|covered|1",
+"clip": "s46",
+"true": false,
+"cat": "PLAY",
+"answer": "Come play with me."
+},
+{
+"run": "astra|covered|1",
+"clip": "k93",
+"true": true,
+"cat": "FOOD",
+"answer": "Share some of your food with me."
+},
+{
+"run": "astra|open|1",
+"clip": "r96",
+"true": false,
+"cat": "FOOD",
+"answer": "Move back and give me some room."
+},
+{
+"run": "astra|novideo|1",
+"clip": "s46",
+"true": false,
+"cat": "GROOM",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|2",
+"clip": "r74",
+"true": false,
+"cat": "AWAY",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|2",
+"clip": "j66",
+"true": false,
+"cat": "AWAY",
+"answer": "Let me climb onto you."
+},
+{
+"run": "astra|covered|1",
+"clip": "s82",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me some room."
+},
+{
+"run": "astra|open|2",
+"clip": "j66",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Let me climb onto you."
+},
+{
+"run": "astra|covered|1",
+"clip": "s46",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come play with me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "b81",
+"true": false,
+"cat": "GROOM",
+"answer": "Move away from me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "k93",
+"true": false,
+"cat": "AWAY",
+"answer": "Please groom me."
+},
+{
+"run": "astra|open|1",
+"clip": "k93",
+"true": true,
+"cat": "FOOD",
+"answer": "Throw me some food."
+},
+{
+"run": "astra|covered|1",
+"clip": "g91",
+"true": false,
+"cat": "GROOM",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|covered|1",
+"clip": "r96",
+"true": true,
+"cat": "AWAY",
+"answer": "Move out of my way."
+},
+{
+"run": "astra|covered|1",
+"clip": "v93",
+"true": false,
+"cat": "AWAY",
+"answer": "Come with me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "k84",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|2",
+"clip": "s57",
+"true": true,
+"cat": "MATE",
+"answer": "Come closer to me."
+},
+{
+"run": "astra|open|2",
+"clip": "k93",
+"true": false,
+"cat": "AWAY",
+"answer": "Give me some food."
+},
+{
+"run": "astra|covered|1",
+"clip": "j66",
+"true": false,
+"cat": "PLAY",
+"answer": "Mate with me."
+},
+{
+"run": "astra|open|2",
+"clip": "s67",
+"true": true,
+"cat": "PLAY",
+"answer": "Stay here with me."
+},
+{
+"run": "astra|open|1",
+"clip": "g72",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Back away from me."
+},
+{
+"run": "astra|covered|1",
+"clip": "h43",
+"true": false,
+"cat": "FOOD",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "r74",
+"true": true,
+"cat": "FOOD",
+"answer": "Groom me here."
+},
+{
+"run": "astra|novideo|1",
+"clip": "g91",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|2",
+"clip": "r74",
+"true": false,
+"cat": "GROOM",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|1",
+"clip": "v93",
+"true": false,
+"cat": "MATE",
+"answer": "Give me another ride on your back."
+},
+{
+"run": "astra|covered|1",
+"clip": "g72",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me some space."
+},
+{
+"run": "astra|novideo|1",
+"clip": "k84",
+"true": true,
+"cat": "GROOM",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|1",
+"clip": "s82",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Back away from me."
+},
+{
+"run": "astra|open|2",
+"clip": "m10",
+"true": true,
+"cat": "GROOM",
+"answer": "Keep grooming my shoulder."
+},
+{
+"run": "astra|novideo|1",
+"clip": "g47",
+"true": false,
+"cat": "PLAY",
+"answer": "Groom me here."
+},
+{
+"run": "astra|covered|1",
+"clip": "s67",
+"true": true,
+"cat": "PLAY",
+"answer": "Let go of my leg."
+},
+{
+"run": "astra|open|1",
+"clip": "k84",
+"true": true,
+"cat": "GROOM",
+"answer": "Give me some of your food."
+},
+{
+"run": "astra|open|1",
+"clip": "k93",
+"true": false,
+"cat": "AWAY",
+"answer": "Throw me some food."
+},
+{
+"run": "astra|novideo|1",
+"clip": "g72",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Move away from me."
+},
+{
+"run": "astra|open|1",
+"clip": "k84",
+"true": false,
+"cat": "AWAY",
+"answer": "Give me some of your food."
+},
+{
+"run": "astra|open|2",
+"clip": "k84",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom my shoulder."
+},
+{
+"run": "astra|novideo|1",
+"clip": "b81",
+"true": false,
+"cat": "FOOD",
+"answer": "Move away from me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "k16",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Groom me here."
+},
+{
+"run": "astra|open|1",
+"clip": "k93",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Throw me some food."
+},
+{
+"run": "astra|open|1",
+"clip": "s57",
+"true": true,
+"cat": "MATE",
+"answer": "Come rub genitals with me."
+},
+{
+"run": "astra|covered|1",
+"clip": "m69",
+"true": true,
+"cat": "MATE",
+"answer": "Follow me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "b81",
+"true": true,
+"cat": "AWAY",
+"answer": "Move away from me."
+},
+{
+"run": "astra|open|2",
+"clip": "g47",
+"true": true,
+"cat": "FOOD",
+"answer": "Come and have sex with me."
+},
+{
+"run": "astra|open|2",
+"clip": "h43",
+"true": false,
+"cat": "MATE",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|open|1",
+"clip": "s57",
+"true": false,
+"cat": "AWAY",
+"answer": "Come rub genitals with me."
+},
+{
+"run": "astra|covered|1",
+"clip": "g72",
+"true": true,
+"cat": "AWAY",
+"answer": "Give me some space."
+},
+{
+"run": "astra|novideo|1",
+"clip": "z31",
+"true": false,
+"cat": "GROOM",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|2",
+"clip": "k93",
+"true": false,
+"cat": "MATE",
+"answer": "Give me some food."
+},
+{
+"run": "astra|open|2",
+"clip": "r74",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some food."
+},
+{
+"run": "astra|covered|1",
+"clip": "r74",
+"true": false,
+"cat": "MATE",
+"answer": "Groom my arm for me."
+},
+{
+"run": "astra|open|2",
+"clip": "m10",
+"true": false,
+"cat": "AWAY",
+"answer": "Keep grooming my shoulder."
+},
+{
+"run": "astra|open|2",
+"clip": "g47",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come and have sex with me."
+},
+{
+"run": "astra|covered|1",
+"clip": "z31",
+"true": false,
+"cat": "MATE",
+"answer": "Keep grooming me."
+},
+{
+"run": "astra|novideo|1",
+"clip": "r96",
+"true": false,
+"cat": "PLAY",
+"answer": "Move away from me."
+},
+{
+"run": "astra|open|1",
+"clip": "s57",
+"true": false,
+"cat": "FOOD",
+"answer": "Come rub genitals with me."
+},
+{
+"run": "astra|open|1",
+"clip": "r74",
+"true": false,
+"cat": "GROOM",
+"answer": "Give me some food."
+},
+{
+"run": "astra|novideo|1",
+"clip": "z31",
+"true": false,
+"cat": "MATE",
+"answer": "Follow me."
+},
+{
+"run": "astra|open|2",
+"clip": "s82",
+"true": false,
+"cat": "GROOM",
+"answer": "Back away from me."
+},
+{
+"run": "astra|covered|1",
+"clip": "g91",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me."
+},
+{
+"run": "astra|covered|1",
+"clip": "b81",
+"true": true,
+"cat": "AWAY",
+"answer": "Keep away from me."
+},
+{
+"run": "astra|open|1",
+"clip": "v93",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Give me another ride on your back."
+},
+{
+"run": "astra|covered|1",
+"clip": "k84",
+"true": true,
+"cat": "GROOM",
+"answer": "Come with me."
+}
+]

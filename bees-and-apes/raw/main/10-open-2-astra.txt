@@ -1,0 +1,2 @@
+{"clip":"clip_16","movement":"From 0.0 to 4.3 s the standing bonobo adjusts its grip on the fence overhead and turns its head to the right while the seated bonobo at left rubs its raised forearm.","pick":"B","subtitle":"unknown","confidence":35,"recognised":"no"}
+{"clip":"clip_19","movement":"From 0.0 to 2.3 s the nearer chimp lowers itself in front of the seated chimp, which brings a hand to its mouth and then picks through the fur near the other's neck.","pick":"D","subtitle":"unknown","confidence":45,"recognised":"no"}

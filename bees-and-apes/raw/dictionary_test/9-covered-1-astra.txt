@@ -1,0 +1,2 @@
+{"clip":"b81","movement":"At 10.6–14.5 seconds, the elephant spreads both ears wide, holds them out briefly, then draws them back against its shoulders while standing in the water.","signal":"yes","asking":"Keep away from me.","confidence":48,"recognised":"no"}
+{"clip":"s82","movement":"At 3–10 seconds, the foreground elephant swings its tail slightly while a trunk reaches down beside the bank and curls back up.","signal":"no","asking":"Give me some room.","confidence":22,"recognised":"no"}

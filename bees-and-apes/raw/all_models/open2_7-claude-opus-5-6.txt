@@ -1,0 +1,13 @@
+I judged all three from the overview sheets, the still frames and enlarged crops. None is certain, and r74 is the weakest.
+
+**r74:** A young bonobo stands upright facing the camera with both arms stretched overhead for the whole clip (0–4.3 s). A seated neighbour also holds up a bent arm with a limp hand. Both look outward through the fence, and food is lying around, so I read this as begging from people outside. The standing animal may simply be holding the fence.
+
+**h43:** The bonobo being groomed on the right holds one arm up on the rope. It lowers the arm at about 10 s and raises it again at about 12.5 s. This exposes its armpit and side to the groomer, which fits a request for grooming. The arm could also just be resting on the rope.
+
+**k16:** An adult sits with its back to a smaller bonobo, then gets up at about 1.3 s and turns. From about 1.6 s it stands on all fours right beside the smaller one, with its back and flank within reach. This looks like a mother offering her body to be climbed on before leaving.
+
+I did not recognise any of the footage.
+
+{"clip":"r74","movement":"From 0 to 4.3 s a young bonobo stands upright on two legs facing the viewer through the fence, with both arms stretched high overhead and held there.","signal":"yes","asking":"Give me some food.","confidence":42,"recognised":"no"}
+{"clip":"h43","movement":"The bonobo being groomed on the right lowers its raised arm from the rope at about 10 s, then lifts it high again at about 12.5 s and holds it there, exposing its armpit and side to the groomer.","signal":"yes","asking":"Groom me here.","confidence":58,"recognised":"no"}
+{"clip":"k16","movement":"At about 1.3 s the sitting adult gets up, turns, and from about 1.6 s stands on all fours close beside the smaller bonobo with its back and flank within reach.","signal":"yes","asking":"Climb on me.","confidence":50,"recognised":"no"}

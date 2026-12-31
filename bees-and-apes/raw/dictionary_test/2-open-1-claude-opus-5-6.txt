@@ -1,0 +1,11 @@
+I looked at all three clips closely; g47 is the only one I'm fairly sure of.
+
+- **s39:** Two distant bonobos walk toward each other. The right-hand one stops, turns side-on with its rump partly toward the camera, and stands watching the other approach. I see no clear gesture, only walking and waiting, so "asking" is a guess.
+- **g47:** A male sits facing another bonobo, whose head just shows at the lower left. His thighs are open and his erection is visible. He lifts his right hand and sweeps it in to meet his left while looking toward the other. The open-legged display is the strongest clue, and it fits a sexual invitation.
+- **g91:** A bonobo in a tree stops on a branch, bends its legs and lowers its hindquarters. It holds that pose while another climbs up from below. A yellow ellipse drawn on the footage marks this moment. I read it as offering the body to climb onto, but a sexual rump presentation is a real alternative because leaves and backlight hide much of the view.
+
+I don't recognise any of this footage. The yellow ellipse suggests g91 comes from research or teaching material, but I can't say which.
+
+{"clip":"s39","movement":"The right-hand bonobo walks out from behind the log pile toward another, stops and turns its body away at about 4.5-5.5 s, then stands still on all fours looking at the other as it walks closer, until the end at 8 s.","signal":"no","asking":"Come over here to me.","confidence":20,"recognised":"no"}
+{"clip":"g47","movement":"A male sitting with thighs open and erection showing lifts his right hand and sweeps it inward to meet his left hand in front of his groin at about 0.3-0.9 s, looking toward another bonobo, then lowers his hands and keeps sitting open-legged.","signal":"yes","asking":"Come here and mate with me.","confidence":72,"recognised":"no"}
+{"clip":"g91","movement":"A bonobo standing on a branch stops, bends its legs and lowers its hindquarters toward another bonobo climbing up from below, holding the pose from about 1.6 to 3.1 s.","signal":"yes","asking":"Climb onto me so I can carry you.","confidence":45,"recognised":"no"}

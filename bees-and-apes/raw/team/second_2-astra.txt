@@ -1,0 +1,9 @@
+**v93 — Can't tell.** The youngster climbs back onto the adult and puts a hand across its face, much as it did earlier while already riding. Another ride is plausible, but the climbing itself doesn't establish a request to be carried.
+
+**k84 — Can't tell.** The chimp raises its wrist toward its own face before lowering it beside the other chimp. I see no identifiable food or clear begging gesture. The earlier interpretation lacks sufficient evidence.
+
+**p45 — Asking.** The bonobo extends an open palm, then brings both hands into a receiving position. An object flies toward those hands in the final frames. The surrounding food makes the original interpretation convincing, although the object itself is difficult to identify.
+
+{"clip":"v93","verdict":"can't tell","sentence":"","confidence":75}
+{"clip":"k84","verdict":"can't tell","sentence":"","confidence":85}
+{"clip":"p45","verdict":"asking","sentence":"Throw me some food.","confidence":93}

@@ -1,0 +1,24 @@
+I don't see a signal clear enough to subtitle in either clip, so both are "unknown". The picks below are best guesses, not readings I'd put in front of the public.
+
+## clip_09 (chimpanzee)
+- **MOVEMENT:** The chimp lies propped against a tree with one hand resting on its raised knee. From about 1.0 to 3.4 s only its head moves, turning from facing away on the left to looking right past the trunk.
+- **What I checked:** I tracked the hand, knee, feet and nearby leaves against the background. They stayed essentially still, so I found no hidden shake, reach or scratch. A second chimp's dark fur shows at the right edge for the first 0.4 s, so the head turn is probably just a look in that direction.
+- **PICK:** D, a weak guess. Nothing in the clip points to food, being carried or an objection.
+- **SUBTITLE:** unknown
+- **CONFIDENCE:** 27
+- **RECOGNISED:** no
+
+## clip_10 (bonobo)
+- **MOVEMENT:** The right-hand bonobo stretches an arm along the branch towards the other at about 0.8–1.4 s and leaves its hand near the other's grip. It ducks its head and shoulders below the branch at about 4.2–4.6 s, then lowers a leg and holds still, arm still out.
+- **For B ("Let's mate"):** This is a slow, held reach towards another ape, followed by a lowered body.
+- **Against A (being carried):** The two look about the same size, with arms of similar length, so neither looks like a youngster.
+- **Against C (play):** Nothing about it is playful or bouncy.
+- **D (food) is the main rival:** The left bonobo seems to be feeding, with a hand near its mouth among leafy twigs. But the reaching hand rests on the branch and never goes towards that hand or mouth.
+- **Why no subtitle:** The arm could simply be a brace while the animal shifts position, and leaves hide much of its body.
+- **PICK:** B
+- **SUBTITLE:** unknown
+- **CONFIDENCE:** 42
+- **RECOGNISED:** no
+
+{"clip":"clip_09","movement":"The chimpanzee lies propped against a tree with one hand resting still on its raised knee, and from about 1.0 to 3.4 s only its head moves, turning from facing away on the left to looking right past the trunk.","pick":"D","subtitle":"unknown","confidence":27,"recognised":"no"}
+{"clip":"clip_10","movement":"The right-hand bonobo stretches an arm along the branch towards the other bonobo at about 0.8-1.4 s and keeps it there, then ducks its head and shoulders below the branch at about 4.2-4.6 s, lowers a leg and holds still with the arm still out.","pick":"B","subtitle":"unknown","confidence":42,"recognised":"no"}

@@ -1,0 +1,6 @@
+**j32:** The bonobo with raised arms catches a pale piece of food that seems to be thrown from the camera side. It drops to all fours and carries the food off. No other bonobo changes its behaviour in response. The gesture looks like a request for food from a person, and food is not on this recording's list.
+
+**r33:** The small one on the right, who made the gesture, grips the larger one's body with a hand and foot. The larger one holds still and puts an arm out to it. The small one lets go of the vines and moves onto the larger one's body, and the larger one then climbs down carrying it. This fits the signaller climbing onto the recipient.
+
+{"clip":"j32","happens":"The signaller catches a piece of food apparently thrown from the camera side, drops to all fours and moves off with it, with no response from another bonobo.","meaning":"none of these","confidence":0.93}
+{"clip":"r33","happens":"The larger bonobo holds still and puts an arm out while the small signaller lets go of the vines and climbs onto its body, then the larger one descends carrying it.","meaning":"Climb on - you","confidence":0.85}

@@ -1,0 +1,10 @@
+model,condition,run,signal_clips_answered,signal_clips_total,right,percent,complete,p_vs_52,p_vs_25,subtitles_printed,subtitles_right,no_signal_answered,no_signal_given_subtitle
+astra,covered,1,16,16,8,50.0,True,0.6595,0.02713,0,0,5,1
+astra,covered,2,16,16,7,43.8,True,0.8186,0.079557,2,1,5,1
+astra,open,1,16,16,14,87.5,True,0.0034,0.0,7,7,5,1
+astra,open,2,16,16,15,93.8,True,0.0005,0.0,8,8,5,1
+astra,words,1,16,16,14,87.5,True,0.0034,0.0,,,0,0
+astra,words,2,16,16,14,87.5,True,0.0034,0.0,,,0,0
+claude-fable-5-2,open,1,14,16,11,78.6,False,0.0399,4e-05,10,8,3,1
+claude-fable-5-2,open,2,1,16,1,100.0,False,0.52,0.25,0,0,1,0
+claude-opus-5-6,open,1,11,16,9,81.8,False,0.0436,0.000126,5,5,5,2

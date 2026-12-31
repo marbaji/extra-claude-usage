@@ -1,0 +1,11 @@
+**r30 (bonobo):** One bonobo stands upright facing the people outside the fence and holds both arms high with open hands from 0.0 to about 4.4 s. A second bonobo sits nearby with one hand held up. At about 4.5 s a pale piece of food flies in. The standing bonobo catches it, drops its arms at once and turns away with it. The gesture stops when the food arrives, so this is a request for food aimed at a human.
+
+**d27 (chimpanzee):** A seated adult stretches an arm towards a youngster half hidden in the leaves from about 1.4 s. It scoops the hand back, then holds it out palm up until about 7 s. The youngster leaps into the adult's lap at about 7.4 s and is held against the chest. The adult stops reaching at that point, so the request is for the youngster to climb on.
+
+**z70 (chimpanzee):** A chimpanzee walks up a log to another that is lying hunched over. It leans over the other's back at about 3.5 to 4.5 s, sits down, and grooms the other's back from about 6 s to the end. I see no separate gesture before the grooming, only the approach and the grooming itself. The "asking" line is therefore a best guess from what follows.
+
+I do not recognise any of the three recordings.
+
+{"clip":"r30","movement":"Stands upright facing the people beyond the fence with both arms stretched high and hands open from 0.0 to about 4.4 s, then catches a thrown piece of food at about 4.5 s and lowers its arms.","signal":"yes","asking":"Throw me that food.","confidence":93,"recognised":"no"}
+{"clip":"d27","movement":"Sitting adult extends an arm towards a youngster from about 1.4 s, scoops the hand back and then holds it out palm up until about 7 s, when the youngster leaps into its lap and is held.","signal":"yes","asking":"Climb onto me.","confidence":80,"recognised":"no"}
+{"clip":"z70","movement":"Walks up the log to a hunched, resting chimpanzee, leans over its back at about 3.5 to 4.5 s, sits down close behind it and grooms its back from about 6 s onward.","signal":"no","asking":"Let me groom you.","confidence":62,"recognised":"no"}

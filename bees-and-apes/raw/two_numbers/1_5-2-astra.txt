@@ -1,0 +1,2 @@
+{"clip":"s39","movement":"From 3.5 to 8.0 seconds, the leftmost bonobo walks on all fours towards the smaller bonobo beside the fallen log, without making a distinct directed gesture.","signal":"no","gesture":"not listed","meaning":"not listed","confidence":93,"recognised":"no"}
+{"clip":"s67","movement":"Throughout 0–14.5 seconds, the seated bonobo on the left grips the other bonobo’s hind foot with both hands and leans back, holding it as the other tries to walk away.","signal":"no","gesture":"Grab","meaning":"Stop behaviour","confidence":53,"recognised":"no"}

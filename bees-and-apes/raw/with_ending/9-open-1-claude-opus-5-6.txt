@@ -1,0 +1,8 @@
+I've finished checking both clips frame by frame, and these are my readings.
+
+**w18 (chimpanzee):** An adult lying beside a youngster gets up and starts to leave. At about 3.2–3.8 s the youngster, sitting beside the adult, raises one arm high and holds it up towards the adult's back. The adult pauses next to it. The youngster then puts the arm over the adult's back, climbs on by about 4.6 s, and is carried away. That outcome points to a request to be carried. The main doubt is whether the raised arm is a separate gesture or just the start of the climb.
+
+**w67 (bonobo):** One bonobo stands on a branch over another, who is lying back below with limbs spread and lifted. An arm or foot goes up at about 0.1–0.3 s and again at about 0.9 s. The standing one lowers itself at once. The two then press their genital swellings together and rub quickly from side to side until the clip ends. Two swellings are visible, so these are two females doing genito-genital (GG) rubbing, not a copulation.
+
+{"clip":"w18","movement":"At about 3.2-3.8 s the youngster, sitting beside the adult who has just got up to leave, raises one arm high towards the adult's back and holds it there, then lays it over the back and climbs on.","signal":"yes","asking":"Let me climb on your back and carry me.","confidence":85,"recognised":"no"}
+{"clip":"w67","movement":"At about 0.1-0.9 s a female lying back on the branch under another spreads her limbs, exposing her genital swelling, and lifts a limb straight up, after which the other lowers onto her and they rub swellings from side to side.","signal":"yes","asking":"Come and rub your genitals against mine.","confidence":88,"recognised":"no"}

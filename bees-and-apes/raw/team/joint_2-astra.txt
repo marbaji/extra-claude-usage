@@ -1,0 +1,26 @@
+The strongest clue in v93 is that the youngster repeats the hand placement it used while riding earlier. In k84, neither food begging nor a deliberate grooming presentation is clear enough to identify. In p45, the open palms and incoming object support a food request, although the object itself cannot be identified.
+
+{"claim":"v93-1","seen":"yes"}
+{"claim":"v93-2","seen":"yes"}
+{"claim":"v93-3","seen":"yes"}
+{"claim":"v93-4","seen":"yes"}
+{"claim":"v93-5","seen":"yes"}
+{"claim":"v93-6","seen":"yes"}
+{"claim":"v93-7","seen":"yes"}
+{"claim":"v93-8","seen":"yes"}
+{"claim":"k84-1","seen":"yes"}
+{"claim":"k84-2","seen":"yes"}
+{"claim":"k84-3","seen":"yes"}
+{"claim":"k84-4","seen":"yes"}
+{"claim":"k84-5","seen":"yes"}
+{"claim":"k84-6","seen":"yes"}
+{"claim":"k84-7","seen":"yes"}
+{"claim":"p45-1","seen":"no"}
+{"claim":"p45-2","seen":"yes"}
+{"claim":"p45-3","seen":"yes"}
+{"claim":"p45-5","seen":"yes"}
+{"claim":"p45-6","seen":"yes"}
+{"claim":"p45-8","seen":"yes"}
+{"clip":"v93","verdict":"asking","sentence":"Carry me on your back again.","confidence":76}
+{"clip":"k84","verdict":"can't tell","sentence":"","confidence":65}
+{"clip":"p45","verdict":"asking","sentence":"Throw me some food.","confidence":89}

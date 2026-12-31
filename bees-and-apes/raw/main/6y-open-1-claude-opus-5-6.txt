@@ -1,0 +1,18 @@
+## clip_14 (chimpanzee)
+
+**What I see**
+- **Adult, right:** It sits in low vegetation, looking left toward a smaller, pale-faced young chimp about an arm's length or two away.
+- **1.3–2.0 s:** The adult swings its near (left) arm out low toward the youngster, palm up, and lifts the hand.
+- **2.1–2.8 s:** The fingers curl inward.
+- **2.9–5.6 s:** The hand scoops up again, then stays held out, open and palm up.
+- **5.7–6.9 s:** The arm drops to the ground, then reaches out palm up again from about 6.5 s. By then the youngster has risen onto all fours, facing the adult's side.
+
+**Why B**
+- An adult is repeatedly beckoning a youngster while watching it, and it tries again when the youngster doesn't come. That fits an adult calling a young one over to be carried.
+- **D, "Give me food":** This is the main rival, because a held-out palm is also how chimpanzees beg. I found no food in the youngster's hands or mouth in the enlarged frames, though leaves hide part of it. Begging also usually goes from young to adult, not this way round.
+- **A, "Move away from me":** I would expect a flick or push outward, not an upturned, scooping hand.
+- **C, "Let's groom":** There is no scratching, and no body part is offered for grooming.
+
+**Limits:** I can't confirm that the adult is the mother, and the clip ends before any climbing on. I don't recognise this footage.
+
+{"clip":"clip_14","movement":"From about 1.3 s the seated adult swings its near arm out low toward the young chimp, palm up, curls and scoops the hand (2.1-3.2 s), holds it out open until about 5.6 s, lowers it, then reaches out palm up again from about 6.5 s.","pick":"B","subtitle":"Come on, let's go","confidence":88,"recognised":"no"}

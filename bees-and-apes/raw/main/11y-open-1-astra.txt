@@ -1,0 +1,1 @@
+{"clip":"clip_13","movement":"At 0.0–0.5 s the larger bonobo turns its back toward the smaller one while holding a tree overhead, and at 0.6–1.4 s the smaller bonobo leans across and extends an arm toward it.","pick":"D","subtitle":"Come on, let's go","confidence":89,"recognised":"no"}

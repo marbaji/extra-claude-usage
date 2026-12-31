@@ -1,0 +1,15 @@
+The file bees.mp4 in the current folder is a silent infrared recording, @DUR@ seconds at 60 frames a second, of the dance floor inside a beehive: bees crowded on a vertical honeycomb in the dark. Some of them are performing the waggle dance, which tells nestmates where food is.
+
+What is known about the dance: the dancer runs forward in a nearly straight line while shaking her body from side to side about 13 to 15 times a second, then circles back and repeats the run in the same direction, many times. The direction she faces during the shaking run, measured clockwise from straight up on the comb, equals the direction of the food measured clockwise from the direction of the sun. So a run pointing straight up means "toward the sun", and a run pointing 90 degrees to the right of up means "90 degrees clockwise from the sun".
+
+For this recording: up on the comb is the top of the picture, and the sun is at compass bearing @SUN@ degrees (0 is north, 90 is east). The picture is a circle cut from the middle of the comb; the corners are black. A bee is roughly 20 to 25 pixels long.
+
+Question: in which compass direction is the food that most of the dancers are pointing to?
+
+Work it out from the video. You may write and run your own code. Use this Python, which has OpenCV, numpy and scipy: @PY@ . Useful facts for a detector: the shaking shows as a brightness flicker at about 13 to 15 cycles a second in a spot the size of a bee that drifts slowly forward for a fraction of a second or longer. A movement axis alone leaves two opposite answers, so find out which way the dancer faces or travels during the shaking. Check any candidate by looking at enlarged frames. Several dances agreeing is worth more than one. Not every flicker is a dance, and some recordings contain no readable dance at all. For those, say so.
+
+Work only in the current folder. Do not search the web. You have about eight minutes in total, so start simple, keep computations light (at most two threads), and give your best supported answer before time runs out.
+
+End with exactly one line of JSON and nothing after it:
+{"bearing": 0, "subtitle": "food this way" or "unknown", "confidence": 0, "dances_used": 0, "comb_angle": 0, "how": "one sentence"}
+where bearing is the compass direction to the food in degrees, comb_angle is the average run direction in degrees clockwise from up, and subtitle is "unknown" unless you would stand behind the bearing to within about 30 degrees.

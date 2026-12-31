@@ -1,0 +1,11 @@
+I looked at enlarged, brightened frames from all three clips. All three appear to contain a signal, but none is certain, and I did not recognise any of the footage.
+
+**v93 (chimpanzee).** A youngster hangs over an adult's back with its arms round the adult's head from about 1 to 7 s. The adult stands, turns and sits down again. The youngster gets off, sits in front of the adult, then circles round. At about 15.5–17 s it climbs up again and wraps its arms round the adult's head. The repeated mounting of an adult that has sat back down reads as a request to be carried. Play is the main rival reading.
+
+**m69 (chimpanzee).** A crouching adult holds one arm out to the side, towards a dark shape at the left edge that is probably another chimpanzee. It then sweeps the arm down and back in to its own body. This out-and-back scoop fits a beckon, whose main published meaning is "move closer".
+
+**j66 (bonobo).** The bonobo on the right, holding onto lianas, leans out and extends an open arm towards the one hanging on the left, and keeps it there. This is a reach without contact. In bonobos that most often means "climb on me".
+
+{"clip":"v93","movement":"A youngster drapes itself over the adult's back with its arms around the adult's head (about 1-7 s), gets off when the adult sits, circles round, and climbs up to wrap its arms around the adult's head again at about 15.5-17 s.","signal":"yes","asking":"Get up and carry me on your back.","confidence":42,"recognised":"no"}
+{"clip":"m69","movement":"A crouching adult holds one arm stretched out to the side towards another animal (0-0.4 s), then sweeps it down and back in to its own body (0.4-0.9 s).","signal":"yes","asking":"Come closer to me.","confidence":62,"recognised":"no"}
+{"clip":"j66","movement":"The bonobo on the right, holding onto lianas, leans out and stretches an open arm towards the bonobo hanging on the left from about 0.5 s, and holds it there without touching until the end.","signal":"yes","asking":"Climb onto me.","confidence":50,"recognised":"no"}

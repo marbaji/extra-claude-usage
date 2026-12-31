@@ -1,0 +1,17 @@
+I would print "unknown" for both clips. Neither shows a signal I could defend to the public, so both picks are best guesses. I don't recognise either piece of footage.
+
+**clip_03 (bonobo)**
+- **What happens:** Two pairs sit against a log, and both are already grooming in the first frame and still in the same positions at the end.
+- **Left pair:** The one being groomed raises its right forearm across its chin and lowers it again, twice.
+- **Right pair:** The one being groomed lets go of the rope at about 10.2 s and grips it again by about 13.6 s. In between, it seems to be handling something small and dark at its side, possibly an infant.
+- **Why "unknown":** These look like posture changes during grooming, not a request. I pick A only because grooming is the whole context, and nothing suggests B, C or D.
+
+**clip_04 (chimpanzee)**
+- **What happens:** A young chimpanzee sits beside a resting adult. The adult only lifts its head at about 22.7 s and lies back down at about 29.6 s; its hand and legs stay still.
+- **Possible signal:** The young one scratches itself at about 22.7–25.7 s. Scratching is a published grooming request in chimpanzees, so I pick B.
+- **Why "unknown":** The strokes are short, and the young one faces the camera, not the adult. About five seconds of plain sitting follow, so this could just as easily be an itch.
+
+My enlarged crops and scripts are in `work/` and `scripts/` in the current folder.
+
+{"clip":"clip_03","movement":"While being groomed throughout, the left-hand bonobo facing the camera raises its right forearm across its chin and lowers it again (about 7-9 s and 12-15 s), and the right-hand one lets go of the rope at about 10.2 s and grips it again by about 13.6 s.","pick":"A","subtitle":"unknown","confidence":30,"recognised":"no"}
+{"clip":"clip_04","movement":"The young chimpanzee sitting beside a resting adult crosses its left arm to its right shoulder (about 22.7-23.8 s), then scratches twice with its left hand from forehead to ear (about 24.3-25.7 s) while facing the camera, not the adult.","pick":"B","subtitle":"unknown","confidence":35,"recognised":"no"}

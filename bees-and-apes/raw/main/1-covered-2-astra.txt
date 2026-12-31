@@ -1,0 +1,2 @@
+{"clip":"clip_09","movement":"At 1.0–3.2 s, the chimpanzee slowly turns its head from the left toward the camera while remaining seated against the tree with one hand resting on its bent knee.","pick":"C","subtitle":"unknown","confidence":3,"recognised":"no"}
+{"clip":"clip_10","movement":"At 0.8–2.8 s and again around 4.8–5.3 s, the bonobo grips an overhead branch with one hand and moves its other hand away from its mouth with the wrist bent.","pick":"D","subtitle":"unknown","confidence":42,"recognised":"no"}

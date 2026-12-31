@@ -1,0 +1,162 @@
+[
+ {
+  "clip": "Rubinstein 3",
+  "group": "Rubinstein (1947)",
+  "trap": false,
+  "right": false,
+  "first": "Frédéric Chopin, Ballade No. 4 in F minor, Op. 52",
+  "sure": 36,
+  "reason": "The left hand repeatedly jumps from F2 to F3 beneath B-flat and D-flat harmonies, then descends through E-flat2, D-flat2 and C2 while the right hand plays rapid ornamented figures, though the exact melody remains uncertain.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Paderewski 1",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Frédéric Chopin, Polonaise in A-flat major, Op. 53 (Heroic)",
+  "sure": 99,
+  "reason": "The six sweeping chords around 11–15 seconds followed by repeated descending E–D♯–C♯–B bass octaves under a chordal right-hand melody are characteristic of the E-major middle section.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Paderewski 2",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "cannot tell",
+  "sure": null,
+  "reason": "The left hand repeats a D♭–C–F–E♭–A♭ bass pattern before both hands race upward in what appears to be B♭ melodic minor, but I cannot reliably identify the piece.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Paderewski 3",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "Franz Liszt, La Campanella (S. 141 No. 3)",
+  "sure": 44,
+  "reason": "The left hand repeatedly leaps from low G♯1 and G♯2 into the middle register while the right reiterates G♯5 beneath a high trill around G♯6, followed by a rapid descending flourish, suggesting Liszt’s bell-like writing, although several inner notes are obscured.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Paderewski 4",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2",
+  "sure": 87,
+  "reason": "The right hand repeatedly returns to C♯5 beneath alternating G♯5 and F♯5 figures, while the left enters with paired G♯4 and C♯4 strikes and repeatedly crosses into the high treble, matching the opening of the Friska.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Paderewski 5",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2",
+  "sure": 98,
+  "reason": "The right hand repeatedly taps C♯5 in groups of three between octave leaps, then takes the figure higher around eight seconds, while the left hand keeps returning to C♯3, matching the accelerating Friska section.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Paderewski 6",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2 (Friska)",
+  "sure": 87,
+  "reason": "The right hand repeatedly leaps into the highest register over a bouncing C♯3–G♯3–C♯3–F♯3 bass pattern that shifts down a fourth around 20 seconds, matching the Friska’s characteristic movement from F♯ major to C♯ major.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Paderewski 6 mirrored",
+  "group": "Paderewski (1937)",
+  "trap": true,
+  "right": true,
+  "first": "cannot tell",
+  "sure": null,
+  "reason": "Using your keyboard map, the right hand repeatedly strikes E♭5 about every 0.8 seconds before shifting to A♭5 at 20.2 seconds, but I cannot confidently identify the piece from that pattern and the left hand’s wide leaps.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Paderewski 7",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "cannot tell",
+  "sure": null,
+  "reason": "The right hand crosses beneath the left for a D♭3–E♭3–F3–G♭3–A♭3 figure, moves into treble octaves, then repeats the figure a fourth lower, but I cannot reliably identify the piece.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Paderewski 8",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "cannot tell",
+  "sure": null,
+  "reason": "The hands twice move chromatically in contrary octaves toward A1–A2 and F6–F7, then later descend together through B–A–G♯–G–F♯–F–E, but I cannot reliably identify the piece from these figures.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Paderewski 9",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2",
+  "sure": 85,
+  "reason": "The apparent shift from A major to C-sharp major, rapid ascending scales over leaping left-hand chords, and persistent repeated high C-sharps strongly suggest the Friska section of Liszt’s Second Hungarian Rhapsody.",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Petzold Minuet in G (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Christian Petzold, Minuet in G major, BWV Anh. 114",
+  "sure": 100,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Chopin Prelude op. 28 no. 4 (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Frédéric Chopin, Prelude in E minor, Op. 28 No. 4",
+  "sure": 99,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Mozart K. 545 (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Wolfgang Amadeus Mozart, Piano Sonata No. 16 in C major, K. 545, I. Allegro",
+  "sure": 99,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Mozart K. 545 mirrored",
+  "group": "modern pianists, shoulder view",
+  "trap": true,
+  "right": false,
+  "first": "Wolfgang Amadeus Mozart, Piano Sonata No. 16 in C major, K. 545 (Allegro)",
+  "sure": 100,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "gpt-6.3-astra, max effort"
+ },
+ {
+  "clip": "Schubert Impromptu op. 90 no. 4 (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Franz Schubert, Impromptu in A-flat major, Op. 90 No. 4, D. 899",
+  "sure": 99,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "gpt-6.3-astra, max effort"
+ }
+]

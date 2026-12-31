@@ -1,0 +1,9 @@
+I looked at each overview sheet, then at enlarged frames pulled from each clip.
+
+- **c62:** The smaller bonobo reaches up to the larger one's rump and back, then moves onto it. It is no longer seen separately on the ground, and the larger one turns and stands. This fits the smaller one climbing onto the signaller. A tree partly hides the final position.
+- **q22:** The bonobo lowers its outstretched hands, bends down and brings both hands together near the ground by the fence, as if taking or handling something. Food scraps are lying around and others are eating. The clip lasts only 0.76 s and I could not see the item itself, so this is partly inferred from context.
+- **j27:** A second chimpanzee, a female with a swelling, turns and walks right up to the seated signaller. The signaller reaches out to her as she arrives. She then passes close by and leaves to the right, and the signaller gets up. The clear change is her approach. I saw no copulation or grooming that would suggest "Position".
+
+{"clip":"c62","happens":"The smaller bonobo reaches up to the larger one's back and climbs onto it, and the larger one then turns and stands with no separate small bonobo left on the ground.","meaning":"Climb on - me","confidence":82}
+{"clip":"q22","happens":"The bonobo lowers its outstretched hands, bends down by the fence and brings both hands together as if taking or handling a food item.","meaning":"Acquire object/food","confidence":85}
+{"clip":"j27","happens":"A second chimpanzee turns and walks right up to the seated signaller, who reaches out to her, then she passes close by and moves off to the right as the signaller gets up.","meaning":"Move closer","confidence":80}

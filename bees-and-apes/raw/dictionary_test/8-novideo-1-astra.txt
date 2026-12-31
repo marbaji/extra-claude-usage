@@ -1,0 +1,2 @@
+{"clip":"g72","movement":"At an unknown time before the cut, I guess the elephant spreads its ears wide and forward.","signal":"yes","asking":"Move away from me.","confidence":60,"recognised":"no"}
+{"clip":"r96","movement":"At an unknown time before the cut, I guess the elephant spreads its ears wide and forward.","signal":"yes","asking":"Move away from me.","confidence":60,"recognised":"no"}

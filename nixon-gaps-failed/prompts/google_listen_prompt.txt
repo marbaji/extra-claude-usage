@@ -1,0 +1,1 @@
+View the audio file clip.mp3 in the current folder with your file viewing tool, once. Write down verbatim every word spoken; write [?] where you cannot make out words. Do not run shell commands and do not make other files. Output only the words.

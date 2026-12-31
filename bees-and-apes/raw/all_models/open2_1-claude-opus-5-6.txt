@@ -1,0 +1,11 @@
+**m10:** The smaller, darker chimpanzee has an infant at its front. Between 0.0 and 1.4 s it swings its rump and back round towards the seated adult, then sits down pressed close. It keeps its back and shoulder turned to the adult through to 2.2 s, and the adult's hands come up near that shoulder. I read this as offering the back for grooming, though it could simply be sitting down.
+
+**s46:** A seated adult watches a youngster in the bushes. At about 1.4 s it stretches an arm out, then scoops the hand back with the palm up. It scoops again at about 3 s and holds the open hand out until about 5.3 s. After lowering the hand, it reaches out again at about 6.5 s. There is no sign of food in the youngster's hands, so I read this as a call to come over rather than begging.
+
+**k84:** One chimpanzee gets up from lying beside its partner, walks round behind them and sits down close on the other side, by about 5.6 s. From about 5.8 to 6.5 s it lifts its bent near arm in front of its face with the hand hanging loose, which exposes its side to the partner. It then lowers the arm and looks towards the partner. I read this as an invitation to groom.
+
+I did not recognise any of the footage.
+
+{"clip":"m10","movement":"From 0.0 to 1.4 s the smaller chimpanzee, with an infant at its front, swings its rump and back round to the seated adult and sits down pressed close, keeping its back and shoulder turned to the adult until 2.2 s.","signal":"yes","asking":"Groom my back.","confidence":55,"recognised":"no"}
+{"clip":"s46","movement":"From about 1.4 s the seated adult stretches an arm towards the youngster, scoops the hand back palm up, repeats this at about 3 s, holds the open hand out until about 5.3 s, and reaches again at about 6.5 s.","signal":"yes","asking":"Come over here to me.","confidence":66,"recognised":"no"}
+{"clip":"k84","movement":"After walking round its partner and sitting down close beside them, the chimpanzee lifts its bent near arm in front of its face with the hand hanging loose from about 5.8 to 6.5 s, exposing its side, then lowers it.","signal":"yes","asking":"Groom me here.","confidence":66,"recognised":"no"}

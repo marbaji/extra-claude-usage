@@ -1,0 +1,10 @@
+The food is approximately **95 metres from the hive, bearing 355°** — about 5° west of north.
+
+I measured 106 distinct waggle runs, averaging 0.5533 seconds of shaking. The dancers travelled predominantly downward and slightly right, averaging 163.6° clockwise from the top of the comb.
+
+- **Compass bearing:** (191° + 163.6°) mod 360° = 354.6°
+- **Distance:** 360 × (0.5533 − 0.29) = 94.8 metres
+
+I would search between 70 and 120 metres from the hive, allowing for variation between dancers and uncertainty in identifying the exact shaking boundaries.
+
+{"bearing":354.6,"distance_m":95,"distance_low":70,"distance_high":120,"mean_shaking_s":0.5533,"runs_used":106,"comb_angle":163.6,"pin":"food here","confidence":0.86,"how":"I tracked repeated 13–15 Hz flickers, verified forward travel and lateral shaking in enlarged frames, and measured shaking boundaries across 106 separate runs before applying the supplied calibration."}

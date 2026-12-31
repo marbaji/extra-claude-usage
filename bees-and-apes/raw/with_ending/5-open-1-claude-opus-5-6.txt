@@ -1,0 +1,8 @@
+**d60:** An adult bonobo hangs by one arm among thin stems while a youngster clings to stems nearby. From about 1.8 s the adult turns to face the youngster and holds its free arm out. The youngster stretches across and moves onto the adult's body by about 4.2 s. The adult then climbs down straight away with the youngster aboard. That outcome fits "climb on me".
+
+**p64:** A sitting bonobo holds another's hind leg with both hands and keeps tugging for about 14 s while the other stands facing away. The holder then gets up and closes in. The two wrestle and embrace, and other bonobos join in with loose chasing and tumbling. I saw no sign of real aggression, so I read the tugging as a request to play. The main doubt is whether it means "play with me" or simply "don't leave".
+
+I don't recognise the footage in either recording.
+
+{"clip":"d60","movement":"Hanging by one arm, the adult turns towards the youngster and holds its free arm out to it from about 1.8 to 3.8 s, then gathers it in and climbs down with it.","signal":"yes","asking":"Climb onto me so I can carry you.","confidence":88,"recognised":"no"}
+{"clip":"p64","movement":"Sitting on the grass, the bonobo grips the other's hind leg with both hands and keeps pulling it back from 0 to about 14 s, then gets up and closes in to wrestle.","signal":"yes","asking":"Stay and play with me.","confidence":72,"recognised":"no"}

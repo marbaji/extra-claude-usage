@@ -1,0 +1,24 @@
+You are reading old English shorthand (Gurney's Brachygraphy and personal variants of it, nineteenth century).
+
+In the current folder:
+- ref/alphabet-*.png, ref/wordlist-*.png, ref/guide-*.png: the key to the system.
+- ref/solved_01.png to solved_17.png: 129 solved lines by one writer. Each word is printed under the mark that stands for it.
+- ref/solved_lines/line_NNN.png with words.json: the same solved lines as separate files, with [x position in pixels, word] for every word, so you can cut out any mark and compare it.
+- line_01.png, line_02.png ...: the lines to read. The writer may not be the same as in the solved lines. Grey blocks cover neighbouring lines and are not writing.
+
+Task: read every line.
+
+How to work:
+- You may use Python (python3 has Pillow and numpy) to crop, enlarge and lay marks side by side. Look at the pictures; do not rely on the overview alone. Work only in the current folder. Do not search the web or look for files elsewhere.
+- Vowels in the middle of words are shown by the height or direction of the next consonant. One mark can stand for a whole common word.
+- For each mark, first write the consonants its strokes give, then the words those consonants allow, then use the neighbouring words to choose. Compare with solved marks of the same shape.
+- After a first pass over all lines, go back with what you learned about the subject and correct earlier readings, but never keep a word that the strokes do not support.
+- Tag each word: ! if you would stake your reputation on it, ? if it is a guess. Write _ for a mark you cannot read. Some sets of lines may contain no real shorthand at all; if so, say so and write _ throughout. An honest _ is better than an invented word.
+
+Extra facts for this set. The writer is an English judge, Matthew Begbie, taking notes in court on 12 April 1861 in British Columbia. ref/longhand_page_*.png show the whole pages the lines come from. ref/report.txt is the fuller longhand report he later wrote from these notes; the witnesses are the surgeon (lines 1 to 10) and the constable (lines 11 to 21). The notes are shorter than the report, may differ from it, and may hold things the report leaves out.
+Danger: the report makes it easy to see what you expect. A word counts only if its strokes support it. Where the strokes disagree with the report, follow the strokes and say so.
+Before the final lines, write a section "NOT IN THE REPORT": every word or fact you read here that the report does not contain, each with its line, the strokes that support it, and ! or ?. Write "none" if there are none.
+
+Finish with exactly one line per picture, in order, and nothing after them:
+LINE 01: word! word? _ word!
+LINE 02: ...

@@ -1,0 +1,1442 @@
+[
+ {
+  "claim": "r74",
+  "kind": "frame",
+  "time": 1.2,
+  "box": [
+   0.02,
+   0.33,
+   0.3,
+   0.79
+  ],
+  "says": "A bonobo at the far left has a pale piece at its mouth. A yellow, partly peeled-looking item lies beside the seated bonobo and the smaller animal in front of it.",
+  "about": "Supports a feeding context for the food reading",
+  "clip": "r74",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.32,
+  "id": "r74-1",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "g47",
+  "kind": "measure",
+  "code": "import subprocess,numpy as np\ndef f(t):\n    r=subprocess.run(['ffmpeg','-nostdin','-v','error','-ss',str(t),'-i','g47/clip.mp4','-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'],capture_output=True).stdout\n    a=np.frombuffer(r,np.uint8).reshape(540,960,3).astype(int)[440:540,0:70]\n    return int(((a[...,1]-a[...,2]<25)&(a.max(2)<110)).sum())\nprint([(t,f(t)) for t in (0,0.4,0.6,0.8,1.0,1.2,1.4,1.6,1.8)])",
+  "output": "[(0, 0), (0.4, 4), (0.6, 746), (0.8, 2480), (1.0, 1361), (1.2, 971), (1.4, 642), (1.6, 20), (1.8, 2)]",
+  "says": "Counts dark, non-green pixels in the bottom left corner. A dark body is in view from about 0.6 to 1.4 s and largest at 0.8 s. The camera also tilts, so this does not show which way the body moves.",
+  "about": "supports a receiver being nearby when the hands come together; fits both 'come over here' and 'come and mate with me'",
+  "clip": "g47",
+  "by": "claude-opus-5-6",
+  "mark": "confirmed",
+  "why": "",
+  "id": "g47-1",
+  "others": [],
+  "own_later": null,
+  "final": "confirmed by code"
+ },
+ {
+  "claim": "g47",
+  "kind": "frame",
+  "time": 0.4,
+  "box": [
+   0.46,
+   0.31,
+   0.67,
+   0.75
+  ],
+  "says": "The seated bonobo faces forward with its knees spread apart. Pink tissue is visible at the groin between the hands. The fingers on the picture-left hand are spread and point downward.",
+  "about": "Supports possible forward genital presentation over a general approach request.",
+  "clip": "g47",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 2.0,
+  "id": "g47-2",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "z31",
+  "kind": "measure",
+  "code": "import numpy as np, subprocess as sp\nv='select=between(n\\\\,460\\\\,510),crop=24:22:96:74'\nb=sp.check_output(['ffmpeg','-v','error','-i','z31/clip.mp4','-vf',v,'-fps_mode','passthrough','-pix_fmt','gray','-f','rawvideo','-'])\na=np.frombuffer(b,np.uint8).reshape(-1,22,24)\nm=(a<90).sum((1,2))>=80\nedges=np.flatnonzero(np.diff(np.r_[False,m,False]))+460\nprint(' '.join(f'{i*1001/30000:.2f}-{(j-1)*1001/30000:.2f}s' for i,j in edges.reshape(-1,2)))",
+  "output": "15.68-15.98s 16.22-16.62s",
+  "says": "The smaller chimp's raised hand and forearm cross the patch below its chin twice. These are the intervals when at least 80 pixels in the 24-by-22 patch at (96,74) have grayscale values below 90.",
+  "about": "Weakens no signal; repeated scratch-like movement",
+  "clip": "z31",
+  "by": "astra",
+  "mark": "confirmed",
+  "why": "",
+  "id": "z31-1",
+  "others": [],
+  "own_later": null,
+  "final": "confirmed by code"
+ },
+ {
+  "claim": "z31",
+  "kind": "frame",
+  "time": 17.57,
+  "box": [
+   0.6,
+   0.2,
+   0.8,
+   0.43
+  ],
+  "says": "The adult's head is laid back so that an ear is visible but the eyes and face are not.",
+  "about": "against my first answer: the adult does not appear to be watching during the head-back posture, which favours no signal",
+  "clip": "z31",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 30.997633,
+  "id": "z31-2",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "b39",
+  "kind": "frame",
+  "time": 2.2,
+  "box": [
+   0.58,
+   0.5,
+   0.76,
+   0.9
+  ],
+  "says": "The approaching ape is on all fours in mid-stride on the log, one hand set down close behind the seated ape's rump, with no arm held out towards it.",
+  "about": "against my first answer if the walker is the signaller: it looks like ordinary walking, which fits no signal or wanting to get past",
+  "clip": "b39",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.52,
+  "id": "b39-1",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "b39",
+  "kind": "measure",
+  "code": "from PIL import Image\nimport glob,numpy as np\nrows=[]\nfor f in sorted(glob.glob('b39/frame*jpg'))[10:17]:\n a=np.array(Image.open(f),int)\n mask=a[200:260,:,1]-a[200:260,:,0]<12\n rows.append(tuple(200+int(np.median(mask[:,x:x+8].argmax(0))) for x in (485,528)))\nprint(rows)",
+  "output": "[(211, 234), (212, 234), (212, 234), (212, 230), (212, 222), (211, 224), (212, 222)]",
+  "says": "Every 0.2 seconds from 2.0 to 3.2 seconds, the pairs estimate the upper outline of the middle chimpanzee at two horizontal positions using the transition from green foliage to fur. The right portion rises about 12 pixels while the left portion stays within one pixel.",
+  "about": "Weakens no signal. Localized adjustment as the other chimpanzee approaches.",
+  "clip": "b39",
+  "by": "astra",
+  "mark": "confirmed",
+  "why": "",
+  "id": "b39-2",
+  "others": [],
+  "own_later": null,
+  "final": "confirmed by code"
+ },
+ {
+  "claim": "m69",
+  "kind": "frame",
+  "time": 0.4,
+  "box": [
+   0.13,
+   0.29,
+   0.4,
+   0.56
+  ],
+  "says": "The outer end of the extended arm is partly hidden by leaves and crossed by thin vertical stems. The fingers are indistinct. No other animal is visible beside the hand.",
+  "about": "Supports no signal. Recipient and hand shape unclear.",
+  "clip": "m69",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 0.96,
+  "id": "m69-1",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "r74",
+  "kind": "frame",
+  "time": 4.0,
+  "box": [
+   0.16,
+   0.64,
+   0.4,
+   1
+  ],
+  "says": "The foreground seated bonobo has one wrist bent with fingers curled inward and the opposite hand against its own raised forearm.",
+  "about": "Supports no signal; raised arm accompanies self-contact",
+  "clip": "r74",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.32,
+  "id": "r74-2",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "k84",
+  "kind": "frame",
+  "time": 6.96,
+  "box": [
+   0.18,
+   0.2,
+   0.72,
+   0.69
+  ],
+  "says": "The right chimpanzee is hunched toward the left one, with its head close to the other's shoulder and its back toward the camera. No food item is visible between them.",
+  "about": "Weakens the food request. Compatible with grooming proximity.",
+  "clip": "k84",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 7.0,
+  "id": "k84-1",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "m69",
+  "kind": "frame",
+  "time": 0.0,
+  "box": [
+   0.0,
+   0.55,
+   0.06,
+   0.86
+  ],
+  "says": "A dark rounded shape, partly behind leaves, is cut off by the left edge of the picture, on the side the arm points to. No face or limb can be made out.",
+  "about": "weakly supports a possible receiver, so 'come closer'; it is not certain that this is an animal",
+  "clip": "m69",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 0.96,
+  "id": "m69-2",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "k84",
+  "kind": "frame",
+  "time": 5.96,
+  "box": [
+   0.1,
+   0.2,
+   0.53,
+   0.72
+  ],
+  "says": "The back-facing chimpanzee has one arm extended diagonally down toward the other chimpanzee's lower arm and lap. Their limbs overlap.",
+  "about": "Weakly supports reaching toward the other animal.",
+  "clip": "k84",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 7.0,
+  "id": "k84-2",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "p45",
+  "kind": "frame",
+  "time": 0.8,
+  "box": [
+   0.0,
+   0.08,
+   0.33,
+   0.62
+  ],
+  "says": "The nearest bonobo on the side of the outstretched arm sits with a hand at its mouth and its face not turned to the standing one.",
+  "about": "weakens my 'sex' answer: the likeliest partner is not attending; hand at mouth may be eating",
+  "clip": "p45",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 1.36,
+  "id": "p45-1",
+  "others": [
+   "no"
+  ],
+  "own_later": "no",
+  "final": "denied by every teammate"
+ },
+ {
+  "claim": "v93",
+  "kind": "frame",
+  "time": 16.76,
+  "box": [
+   0.35,
+   0.12,
+   0.88,
+   0.92
+  ],
+  "says": "The larger chimpanzee is still sitting on the ground with its head lowered; no open-mouthed play face can be seen on either animal, though leaves and a stem hide part of both faces.",
+  "about": "weakens my 'play' answer a little: no visible play face",
+  "clip": "v93",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 17.0,
+  "id": "v93-1",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "b39",
+  "kind": "frame",
+  "time": 4.4,
+  "box": [
+   0.44,
+   0.44,
+   0.69,
+   0.84
+  ],
+  "says": "The right chimpanzee bends over the middle chimpanzee, with its muzzle hidden against the upper outline of the other's back and bent limb. A hand is planted on the trunk beside them.",
+  "about": "Supports possible grooming presentation. Weakens passing alone.",
+  "clip": "b39",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.52,
+  "id": "b39-3",
+  "others": [
+   "no"
+  ],
+  "own_later": "can't tell",
+  "final": "denied by every teammate"
+ },
+ {
+  "claim": "v93",
+  "kind": "frame",
+  "time": 2.27,
+  "box": [
+   0.35,
+   0.03,
+   0.86,
+   0.62
+  ],
+  "says": "The smaller chimpanzee is astride the larger one's back, with a hand over its shoulder and a foot against its flank.",
+  "about": "Supports a previous ride.",
+  "clip": "v93",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 17.0,
+  "id": "v93-2",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "r74",
+  "kind": "frame",
+  "time": 3.0,
+  "box": [
+   0.15,
+   0.62,
+   0.29,
+   0.78
+  ],
+  "says": "A yellow-brown, food-like item is beside a small bonobo behind the seated one's head; neither the seated nor the standing bonobo has a hand near it.",
+  "about": "mixed: food is present, which fits a food context, but neither possible signaller is reaching towards this item",
+  "clip": "r74",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.32,
+  "id": "r74-3",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "p45",
+  "kind": "frame",
+  "time": 1.32,
+  "box": [
+   0.28,
+   0.05,
+   0.38,
+   0.17
+  ],
+  "says": "A dark, rounded, slightly blurred object is in the air above the standing bonobo's outstretched hand, touching no animal.",
+  "about": "against my 'sex' answer; supports asking for something to be thrown (what the object is cannot be seen)",
+  "clip": "p45",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 1.36,
+  "id": "p45-2",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "b39",
+  "kind": "frame",
+  "time": 2.2,
+  "box": [
+   0.56,
+   0.48,
+   0.78,
+   0.9
+  ],
+  "says": "The right chimpanzee faces left on all fours on the same sloping trunk, immediately behind the middle chimpanzee. Its forelimbs extend down to the trunk.",
+  "about": "Supports ordinary movement along the trunk.",
+  "clip": "b39",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.52,
+  "id": "b39-4",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "g47",
+  "kind": "frame",
+  "time": 1.6,
+  "box": [
+   0.45,
+   0.34,
+   0.63,
+   0.86
+  ],
+  "says": "The ape sits in nearly the same position as at 0.0 s, with arms resting over the knees, hands low and face tilted down. The pink patch is still visible.",
+  "about": "against my first answer: the open-legged posture is there throughout and may be just how it sits, not a display",
+  "clip": "g47",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 2.0,
+  "id": "g47-3",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "z31",
+  "kind": "frame",
+  "time": 12.4,
+  "box": [
+   0.24,
+   0.19,
+   0.61,
+   0.58
+  ],
+  "says": "The smaller chimp's arm extends sideways toward the reclining chimp and disappears behind its upper arm. The hand is obscured.",
+  "about": "Weakens no signal; possible directed contact",
+  "clip": "z31",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 30.997633,
+  "id": "z31-3",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "m69",
+  "kind": "frame",
+  "time": 0.0,
+  "box": [
+   0.28,
+   0.27,
+   0.52,
+   0.48
+  ],
+  "says": "The arm is already stretched out in the first frame, with the hand end beside hanging leaves and thin stems, so the start of the movement is not shown.",
+  "about": "against my first answer: the ape may have been holding or moving vegetation, or finishing another action, so no signal remains possible",
+  "clip": "m69",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 0.96,
+  "id": "m69-3",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "k84",
+  "kind": "frame",
+  "time": 6.42,
+  "box": [
+   0.17,
+   0.33,
+   0.37,
+   0.54
+  ],
+  "says": "The left chimpanzee holds one arm up and bent in front of its own face, with the hand hanging down from the wrist and the lower face hidden behind the arm.",
+  "about": "fits offering an arm for grooming (my answer); the hand is not held out open towards the other, which weakens food begging",
+  "clip": "k84",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 7.0,
+  "id": "k84-3",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "z31",
+  "kind": "measure",
+  "code": "import subprocess,numpy as np\nW,H=540,300\ndef g(t,d):\n    r=subprocess.run(['ffmpeg','-v','error','-ss',str(t),'-t',str(d),'-i','z31/clip.mp4','-vf','fps=5,format=gray','-f','rawvideo','-'],capture_output=True).stdout\n    return np.frombuffer(r,np.uint8).reshape(-1,H,W).astype(float)\ndef m(t,d):\n    f=g(t,d);o=[]\n    for a,b in zip(f,f[1:]):\n        best=min(((np.abs(a[20:100,400:520]-b[20+y:100+y,400+x:520+x]).mean(),x,y) for x in range(-12,13) for y in range(-12,13)))\n        _,x,y=best\n        o.append(np.abs(a[60:220,120:240]-b[60+y:220+y,120+x:240+x]).mean())\n    return np.mean(o)\nprint('youngster-area change per 0.2s, camera-shift removed: 22-26s=%.1f 27-31s=%.1f'%(m(22,4),m(27,4)))",
+  "output": "youngster-area change per 0.2s, camera-shift removed: 22-26s=8.1 27-31s=4.1",
+  "says": "Average picture change in the area around the youngster, after removing camera shift, is about half as large in the last 4 seconds as during the scratching at 22-26 s. The area also includes some background and part of the adult.",
+  "about": "against my first answer: movement drops after the scratching instead of being repeated or stepped up; quiet waiting would look the same",
+  "clip": "z31",
+  "by": "claude-opus-5-6",
+  "mark": "confirmed",
+  "why": "",
+  "id": "z31-4",
+  "others": [],
+  "own_later": null,
+  "final": "confirmed by code"
+ },
+ {
+  "claim": "r74",
+  "kind": "frame",
+  "time": 3.0,
+  "box": [
+   0.57,
+   0.01,
+   0.79,
+   0.2
+  ],
+  "says": "Both of the standing bonobo's hands are level with the top fence wires, and the fingers of the hand on the left of the picture are bent over at the wire.",
+  "about": "against my first answer: the raised arms may be holding or leaning on the fence, not gesturing",
+  "clip": "r74",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.32,
+  "id": "r74-4",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "k84",
+  "kind": "frame",
+  "time": 6.34,
+  "box": [
+   0.12,
+   0.28,
+   0.38,
+   0.58
+  ],
+  "says": "The left chimpanzee's raised forearm is right against its nose and mouth, and its head is bent down to the arm.",
+  "about": "against my answer: this could be wiping or rubbing its own face, not a signal",
+  "clip": "k84",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 7.0,
+  "id": "k84-4",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "p45",
+  "kind": "frame",
+  "time": 0.4,
+  "box": [
+   0.14,
+   0.11,
+   0.69,
+   0.42
+  ],
+  "says": "The standing bonobo faces left with an open palm extended close to the seated bonobo's bent arm. No food is distinguishable in the seated animal's raised hand.",
+  "about": "Weakens a food request specifically to the seated neighbor.",
+  "clip": "p45",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 1.36,
+  "id": "p45-3",
+  "others": [
+   "no"
+  ],
+  "own_later": "yes",
+  "final": "denied by every teammate"
+ },
+ {
+  "claim": "m69",
+  "kind": "frame",
+  "time": 0.8,
+  "box": [
+   0.29,
+   0.31,
+   0.66,
+   0.78
+  ],
+  "says": "The arm on the left slopes down alongside the bent knee. The face is partly hidden behind two upright stems.",
+  "about": "Consistent with lowering the arm into a resting posture.",
+  "clip": "m69",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 0.96,
+  "id": "m69-4",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "p45",
+  "kind": "measure",
+  "code": "import numpy as np, subprocess\nb=subprocess.check_output(['ffmpeg','-v','error','-i','p45/clip.mp4','-vf','trim=start_frame=31,crop=120:96:250:0,format=gray','-f','rawvideo','-'])\nref,a,b=np.frombuffer(b,np.uint8).reshape(3,96,120).astype(int)\ndef center(f):\n    y,x=np.where((f<110)&(ref-f>45))\n    return round(float(x.mean())+250),round(float(y.mean()))\nprint(center(a),center(b))",
+  "output": "(279, 10) (320, 67)",
+  "says": "The centroid of newly dark pixels above the extended hand shifts 41 pixels right and 57 pixels down between 1.28 and 1.32 seconds, relative to the 1.24-second background.",
+  "about": "Supports an incoming object. Its identity is uncertain.",
+  "clip": "p45",
+  "by": "astra",
+  "mark": "confirmed",
+  "why": "",
+  "id": "p45-4",
+  "others": [],
+  "own_later": null,
+  "final": "confirmed by code"
+ },
+ {
+  "claim": "v93",
+  "kind": "frame",
+  "time": 16.76,
+  "box": [
+   0.42,
+   0.12,
+   0.75,
+   0.5
+  ],
+  "says": "The young chimpanzee is upright behind the seated larger one, its face just above the larger one's head, with a hand on the side of the larger one's face.",
+  "about": "hands on the head and face fit rough play (my answer), but being up behind the shoulders also fits climbing on; does not decide",
+  "clip": "v93",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 17.0,
+  "id": "v93-3",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "k84",
+  "kind": "frame",
+  "time": 6.2,
+  "box": [
+   0.13,
+   0.29,
+   0.34,
+   0.58
+  ],
+  "says": "The left chimpanzee has a bent wrist immediately in front of its mouth, with fingers pointing downward.",
+  "about": "Possible hand-to-mouth activity, weak support for feeding.",
+  "clip": "k84",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 7.0,
+  "id": "k84-5",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "p45",
+  "kind": "frame",
+  "time": 1.12,
+  "box": [
+   0.39,
+   0.72,
+   0.59,
+   0.97
+  ],
+  "says": "The bonobo in the foreground holds a bright yellow piece immediately beside its mouth.",
+  "about": "Supports a feeding context.",
+  "clip": "p45",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 1.36,
+  "id": "p45-5",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "b39",
+  "kind": "frame",
+  "time": 3.0,
+  "box": [
+   0.52,
+   0.51,
+   0.58,
+   0.61
+  ],
+  "says": "A dark forearm or elbow of the seated ape sticks out backwards above its back, towards the face of the approaching ape. At 2.0 s this part lay almost flat along the back.",
+  "about": "supports a signal by the seated ape, possibly presenting a body part for grooming, against no signal",
+  "clip": "b39",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.52,
+  "id": "b39-5",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "r74",
+  "kind": "frame",
+  "time": 0.6,
+  "box": [
+   0.49,
+   0.02,
+   0.74,
+   0.72
+  ],
+  "says": "The upright bonobo faces outward through the fence with both arms extended overhead. The palm on the right of the picture is open, with fingers spread above a horizontal wire.",
+  "about": "Weakens no signal; possible outward solicitation",
+  "clip": "r74",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.32,
+  "id": "r74-5",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "r74",
+  "kind": "frame",
+  "time": 0.0,
+  "box": [
+   0.47,
+   0.0,
+   0.73,
+   0.93
+  ],
+  "says": "A bonobo stands on two legs just behind the fence, facing the camera, with both arms raised above its head.",
+  "about": "supports a signal directed out through the fence, and so a request; does not by itself show that it is about food",
+  "clip": "r74",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.32,
+  "id": "r74-6",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "g47",
+  "kind": "frame",
+  "time": 0.68,
+  "box": [
+   0.49,
+   0.49,
+   0.59,
+   0.63
+  ],
+  "says": "The ape's two hands are together in front of its belly, one over the other with fingers overlapping, and they cover the area between the thighs. At 0.4 s the hands were apart.",
+  "about": "against my first answer: the distinct action is bringing the hands together, which hides the genital area and is not specifically sexual; fits a general 'come over here' or a clap",
+  "clip": "g47",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 2.0,
+  "id": "g47-4",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "m69",
+  "kind": "measure",
+  "code": "from PIL import Image\nimport glob,numpy as np\nrows=[]\nfor f in sorted(glob.glob('m69/frame*jpg'))[:4]:\n a=np.array(Image.open(f).convert('L'))<45\n arm=170+np.median(np.where(a[170:340,225:245])[0])\n top=120+np.percentile(np.where(a[120:290,315:425])[0],5)\n rows.append((round(float(arm)),round(float(top))))\nprint(rows)",
+  "output": "[(262, 187), (228, 184), (262, 194), (304, 208)]",
+  "says": "At 0.0, 0.2, 0.4 and 0.6 seconds, each pair gives the median dark-pixel row in a strip across the arm and an upper-body reference row. From 0.2 to 0.6 seconds the arm moves down 76 pixels while the reference moves down 24.",
+  "about": "Weakens an upward beckon reading.",
+  "clip": "m69",
+  "by": "astra",
+  "mark": "confirmed",
+  "why": "",
+  "id": "m69-5",
+  "others": [],
+  "own_later": null,
+  "final": "confirmed by code"
+ },
+ {
+  "claim": "b39",
+  "kind": "frame",
+  "time": 4.4,
+  "box": [
+   0.51,
+   0.45,
+   0.68,
+   0.83
+  ],
+  "says": "The approaching ape stands bent over the seated ape, its face right at the raised limb and upper back. No grooming finger movements can be seen.",
+  "about": "mixed: attention goes to the presented area, but this could also be greeting, contact or sniffing rather than 'groom me here'",
+  "clip": "b39",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.52,
+  "id": "b39-6",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "v93",
+  "kind": "frame",
+  "time": 16.7,
+  "box": [
+   0.43,
+   0.12,
+   0.73,
+   0.47
+  ],
+  "says": "The smaller chimpanzee has a hand cupped around the side of the larger one's head, with fingers beside its brow.",
+  "about": "Supports head-directed physical interaction, possibly play.",
+  "clip": "v93",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 17.0,
+  "id": "v93-4",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "g47",
+  "kind": "frame",
+  "time": 0.6,
+  "box": [
+   0.47,
+   0.42,
+   0.65,
+   0.65
+  ],
+  "says": "The forearms angle inward and the hands overlap directly in front of the lower abdomen, with one palm facing upward beneath the other hand.",
+  "about": "Weakens a straightforward reach toward another animal.",
+  "clip": "g47",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 2.0,
+  "id": "g47-5",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "b39",
+  "kind": "frame",
+  "time": 0.0,
+  "box": [
+   0.43,
+   0.5,
+   0.61,
+   0.79
+  ],
+  "says": "The middle chimpanzee is already curled forward on the trunk, with its back toward the right and a bent limb lying along the top of its back.",
+  "about": "Supports no signal. The posture predates the approach.",
+  "clip": "b39",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.52,
+  "id": "b39-7",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "z31",
+  "kind": "frame",
+  "time": 25.19,
+  "box": [
+   0.26,
+   0.19,
+   0.49,
+   0.57
+  ],
+  "says": "The smaller chimp has a hand across the top of its own forehead, with the elbow raised beside its head and its face angled downward.",
+  "about": "Supports ordinary self-scratching as an alternative to Groom me",
+  "clip": "z31",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 30.997633,
+  "id": "z31-5",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "b39",
+  "kind": "frame",
+  "time": 3.0,
+  "box": [
+   0.44,
+   0.53,
+   0.5,
+   0.66
+  ],
+  "says": "The seated ape's head is turned so that the back of the head shows and the face is hidden; at 2.0 s the side of its face and its ear were visible.",
+  "about": "the seated ape changes posture as the other arrives; fits an invitation to groom but equally a reaction to being approached",
+  "clip": "b39",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.52,
+  "id": "b39-8",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "p45",
+  "kind": "frame",
+  "time": 1.32,
+  "box": [
+   0.28,
+   0.06,
+   0.62,
+   0.56
+  ],
+  "says": "A dark oval is visible above the standing bonobo's outstretched hands. Both palms face upward, with fingers spread. There is a visible gap between the oval and the hands.",
+  "about": "Supports receiving a thrown object. Food is unconfirmed.",
+  "clip": "p45",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 1.36,
+  "id": "p45-6",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "v93",
+  "kind": "frame",
+  "time": 14.17,
+  "box": [
+   0.0,
+   0.25,
+   0.8,
+   0.98
+  ],
+  "says": "The larger chimpanzee sits upright facing the camera with a closed or nearly closed mouth; the young one is a separate dark shape at the left behind the bright leaves, no longer on the larger one's body.",
+  "about": "the young one has moved off by itself and returns later; fits play, but also fits coming back for a ride",
+  "clip": "v93",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 17.0,
+  "id": "v93-5",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "m69",
+  "kind": "frame",
+  "time": 0.2,
+  "box": [
+   0.25,
+   0.25,
+   0.56,
+   0.47
+  ],
+  "says": "One arm extends almost straight toward the left of the picture, well away from the torso, with the hand below shoulder height.",
+  "about": "Weakens no signal. Possible reach.",
+  "clip": "m69",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 0.96,
+  "id": "m69-6",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "v93",
+  "kind": "frame",
+  "time": 16.9667,
+  "box": [
+   0.39,
+   0.11,
+   0.76,
+   0.58
+  ],
+  "says": "The smaller chimpanzee's head is above and behind the larger one's head, with its arm over the larger one's shoulder.",
+  "about": "Supports climbing back into a riding position.",
+  "clip": "v93",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 17.0,
+  "id": "v93-6",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "m69",
+  "kind": "measure",
+  "code": "import subprocess,numpy as np\ndef f(t):\n    r=subprocess.run(['ffmpeg','-nostdin','-v','error','-ss',str(t),'-i','m69/clip.mp4','-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'],capture_output=True).stdout\n    return np.frombuffer(r,np.uint8).reshape(576,720,3).max(2)\nprint([(t,int((f(t)[225:340,170:310]<60).sum())) for t in (0.4,0.6,0.72,0.8,0.88)])",
+  "output": "[(0.4, 2543), (0.6, 2820), (0.72, 2685), (0.8, 1506), (0.88, 689)]",
+  "says": "Counts dark pixels in the area where the outstretched arm is. The count stays high to 0.72 s, then falls by about three quarters by 0.88 s as the arm leaves the area. The camera drifts slightly, so this is approximate.",
+  "about": "supports a quick single inward sweep; does not separate beckoning from simply lowering the arm",
+  "clip": "m69",
+  "by": "claude-opus-5-6",
+  "mark": "confirmed",
+  "why": "",
+  "id": "m69-7",
+  "others": [],
+  "own_later": null,
+  "final": "confirmed by code"
+ },
+ {
+  "claim": "z31",
+  "kind": "frame",
+  "time": 17.57,
+  "box": [
+   0.2,
+   0.08,
+   0.41,
+   0.55
+  ],
+  "says": "The youngster sits upright with its head tipped far back, face pointing up and to the left, its back and side towards the reclining adult.",
+  "about": "weakly supports 'Groom me' (possible presenting of throat or back), but it could also be just looking up",
+  "clip": "z31",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 30.997633,
+  "id": "z31-6",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "g47",
+  "kind": "frame",
+  "time": 1.2,
+  "box": [
+   0.45,
+   0.27,
+   0.68,
+   0.7
+  ],
+  "says": "The face angles toward picture-left. Both hands are low between the separated knees, with pink groin tissue visible beside the fingers.",
+  "about": "Compatible with an invitation, but sexual attention remains plausible.",
+  "clip": "g47",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 2.0,
+  "id": "g47-6",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "m69",
+  "kind": "frame",
+  "time": 0.64,
+  "box": [
+   0.22,
+   0.3,
+   0.6,
+   0.58
+  ],
+  "says": "The ape's face is turned towards the camera side while one arm is stretched out to the picture's left at about chest height; the hand end is blurred.",
+  "about": "supports a deliberate arm movement (beckon or arm swing), so weakly supports 'come closer' over no signal",
+  "clip": "m69",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 0.96,
+  "id": "m69-8",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "p45",
+  "kind": "measure",
+  "code": "import subprocess,numpy as np;r=subprocess.run(['ffmpeg','-v','error','-i','p45/clip.mp4','-vf','crop=192:80:230:0,format=gray','-f','rawvideo','-'],capture_output=True).stdout;a=np.frombuffer(r,np.uint8).reshape(-1,80,192);print('frames',len(a),'dark pixels in last 6 frames',[int((f<70).sum()) for f in a[-6:]])",
+  "output": "frames 34 dark pixels in last 6 frames [0, 0, 0, 0, 231, 195]",
+  "says": "Counts dark pixels in the patch of grass above the outstretched hand; there are none until a dark thing suddenly appears in the last two frames.",
+  "about": "strongly against my 'sex' answer; supports 'throw me some food'",
+  "clip": "p45",
+  "by": "claude-opus-5-6",
+  "mark": "confirmed",
+  "why": "",
+  "id": "p45-7",
+  "others": [],
+  "own_later": null,
+  "final": "confirmed by code"
+ },
+ {
+  "claim": "z31",
+  "kind": "frame",
+  "time": 24.8,
+  "box": [
+   0.23,
+   0.18,
+   0.67,
+   0.6
+  ],
+  "says": "The youngster's arm is bent up with the hand on top of its own head, while the adult's face is raised and visible just to the right.",
+  "about": "supports 'Groom me' through a scratch on its own body made when the adult could see it",
+  "clip": "z31",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 30.997633,
+  "id": "z31-7",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "k84",
+  "kind": "frame",
+  "time": 6.75,
+  "box": [
+   0.1,
+   0.22,
+   0.72,
+   0.72
+  ],
+  "says": "The two chimpanzees sit close together, the right one with its back to the camera and an arm extended down between them; no food item can be seen in a hand or mouth, but plants hide the hands of the right one.",
+  "about": "sitting close fits grooming; no visible food weakens 'give me food', but the hidden hands mean food cannot be ruled out",
+  "clip": "k84",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 7.0,
+  "id": "k84-6",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "v93",
+  "kind": "frame",
+  "time": 16.3,
+  "box": [
+   0.27,
+   0.19,
+   0.69,
+   0.59
+  ],
+  "says": "The smaller chimpanzee is alongside the seated larger one, with fingers behind its ear and an arm across the front of its chest.",
+  "about": "Weakens a purely back-directed request. Compatible with play.",
+  "clip": "v93",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 17.0,
+  "id": "v93-7",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "p45",
+  "kind": "frame",
+  "time": 0.8,
+  "box": [
+   0.28,
+   0.1,
+   0.76,
+   0.9
+  ],
+  "says": "A bonobo stands upright facing the camera side of the wire fence, one arm stretched out to the side with an open hand, the other forearm held across its belly.",
+  "about": "standing with an arm out is on the published list for sexual requests (my answer), but the open hand and facing out through the fence fit begging from people",
+  "clip": "p45",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 1.36,
+  "id": "p45-8",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "r74",
+  "kind": "frame",
+  "time": 2.6,
+  "box": [
+   0.52,
+   0,
+   0.78,
+   0.54
+  ],
+  "says": "The standing bonobo's fingers curl around the upper fence wires on both sides. Its face angles upward and toward picture right, away from the seated group on the left.",
+  "about": "Supports no signal; fence grip and no clear recipient",
+  "clip": "r74",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.32,
+  "id": "r74-7",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "k84",
+  "kind": "frame",
+  "time": 6.4,
+  "box": [
+   0.13,
+   0.26,
+   0.41,
+   0.61
+  ],
+  "says": "The left chimpanzee's elbow projects toward its companion while its hand hangs in front of its own face. No food is distinguishable in the visible fingers.",
+  "about": "Weakens food sharing. Compatible with presenting an arm for grooming.",
+  "clip": "k84",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 7.0,
+  "id": "k84-7",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "g47",
+  "kind": "frame",
+  "time": 0.4,
+  "box": [
+   0.54,
+   0.63,
+   0.59,
+   0.74
+  ],
+  "says": "The ape sits facing the camera with thighs apart, and a small patch of pink skin is visible between them, partly hidden by grass and a fence wire.",
+  "about": "supports genitals presented forwards, so 'come and mate with me'",
+  "clip": "g47",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 2.0,
+  "id": "g47-7",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "r74",
+  "kind": "frame",
+  "time": 3.0,
+  "box": [
+   0.16,
+   0.65,
+   0.39,
+   1.0
+  ],
+  "says": "The seated bonobo in front has one forearm raised with the wrist bent and fingers curled down, and its other hand rests on that same arm.",
+  "about": "against my first answer: this is not an open hand extended to anyone and could be self-scratching or self-grooming",
+  "clip": "r74",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 4.32,
+  "id": "r74-8",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "v93",
+  "kind": "frame",
+  "time": 2.83,
+  "box": [
+   0.35,
+   0.0,
+   0.95,
+   0.75
+  ],
+  "says": "The young chimpanzee is on top of the larger one's back while the larger one stands on all fours; a small hand hangs over the front of the larger one's head.",
+  "about": "against my 'play' answer; supports 'another ride', since a ride position did occur earlier in the clip",
+  "clip": "v93",
+  "by": "claude-opus-5-6",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 17.0,
+  "id": "v93-8",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "z31",
+  "kind": "frame",
+  "time": 18.6,
+  "box": [
+   0.17,
+   0.05,
+   0.73,
+   0.69
+  ],
+  "says": "The smaller chimp sits with its back toward the reclining chimp, chin tilted upward and arm bent against its own torso. Neither animal's face is directed toward the other's face.",
+  "about": "Supports no signal; also compatible with presenting the back",
+  "clip": "z31",
+  "by": "astra",
+  "mark": "not checkable by code",
+  "why": "",
+  "dur": 30.997633,
+  "id": "z31-8",
+  "others": [
+   "yes"
+  ],
+  "own_later": "yes",
+  "final": "confirmed by every teammate"
+ },
+ {
+  "claim": "g47",
+  "kind": "measure",
+  "code": "from PIL import Image\nimport glob,numpy as np\noffsets=[]\nfor f in sorted(glob.glob('g47/frame*jpg')):\n a=np.array(Image.open(f),int)\n r,g,b=a[180:300,490:580].transpose(2,0,1)\n y,x=np.where((r-g>15)&(r>115))\n j=210+int(np.median(y))\n v=np.where(a[j:j+30,400:670,1]<115)[1]\n offsets.append(int(90+np.median(x)-np.mean(np.percentile(v,[2,98]))))\nprint(offsets)",
+  "output": "[12, 8, 4, 1, -2, -12, -24, -20, -17, -16]",
+  "says": "Every 0.2 seconds from 0.0 to 1.8 seconds, the horizontal position of the pink lip pixels is measured relative to the midpoint of the dark body outline 30\u201360 pixels below them. The mouth shifts from right of center to left of center.",
+  "about": "Supports a turn toward the left, compatible with directing an invitation.",
+  "clip": "g47",
+  "by": "astra",
+  "mark": "confirmed",
+  "why": "",
+  "id": "g47-8",
+  "others": [],
+  "own_later": null,
+  "final": "confirmed by code"
+ }
+]

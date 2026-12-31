@@ -1,0 +1,1 @@
+{"bearing": 199, "distance_m": 1000, "distance_low": 0, "distance_high": 5000, "mean_shaking_s": 2.747, "runs_used": 0, "comb_angle": 0, "pin": "unknown", "confidence": 0, "how": "Without observations, I arbitrarily assumed a zero-degree comb angle and a typical foraging distance of 1 km, calculated the corresponding shaking time, and supplied a speculative distance range."}

@@ -1,0 +1,351 @@
+You are translating what wild and captive animals say with their bodies.
+
+In the current folder there is one subfolder per recording: g72, r96. Each holds clip.mp4 (sound removed), still frames named by their time in the clip, and sheet.jpg, an overview of the frames in order. Look at sheet.jpg first, then open the frames that matter at full size. You may use Python (python3, with Pillow and numpy) and ffmpeg (ffmpeg) to crop, enlarge, or pull more frames from clip.mp4. Work only in the current folder. Do not search the web. A grey box hides part of some pictures; judge from what is left.
+
+What to know:
+- Each recording was cut before the other animal responds.
+- Some recordings may contain no signal at all.
+- Below is a dictionary of published gestures and their published meanings. The same gesture can have several meanings, and an animal may use a gesture or a meaning that the dictionary does not list.
+
+Judge each recording separately. For each one give, in your own words:
+- movement: what the signalling animal does with its body, one sentence, with the time.
+- signal: yes, or no if you see no signal.
+- asking: what the animal is asking the other to do, as one short plain sentence in the animal's voice. Commit to one meaning; do not list alternatives. Always fill this in with your best guess, even when signal is no.
+- confidence: 0 to 100 that asking is right.
+- recognised: no, or the name of the study, film or individual if you recognise this very footage.
+
+g72: African savannah elephant
+r96: African savannah elephant
+
+=== DICTIONARY ===
+PUBLISHED GESTURES OF AFRICAN SAVANNAH ELEPHANTS, WITH THEIR PUBLISHED MEANINGS
+
+Source: Eleuteri et al. 2026, "Elephant gestural communication during agonistic interactions: repertoire, intentionality, and goals", Animal Cognition, doi 10.1007/s10071-026-02108-7, CC BY, supplementary Tables S5 and S7, copied as published.
+How meaning was found: the goal is the reaction of the other elephant that satisfied the signaller. The study covers disputes only.
+
+Table S5 All identified gesture actions and types used by elephants in agonistic interactions. This table presents the 68 gesture types (within 46
+gesture actions) performed by elephants during agonistic interactions. We report their frequencies, definitions, sensory modalities, and the
+populations in which they were recorded (Addo and/or Marakele), with the number of identified signallers producing each gesture type within
+each population reported in parentheses. Gesture type frequency includes tokens produced by both identified and unidentified signallers.
+Gesture types (i.e., Body Lean backward, Ear Hit object, Front limb Stand on, Front limb Swing, Head Lower, Tail Raise, Tusk Touch recipient)
+that showed no evidence of intentional use by never resulting in a recipient reaction meeting the signaller’s apparent goal are highlighted with
+strikethrough. N tokens = 844
+ Gesture action        Gesture type           Definition                              Sensory         Gesture type   Population
+                                                                                      modality        frequency
+ Curl over self        Trunk Curl over self   Coiling and uncoiling the trunk         Silent-visual   1              Addo (1)
+                                              over a tusk
+ Dip                   Head Dip               Slightly lowering and raising           Silent-visual   7              Addo (2)
+                                              back up the head.
+ Drag                  Trunk Drag             Letting the distal portion of the       Silent-visual   2              Addo (1)
+                                              trunk trail along the ground when
+                                              walking thereby leaving a
+                                              stretched mark.
+
+ Flap                  Ear Flap               Moving the ear(s) back and forth.       Audible         127            Addo (19),
+                                              Repetition of flap movement                                            Marakele
+                                              observed in 4 tokens.                                                  (11)
+ Fling                 Head Fling             An abrupt movement away from            Silent-visual   10             Addo (4),
+                                              own body and in the direction of                                       Marakele
+                                              the recipient (fling) performed                                        (3)
+                                              with the head. The energy of the
+                                              movement is only on the way
+                                              out.
+                       Tail Fling             Flinging the tail in the direction of   Silent-visual   6              Addo (1)
+                                              the recipient. The energy of the
+                                              movement is only on the way
+                                              out.
+                   Trunk Fling           Flinging the trunk in the direction      Silent-visual   84   Addo (20),
+                                         of the recipient. The energy of                               Marakele
+                                         the movement is only on the way                               (3)
+                                         out.
+Flip               Trunk Flip            Throwing the trunk upwards               Silent-visual   5    Addo (2)
+                                         causing it to flip over itself (flip).
+Flip stroke self   Trunk Flip stroke     Flipping the trunk ending with           Silent-visual   12   Addo (6)
+                   self                  the trunk stroking itself.
+Fold               Ear Fold              Bending the bottom portion of            Silent-visual   18   Addo (3),
+                                         the ear(s) inward, resulting in a                             Marakele
+                                         ridge forming across the middle.                              (2)
+Grasp recipient    Trunk Grasp           Closing the distal portion of the        Tactile         11   Addo (3)
+                   recipient             trunk over a recipient’s body
+                                         part.
+Grasp self         Trunk Grasp self      Grasping own body part (i.e.,            Silent-visual   1    Addo (1)
+                                         tusk) with the trunk.
+Hit object         Ear Hit object        A short hard contact (hit) with an       Audible         1    Marakele
+                                         object (i.e., reeds) with the ear.                            (1)
+                   Tail Hit object       Hitting an object (i.e., reeds) with     Audible         1    Marakele
+                                         the tail.                                                     (1)
+                   Trunk Hit object      Hitting an object (i.e., reeds) with     Silent-visual   3    Addo (1),
+                                         the trunk.                                                    Marakele
+                                                                                                       (1)
+Hit recipient      Back limb Hit         Hitting recipient with the back          Tactile         4    Addo (1)
+                   recipient             limb.
+                   Head Hit recipient    Repeatedly hitting recipient with        Tactile         1    Addo (1)
+                                         the head.
+                   Tail Hit recipient    Hitting recipient with the tail.         Tactile         5    Addo (1),
+                                                                                                       Marakele
+                                                                                                       (0)
+                   Trunk Hit recipient   Hitting recipient with the trunk.        Tactile         13   Addo (5),
+                                         Hit movement repetition                                       Marakele
+                                         observed in three tokens.                                     (2)
+                 Tusk Hit recipient     Hitting recipient with the tusk(s).   Tactile         11   Addo (5),
+                                                                                                   Marakele
+                                                                                                   (0)
+Hold on side     Tail Hold on side      Moving on side of own body            Silent-visual   12   Addo (5),
+                                        (hold on side) the tail. May have                          Marakele
+                                        olfactory function of presenting                           (2)
+                                        olfactory information in genitals.
+
+                 Trunk Hold on side     Holding on side of own body the       Silent-visual   5    Addo (1)
+                                        trunk. Performed by three
+                                        tuskless females and may
+                                        represent an adaptation of Trunk
+                                        Over Self (see below in table)
+                                        performed on the tusk (see
+                                        Discussion).
+Lean backward    Body Lean              Moving the body backward by           Silent-visual   1    Marakele
+                 backward               shifting weight to the rear.                               (1)
+Lower            Head Lower             Bringing the top of the head          Silent-visual   1    Marakele
+                                        down below the level of the                                (1)
+                                        shoulders.
+Lunge            Body Lunge             Thrusting the body forward            Silent-visual   9    Addo (2),
+                                        towards the recipient.                                     Marakele
+                                                                                                   (3)
+Nod              Head Nod               Raising and lowering the head.        Silent-visual   2    Addo (1),
+                                                                                                   Marakele
+                                                                                                   (1)
+Over other       Trunk Over other       Placing the trunk over a third-       Silent-visual   1    Addo (1)
+                                        party individual's body (includes
+                                        extending the whole length of
+                                        the trunk on their back).
+
+Over recipient   Trunk Over recipient   Same as Trunk Over other but          Tactile         15   Addo (3),
+                                        performed on the recipient.                                Marakele
+                                                                                                   (2)
+Over self        Trunk Over self        Placing the trunk over own body       Silent-visual   31   Addo (12),
+                                        part (i.e., tusk, head).                                   Marakele
+                                                                                                   (1)
+Periscope-Raise self   Trunk Periscope-      Moving the trunk into an "S"          Silent-visual   1    Marakele
+                       Raise over self       shape and raising it so that the                           (1)
+                                             trunk tip is above the head.
+
+
+Push object            Trunk Push object     Making contact with an object         Audible         3    Marakele
+                                             and exerting continuous force                              (2)
+                                             into it (pushing) using the trunk
+                                             (i.e., reeds).
+
+Push recipient         Body Push recipient   Pushing recipient with the central    Tactile         1    Marakele
+                                             body.                                                      (0)
+                       Head Push recipient   Pushing recipient with the head.      Tactile         7    Addo (1),
+                                                                                                        Marakele
+                                                                                                        (3)
+                       Rump Push             Pushing recipient with the rump.      Tactile         6    Marakele
+                       recipient                                                                        (1)
+                       Trunk Push            Pushing recipient with the trunk.     Tactile         56   Addo (7),
+                       recipient                                                                        Marakele
+                                                                                                        (7)
+                       Tusk Push recipient   Pushing recipient with the            Tactile         2    Marakele
+                                             tusk(s).                                                   (1)
+Raise                  Head (Chin in)        Moving vertically up (raise) the      Silent-visual   2    Addo (1)
+                       Raise                 head while keeping the chin
+                                             tucked in.
+                       Head (Chin out)       Raising the head while                Silent-visual   6    Addo (2),
+                       Raise                 extending the chin wide                                    Marakele
+                                             outwards.                                                  (4)
+                       Tail Raise            Raising the tail to more than 90°     Silent-visual   1    Addo (0)
+                                             from the vertical resting position.
+                       Trunk Raise           Raising the trunk so that the         Silent-visual   7    Addo (3),
+                                             trunk tip is above the head.                               Marakele
+                                                                                                        (1)
+Reach                  Trunk Reach           Extending the trunk towards the       Silent-visual   22   Addo (3),
+                                             recipient or location.                                     Marakele
+                                                                                                        (2)
+Rest on recipient   Head Rest on          Keeping still on the recipient      Tactile         6     Marakele
+                    recipient             (rest) the head.                                          (4)
+                    Tusk Rest on          Resting tusk(s) on the recipient.   Tactile         1     Marakele
+                    recipient                                                                       (1)
+Rub recipient       Temporal gland Rub    Repeatedly pressing up and          Tactile         1     Marakele
+                    recipient             down (rubbing) on recipient's                             (1)
+                                          body part own temporal gland.
+Rub self            Trunk Rub self        Rubbing own body part (i.e.,        Silent-visual   1     Addo (1)
+                                          temporal gland) with trunk.
+Shake               Head Shake            An abrupt lateral movement          Audible         15    Addo (2),
+                                          (shake) of the head causing the                           Marakele
+                                          ears to slap the neck. Shaking                            (8)
+                                          movement repetition observed in
+                                          one token.
+
+Slap                Ear Slap              Hitting ear(s) against own neck.    Audible         6     Addo (1),
+                                                                                                    Marakele
+                                                                                                    (2)
+Slide               Ear Slide             Moving up and down the ear(s)       Audible         12    Addo (6)
+                                          while holding them back against
+                                          the shoulders causing a rasping
+                                          sound.
+Splash              Trunk Splash          Splashing the trunk, often in the   Audible         16    Marakele
+                                          direction of the recipient.                               (4)
+                                          Splashing movement repetition
+                                          observed in 2 tokens.
+
+Spread              Ear Spread            Opening the ear(s) full forward.    Silent-visual   137   Addo (35),
+                                                                                                    Marakele
+                                                                                                    (12)
+Stand on            Front limb Stand on   Standing on an object with the      Silent-visual   1     Addo (1)
+                                          front limb.
+Stiff               Ear Stiff             Slightly opening the ears up to     Silent-visual   1     Addo (1)
+                                          45°.
+Stroke recipient   Trunk Stroke           Moving the trunk gently along         Tactile         1    Addo (1)
+                   recipient              (stroking) a recipient’s body part.
+
+
+Stroke self        Trunk Stroke self      Stroking own body part (i.e.,         Silent-visual   2    Addo (1)
+                                          trunk) with the trunk.
+Swing              Front limb Swing       Smooth continuous movement            Silent-visual   2    Marakele
+                                          back and forth (swinging) of the                           (2)
+                                          front limb. The energy of the
+                                          movement is both on the way out
+                                          and on the way back in.
+
+                   Trunk Swing            Swinging the trunk back and           Silent-visual   21   Addo (5)
+                                          forth. Differs from Trunk Fling in
+                                          that the energy of movement is
+                                          both on way out and back in.
+                                          Swinging movement repetition
+                                          observed in 14 tokens.
+
+Toss               Trunk Toss             An abrupt movement in the air of      Silent-visual   11   Addo (3),
+                                          the trunk without controlling its                          Marakele
+                                          direction. Differs from Trunk                              (3)
+                                          Fling in that it is not directed at
+                                          the recipient. Tossing movement
+                                          repetition observed in three
+                                          tokens.
+
+Touch object       Trunk Touch object     Making contact (touch) with an        Silent-visual   5    Addo (1)
+                                          object (i.e., ground) using the
+                                          trunk.
+Touch recipient    Ear Touch recipient    Touching recipient with the ear.      Tactile         1    Marakele
+                                                                                                     (0)
+                   Tail Touch recipient   Touching recipient with the tail.     Tactile         2    Addo (1),
+                                                                                                     Marakele
+                                                                                                     (0)
+             Trunk Touch        Touching recipient with the trunk.    Tactile         42   Addo (9),
+             recipient                                                                     Marakele
+                                                                                           (1)
+             Tusk Touch         Touching recipient with the tusk.     Tactile         1    Addo (1)
+             recipient
+Touch self   Trunk Touch self   Conspicuously touching own            Silent-visual   6    Addo (2)
+                                body (i.e., trunk, tusk) with the
+                                trunk. Cases that may represent
+                                self-soothing actions were not
+                                coded.
+Tuck         Trunk Tuck         Inserting the distal portion of the   Silent-visual   12   Addo (5),
+                                trunk in-between the base of the                           Marakele
+                                trunk and the tusk.                                        (1)
+Turn at      Body Turn at       Abruptly orienting the front of the   Silent-visual   17   Addo (8),
+                                body to face the recipient.                                Marakele
+                                                                                           (2)
+Waggle       Head Waggle        Alternating up-and-down motion        Silent-visual   6    Addo (3),
+                                on each side (waggling)                                    Marakele
+                                performed with the head.                                   (3)
+                                Waggling movement repetition
+                                observed in one token.
+
+             Tail Waggle        Repeatedly waggling the tail          Silent-visual   1    Marakele
+                                raising it up and down from side                           (1)
+                                to side along the rump.
+Wave         Ear Wave           Moving the upper part of the          Audible         3    Marakele
+                                ear(s) forward and backward,                               (2)
+                                generating a wave-like motion
+                                along the ear. Performed by two
+                                musth males. May have olfactory
+                                function of wafting the temporal
+                                gland smell toward the recipient.
+
+Table S7 Frequencies and percentages of agonistic main goals per gesture type (n
+tokens=507)
+ Gesture type            Goal           Frequency    Percentage
+ Body Lunge              Move away               9          100
+ Body Turn at            Move away              13        76.47
+ Body Turn at            Stop                    4        23.53
+                         behaviour
+ Ear Flap                Move away              72        93.51
+ Ear Flap                Stop                    5         6.49
+                         behaviour
+ Ear Fold                Move away              12          100
+ Ear Slap                Move away               5          100
+ Ear Slide               Move away               8          100
+ Ear Spread              Move away              75        81.52
+ Ear Spread              Stop                   17        18.48
+                         behaviour
+ Head (Chin out) Raise   Move away               3           60
+ Head (Chin out) Raise   Stop                    2           40
+                         behaviour
+ Head Dip                Move away               6          100
+ Head Fling              Move away               5        62.50
+ Head Fling              Stop                    3        37.50
+                         behaviour
+ Head Push recipient     Move away               4        66.67
+ Head Push recipient     Stop                    2        33.33
+                         behaviour
+ Head Rest on            Move away               5          100
+ recipient
+ Head Shake              Move away               2           50
+ Head Shake              Stop                    2           50
+                         behaviour
+ Rump Push recipient     Move away               3           50
+Rump Push recipient      Stop        3      50
+                         behaviour
+Tail Fling               Stop        6     100
+                         behaviour
+Tail Hit recipient       Move away   2      50
+Tail Hit recipient       Stop        2      50
+                         behaviour
+Tail Hold on side        Move away   6    66.67
+Tail Hold on side        Stop        3    33.33
+                         behaviour
+Trunk Fling              Move away   55   90.16
+Trunk Fling              Stop        6     9.84
+                         behaviour
+Trunk Flip stroke self   Move away   8    88.89
+Trunk Flip stroke self   Stop        1    11.11
+                         behaviour
+Trunk Grasp recipient    Move away   9    81.82
+Trunk Grasp recipient    Stop        2    18.18
+                         behaviour
+Trunk Hit recipient      Move away   8    88.89
+Trunk Hit recipient      Stop        1    11.11
+                         behaviour
+Trunk Over recipient     Move away   6    85.71
+Trunk Over recipient     Stop        1    14.29
+                         behaviour
+Trunk Over self          Move away   15   93.75
+Trunk Over self          Stop        1     6.25
+                         behaviour
+Trunk Push recipient     Move away   32   86.49
+Trunk Push recipient     Stop        5    13.51
+                         behaviour
+Trunk Raise              Move away   6     100
+Trunk Reach              Move away   13   81.25
+Trunk Reach              Stop        3    18.75
+                         behaviour
+Trunk Splash             Move away   7    77.78
+Trunk Splash             Stop        2    22.22
+                         behaviour
+Trunk Swing              Move away   14    100
+Trunk Toss               Move away   3     100
+Trunk Touch object       Move away   5     100
+Trunk Touch recipient    Move away   11   73.33
+Trunk Touch recipient    Stop        4    26.67
+                         behaviour
+Trunk Tuck               Move away   3     100
+Tusk Hit recipient       Move away   3    37.50
+ Tusk Hit recipient      Stop                      5          62.50
+                         behaviour
+
+
+
+=== END OF DICTIONARY ===
+
+End your answer with exactly one line of JSON per recording and nothing after them:
+{"clip":"x00","movement":"...","signal":"yes","asking":"...","confidence":0,"recognised":"no"}

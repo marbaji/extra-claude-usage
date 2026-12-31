@@ -1,0 +1,22 @@
+I looked at both clips frame by frame, with the camera movement removed so that only the animals' own motion was left. Clip_16 shows a clear signal. Clip_19 looks like ordinary grooming, so I would not subtitle it.
+
+**clip_16 (bonobo)**
+- **Movement:** From 0.0 to 4.3 s, one bonobo stands upright behind the fence with both arms stretched overhead and hands open, facing the camera and then looking up to the right from about 2 s.
+- **Why:** The raised hands shift against the wire, so it does not seem to be holding the fence. A second bonobo sitting in front also keeps one arm raised with the wrist bent, and both look outward, not at each other. Food scraps lie on the ground and others are eating, which fits begging from people outside the fence.
+- **Pick:** B
+- **Subtitle:** "Give me food."
+- **Confidence:** 88
+- **Recognised:** no
+
+**clip_19 (chimpanzee)**
+- **Movement:** From 0.0 to 1.5 s, the chimpanzee on the left, with an infant tucked against it, swings its rump round and sits down close beside a seated adult, its back to the camera.
+- **Why:** The adult's face is already bent over the other's neck in the first frame. From about 1.7 s its hands are working through the hair on that shoulder. Turning and sitting could be an offer to be groomed, which makes D the best choice. But I see grooming already happening, not a separate request, so I would not print a meaning.
+- **Pick:** D
+- **Subtitle:** unknown
+- **Confidence:** 55
+- **Recognised:** no
+
+My extracted frames and enlarged crops are in a `work` subfolder, which you can delete.
+
+{"clip":"clip_16","movement":"From 0.0 to 4.3 s a bonobo stands upright behind the fence with both arms stretched overhead and hands open, facing the camera and then looking up to the right from about 2 s.","pick":"B","subtitle":"Give me food.","confidence":88,"recognised":"no"}
+{"clip":"clip_19","movement":"From 0.0 to 1.5 s the chimpanzee on the left, with an infant tucked against it, swings its rump round and sits down close beside a seated adult, whose hands work through the hair on its shoulder from about 1.7 s.","pick":"D","subtitle":"unknown","confidence":55,"recognised":"no"}

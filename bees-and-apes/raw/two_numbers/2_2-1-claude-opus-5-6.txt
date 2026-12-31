@@ -1,0 +1,9 @@
+I watched all three recordings in full. w18 and j10 fit a listed meaning fairly well, but p85 is much less certain.
+
+- **p85:** The pulled bonobo stops resisting and turns in to the signaller. The two then clasp and tumble together in what looks like play, and others join in. Play is not on the list. "Move closer" is the listed meaning that best fits the first change in behaviour. I saw no genital rubbing, copulation, grooming or joint travel.
+- **w18:** The reclining adult gets up straight after the scratching. The youngster reaches over its back and climbs on, and the two leave together. The youngster is the signaller and is the one who climbs, so "Climb on - me" does not fit. "Travel with me" does.
+- **j10:** The youngster leaps out of the leaves to the adult's outstretched hand, climbs into its lap and clings to its chest. "Contact" and "Move closer" are also partly true, but climbing onto the signaller is the more specific outcome.
+
+{"clip":"p85","happens":"The pulled bonobo gives way and turns in to the signaller, and the two clasp and tumble together in what looks like play before others join in.","meaning":"Move closer","confidence":45}
+{"clip":"w18","happens":"The reclining adult gets up, the young signaller climbs onto its back, and they walk off together.","meaning":"Travel with me","confidence":82}
+{"clip":"j10","happens":"The youngster leaps from the leaves to the adult, climbs into its lap and clings to its chest while the adult holds it.","meaning":"Climb on - me","confidence":72}

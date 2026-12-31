@@ -1,0 +1,215 @@
+best_other,f1,f1_50ms,found,guess,invented,piece,read,right,shift,slid,start,test,true,true_score,view
+,94.7,93.4,96.3,11.0,6.8,bach,222,207,-0.14,4.1,,angle,215,,top
+,81.4,78.4,76.3,11.0,12.8,bach,188,164,,3.5,,"mirror, against flipped notes",215,,top
+,7.4,6.9,7.0,11.0,92.0,bach,188,15,,2.2,,"mirror, against original notes",215,,top
+,92.8,91.4,95.3,11.0,9.7,bach,227,205,-0.577,4.0,,angle,215,,left
+,86.6,83.7,94.9,11.0,20.3,bach,256,204,,4.2,,"mirror, against flipped notes",215,,left
+,7.6,7.2,8.4,11.0,93.0,bach,256,18,,2.4,,"mirror, against original notes",215,,left
+,91.6,88.4,95.8,11.0,12.3,bach,235,206,-0.489,4.1,,angle,215,,right
+,87.4,83.5,85.1,11.0,10.3,bach,204,183,,4.0,,"mirror, against flipped notes",215,,right
+,7.2,7.2,7.0,11.0,92.6,bach,204,15,,2.3,,"mirror, against original notes",215,,right
+,72.5,70.0,65.1,10.6,18.2,schubert,811,663,-0.12,5.2,,angle,1018,,top
+,50.3,48.0,41.3,10.6,35.6,schubert,652,420,,4.0,,"mirror, against flipped notes",1018,,top
+,9.7,8.4,8.0,10.6,87.6,schubert,652,81,,3.3,,"mirror, against original notes",1018,,top
+,72.5,71.2,66.0,10.6,19.5,schubert,835,672,-0.514,5.1,,angle,1018,,left
+,61.0,60.4,53.6,10.6,29.2,schubert,771,546,,4.4,,"mirror, against flipped notes",1018,,left
+,8.7,7.6,7.7,10.6,89.9,schubert,771,78,,3.2,,"mirror, against original notes",1018,,left
+,65.8,64.6,56.6,10.6,21.4,schubert,733,576,-0.486,4.7,,angle,1018,,right
+,45.3,44.6,36.1,10.6,39.0,schubert,602,367,,3.5,,"mirror, against flipped notes",1018,,right
+,9.4,8.5,7.5,10.6,87.4,schubert,602,76,,2.8,,"mirror, against original notes",1018,,right
+,93.6,93.6,92.3,10.4,5.0,mozart,502,477,-0.12,6.4,,angle,517,,top
+,72.8,71.7,62.9,10.4,13.6,mozart,376,325,,5.2,,"mirror, against flipped notes",517,,top
+,11.2,10.3,9.7,10.4,86.7,mozart,376,50,,3.7,,"mirror, against original notes",517,,top
+,92.4,92.0,92.8,10.4,8.0,mozart,522,480,-0.114,6.6,,angle,517,,left
+,87.7,86.6,89.7,10.4,14.2,mozart,541,464,,6.8,,"mirror, against flipped notes",517,,left
+,18.1,18.0,18.6,10.4,82.3,mozart,541,96,,4.4,,"mirror, against original notes",517,,left
+,92.7,91.9,92.5,10.4,7.0,mozart,514,478,-0.115,6.7,,angle,517,,right
+,85.0,84.4,77.6,10.4,5.9,mozart,426,401,,6.4,,"mirror, against flipped notes",517,,right
+,17.2,17.0,15.7,10.4,81.0,mozart,426,81,,3.9,,"mirror, against original notes",517,,right
+,86.4,85.7,84.5,19.0,11.7,chopin,575,508,-0.15,6.0,,angle,601,,top
+,77.3,76.2,73.2,19.0,18.2,chopin,538,440,,6.0,,"mirror, against flipped notes",601,,top
+,7.7,6.8,7.3,19.0,91.8,chopin,538,44,,2.0,,"mirror, against original notes",601,,top
+,88.4,87.4,90.3,19.0,13.5,chopin,628,543,-0.545,6.3,,angle,601,,left
+,85.8,85.0,88.9,19.0,17.1,chopin,644,534,,6.4,,"mirror, against flipped notes",601,,left
+,6.7,6.4,7.0,19.0,93.5,chopin,644,42,,2.0,,"mirror, against original notes",601,,left
+,82.9,82.1,83.4,19.0,17.6,chopin,608,501,-0.536,6.2,,angle,601,,right
+,75.9,75.3,72.7,19.0,20.7,chopin,551,437,,6.0,,"mirror, against flipped notes",601,,right
+,8.2,7.3,7.8,19.0,91.5,chopin,551,47,,1.7,,"mirror, against original notes",601,,right
+,89.6,86.5,94.0,11.0,14.4,bach,236,202,,4.0,,film cuts,215,,left/right
+,68.5,64.5,59.9,10.6,20.1,schubert,763,610,,4.9,,film cuts,1018,,left/right
+,91.5,89.0,92.6,10.4,9.6,mozart,530,479,,6.6,,film cuts,517,,left/right
+,82.8,82.0,85.5,19.0,19.8,chopin,641,514,,6.2,,film cuts,601,,left/right
+19.2,,,,,,bach,,,,,0.0,line-up,,93.9,left
+18.2,,,,,,bach,,,,,5.0,line-up,,94.5,left
+10.0,,,,,,bach,,,,,10.0,line-up,,98.0,left
+14.3,,,,,,bach,,,,,15.0,line-up,,96.7,left
+8.0,,,,,,bach,,,,,20.0,line-up,,86.4,left
+12.2,,,,,,bach,,,,,25.0,line-up,,88.0,left
+18.2,,,,,,bach,,,,,30.0,line-up,,90.9,left
+14.0,,,,,,bach,,,,,35.0,line-up,,94.1,left
+13.5,,,,,,schubert,,,,,0.0,line-up,,54.3,left
+28.6,,,,,,schubert,,,,,5.0,line-up,,74.5,left
+20.5,,,,,,schubert,,,,,10.0,line-up,,61.9,left
+8.5,,,,,,schubert,,,,,15.0,line-up,,69.0,left
+7.1,,,,,,schubert,,,,,20.0,line-up,,63.7,left
+11.0,,,,,,schubert,,,,,25.0,line-up,,75.2,left
+12.7,,,,,,schubert,,,,,30.0,line-up,,89.9,left
+7.6,,,,,,schubert,,,,,35.0,line-up,,81.4,left
+11.0,,,,,,schubert,,,,,40.0,line-up,,85.4,left
+9.6,,,,,,schubert,,,,,45.0,line-up,,75.0,left
+8.8,,,,,,schubert,,,,,50.0,line-up,,64.6,left
+9.2,,,,,,schubert,,,,,55.0,line-up,,77.5,left
+13.2,,,,,,schubert,,,,,60.0,line-up,,73.1,left
+9.4,,,,,,schubert,,,,,65.0,line-up,,75.0,left
+12.2,,,,,,schubert,,,,,70.0,line-up,,72.4,left
+14.7,,,,,,schubert,,,,,75.0,line-up,,70.8,left
+5.9,,,,,,schubert,,,,,80.0,line-up,,65.3,left
+15.2,,,,,,schubert,,,,,85.0,line-up,,70.6,left
+18.2,,,,,,mozart,,,,,0.0,line-up,,94.1,left
+15.0,,,,,,mozart,,,,,5.0,line-up,,95.7,left
+13.1,,,,,,mozart,,,,,10.0,line-up,,98.0,left
+13.7,,,,,,mozart,,,,,15.0,line-up,,98.9,left
+16.4,,,,,,mozart,,,,,20.0,line-up,,93.2,left
+11.3,,,,,,mozart,,,,,25.0,line-up,,89.9,left
+15.1,,,,,,mozart,,,,,30.0,line-up,,94.4,left
+13.6,,,,,,mozart,,,,,35.0,line-up,,94.6,left
+16.1,,,,,,mozart,,,,,40.0,line-up,,92.3,left
+14.1,,,,,,mozart,,,,,45.0,line-up,,89.8,left
+17.3,,,,,,mozart,,,,,50.0,line-up,,84.7,left
+15.6,,,,,,chopin,,,,,0.0,line-up,,95.2,left
+25.7,,,,,,chopin,,,,,5.0,line-up,,76.5,left
+14.1,,,,,,chopin,,,,,10.0,line-up,,76.7,left
+17.6,,,,,,chopin,,,,,15.0,line-up,,78.7,left
+16.7,,,,,,chopin,,,,,20.0,line-up,,94.9,left
+16.3,,,,,,chopin,,,,,25.0,line-up,,94.5,left
+15.4,,,,,,chopin,,,,,30.0,line-up,,95.4,left
+16.7,,,,,,chopin,,,,,35.0,line-up,,100.0,left
+13.1,,,,,,chopin,,,,,40.0,line-up,,97.1,left
+14.5,,,,,,chopin,,,,,45.0,line-up,,95.4,left
+13.3,,,,,,chopin,,,,,50.0,line-up,,90.9,left
+16.4,,,,,,chopin,,,,,55.0,line-up,,89.9,left
+14.6,,,,,,chopin,,,,,60.0,line-up,,84.9,left
+23.3,,,,,,chopin,,,,,65.0,line-up,,72.7,left
+15.6,,,,,,chopin,,,,,70.0,line-up,,87.7,left
+21.4,,,,,,chopin,,,,,75.0,line-up,,92.5,left
+10.1,,,,,,chopin,,,,,80.0,line-up,,92.5,left
+15.4,,,,,,chopin,,,,,85.0,line-up,,87.0,left
+21.9,,,,,,chopin,,,,,90.0,line-up,,95.1,left
+15.0,,,,,,chopin,,,,,95.0,line-up,,70.6,left
+6.0,,,,,,chopin,,,,,100.0,line-up,,57.1,left
+14.3,,,,,,bach,,,,,0.0,line-up,,90.2,right
+18.2,,,,,,bach,,,,,5.0,line-up,,90.9,right
+20.0,,,,,,bach,,,,,10.0,line-up,,95.8,right
+15.8,,,,,,bach,,,,,15.0,line-up,,96.7,right
+15.1,,,,,,bach,,,,,20.0,line-up,,90.9,right
+10.7,,,,,,bach,,,,,25.0,line-up,,90.9,right
+23.1,,,,,,bach,,,,,30.0,line-up,,79.2,right
+13.6,,,,,,bach,,,,,35.0,line-up,,84.6,right
+8.5,,,,,,schubert,,,,,0.0,line-up,,38.4,right
+26.8,,,,,,schubert,,,,,5.0,line-up,,73.8,right
+9.5,,,,,,schubert,,,,,10.0,line-up,,54.8,right
+16.8,,,,,,schubert,,,,,15.0,line-up,,63.6,right
+14.7,,,,,,schubert,,,,,20.0,line-up,,72.3,right
+11.8,,,,,,schubert,,,,,25.0,line-up,,79.2,right
+16.7,,,,,,schubert,,,,,30.0,line-up,,75.0,right
+18.2,,,,,,schubert,,,,,35.0,line-up,,82.6,right
+14.0,,,,,,schubert,,,,,40.0,line-up,,60.0,right
+19.8,,,,,,schubert,,,,,45.0,line-up,,58.4,right
+10.3,,,,,,schubert,,,,,50.0,line-up,,58.1,right
+15.4,,,,,,schubert,,,,,55.0,line-up,,70.8,right
+5.8,,,,,,schubert,,,,,60.0,line-up,,70.5,right
+10.4,,,,,,schubert,,,,,65.0,line-up,,65.2,right
+12.4,,,,,,schubert,,,,,70.0,line-up,,63.3,right
+13.0,,,,,,schubert,,,,,75.0,line-up,,67.4,right
+15.4,,,,,,schubert,,,,,80.0,line-up,,62.7,right
+10.0,,,,,,schubert,,,,,85.0,line-up,,65.0,right
+17.2,,,,,,mozart,,,,,0.0,line-up,,90.2,right
+14.6,,,,,,mozart,,,,,5.0,line-up,,84.4,right
+17.8,,,,,,mozart,,,,,10.0,line-up,,97.9,right
+13.6,,,,,,mozart,,,,,15.0,line-up,,96.8,right
+17.6,,,,,,mozart,,,,,20.0,line-up,,87.2,right
+17.4,,,,,,mozart,,,,,25.0,line-up,,95.4,right
+10.3,,,,,,mozart,,,,,30.0,line-up,,92.3,right
+13.2,,,,,,mozart,,,,,35.0,line-up,,95.9,right
+12.9,,,,,,mozart,,,,,40.0,line-up,,94.7,right
+19.6,,,,,,mozart,,,,,45.0,line-up,,91.2,right
+16.7,,,,,,mozart,,,,,50.0,line-up,,96.2,right
+15.9,,,,,,chopin,,,,,0.0,line-up,,93.0,right
+16.7,,,,,,chopin,,,,,5.0,line-up,,69.0,right
+15.8,,,,,,chopin,,,,,10.0,line-up,,66.7,right
+11.3,,,,,,chopin,,,,,15.0,line-up,,89.7,right
+15.8,,,,,,chopin,,,,,20.0,line-up,,81.8,right
+12.7,,,,,,chopin,,,,,25.0,line-up,,82.0,right
+15.8,,,,,,chopin,,,,,30.0,line-up,,84.9,right
+10.3,,,,,,chopin,,,,,35.0,line-up,,85.7,right
+14.5,,,,,,chopin,,,,,40.0,line-up,,83.8,right
+9.7,,,,,,chopin,,,,,45.0,line-up,,91.8,right
+21.3,,,,,,chopin,,,,,50.0,line-up,,73.7,right
+10.3,,,,,,chopin,,,,,55.0,line-up,,90.0,right
+33.9,,,,,,chopin,,,,,60.0,line-up,,69.7,right
+31.0,,,,,,chopin,,,,,65.0,line-up,,75.7,right
+13.2,,,,,,chopin,,,,,70.0,line-up,,85.3,right
+25.0,,,,,,chopin,,,,,75.0,line-up,,92.3,right
+37.0,,,,,,chopin,,,,,80.0,line-up,,88.5,right
+25.9,,,,,,chopin,,,,,85.0,line-up,,79.1,right
+17.9,,,,,,chopin,,,,,90.0,line-up,,82.0,right
+6.1,,,,,,chopin,,,,,95.0,line-up,,82.4,right
+4.7,,,,,,chopin,,,,,100.0,line-up,,66.7,right
+12.7,,,,,,bach,,,,,0.0,line-up,,95.7,top
+19.6,,,,,,bach,,,,,5.0,line-up,,86.2,top
+15.6,,,,,,bach,,,,,10.0,line-up,,95.7,top
+16.0,,,,,,bach,,,,,15.0,line-up,,95.1,top
+10.5,,,,,,bach,,,,,20.0,line-up,,97.6,top
+14.1,,,,,,bach,,,,,25.0,line-up,,98.0,top
+10.4,,,,,,bach,,,,,30.0,line-up,,95.2,top
+11.5,,,,,,bach,,,,,35.0,line-up,,88.5,top
+6.7,,,,,,schubert,,,,,0.0,line-up,,58.5,top
+15.4,,,,,,schubert,,,,,5.0,line-up,,75.2,top
+9.9,,,,,,schubert,,,,,10.0,line-up,,55.4,top
+13.6,,,,,,schubert,,,,,15.0,line-up,,73.1,top
+24.3,,,,,,schubert,,,,,20.0,line-up,,68.0,top
+9.0,,,,,,schubert,,,,,25.0,line-up,,78.4,top
+16.4,,,,,,schubert,,,,,30.0,line-up,,72.2,top
+14.8,,,,,,schubert,,,,,35.0,line-up,,87.5,top
+14.1,,,,,,schubert,,,,,40.0,line-up,,70.9,top
+10.5,,,,,,schubert,,,,,45.0,line-up,,70.7,top
+14.4,,,,,,schubert,,,,,50.0,line-up,,70.3,top
+11.2,,,,,,schubert,,,,,55.0,line-up,,75.0,top
+10.8,,,,,,schubert,,,,,60.0,line-up,,70.2,top
+12.3,,,,,,schubert,,,,,65.0,line-up,,68.8,top
+33.0,,,,,,schubert,,,,,70.0,line-up,,82.2,top
+10.8,,,,,,schubert,,,,,75.0,line-up,,80.4,top
+20.4,,,,,,schubert,,,,,80.0,line-up,,75.0,top
+10.5,,,,,,schubert,,,,,85.0,line-up,,70.8,top
+13.6,,,,,,mozart,,,,,0.0,line-up,,92.0,top
+13.5,,,,,,mozart,,,,,5.0,line-up,,93.8,top
+22.7,,,,,,mozart,,,,,10.0,line-up,,100.0,top
+13.7,,,,,,mozart,,,,,15.0,line-up,,96.7,top
+11.8,,,,,,mozart,,,,,20.0,line-up,,96.6,top
+12.5,,,,,,mozart,,,,,25.0,line-up,,91.8,top
+16.1,,,,,,mozart,,,,,30.0,line-up,,89.9,top
+19.5,,,,,,mozart,,,,,35.0,line-up,,90.7,top
+17.4,,,,,,mozart,,,,,40.0,line-up,,95.0,top
+10.7,,,,,,mozart,,,,,45.0,line-up,,81.9,top
+16.4,,,,,,mozart,,,,,50.0,line-up,,99.2,top
+19.0,,,,,,chopin,,,,,0.0,line-up,,88.4,top
+14.3,,,,,,chopin,,,,,5.0,line-up,,89.7,top
+33.3,,,,,,chopin,,,,,10.0,line-up,,82.4,top
+15.4,,,,,,chopin,,,,,15.0,line-up,,82.8,top
+11.6,,,,,,chopin,,,,,20.0,line-up,,81.4,top
+15.0,,,,,,chopin,,,,,25.0,line-up,,96.2,top
+13.3,,,,,,chopin,,,,,30.0,line-up,,97.0,top
+20.6,,,,,,chopin,,,,,35.0,line-up,,88.9,top
+23.0,,,,,,chopin,,,,,40.0,line-up,,91.4,top
+24.1,,,,,,chopin,,,,,45.0,line-up,,92.1,top
+14.0,,,,,,chopin,,,,,50.0,line-up,,92.9,top
+29.1,,,,,,chopin,,,,,55.0,line-up,,79.3,top
+13.8,,,,,,chopin,,,,,60.0,line-up,,75.8,top
+13.6,,,,,,chopin,,,,,65.0,line-up,,70.3,top
+12.7,,,,,,chopin,,,,,70.0,line-up,,81.6,top
+27.1,,,,,,chopin,,,,,75.0,line-up,,95.1,top
+10.2,,,,,,chopin,,,,,80.0,line-up,,100.0,top
+8.3,,,,,,chopin,,,,,85.0,line-up,,80.0,top
+12.2,,,,,,chopin,,,,,90.0,line-up,,90.0,top
+11.4,,,,,,chopin,,,,,95.0,line-up,,80.0,top
+10.3,,,,,,chopin,,,,,100.0,line-up,,75.0,top

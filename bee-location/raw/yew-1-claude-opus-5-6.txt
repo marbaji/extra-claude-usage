@@ -1,0 +1,10 @@
+The food is almost due north of the hive, at a bearing of about 357°, and roughly 95 m away. The distance is less certain than the direction.
+
+- **Is it a dance?** Yes. I found over 100 short bursts of side-to-side shaking at about 14 cycles a second. Each was a bee-sized spot drifting forward, spread over several places on the right and upper part of the comb. Before and after each burst the bee is quiet.
+- **Direction:** I took the way the shaking bee travels as the way she faces. The runs cluster around 166° clockwise from up, which is down the comb and slightly to the right. Almost none go the opposite way, and enlarged frames show upright bees moving downward while shaking. Adding the sun's bearing gives 191 + 166 = 357°.
+- **Distance:** The 107 clean runs averaged 0.57 s of shaking. A second measurement with less smoothing, on 57 of those runs, gave 0.56 s. In the signal traces I checked, most start and stop times fitted well, but a few ended too late. I therefore used 0.555 s, slightly below both averages: 360 × (0.555 − 0.29) ≈ 95 m.
+- **Uncertainty:** Single runs vary by about 0.16 s. The bigger risk is a small consistent error in where shaking starts and stops, since 0.05 s shifts the distance by 18 m. My range is 75 to 115 m.
+
+I saw no clear second group of dancers pointing somewhere else.
+
+{"bearing": 357, "distance_m": 95, "distance_low": 75, "distance_high": 115, "mean_shaking_s": 0.555, "runs_used": 107, "comb_angle": 166, "pin": "food here", "confidence": 0.8, "how": "Detected 14 Hz bee-sized flicker bursts, took direction from their forward drift during shaking, and averaged shaking time from amplitude start/stop points checked against raw traces and enlarged frames."}

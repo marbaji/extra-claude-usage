@@ -1,0 +1,5 @@
+**No reliable food location could be decoded.** I found several shaking events, but none formed a convincing sequence of repeated runs in a consistent direction. The strongest event was already underway when the recording began, making its duration uncertain.
+
+The zeros below indicate unavailable measurements.
+
+{"bearing":0,"distance_m":0,"distance_low":0,"distance_high":0,"mean_shaking_s":0,"runs_used":0,"comb_angle":0,"pin":"unknown","confidence":0.9,"how":"I scanned all 7080 frames for periodic brightness changes and side-to-side motion, then examined enlarged sequences without finding repeated waggle runs that established a common food location."}

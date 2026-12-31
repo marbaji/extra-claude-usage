@@ -1,0 +1,1 @@
+{"bearing":82,"subtitle":"food this way","confidence":0.78,"dances_used":15,"comb_angle":121,"how":"I tracked 15 rhythmic waggle runs and verified forward motion in enlarged frames, finding nine runs averaging 103° and six averaging 149°, with a circular mean of 121° that gives a compass bearing of 82° after adding the sun's 321°."}

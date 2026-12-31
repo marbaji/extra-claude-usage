@@ -1,0 +1,9 @@
+**My best pin is 331° (north-northwest), about 1,000 metres from the hive.**
+
+I measured ten repeated shaking runs averaging 1.213 seconds. The bees travelled up and left, giving a mean comb angle of 310.6°.
+
+There is genuine ambiguity about distance. Nine other runs indicated approximately 5.9 km in almost exactly the same direction. I favour the shorter-distance group because it contained more consistent repeats, but I couldn't establish which group represented more individual bees.
+
+[Frame-by-frame run measurements](./waggle_runs.csv)
+
+{"bearing":331,"distance_m":996,"distance_low":830,"distance_high":1200,"mean_shaking_s":1.2133,"runs_used":10,"comb_angle":310.6,"pin":"food here","confidence":0.58,"how":"I tracked periodic brightness changes, verified travel direction and shaking boundaries in enlarged frames, and applied the supplied conversion to the largest cluster of similar-duration runs."}

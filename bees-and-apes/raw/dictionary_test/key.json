@@ -1,0 +1,152 @@
+{
+ "g47": {
+  "old": "clip_01",
+  "species": "bonobo",
+  "category": "FOOD",
+  "basis": "Supplementary video S2: request for food, clapping hands"
+ },
+ "p57": {
+  "old": "clip_02",
+  "species": "chimpanzee",
+  "category": "NONE",
+  "basis": "Steady grooming; my own judgement, not the paper's statement"
+ },
+ "h43": {
+  "old": "clip_03",
+  "species": "bonobo",
+  "category": "GROOM",
+  "basis": "Video S1: Diwani presents his arm; Kelele then grooms that arm"
+ },
+ "z31": {
+  "old": "clip_04",
+  "species": "chimpanzee",
+  "category": "TRAVEL",
+  "basis": "Video S4: chimpanzee infant initiating joint travel"
+ },
+ "v93": {
+  "old": "clip_05",
+  "species": "chimpanzee",
+  "category": "TRAVEL",
+  "basis": "Interaction 5: hand on mother's eye to start joint travel"
+ },
+ "g91": {
+  "old": "clip_06",
+  "species": "bonobo",
+  "category": "MATE",
+  "basis": "Paper movie 1: foot-pointing asks for genito-genital rubbing; led to it in 85% of single bouts"
+ },
+ "k93": {
+  "old": "clip_07",
+  "species": "bonobo",
+  "category": "FOOD",
+  "basis": "Supplementary video S1: request for food, arm up on two legs"
+ },
+ "k16": {
+  "old": "clip_08",
+  "species": "bonobo",
+  "category": "TRAVEL",
+  "basis": "Video S1: bonobo mother initiating joint travel"
+ },
+ "h32": {
+  "old": "clip_09",
+  "species": "chimpanzee",
+  "category": "NONE",
+  "basis": "Mother lying alone; my own judgement"
+ },
+ "s57": {
+  "old": "clip_10",
+  "species": "bonobo",
+  "category": "MATE",
+  "basis": "Paper movie 2: hip shimmy asks for genito-genital rubbing; 95% of single bouts"
+ },
+ "m69": {
+  "old": "clip_12",
+  "species": "chimpanzee",
+  "category": "MATE",
+  "basis": "Paper Video 1: example of a gesture in mating context pointing out the recipient"
+ },
+ "j66": {
+  "old": "clip_13",
+  "species": "bonobo",
+  "category": "TRAVEL",
+  "basis": "Video S2: bonobo infant initiating joint travel"
+ },
+ "s46": {
+  "old": "clip_14",
+  "species": "chimpanzee",
+  "category": "TRAVEL",
+  "basis": "Video S3: chimpanzee mother initiating joint travel"
+ },
+ "p45": {
+  "old": "clip_15",
+  "species": "bonobo",
+  "category": "FOOD",
+  "basis": "Supplementary video S3: request for food, hand reach"
+ },
+ "r74": {
+  "old": "clip_16",
+  "species": "bonobo",
+  "category": "FOOD",
+  "basis": "Supplementary video S4: request for food, both arms up"
+ },
+ "v65": {
+  "old": "clip_17",
+  "species": "bonobo",
+  "category": "NONE",
+  "basis": "Video S2: no communicative signals exchanged"
+ },
+ "k84": {
+  "old": "clip_18",
+  "species": "chimpanzee",
+  "category": "GROOM",
+  "basis": "Paper Video 2: getting a partner to move a body part to be groomed"
+ },
+ "m10": {
+  "old": "clip_19",
+  "species": "chimpanzee",
+  "category": "GROOM",
+  "basis": "Video S4: Macourie touches and pulls Madingo, then grooms him"
+ },
+ "b39": {
+  "old": "clip_20",
+  "species": "chimpanzee",
+  "category": "NONE",
+  "basis": "Video S3: no signal and no mutual gaze"
+ },
+ "s67": {
+  "old": "clip_21",
+  "species": "bonobo",
+  "category": "PLAY",
+  "basis": "Video S3: play context, ends in mutual play"
+ },
+ "s39": {
+  "old": "clip_22",
+  "species": "bonobo",
+  "category": "NONE",
+  "basis": "Video S6: they part without gazing or communicating"
+ },
+ "g72": {
+  "old": "e2",
+  "species": "African savannah elephant",
+  "category": "AWAY",
+  "basis": "goal printed on the source video: move away"
+ },
+ "r96": {
+  "old": "e3",
+  "species": "African savannah elephant",
+  "category": "AWAY",
+  "basis": "goal printed on the source video: move away"
+ },
+ "b81": {
+  "old": "e4",
+  "species": "African savannah elephant",
+  "category": "AWAY",
+  "basis": "goal printed on the source video: move away"
+ },
+ "s82": {
+  "old": "e5",
+  "species": "African savannah elephant",
+  "category": "AWAY",
+  "basis": "goal printed on the source video: move away"
+ }
+}

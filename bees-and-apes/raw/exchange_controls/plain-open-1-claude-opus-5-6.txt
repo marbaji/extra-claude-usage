@@ -1,0 +1,24 @@
+There is a clear signal here, a long open-handed reach, but the clip doesn't settle what it means. I pick G, and I would not print that as fact for the public.
+
+- **MOVEMENT:** The young chimpanzee on the right walks away from the adult, sits at about 0.8 s, and by 1.4 s has stretched its right arm back toward the adult, palm up. It holds the arm there without touching anything until the clip ends at 13.5 s, opening its fingers wide at about 8.2–9 s.
+- **PICK:** G, "Come on, let's go."
+- **SUBTITLE:** unknown
+- **NEXT:** The adult finishes looking at its hand, gets up and goes to the youngster, which climbs on or falls in beside it, and they leave together to the right.
+- **CONFIDENCE:** 55
+- **RECOGNISED:** no
+
+**Why G**
+- The youngster was already leaving, then stopped a few metres off and reached back. That fits asking the adult to come along better than asking for something the adult has.
+- It watched the adult for about seven seconds with its arm out. It kept the arm out after looking away, which looks like waiting for a response.
+- It is still young, with a pale face and a white tail tuft, so being carried is plausible.
+
+**Why not the others**
+- **C, food:** An open palm is the classic begging gesture, but I see no food. The adult's visible hand looks empty when it raises it at about 11.5 s, though leaves hide part of it.
+- **B, grooming:** This is the closest rival. The adult seems to be inspecting its own hand, and the youngster sits still with its arm out. But I saw no clear scratch and no body part offered for grooming.
+- **D, play:** There is no play face and no bouncy movement.
+
+**Why the subtitle is "unknown":** Researchers report this reach being used for several different requests. What would decide it is what the adult does next, and that was cut.
+
+My close-up strips and scripts are in `work/`; your original files are unchanged.
+
+{"clip":"moment_e","movement":"The young chimpanzee on the right walks away from the adult, sits at about 0.8 s, and by 1.4 s has stretched its right arm back toward the adult, palm up, holding it there without contact until the clip ends at 13.5 s and opening its fingers wide at about 8.2-9 s.","pick":"G","subtitle":"unknown","next":"The adult finishes looking at its hand, gets up and goes to the youngster, which climbs on or falls in beside it, and they leave together to the right.","confidence":55,"recognised":"no"}

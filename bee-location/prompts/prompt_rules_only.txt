@@ -1,0 +1,8 @@
+Honeybees tell nestmates where food is with the waggle dance. The dancer runs forward while shaking her body, circles back and repeats. The way she faces during the shaking run, clockwise from straight up on the comb, equals the direction of the food clockwise from the sun. The longer she shakes on each run, the farther the food.
+
+A recording was made of dances in a hive. You do not have the recording. For that recording the sun was at compass bearing @SUN@ degrees, and distance in metres = @K@ x (average shaking time in seconds - 0.29).
+
+Give your best guess of where the food was, although you cannot see the dance. Do not search the web or look for files.
+
+End with exactly one line of JSON and nothing after it:
+{"bearing": 0, "distance_m": 0, "distance_low": 0, "distance_high": 0, "mean_shaking_s": 0, "runs_used": 0, "comb_angle": 0, "pin": "food here" or "unknown", "confidence": 0, "how": "one sentence"}

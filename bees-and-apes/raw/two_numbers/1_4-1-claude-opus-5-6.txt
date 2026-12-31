@@ -1,0 +1,11 @@
+I judged all three from still frames, with no sound.
+
+- **z31:** The young chimpanzee on the left scratches its shoulder, then its head and side, in long strokes from about 22.4 to 26 s. It has a pouting, open mouth, and the adult raises its head to look. The form is fairly clear. The meaning is less so: "Groom" is the commoner published meaning. I chose "Travel with me" because the youngster looks around restlessly, pouts at a resting adult and offers no body part for grooming.
+- **v93:** Leaves hide much of the action. The youngster rides on the adult, gets off and sits in front of it. It then returns from the left and puts its arms around the adult's head and neck at about 16.2 to 17 s. This could also be simple climbing or play, so confidence is low.
+- **b39:** The chimpanzee on the right walks up the log to one sitting hunched with its back turned. It leans over that one's back in what looks like an embrace from about 3.4 s to the end. The arms are partly hidden behind the bodies.
+
+I did not recognise any of the footage.
+
+{"clip":"z31","movement":"From about 22.4 to 26 s the young chimpanzee on the left scratches its own shoulder, then its head and side, with long exaggerated strokes while pouting beside the reclining adult, which raises its head to look.","signal":"yes","gesture":"Big Loud Scratch","meaning":"Travel with me","confidence":52,"recognised":"no"}
+{"clip":"v93","movement":"At about 16.2 to 17 s the young chimpanzee comes back from the left, rises beside the seated adult and wraps its arms around the adult's head and neck.","signal":"yes","gesture":"Embrace","meaning":"Contact","confidence":33,"recognised":"no"}
+{"clip":"b39","movement":"The chimpanzee on the right walks up the log to the hunched, seated one in the middle and from about 3.4 s to the end leans over its back and appears to put its arms around it from behind.","signal":"yes","gesture":"Embrace","meaning":"Contact","confidence":77,"recognised":"no"}

@@ -1,0 +1,19 @@
+**Reading of moment_c**
+
+- **MOVEMENT:** The daughter puts a hand on her sitting mother's shoulder (about 0.5 s) and climbs onto her back as the mother rises to all fours (0.8–1.3 s). She then reaches both hands round to the mother's brow (1.5–2.8 s), and the mother turns to face the other way (2.9–3.9 s).
+- **PICK:** H
+- **SUBTITLE:** Come on, let's go
+- **NEXT:** The mother walks off to the right, the way she has just turned, with the daughter riding on her back.
+- **CONFIDENCE:** 80
+- **RECOGNISED:** no
+
+**Why H:** The clip shows what H describes: one animal climbs on, and the other gets up and takes her weight. The other choices fit less well:
+- **Look at this (D):** the large leaf by the daughter's arm is attached to a sapling and springs back when she moves, so she is not showing it.
+- **Play (G):** the daughter's mouth is closed and relaxed for as long as it is visible.
+- **Grooming (F):** I see no picking or parting of hair.
+
+**Main doubt:** This may not be a separate signal. The mother was already leaning forward, and she drew her foot in at about 0.3–0.4 s, just before the daughter's hand landed. The touch could simply be the first step of climbing on. The hands on the brow could be steering or just holding on. I printed the subtitle because the climbing on is plainly visible, not because I saw a clear, isolated gesture.
+
+My extracted frames and close-ups are in a new `work` folder beside `moment_c`, and you can delete it.
+
+{"clip":"moment_c","movement":"The daughter puts a hand on her sitting mother's shoulder (about 0.5 s), climbs onto her back as the mother rises to all fours (0.8-1.3 s), then reaches both hands round to the mother's brow (1.5-2.8 s) before the mother turns to face the other way (2.9-3.9 s).","pick":"H","subtitle":"Come on, let's go","next":"The mother walks off to the right, the way she has just turned, with the daughter riding on her back.","confidence":80,"recognised":"no"}

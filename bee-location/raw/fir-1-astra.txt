@@ -1,0 +1,1 @@
+{"bearing":139,"distance_m":163,"distance_low":120,"distance_high":215,"mean_shaking_s":0.526,"runs_used":84,"comb_angle":309,"pin":"food here","confidence":0.85,"how":"I tracked 84 repeated up-left waggle runs, measured shaking duration using independent brightness and motion analyses, checked enlarged frames, and applied the supplied sun bearing and distance formula."}

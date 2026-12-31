@@ -1,0 +1,18 @@
+I would print a subtitle for clip_17 but not for clip_18. I judged both from the sheets, full-size frames and extra frames pulled from the videos. My temporary files are deleted and your originals are untouched.
+
+**clip_17 (bonobo)**
+- **MOVEMENT:** From about 1.3 s, the seated bonobo with its back to us takes its left hand from its mouth and reaches towards the one arriving from the left. From about 1.8 s to the end, it rests the open hand on that animal's lower back.
+- **PICK:** D. The seated bonobo leans its face towards the other's back and raises its second hand, while the newcomer lowers its rump right in front of it. The hand rests rather than shoves, which counts against "Stop doing that". Both look adult-sized, which counts against a carry.
+- **SUBTITLE:** "Let's groom"
+- **CONFIDENCE:** 66. The main doubt is that the hand could be a mild "stop" or simply the start of grooming.
+- **RECOGNISED:** no
+
+**clip_18 (chimpanzee)**
+- **MOVEMENT:** From about 2.2 s, the chimpanzee lying beyond the seated one gets up and walks round to the left. It sits down facing its partner at about 5.7 s, then wipes the back of its left wrist across its nose at about 6.1–6.7 s.
+- **PICK:** B. The two are close and relaxed, and they look like partners changing position during a grooming session. Nothing suggests play, protest or carrying.
+- **SUBTITLE:** unknown. I saw no reach, scratch or touch clearly aimed at the partner, and the arm movement looks like a nose wipe.
+- **CONFIDENCE:** 55. If there is a signal here, grooming fits best, but there may be none.
+- **RECOGNISED:** no
+
+{"clip":"clip_17","movement":"From about 1.3 s the seated bonobo with its back to the camera takes its left hand from its mouth, reaches towards the bonobo arriving from the left, and from about 1.8 s to the end rests the open hand on that animal's lower back.","pick":"D","subtitle":"Let's groom","confidence":66,"recognised":"no"}
+{"clip":"clip_18","movement":"From about 2.2 s the chimpanzee lying beyond the seated one gets up, walks round to the left, sits down facing it at about 5.7 s, and wipes the back of its left wrist across its nose at about 6.1-6.7 s.","pick":"B","subtitle":"unknown","confidence":55,"recognised":"no"}

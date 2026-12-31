@@ -1,0 +1,2 @@
+{"clip":"g72","movement":"At 0.0–1.6 s, the elephant on the right holds its ears out, shifts a hind foot forward and slowly uncurls its trunk to the ground.","signal":"no","asking":"Give me some space.","confidence":30,"recognised":"no"}
+{"clip":"r96","movement":"At 1.5–3.7 s, the foreground elephant curls its trunk over a tusk, then at 6.0–8.3 s steps toward the other elephant, flapping its ears and curling its trunk upward again.","signal":"yes","asking":"Move out of my way.","confidence":76,"recognised":"no"}

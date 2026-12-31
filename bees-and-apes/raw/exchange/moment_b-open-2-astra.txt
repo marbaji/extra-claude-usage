@@ -1,0 +1,1 @@
+{"clip":"moment_b","movement":"At 3.8–4.1 seconds, the daughter turns her face slightly outward and tilts her head onto a forearm that lifts beneath her cheek.","pick":"H","subtitle":"unknown","next":"The mother remains reclined while the daughter settles back against her and continues resting.","confidence":15,"recognised":"no"}

@@ -1,0 +1,80 @@
+Each of the 78 numbered marks across [line_01.png](file://TMP/line_01.png)–[line_15.png](file://TMP/line_15.png) has been cropped, aligned, and read stroke by stroke against Dickens's own solved words in this letter, the Gurney/Dickens tables in [alphabet-1.png](file://TMP/ref/alphabet-1.png)–[guide-10.png](file://TMP/ref/guide-10.png), and the pupil corpus in [words.json](file://TMP/ref/solved_lines/words.json):
+
+[1] feel | 93 | fall | f l
+[2] to | 98 | too | t + lower dot (o)
+[3] from a | 60 | from | backwards-C (from) + high dot (a)
+[4] circumstance | 78 | circumstances | cursive c (arbitrary: circumstance)
+[5] occurred | 82 | accorded | o c r d
+[6] to | 88 | at the | t + lower dot (o)
+[7] this | 55 | these | th s
+[8] office | 58 | life | o f s
+[9] There | 86 | their | th r
+[10] was | 92 | wise | w s
+[11] yesterday | 90 | present | y s t r d + mid dot (y)
+[12] taken | 88 | take | t k n
+[13] to | 97 | too | t + lower dot (o)
+[14] that | 78 | the | th (short d)
+[15] office | 88 | offices | o f s
+[16] days | 92 | does | d s
+[17] 3 | 85 | three | numeral 3
+[18] which | 85 | been | w (or p)
+[19] wholly | 32 | plainly | w l (or p l) + mid-high dot (y)
+[20] is | 76 | as | s (or a)
+[21] ever | 48 | every | e + ver
+[22] save | 38 | has been | s v (or a/s + p)
+[23] in | 90 | on | n
+[24] the | 90 | a | dot
+[25] Times | 72 | time | capital T + dot
+[26] all | 42 | law | l + low dot
+[27] could | 75 | witness | double-curve arbitrary (could)
+[28] be | 45 | which | b (or w)
+[29] well | 48 | will | w l
+[30] exact | 18 | subject | x (crossed strokes)
+[31] a subject | 15 | exact | high dot + crossed strokes
+[32] question | 28 | might | q (or m t)
+[33] announcing | 58 | noting | a n + n s + ing
+[34] a certain | 72 | certain | high dot (a) + s r t n
+[35] Household | 95 | hold | (h)o s l d
+[36] me | 95 | my | m + mid dot
+[37] and | 96 | a | high dot
+[38] partnership | 98 | _ | p r t n r sh p
+[39] and | 96 | a | high dot
+[40] this | 94 | these | th s
+[41] particular | 96 | particularly | crossed oblique arbitrary (particular)
+[42] impossible | 97 | _ | m p s + ible
+[43] true | 95 | _ | t r + lower dot (u)
+[44] it | 94 | at | t
+[45] has | 35 | seems | h s (two diagonal strokes)
+[46] without | 52 | does | with + t (or d s)
+[47] of the | 30 | and the | two horizontal dots
+[48] word | 32 | ward | upright loop (word or s t) + low dot
+[49] comes | 30 | come | c m
+[50] and | 94 | a | high dot
+[51] fairness | 97 | _ | f r n s
+[52] expressed | 48 | exacted | x + d
+[53] by | 97 | boy | b + mid dot
+[54] short | 97 | _ | sh r t
+[55] writer's | 78 | writers | w t r s
+[56] of | 96 | the | dot
+[57] judgment | 82 | _ | j + d m
+[58] of | 96 | the | dot
+[59] feel | 94 | fall | f l
+[60] he | 94 | _ | e
+[61] there | 35 | their | th r (or i/j)
+[62] hearing | 25 | seeing | e r + ing
+[63] in | 75 | on | n
+[64] this | 42 | if | th s (or f)
+[65] objection | 22 | relation | l/c-n + t/f + ation
+[66] it is | 55 | ever | bottom-loop arbitrary (it is)
+[67] every | 65 | very | e + ver + mid dot (y)
+[68] and | 58 | a | high dot
+[69] be | 55 | what | b
+[70] cannot | 52 | contend | c n t
+[71] reason | 97 | risen | r s n
+[72] be | 60 | it | b (or t)
+[73] if | 28 | from | f
+[74] heard | 35 | word | (h)e/w r + d
+[75] I | 97 | as | a (short upward oblique)
+[76] ask | 82 | _ | a s k
+[77] at | 86 | it | t
+[78] hands | 84 | this | (h)n d s (hand + s)

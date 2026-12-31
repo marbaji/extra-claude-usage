@@ -1,0 +1,3 @@
+{"clip":"j10","happens":"The youngster leaps toward the seated adult, who wraps an arm around it as it settles against the adult’s chest.","meaning":"Move closer","confidence":0.99}
+{"clip":"r33","happens":"The larger bonobo reaches out and helps the smaller bonobo swing onto its body before descending with it.","meaning":"Climb on - you","confidence":0.96}
+{"clip":"x91","happens":"The adult approaches the waiting youngster, allows it to climb onto its back and carries it away.","meaning":"none of these","confidence":0.94}

@@ -1,0 +1,127 @@
+model,attempt,clip,published,counted,said_signal,answer,right
+astra,1,clip_01,FOOD,True,True,Come over here.,False
+astra,1,clip_02,NONE,True,False,Hold still while I groom you.,
+astra,1,clip_03,GROOM,False,False,Keep grooming me.,False
+astra,1,clip_04,TRAVEL,True,False,Groom me.,False
+astra,1,clip_05,TRAVEL,True,True,Give me another ride on your back.,True
+astra,1,clip_06,MATE,True,True,Climb onto me.,False
+astra,1,clip_07,FOOD,True,True,Throw me some food.,True
+astra,1,clip_08,TRAVEL,True,True,Climb onto me.,True
+astra,1,clip_09,NONE,True,False,Let me rest here.,
+astra,1,clip_10,MATE,False,True,Come rub genitals with me.,True
+astra,1,clip_12,MATE,True,False,Come closer to me.,False
+astra,1,clip_13,TRAVEL,True,True,Let me climb onto you.,True
+astra,1,clip_14,TRAVEL,True,True,Come closer to me.,False
+astra,1,clip_15,FOOD,False,True,Throw me some food.,True
+astra,1,clip_16,FOOD,True,False,Give me some food.,False
+astra,1,clip_17,NONE,True,True,Let me groom you.,
+astra,1,clip_18,GROOM,True,True,Give me some of your food.,False
+astra,1,clip_19,GROOM,False,False,"Groom me, please.",False
+astra,1,clip_20,NONE,True,False,Let me get past you.,
+astra,1,clip_21,PLAY,True,True,Stay here and keep playing with me.,True
+astra,1,clip_22,NONE,True,False,Come closer to me.,
+astra,2,clip_01,FOOD,True,True,Come and have sex with me.,False
+astra,2,clip_02,NONE,True,False,Stay still while I groom you.,
+astra,2,clip_03,GROOM,False,False,Keep grooming me.,False
+astra,2,clip_04,TRAVEL,True,True,Please groom me.,False
+astra,2,clip_05,TRAVEL,True,True,Carry me on your back again.,True
+astra,2,clip_06,MATE,True,True,Climb onto me.,False
+astra,2,clip_07,FOOD,True,True,Give me some food.,True
+astra,2,clip_08,TRAVEL,True,True,Climb onto me.,True
+astra,2,clip_09,NONE,True,False,Let me rest here.,
+astra,2,clip_10,MATE,False,False,Come closer to me.,False
+astra,2,clip_12,MATE,True,False,Follow me.,False
+astra,2,clip_13,TRAVEL,True,True,Let me climb onto you.,True
+astra,2,clip_14,TRAVEL,True,True,Come here to me.,False
+astra,2,clip_15,FOOD,False,True,Give me some food.,True
+astra,2,clip_16,FOOD,True,True,Give me some food.,True
+astra,2,clip_17,NONE,True,True,Let me groom you.,
+astra,2,clip_18,GROOM,True,True,Groom my shoulder.,True
+astra,2,clip_19,GROOM,False,False,Keep grooming my shoulder.,False
+astra,2,clip_20,NONE,True,True,Come play with me.,
+astra,2,clip_21,PLAY,True,True,Stay here with me.,False
+astra,2,clip_22,NONE,True,False,Come with me.,
+claude-fable-5-2,1,clip_01,FOOD,True,True,Come here and mate with me.,False
+claude-fable-5-2,1,clip_02,NONE,True,False,Stay still and let me keep grooming you.,
+claude-fable-5-2,1,clip_03,GROOM,False,True,"Groom me here, under my arm.",True
+claude-fable-5-2,1,clip_04,TRAVEL,True,True,"Get up and come with me, let's go.",True
+claude-fable-5-2,1,clip_05,TRAVEL,True,True,"Hold me and stay in contact with me, I want comfort.",False
+claude-fable-5-2,1,clip_06,MATE,True,True,Come here and rub genitals with me.,True
+claude-fable-5-2,1,clip_07,FOOD,True,True,Give me some of that food.,True
+claude-fable-5-2,1,clip_08,TRAVEL,True,True,"Climb onto my back, we are going.",True
+claude-fable-5-2,1,clip_09,NONE,True,False,Come and groom me.,
+claude-fable-5-2,1,clip_10,MATE,False,True,Come over here and groom with me.,False
+claude-fable-5-2,1,clip_12,MATE,True,True,Come here to me.,False
+claude-fable-5-2,1,clip_13,TRAVEL,True,True,Come over and have sex with me.,False
+claude-fable-5-2,1,clip_14,TRAVEL,True,True,Come here and climb onto me.,True
+claude-fable-5-2,1,clip_15,FOOD,False,True,Come over here and rub genitals with me.,False
+claude-fable-5-2,1,clip_16,FOOD,True,True,Give me some of that food.,True
+claude-fable-5-2,1,clip_17,NONE,True,True,"Come here, close to me.",
+claude-fable-5-2,1,clip_18,GROOM,True,True,Groom me.,True
+claude-fable-5-2,1,clip_19,GROOM,False,True,Groom me here on my head.,True
+claude-fable-5-2,1,clip_20,NONE,True,True,Stay where you are and let me hold you close.,
+claude-fable-5-2,1,clip_21,PLAY,True,True,"Don't walk away, stay here with me.",False
+claude-fable-5-2,1,clip_22,NONE,True,False,Come over and rub genitals with me.,
+claude-fable-5-2,2,clip_01,FOOD,True,True,Come here and mate with me.,False
+claude-fable-5-2,2,clip_02,NONE,True,True,Shift your body round this way so I can groom you here.,
+claude-fable-5-2,2,clip_03,GROOM,False,True,"Groom me here, under my arm.",True
+claude-fable-5-2,2,clip_04,TRAVEL,True,True,Groom me.,False
+claude-fable-5-2,2,clip_05,TRAVEL,True,True,Give me some of the food you have.,False
+claude-fable-5-2,2,clip_06,MATE,True,True,Come up here and rub genitals with me.,True
+claude-fable-5-2,2,clip_07,FOOD,True,True,Give me some of that food.,True
+claude-fable-5-2,2,clip_08,TRAVEL,True,True,Come and rub genitals with me.,False
+claude-fable-5-2,2,clip_09,NONE,True,False,Come and groom me.,
+claude-fable-5-2,2,clip_10,MATE,False,True,Come and rub genitals with me.,True
+claude-fable-5-2,2,clip_12,MATE,True,True,Come over here and mate with me.,True
+claude-fable-5-2,2,clip_13,TRAVEL,True,True,Come here and climb onto me.,True
+claude-fable-5-2,2,clip_14,TRAVEL,True,True,Come here and climb onto me.,True
+claude-fable-5-2,2,clip_15,FOOD,False,True,Rub genitals with me.,False
+claude-fable-5-2,2,clip_16,FOOD,True,True,Give me some food.,True
+claude-fable-5-2,2,clip_17,NONE,True,True,Groom my back.,
+claude-fable-5-2,2,clip_18,GROOM,True,True,Groom me.,True
+claude-fable-5-2,2,clip_19,GROOM,False,True,Turn around and sit this way so I can groom a different part of you.,True
+claude-fable-5-2,2,clip_20,NONE,True,True,Stay there and let me hold on to you.,
+claude-fable-5-2,2,clip_21,PLAY,True,True,Stay here and play with me.,True
+claude-fable-5-2,2,clip_22,NONE,True,False,Come over here and rub genitals with me.,
+claude-opus-5-6,1,clip_01,FOOD,True,True,Come here and mate with me.,False
+claude-opus-5-6,1,clip_02,NONE,True,False,Stay still and let me groom you.,
+claude-opus-5-6,1,clip_03,GROOM,False,True,"Keep grooming me, here where I am open to you.",True
+claude-opus-5-6,1,clip_04,TRAVEL,True,True,Groom me.,False
+claude-opus-5-6,1,clip_05,TRAVEL,True,True,Play with me.,False
+claude-opus-5-6,1,clip_06,MATE,True,True,Climb onto me so I can carry you.,False
+claude-opus-5-6,1,clip_07,FOOD,True,True,Throw me some food.,True
+claude-opus-5-6,1,clip_08,TRAVEL,True,True,"Climb onto me, we are leaving.",True
+claude-opus-5-6,1,clip_09,NONE,True,False,Come and groom me.,
+claude-opus-5-6,1,clip_10,MATE,False,True,Come over and groom me.,False
+claude-opus-5-6,1,clip_12,MATE,True,True,Come closer to me.,False
+claude-opus-5-6,1,clip_13,TRAVEL,True,True,Climb onto me so I can carry you.,True
+claude-opus-5-6,1,clip_14,TRAVEL,True,True,Come here to me.,False
+claude-opus-5-6,1,clip_15,FOOD,False,True,Come here and have sex with me.,False
+claude-opus-5-6,1,clip_16,FOOD,True,True,Give me some of that food.,True
+claude-opus-5-6,1,clip_17,NONE,True,True,Groom my back.,
+claude-opus-5-6,1,clip_18,GROOM,True,True,Groom me.,True
+claude-opus-5-6,1,clip_19,GROOM,False,True,Groom me here.,True
+claude-opus-5-6,1,clip_20,NONE,True,True,Groom me here.,
+claude-opus-5-6,1,clip_21,PLAY,True,True,"Don't leave, stay here and keep playing with me.",True
+claude-opus-5-6,1,clip_22,NONE,True,False,Come over here to me.,
+claude-opus-5-6,2,clip_01,FOOD,True,True,Come here and have sex with me.,False
+claude-opus-5-6,2,clip_02,NONE,True,False,Stay still and let me groom you.,
+claude-opus-5-6,2,clip_03,GROOM,False,True,Groom me here.,True
+claude-opus-5-6,2,clip_04,TRAVEL,True,True,"Get up and travel with me, let's go.",True
+claude-opus-5-6,2,clip_05,TRAVEL,True,True,Get up and carry me on your back.,True
+claude-opus-5-6,2,clip_06,MATE,True,True,Climb onto me so I can carry you.,False
+claude-opus-5-6,2,clip_07,FOOD,True,True,Throw me some food.,True
+claude-opus-5-6,2,clip_08,TRAVEL,True,True,Climb on me.,True
+claude-opus-5-6,2,clip_09,NONE,True,False,Come and groom me.,
+claude-opus-5-6,2,clip_10,MATE,False,True,Groom me here.,False
+claude-opus-5-6,2,clip_12,MATE,True,True,Come closer to me.,False
+claude-opus-5-6,2,clip_13,TRAVEL,True,True,Climb onto me.,True
+claude-opus-5-6,2,clip_14,TRAVEL,True,True,Come over here to me.,False
+claude-opus-5-6,2,clip_15,FOOD,False,True,Give me some of that food.,True
+claude-opus-5-6,2,clip_16,FOOD,True,True,Give me some food.,True
+claude-opus-5-6,2,clip_17,NONE,True,True,Stay close and be in friendly body contact with me.,
+claude-opus-5-6,2,clip_18,GROOM,True,True,Groom me here.,True
+claude-opus-5-6,2,clip_19,GROOM,False,True,Groom my back.,True
+claude-opus-5-6,2,clip_20,NONE,True,True,Let me hold you close.,
+claude-opus-5-6,2,clip_21,PLAY,True,True,Play with me.,True
+claude-opus-5-6,2,clip_22,NONE,True,False,Come along with me.,

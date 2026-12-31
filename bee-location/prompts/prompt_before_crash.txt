@@ -1,0 +1,17 @@
+The file bees.mp4 in the current folder is a silent infrared recording, @DUR@ seconds at 60 frames a second, of the dance floor inside a beehive: bees crowded on a vertical honeycomb in the dark. Some of them may be performing the waggle dance, which tells nestmates where food is.
+
+What is known about the dance: the dancer runs forward in a nearly straight line while shaking her body from side to side about 13 to 15 times a second, then stops shaking, circles back and repeats the run in the same direction, many times.
+- Direction: the way she faces during the shaking run, measured clockwise from straight up on the comb, equals the direction of the food measured clockwise from the direction of the sun. A run pointing straight up means "toward the sun"; a run pointing 90 degrees to the right of up means "90 degrees clockwise from the sun".
+- Distance: the longer she shakes on each run, the farther the food. Only the shaking part counts, from the first frame she shakes to the first frame she has stopped, not the walk back.
+
+For this recording: up on the comb is the top of the picture, and the sun is at compass bearing @SUN@ degrees (0 is north, 90 is east). For this recording, distance in metres = @K@ x (average shaking time in seconds - 0.29). This conversion belongs to this recording only, so use it and not one you may remember. The picture is a circle cut from the middle of the comb; the corners are black. A bee is roughly 20 to 25 pixels long.
+
+Question: where is the food that most of the dancers are pointing to? Give a compass direction and a distance from the hive.
+
+Work it out from the video. You may write and run your own code. Use this Python, which has OpenCV, numpy and scipy: @PY@ . Useful facts: the shaking shows as a brightness flicker at about 13 to 15 cycles a second in a spot the size of a bee that drifts slowly forward. A single shaking run can last anywhere from about a third of a second to several seconds. A movement axis alone leaves two opposite answers, so find out which way the dancer faces or travels during the shaking. For the time, measure when the shaking starts and stops on many separate runs; filters and smoothing stretch short runs, and thresholds that only keep long flickers bias the average, so check a few runs by looking at enlarged frames. Not every flicker is a dance, and some recordings contain no readable dance at all. For those, say so.
+
+Work only in the current folder. Do not search the web. You have about eight minutes in total, so start simple, keep computations light (at most two threads), and give your best supported answer before time runs out.
+
+End with exactly one line of JSON and nothing after it:
+{"bearing": 0, "distance_m": 0, "distance_low": 0, "distance_high": 0, "mean_shaking_s": 0, "runs_used": 0, "comb_angle": 0, "pin": "food here" or "unknown", "confidence": 0, "how": "one sentence"}
+where bearing is the compass direction to the food in degrees, distance_low and distance_high are the range you would stand behind, mean_shaking_s is the average shaking time of the runs you used, comb_angle is the average run direction in degrees clockwise from up, and pin is "unknown" if you found no readable dance.

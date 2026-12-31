@@ -1,0 +1,2 @@
+{"clip":"clip_15","movement":"At 0.3–0.8 s, the larger bonobo on the far right leans forward and extends an arm against the smaller bonobo's head, moving it down and to the right.","pick":"B","subtitle":"unknown","confidence":42,"recognised":"no"}
+{"clip":"clip_22","movement":"At 0.0–5.3 s, a bonobo knuckle-walks left past the fallen log toward another bonobo, then turns partly away and pauses.","pick":"C","subtitle":"unknown","confidence":15,"recognised":"no"}

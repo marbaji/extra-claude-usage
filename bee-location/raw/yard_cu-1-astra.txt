@@ -1,0 +1,9 @@
+My best estimate is **4.4 km west-southwest of the hive, at a compass bearing of 249°**.
+
+I measured 11 shaking runs in the dominant group, averaging 5.11 seconds each. The dancers faced approximately 17.7° clockwise from vertical, and their forward movement confirmed the direction.
+
+The strongest repeated shaking occurred around 11–12 Hz, slightly below the expected frequency. I checked enlarged frames to distinguish shaking from the return walks. A smaller group pointed elsewhere, so confidence is moderate.
+
+[Individual run measurements](./waggle_runs.csv)
+
+{"bearing":248.7,"distance_m":4377,"distance_low":3700,"distance_high":5100,"mean_shaking_s":5.1106,"runs_used":11,"comb_angle":17.7,"pin":"food here","confidence":0.74,"how":"I tracked repeated oscillations, checked enlarged frames for shaking boundaries, resolved body orientation using forward travel, and applied the supplied distance and bearing conversions."}

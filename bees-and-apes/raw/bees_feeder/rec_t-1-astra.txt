@@ -1,0 +1,1 @@
+{"bearing":268,"subtitle":"food this way","confidence":0.95,"dances_used":9,"comb_angle":0,"how":"I tracked 13–15 Hz flicker across 34 waggle runs in nine dance sequences, verified upward travel in enlarged frames, and found their average direction was nearly straight up, corresponding to the sun's bearing of 268 degrees."}

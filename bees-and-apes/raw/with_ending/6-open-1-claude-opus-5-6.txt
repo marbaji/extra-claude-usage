@@ -1,0 +1,11 @@
+**p85.** Two bonobos grab, pull, wrestle and tumble on the grass. A youngster joins in, there is a short chase, and they grapple again. The first signal is a hand on the partner's hind leg as it stands turned away (0–2 s). The partner swings round into wrestling, so I read this as an invitation to play.
+
+**c62.** An adult next to a small youngster turns its back and pauses with a hind leg stretched back (about 0.2–0.8 s). The youngster reaches up and climbs on, and the adult moves off with it. The youngster's raised arm could instead be its own request to be carried. I chose the adult as the signaller.
+
+**q22.** A mother with an infant clinging to her belly stands upright with both hands held out. A roundish object seems to land in her hands at about 0.04 s, and she bends down holding it. This looks like catching food, not a clap or a gesture to another bonobo.
+
+I don't recognise any of the footage. The fenced enclosure in p85 and q22 looks like a sanctuary, but that is only an impression.
+
+{"clip":"p85","movement":"From 0 to 2 s a crouching bonobo grabs and pulls the hind leg and rump of a partner standing turned away, then wraps its arms around it, and the two wrestle, tumble and chase through the rest of the clip.","signal":"yes","asking":"Play with me!","confidence":85,"recognised":"no"}
+{"clip":"c62","movement":"At about 0.2 to 0.8 s an adult turns its back to a small youngster and pauses with a hind leg stretched back towards it, and the youngster reaches up, climbs on and is carried off.","signal":"yes","asking":"Climb onto me so I can carry you.","confidence":66,"recognised":"no"}
+{"clip":"q22","movement":"At 0 to 0.1 s a mother standing upright with an infant on her belly holds both hands out and closes them around what looks like a tossed object, then bends down holding it.","signal":"no","asking":"Give me that food.","confidence":35,"recognised":"no"}

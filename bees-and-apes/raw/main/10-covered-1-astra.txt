@@ -1,0 +1,2 @@
+{"clip":"clip_16","movement":"From 0.0 to 4.3 s, the bonobo nearest the fence holds its left arm raised with the wrist bent, moves its right fingers along that forearm and repeatedly turns its head to the right of the screen and back.","pick":"B","subtitle":"unknown","confidence":55,"recognised":"no"}
+{"clip":"clip_19","movement":"At 0.97–1.33 s, a narrow strip of dark fur appears along the lower left edge of the grey box and disappears again, with no distinct gesture visible.","pick":"C","subtitle":"unknown","confidence":25,"recognised":"no"}

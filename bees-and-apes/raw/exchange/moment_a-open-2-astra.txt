@@ -1,0 +1,1 @@
+{"clip":"moment_a","movement":"The daughter walks right across her seated mother's front (0–1.6 s), pauses with one hand cupped, then raises it toward her cheek and turns back toward her mother (3.8–5.6 s).","pick":"E","subtitle":"unknown","next":"The daughter will settle beside her mother, who will remain seated and may begin grooming her.","confidence":25,"recognised":"no"}

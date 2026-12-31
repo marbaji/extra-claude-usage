@@ -1,0 +1,20 @@
+## clip_07 (bonobo)
+- **MOVEMENT:** At the fence, the bonobo rises from a stoop to stand on two legs (0.0–0.8 s) and sweeps its right arm across its body and out to the side (0.2–1.2 s). It then holds the arm up, elbow bent and wrist loose, until the clip ends at 5.2 s.
+- **PICK:** C
+- **SUBTITLE:** "Give me food."
+- **CONFIDENCE:** 88
+- **RECOGNISED:** no
+
+**Why:** The bonobo holds the pose for about four seconds, facing the camera side of the fence and not the other bonobos. It looks like feeding time: the neighbour is eating bananas, and I can see no food in the signaller's hands. Nothing suggests play or an objection to another animal. "Look at this" is the closest rival, but the bonobo isn't indicating any object.
+
+## clip_20 (chimpanzee)
+- **MOVEMENT:** As another chimpanzee climbs the log and stops right behind it, the hunched, resting chimpanzee swings one arm up over its own back, elbow towards the newcomer (2.6–2.9 s). It lowers its head and holds the arm there to the end (4.5 s), while the newcomer bends its face to that arm and back.
+- **PICK:** C
+- **SUBTITLE:** "Let's groom"
+- **CONFIDENCE:** 79
+- **RECOGNISED:** no
+
+**Why:** The resting chimp is the one signalling. Its arm lifts just as the other comes within reach and then stays still, which fits offering a body part to be groomed. Both animals look adult-sized, so being carried is unlikely, and I see no play face and no food being shared. I'm less sure here because the clip ends before any grooming starts, and the arm lift could just be a shift in resting position.
+
+{"clip":"clip_07","movement":"At the fence, the bonobo rises from a stoop to stand on two legs (0.0-0.8 s), sweeps its right arm across its body and out to the side (0.2-1.2 s), then holds it raised with bent elbow and loose wrist, facing the camera side, until the clip ends at 5.2 s.","pick":"C","subtitle":"Give me food.","confidence":88,"recognised":"no"}
+{"clip":"clip_20","movement":"As another chimpanzee stops right behind it on the log, the hunched, resting chimpanzee swings one arm up over its own back with the elbow towards the newcomer (2.6-2.9 s), lowers its head and holds the arm still to the end (4.5 s) while the newcomer bends its face to that arm and back.","pick":"C","subtitle":"Let's groom","confidence":79,"recognised":"no"}

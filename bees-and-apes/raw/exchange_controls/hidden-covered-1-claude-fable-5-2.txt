@@ -1,0 +1,12 @@
+The only candidate signal is a held, open hand by the adult at the very end of the clip, and I can't tell with confidence whether it is a gesture or just her inspecting her own hand, so the subtitle stays "unknown".
+
+- **MOVEMENT:** The adult female sits on the ground looking up and to the right from 0 to about 9.5 s, turns her face forward and down at about 10 s, then at about 11.6 s lifts her right hand to chest height, palm up with fingers spread, and holds it still until the clip ends at 13.5 s. The daughter is never visible.
+- **PICK:** G
+- **SUBTITLE:** unknown
+- **NEXT:** If the held hand is a reach toward the unseen daughter, she comes to the mother and climbs on, and the mother gets up and walks off carrying her; otherwise the mother simply stays seated.
+- **CONFIDENCE:** 33
+- **RECOGNISED:** no
+
+Why G over the others: a mother's still, palm-up hand held toward her young is most often the "climb on, let's go" reach, and nothing in view suggests play, grooming, food or the other meanings. Against it, the hand stays close to her own chest and her head is lowered toward it, which fits looking at her hand or bringing something to her mouth just as well. The hand is static rather than scratching: motion in the hand region never exceeded the camera shake.
+
+{"clip":"moment_e","movement":"Adult female sits looking up and to the right from 0 to about 9.5 s, turns her face forward and down at about 10 s, then at about 11.6 s lifts her right hand to chest height, palm up with fingers spread, and holds it still to the end of the clip at 13.5 s; the daughter is not visible.","pick":"G","subtitle":"unknown","next":"If the held hand is a reach toward the unseen daughter, she comes to the mother and climbs on, and the mother gets up and walks off carrying her; otherwise the mother simply stays seated.","confidence":33,"recognised":"no"}

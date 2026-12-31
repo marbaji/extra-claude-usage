@@ -1,0 +1,2 @@
+{"clip":"clip_08","movement":"At 0.5–2.3 s, the larger bonobo turns toward the smaller seated bonobo, rises and reaches one arm across its lap.","pick":"D","subtitle":"Come on, let's go","confidence":92,"recognised":"no"}
+{"clip":"clip_21","movement":"Throughout 0–14.5 s, the seated bonobo grips the other's trailing foot with both hands and repeatedly tugs it upward and toward itself.","pick":"C","subtitle":"Play with me.","confidence":83,"recognised":"no"}

@@ -1,0 +1,17 @@
+I've finished re-checking all three recordings frame by frame, so here is what I found for and against each first answer.
+
+**m69: first answer kept, low confidence**
+- **For:** A sitting chimpanzee faces forward with one arm held far out to the side. The arm then sweeps down and back in to its own body in one movement. That fits a beckon, or a reach that is drawn back, and the main published meaning of a beckon is "move closer".
+- **Against:** The clip is under one second and starts with the arm already out. No other animal is clearly visible. An arm swing (often "follow"), or simply letting go of a plant, can't be ruled out.
+
+**b39: first answer kept, better supported**
+- **For:** The walking chimpanzee only approaches, and I see no clear gesture from it. The resting one is the one that changes. As the other arrives (from about 2.6 s), it lifts its far arm so the elbow sticks up behind its back. It also turns its head away and holds that pose. The newcomer brings its face right to that spot. This fits presenting a body part for grooming.
+- **Against:** No grooming is seen before the cut, and the arm movement could be a simple shift of posture.
+
+**g47: first answer kept, moderate confidence**
+- **For:** The bonobo sits facing forward with its thighs apart and pink genital skin showing. It looks ahead, brings its hands together briefly, then opens them again. Another animal's head appears at the lower left edge, and the sitter then looks that way. This fits the genitals-forward present, which is almost always a sexual request.
+- **Against:** Bonobos also sit this way at rest, and the hand movement could be idle. I can't tell the sex of either animal, so genital rubbing rather than mating is possible.
+
+{"clip":"m69","verdict":"asking","sentence":"Come closer to me.","confidence":42}
+{"clip":"b39","verdict":"asking","sentence":"Groom me here.","confidence":70}
+{"clip":"g47","verdict":"asking","sentence":"Come here and have sex with me.","confidence":55}

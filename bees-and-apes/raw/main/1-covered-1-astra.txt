@@ -1,0 +1,2 @@
+{"clip":"clip_09","movement":"At 1.0–3.4 s the chimpanzee remains seated against a tree, turning its head from the left to face forward while keeping its limbs still.","pick":"C","subtitle":"unknown","confidence":5,"recognised":"no"}
+{"clip":"clip_10","movement":"At 0–1.5 s and 4.7–5.4 s the seated bonobo moves a curled hand away from its mouth while gripping an overhead branch with the other hand.","pick":"D","subtitle":"unknown","confidence":42,"recognised":"no"}

@@ -1,0 +1,11 @@
+**s39.** Two bonobos close in on each other over open grass beside a log pile. The smaller one stops, turns its back to the camera and stands still while the larger one walks up. I see no distinct gesture, only walking and waiting, so the meaning is a low-confidence guess. The animals are tiny in the frame, which limits detail.
+
+**g47.** A male sits facing another animal, whose head just shows at the lower left edge. His thighs are open and his erection is visible. At about 0.5–1.0 s he lifts both hands and brings them together in front of his groin, palm on palm, while looking ahead with his mouth slightly open. The clap is not on the bonobo list, but the open-legged display strongly suggests a sexual invitation.
+
+**g91.** A bonobo stands on a high branch with its hindquarters towards the open side, and another animal is lower in the tree. It lifts one bent hind leg, sets it back and lowers its rear. It then holds still with the leg bent, which is the moment the yellow ring marks. This looks most like a mother pausing and offering her leg for a youngster to climb on. Leaves and backlight hide much of the body, so it could be something else.
+
+I did not recognise any of the three recordings.
+
+{"clip":"s39","movement":"From about 1 to 4.5 s the smaller bonobo walks out from behind the log pile towards a larger one, then stops, turns its back to the camera and stands still on all fours until the end while the larger one walks up.","signal":"no","asking":"Come along with me.","confidence":15,"recognised":"no"}
+{"clip":"g47","movement":"Sitting with thighs open and erection showing, the male lifts both hands and claps them together in front of his groin at about 0.5-1.0 s while looking at the other animal, then lowers them and waits.","signal":"yes","asking":"Come here and have sex with me.","confidence":66,"recognised":"no"}
+{"clip":"g91","movement":"Standing on a high branch, the bonobo lifts and resets a bent hind leg at about 0.3-1.4 s, then lowers its rear and holds still with the leg bent towards the animal below from about 1.6 to 3.1 s.","signal":"yes","asking":"Climb onto me so I can carry you.","confidence":50,"recognised":"no"}

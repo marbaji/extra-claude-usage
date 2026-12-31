@@ -1,0 +1,1 @@
+{"bearing":167,"subtitle":"food this way","confidence":0.93,"dances_used":6,"comb_angle":136,"how":"I verified 22 waggle runs across six dance bouts in enlarged frames, tracked their forward motion down-right, and added the sun's 31 degrees to the mean comb angle of 136 degrees."}
