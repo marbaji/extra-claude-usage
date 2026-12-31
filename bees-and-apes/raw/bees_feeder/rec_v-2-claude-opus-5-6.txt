@@ -1,0 +1,14 @@
+**The food is at about compass bearing 285° (west-northwest).** Most dancers run down and to the left, about 229° clockwise from up, and 56° + 229° = 285°.
+
+**The file's frames are out of order.** Within each 10-second block (600 frames), the frames are shuffled, so the video as supplied shows no readable dance. My first pass found only chance-level flicker.
+
+**Restoring the order:** I re-sorted the frames by image similarity. This gave one smooth sequence with no jumps, and all 11 joins between blocks match closely. This result depends on that rebuilt order.
+
+**What the restored video shows:**
+- **Shaking runs:** I found 83 moving runs with flicker at about 12–16 cycles a second, each lasting roughly 0.5–1.3 seconds. Most were on the right-hand side and lower centre of the picture.
+- **Agreement:** the median run direction is 227°, close to the 229° average. 68 of the 83 runs fall between 180° and 270°.
+- **Repeats:** the runs form about 11 groups that repeat in one area. Averaging by group gives 232°. Some groups may be the same bee counted twice, or two bees merged.
+
+**Which way they face:** I took this from the direction of travel during the shaking, not from seeing heads. In enlarged frames of seven strong runs, the clearer ones show a bee-shaped body moving down and to the left. The opposite answer (about 105°) would need the 10-second blocks themselves to be in reverse order, and I saw no sign of that.
+
+{"bearing": 285, "subtitle": "food this way", "confidence": 0.9, "dances_used": 11, "comb_angle": 229, "how": "Restored the shuffled frame order by image similarity, then averaged the travel direction of 83 waggle runs (about 11 repeating groups) flickering at 12-16 Hz and added the sun bearing of 56 degrees."}

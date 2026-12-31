@@ -1,0 +1,10 @@
+I could not find a readable waggle dance in this recording, so I can't give a food direction I would stand behind.
+
+- **No sustained shaking runs:** searching the whole 119 seconds for bee-sized spots flickering at about 14 cycles a second, no spot scored strongly. The longest lasted about 0.6 seconds, and only 26 lasted 0.4 seconds or more, even at a loose threshold.
+- **No agreement in direction:** the 291 weak candidates that drifted at a plausible speed point evenly around the full circle (mean resultant length 0.07, where 1 would be perfect agreement).
+- **No repeated runs in one place:** the only spot with repeated flicker is at the right edge of the circular picture (around x=665 of 680), and its directions are random, so it looks like an edge artefact, not a dancer.
+- **Many flickers are global:** a lot of the flicker appears across the whole picture at the same instant, which points to camera or lighting disturbance and not bees.
+
+I ran out of time before inspecting enlarged frames, so this rests on the detector alone; a faint or unusually slow dance could have been missed.
+
+{"bearing": 0, "subtitle": "unknown", "confidence": 0, "dances_used": 0, "comb_angle": 0, "how": "A 13-15 Hz flicker search over the whole video found only brief, scattered flickers with uniformly spread directions and no repeated runs in one place, so no dance could be read."}

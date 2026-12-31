@@ -1,0 +1,16 @@
+**Best estimate: the food is roughly due north, at a compass bearing of about 359°, but this is only moderately supported.**
+
+I detected spots flickering at about 14 cycles a second, linked them into runs, and measured which way each flickering spot travelled. Almost all candidates sit in one patch in the upper middle of the comb, around x 350–400, y 80–170.
+
+The candidate runs split into two groups:
+
+| Group | Runs | Travel direction (clockwise from up) | Implied food bearing |
+|---|---|---|---|
+| Upward | 8 | about 352° (range 330°–17°) | about 359° |
+| Leftward / down-left | 7 | about 245° (range 219°–275°) | about 252° |
+
+I chose the upward group because it holds the strongest detection (frames 3328–3389, about 33 px of travel) and the longer displacements. Its movement axis also matches its travel direction in 7 of the 8 runs, which is less true of the leftward group.
+
+The enlarged frames I checked were too blurry to confirm the bee's head direction by eye, so the facing direction rests on travel of the flicker spot alone. The leftward group is nearly as large and could be a second dance or the real one; I ran out of time before settling that.
+
+{"bearing": 359, "subtitle": "food this way", "confidence": 0.45, "dances_used": 8, "comb_angle": 352, "how": "Detected 14 Hz flicker spots, linked them into runs, and averaged the travel direction of the 8 mutually consistent upward runs (a competing group of 7 runs points about 245 degrees clockwise from up)."}

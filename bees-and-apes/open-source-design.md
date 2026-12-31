@@ -44,7 +44,7 @@ One text file per movement, one folder per species. Every field is required; "no
 - **When it does not apply:** without the time and place, there is no compass direction, because the angle is read against the sun.
 - **Example:** Movie S1 of doi.org/10.1073/pnas.2518687123 (CC BY).
 - **Points to draw:** head to tail during the run, and a vertical line; the angle between them.
-- **Test passed:** the study's own software, average error 2.92 degrees with a spread of 7.37. General AI, told the rule (pilot, December 2026): 15 of 15 answers within 19 degrees of a feeder, all from one recording; 10 of 10 within 15 degrees of a scientist's reading on other videos. A random bearing is within 15 degrees 1 time in 12. It also gave directions where scientists had marked no dance.
+- **Test passed:** the study's own software, average error 2.92 degrees with a spread of 7.37. General AI, told the rule (pilot, December 2026): 25 of 25 answers from three models within 21 degrees of a feeder, all from one recording; 29 of 30 within 30 degrees of the scientists' reading on other videos, 27 of 30 within 15. A random bearing is within 15 degrees 1 time in 12. All three also gave directions where scientists had marked no dance.
 
 ### 2. African savannah elephant: trunk fling
 - **Animal:** *Loxodonta africana*, Addo and Marakele parks, South Africa.

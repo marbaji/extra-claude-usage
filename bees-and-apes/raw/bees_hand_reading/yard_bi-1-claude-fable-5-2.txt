@@ -1,0 +1,10 @@
+The food is roughly due east, at about compass bearing 84°. Most runs point down and to the right on the comb, averaging about 123° clockwise from up, and 321° + 123° = 444°, which is 84°.
+
+- **Detection:** I looked for bee-sized spots flickering at about 11–15 cycles a second and linked them into runs. That gave 16 runs of 1.7 s or longer, from three spots on the comb.
+- **Direction:** I took the heading from which way the flickering spot drifted during each run, which settles the two-opposite-answers problem by travel direction.
+- **Agreement:** The bottom spot (10 runs) averages about 106°, the top spot (4 runs) about 149°, and the middle spot (2 runs, early in the recording) about 158°. Individual runs range from 75° to 180°, so the spread is wide but all on the same side.
+- **Visual check:** I looked at enlarged frames for two runs only. In both, a blurred bee sits at the flicker spot and moves along the fitted direction, but the frames are too soft to make out the head, so facing direction is not confirmed by eye.
+
+The drift is slow, about one bee length over a run lasting around 4 s, which is slower than I would expect for a waggle run. Weighting each spot equally instead of each run would give about 99° rather than 84°.
+
+{"bearing": 84, "subtitle": "food this way", "confidence": 0.6, "dances_used": 16, "comb_angle": 123, "how": "Detected 11-15 Hz bee-sized flicker, linked it into 16 runs at three comb spots, took each run's heading from the drift of the flicker centroid (mean 123 degrees clockwise from up), and added the sun bearing of 321."}

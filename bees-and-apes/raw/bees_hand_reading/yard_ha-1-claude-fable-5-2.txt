@@ -1,0 +1,12 @@
+Wrapping up: the detection and direction check are done, so here is the answer.
+
+**The food is at roughly compass bearing 284° (west-north-west).** The dancers' shaking runs point almost straight down the comb, about 173° clockwise from up, and 111° + 173° = 284°.
+
+- **Detection:** I looked for bee-sized spots flickering at 12.5–15.5 Hz and linked them into runs. 19 runs were long enough to give a direction (at least 0.7 s and 8 px of travel).
+- **Agreement:** those runs are tightly aligned (circular mean 170–173°, median 176°, concentration 0.94). They come from about three separate spots on the comb, around (525, 500), (620, 455) and (320, 500) in pixel coordinates.
+- **Which way along the axis:** the flickering spot drifts downward during each run, and later runs start again from nearly the same place at the main spot. So the dancer travels down while shaking and returns up without shaking.
+- **Visual check:** in enlarged frames of the run at 92.8–95.3 s, a motion-blurred bee slides slowly downward. I could not make out head versus tail in the frames, so the facing direction rests on travel direction, not on seeing the head.
+
+The measured drift was slower than I would expect for a waggle run (about 8 px/s against a 20–25 px bee), likely because of smoothing in the tracker; it does not change the direction.
+
+{"bearing": 284, "subtitle": "food this way", "confidence": 0.75, "dances_used": 3, "comb_angle": 173, "how": "Detected 12.5-15.5 Hz bee-sized flicker spots, linked them into 19 runs at about three comb locations, and took the consistent downward drift of the flicker during runs (about 173 degrees clockwise from up) plus the sun bearing of 111 degrees."}

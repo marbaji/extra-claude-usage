@@ -1,0 +1,13 @@
+I recommend food at about 109° (east-southeast), from dances pointing about 25° clockwise of straight up on the comb.
+
+**How I found the runs:** I searched the whole video for bee-sized spots flickering at 12–16 cycles a second and kept those that lasted and could be tracked. That gave 19 shaking runs.
+
+**Main group:** 14 of the 19 runs drift up and slightly right, between about 0° and 47°, averaging about 23–25°. They come from several places on the comb, most of them right of centre.
+
+**Which way they face:** The shaking bees move steadily up and to the right, at up to about 16 pixels a second. In enlarged frames and motion-aligned averages, the broad, blurred abdomen is at the lower end of the body. Both signs point upward, which rules out the opposite answer.
+
+**Runs that disagree:** Four runs on the left and lower part of the comb point about 65–87° clockwise from up, with bodies tilted the same way. They probably advertise a different site, at a bearing of roughly 150–170°. One more run, on the right side, had an unreliable drift direction, so I left it out.
+
+**Result:** 84° (sun) + 25° (comb angle) = 109°. Individual runs scatter by about 15°. I counted runs rather than individual bees, because one bee may account for several runs.
+
+{"bearing": 109, "subtitle": "food this way", "confidence": 0.8, "dances_used": 14, "comb_angle": 25, "how": "Detected 12-16 Hz bee-sized flicker, tracked the forward drift of 19 shaking runs, checked facing in enlarged and motion-aligned frames, and averaged the 14 runs in the dominant group before adding the sun bearing of 84 degrees."}

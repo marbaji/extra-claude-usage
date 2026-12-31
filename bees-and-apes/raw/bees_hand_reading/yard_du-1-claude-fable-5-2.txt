@@ -1,0 +1,13 @@
+Verified the candidates on enlarged frames; the blurred (shaking) bee travels up and to the left in each run I checked, so I'm finalising.
+
+**Answer: the food is roughly east, at about compass bearing 100°.**
+
+- **Detection:** I measured the 13–15 Hz brightness flicker in half-second windows over the whole video and linked bee-sized flicker spots that persisted and drifted into waggle runs.
+- **Runs used:** 27 runs lasting at least about a second, from about four spots on the comb (left-centre, lower-left, upper-left and bottom).
+- **Direction:** the travel direction of the flicker spot during each run gives a mean of about 314° clockwise from up (median about 317°), with strong agreement (resultant length 0.86). Most runs fall between 280° and 357°; two outliers point near 230°.
+- **Visual check:** in enlarged frames of three of the strongest runs, the blurred dancer moves up/up-left across the run, which settles the two-way ambiguity in favour of travel toward the upper left.
+- **Conversion:** 145° (sun) + 315° (run angle) = 460°, i.e. 100°.
+
+The spread between individual runs is about ±25°, so the bearing is good to roughly 15–20°, not to a few degrees. I did not refine the headings beyond the travel direction of the flicker spot, for example from body orientation.
+
+{"bearing": 100, "subtitle": "food this way", "confidence": 0.7, "dances_used": 27, "comb_angle": 315, "how": "Detected 13-15 Hz flicker blobs in half-second windows, linked them into 27 waggle runs across about four comb locations, took the travel direction of each run (circular mean about 315 deg clockwise from up, confirmed up-left on enlarged frames) and added the sun bearing of 145 deg."}

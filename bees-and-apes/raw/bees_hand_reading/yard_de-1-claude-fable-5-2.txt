@@ -1,0 +1,13 @@
+**Best estimate: the food is at compass bearing about 154° (south-southeast).**
+
+- **Detection:** I looked for 13–15 Hz brightness flicker in bee-sized spots and followed each spot frame by frame while it shook.
+- **Runs used:** 13 shaking runs lasted long enough and drifted far enough (13 px or more) to give a direction. They come from three areas of the comb, most of them from the upper-right cluster.
+- **Direction on the comb:** all 13 runs travel leftward, between 222° and 323° clockwise from up. The average is about 261° and the median 256°.
+- **Conversion:** 253° (sun) + 261° (run direction) = 514°, which is 154° on the compass.
+
+Two caveats:
+
+- **Visual check was inconclusive.** The enlarged frames were too blurry for me to see which way the dancers' heads point. The sign of the direction therefore rests only on which way the flickering spot travelled during each run.
+- **The spread is wide.** Individual runs differ from the average by roughly ±30°, so the average is supported by agreement across runs rather than by any single clean dance.
+
+{"bearing": 154, "subtitle": "food this way", "confidence": 0.55, "dances_used": 13, "comb_angle": 261, "how": "Tracked 13-15 Hz flicker spots frame by frame, took the travel direction of 13 longer shaking runs (all leftward, circular mean 261 degrees clockwise from up) and added the sun bearing of 253 degrees; facing could not be confirmed by eye in enlarged frames."}

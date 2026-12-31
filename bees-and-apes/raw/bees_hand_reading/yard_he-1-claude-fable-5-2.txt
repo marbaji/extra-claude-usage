@@ -1,0 +1,21 @@
+**Food is at roughly compass bearing 155° (south-south-east).**
+
+- **Detection:** I measured 13–15 Hz brightness flicker in bee-sized spots and linked the spots over time. That gave 31 clean shaking runs (lasting 0.7 s or more, drifting 4–30 px/s, flicker well above the slower-motion background).
+- **Direction:** I took each run's heading from the way the flicker spot travelled, which settles the two-opposite-answers problem without relying on the body axis. 28 of the 31 runs point down-right, and the circular mean is 120–126° clockwise from up (median 123°, concentration 0.88).
+- **Agreement across dancers:** the runs repeat at several separate spots on the comb, and most of those spots agree.
+
+| Spot (x, y in px) | Runs | Mean run angle |
+|---|---|---|
+| 595, 485 | 5 | 141° |
+| 390, 475 | 10 | 107° |
+| 180, 465 | 4 | 125° |
+| 275, 435 | 3 | 142° |
+| 650, 380 (at the picture edge, noisy) | 5 | 162° |
+| 360, 305 | 1 | 71° |
+
+- **Bearing:** sun at 31° plus a comb angle of about 124° gives about 155°.
+- **Visual check:** the enlarged frames I pulled for three runs were too blurry to confirm the facing direction by eye. The direction therefore rests on the travel measurement and the agreement between dancers, not on a visual confirmation.
+
+The spots spread from about 107° to 141° in comb angle, so I would stand behind 155° to within about 30°, not to within a few degrees.
+
+{"bearing": 155, "subtitle": "food this way", "confidence": 0.7, "dances_used": 31, "comb_angle": 124, "how": "Tracked bee-sized 13-15 Hz flicker spots and took each run's travel direction; 31 runs at about six comb locations average about 124 degrees clockwise from up, added to the sun bearing of 31 degrees."}

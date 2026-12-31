@@ -1,0 +1,20 @@
+The food that most of the dancers point to is at about compass bearing 85°, just north of due east.
+
+**Runs found:** I used 15 long shaking runs of about 3 to 6 seconds each, all flickering at 13–15 cycles a second. They came from two areas of the comb, probably only two to four different bees. I left out one weaker flicker because it barely moved.
+
+**Which way they face:** Two signs agree that the dancers face right and downward:
+- In every run the shaking spot drifted that way, by about 14–40 pixels.
+- The shaking is widest at the upper-left end of the body and narrows toward the lower right. That fits a swinging abdomen at the back and the head in front.
+
+**Angle:** The runs average about 124° clockwise from up. Adding the sun's bearing gives 321 + 124 = 445, which is 85° after subtracting 360.
+
+**Uncertainty:** Single runs range from 86° to 174°, and the two areas differ:
+
+| Area of comb | Runs | Average angle from up | Food bearing |
+|---|---|---|---|
+| Lower | 9 | about 108° | about 69° |
+| Upper | 6 | about 148° | about 109° |
+
+I treated this as scatter around one food source, but two separate sources are possible. Both averages lie within about 25° of the combined answer.
+
+{"bearing": 85, "subtitle": "food this way", "confidence": 0.75, "dances_used": 15, "comb_angle": 124, "how": "Detected 13-15 Hz flicker spots, tracked 15 long waggle runs, and averaged their forward drift directions, with facing checked against the body shape and shaking pattern in enlarged frames."}

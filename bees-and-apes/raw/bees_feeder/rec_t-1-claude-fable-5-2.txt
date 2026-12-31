@@ -1,0 +1,13 @@
+Detection and tracking are done; I'm wrapping up with the answer now.
+
+**Answer: the food is at about compass bearing 263° (roughly west), within about 30°.**
+
+- **Detection:** I mapped 13–15 Hz brightness flicker over the whole recording and linked bee-sized flicker spots into short tracks, giving 49 candidate shaking runs.
+- **Direction:** the facing direction was taken from which way each flicker spot drifted during the run. 37 of the 49 runs travel within 30° of straight up, and none travel downward (90°–240° is empty).
+- **Average:** the circular mean run direction is about 355° clockwise from up (358° unweighted, 353° weighted by distance travelled). The runs form one cluster from about 300° to 45°.
+- **Bearing:** sun at 268° plus a run angle of −5° gives 263°.
+- **Repeated dances:** many runs recur at the same spots, for example around (540, 530) and (640, 210) in the picture, which fits dancers repeating the same run.
+
+The enlarged frames did not settle it by eye: the bees look elongated roughly up–down in the four spots I cropped, but I could not see head from tail. The up-versus-down choice therefore rests on the drift direction alone. The 49 tracks are individual runs, not 49 separate dancers, and some may be flicker that is not a dance.
+
+{"bearing": 263, "subtitle": "food this way", "confidence": 0.7, "dances_used": 49, "comb_angle": 355, "how": "Mapped 13-15 Hz flicker, tracked bee-sized flicker spots, and took the circular mean of their drift directions (about 355 deg clockwise from up, none downward), then added the sun bearing of 268."}

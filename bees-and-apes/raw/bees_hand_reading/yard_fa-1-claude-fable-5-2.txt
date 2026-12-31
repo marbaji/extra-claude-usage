@@ -1,0 +1,13 @@
+**Answer: the food is roughly east-southeast, at about compass bearing 118°.** I could not confirm the dancers by eye, so treat it as a moderately supported estimate.
+
+- **Method:** I measured 13–16 Hz brightness flicker across the whole recording, tracked the flickering spots, and took each spot's direction of travel as the run direction (which also settles which of the two opposite directions it is).
+- **Result:** seven runs drift up and to the right, at 16°, 18°, 32°, 37°, 48°, 53° and 61° clockwise from up. Their duration-weighted mean is about 34°, and 84° + 34° = 118°.
+- **Where:** five of the seven are in one area (around x 420–465, y 250–300), at 33 s, 50 s, 53 s, 58 s, 94 s and 111 s, which fits a dancer repeating her run in one place. The other two are single runs elsewhere.
+- **Other detections:** three more runs point nearly straight up (343°–0°). I left them out; including them would pull the mean to about 25° and the bearing to about 109°.
+
+Reasons for caution:
+- **Visual check inconclusive:** in the enlarged frames I could not clearly pick out a shaking bee or see which way she faces, so the direction rests on flicker drift alone.
+- **Static bright spot:** there is a fixed bright spot at about (431, 267), right in the main dance area. It probably boosts the flicker signal there and could bias the drift direction.
+- **Spread:** the runs span 16° to 61°, so the bearing is good to perhaps ±20°.
+
+{"bearing": 118, "subtitle": "food this way", "confidence": 0.5, "dances_used": 7, "comb_angle": 34, "how": "Tracked 13-16 Hz flicker blobs and took the duration-weighted mean travel direction of seven waggle-like runs (16-61 degrees clockwise from up), then added the sun bearing of 84 degrees; visual confirmation of the dancers was inconclusive."}

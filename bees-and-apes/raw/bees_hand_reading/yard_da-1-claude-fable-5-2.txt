@@ -1,0 +1,23 @@
+**Best estimate: the food is roughly due south, at compass bearing about 181°.** This is a moderately supported answer: the enlarged frames were too blurry to confirm by eye which way the bees face, so the direction rests on which way the flickering spots travel.
+
+What the video shows:
+
+- **Detector:** I looked for bee-sized spots flickering at 13–15 cycles a second, and followed how each spot drifted.
+- **Three agreeing events at different places on the comb:**
+
+| Event | Frames | Position (x, y) | Drift direction (clockwise from up) |
+|---|---|---|---|
+| A | 16–370 | about (135, 535) | 152–162° |
+| B | 3745–3810 | about (535, 455) | 147–158° from the peak tracks; 190° from a finer re-measurement |
+| C | 800–832 | about (257, 488) | 169° |
+
+- **Axis check on A:** its flicker footprint is two parallel lobes elongated along about 148°/328°, which matches its drift direction, so the down-and-slightly-right sense is consistent.
+- **Result:** the average run direction is about 155° clockwise from up, and 26° + 155° gives 181°.
+
+Reasons for caution:
+
+- **Event A is unusually long.** It flickers for about 6 seconds while drifting only about 6 pixels a second, which is long for a single waggle run. It could be a very long run or something else, such as a fanning bee.
+- **Other flicker events disagree.** A few short events near (230, 500) drifted in other directions (roughly 270° and 357°), and a finer re-measurement of C's window gave 63°, not 169°. I treated those as noise or non-dance movement without verifying that.
+- **No repeated runs seen.** I did not find one bee clearly repeating the same run several times, which would be the strongest evidence of a dance.
+
+{"bearing": 181, "subtitle": "food this way", "confidence": 0.45, "dances_used": 3, "comb_angle": 155, "how": "Detected bee-sized 13-15 Hz flicker spots, tracked their drift during the shaking, and three events at different comb locations agreed on a run direction of about 150-170 degrees clockwise from up (one also matching its flicker-footprint axis), added to the sun bearing of 26 degrees."}

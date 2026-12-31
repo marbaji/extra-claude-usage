@@ -1,0 +1,10 @@
+**The food is at roughly compass bearing 12°, just east of north, almost directly toward the sun.**
+
+- **Detection:** I looked for 13–15 Hz brightness flicker in bee-sized spots and linked the spots over time into 71 shaking runs of 0.4–0.8 s, spread over several areas of the comb.
+- **Direction:** the travel direction of each flickering spot gives the way the dancer is heading, which settles the two-opposite-answers problem. The average is 356° clockwise from up (about 4° left of straight up), and the runs agree strongly (circular concentration 0.82).
+- **Bearing:** 16° (sun) − 4° = 12°.
+- **Visual check:** enlarged frames of three runs show an elongated bee, body close to vertical, moving up the picture during the shaking.
+
+Individual runs are noisy: only 42 of the 71 fall within 30° of the average, because many are short with small displacement. Keeping only the longer-displacement runs moves the average to between 346° and 354°, so the bearing sits somewhere around 2° to 12°. I did not separate the runs into individual dancers or check for a second, minority direction.
+
+{"bearing": 12, "subtitle": "food this way", "confidence": 0.7, "dances_used": 71, "comb_angle": 356, "how": "Detected 13-15 Hz flicker spots, linked them into 71 waggle runs, took the circular mean of their drift direction (356 deg clockwise from up, spot-checked in enlarged frames) and added the sun bearing of 16 deg."}

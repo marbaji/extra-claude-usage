@@ -1,0 +1,10 @@
+Most of the dancers point to food at a bearing of about 294° (west-northwest). Their waggle runs head almost straight down the comb.
+
+- **Detection:** I searched the video for bee-sized spots flickering at 12–15 cycles per second and followed them over time. The strongest ones lasted about 1 to 3.7 seconds and drifted slowly forward, as waggle runs do.
+- **Direction of travel:** I measured 18 of these runs, from several places on the dance floor and spread through the recording. All 18 drifted downward, at angles between 140° and 208° clockwise from up. The average is about 182° unweighted, or 185° when longer runs count more, so I used 183°.
+- **Check by eye:** I enlarged frames from the six strongest runs. In five of them a bee moves steadily down the comb with the bright, broad abdomen at the top and the narrower front end below. That rules out the opposite (upward) answer. The sixth is at the edge of the picture and hard to see.
+- **Conversion:** sun at 111° + run angle of 183° = 294°.
+
+The 18 are separate runs, not 18 different bees, because some dancers probably repeat. Individual runs also scatter by about 20°, which is normal for this kind of dance.
+
+{"bearing": 294, "subtitle": "food this way", "confidence": 0.93, "dances_used": 18, "comb_angle": 183, "how": "Tracked 12-15 Hz bee-sized flicker spots, averaged the drift direction of 18 waggle runs (all downward, facing checked in enlarged frames), and added the sun bearing of 111 degrees."}

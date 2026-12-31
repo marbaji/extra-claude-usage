@@ -1,0 +1,10 @@
+Most of the dancers point to food at about compass bearing 318°, roughly north-west.
+
+- **Detection:** I scanned the whole video for bee-sized spots flickering at 13–14.5 cycles a second and linked them into tracks.
+- **Direction:** The 18 longest tracks that also moved forward drift up and to the left, averaging about 312° clockwise from up, with very little scatter (agreement 0.96 out of 1). Some of these are two detections of the same run, so there are fewer than 18 separate runs. The 11 longest of these average 311°.
+- **Which way she faces:** I enlarged frames from four of the runs. In the three longer ones the same bee moves steadily up and to the left. Where her body is clear, the darker head end leads and the bright abdomen trails, which rules out the opposite answer.
+- **Number of dances:** The runs repeat through the recording in about three places. I count that as roughly three dances, though I did not follow individual bees between runs.
+
+Compass bearing: 311° + 7° (sun) = 318°.
+
+{"bearing": 318, "subtitle": "food this way", "confidence": 0.93, "dances_used": 3, "comb_angle": 311, "how": "Detected 13-14.5 Hz bee-sized flicker, tracked its forward drift over the long repeated waggle runs (about 311 degrees clockwise from up), confirmed heading in enlarged frames, and added the sun bearing of 7 degrees."}
