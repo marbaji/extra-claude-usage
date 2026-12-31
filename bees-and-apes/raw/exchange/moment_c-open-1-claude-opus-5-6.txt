@@ -1,0 +1,14 @@
+- **MOVEMENT:** Riding on her mother's back, the daughter reaches round and lays her hand over her mother's brow and eye at about 1.5–1.7 s, then moves it forward over the eye again at about 4.1–4.5 s, once the mother has turned round and is standing still.
+- **PICK:** H
+- **SUBTITLE:** "Come on, let's go."
+- **NEXT:** The mother walks off on all fours, probably to the right, the way she now faces, with the daughter still riding on her back.
+- **CONFIDENCE:** 92
+- **RECOGNISED:** I don't recognise the footage itself, but the behaviour matches a published case I know. It is the "hand-on-eye" gesture that a young female, Lindsay, used on her mother, Beryl, at Ngogo, Uganda (van Boekholt, Wilkinson and Pika, 2024). This is from memory, not a search, and it raised my confidence, so don't treat this as a blind reading.
+
+**Why H:** The mother sits at first, then stands up at about 1 s as the daughter climbs on. With the camera's movement removed, the mother stays in one spot from about 4.0 s to the end. During that pause the daughter slides her hand from her mother's cheek to her eye.
+
+**Main doubt:** The daughter could simply be holding on for balance. That fits the first touch, just after the mother stands up, but not the second, when the mother is still. I saw no picking through hair that would suggest grooming, and no sign of play, though leaves hide much of the daughter's face.
+
+I left my extracted frames and enlarged crops in a `work` subfolder, which you can delete.
+
+{"clip":"moment_c","movement":"Riding on her mother's back, the daughter reaches round and lays her hand over her mother's brow and eye at about 1.5-1.7 s, then moves it forward over the eye again at about 4.1-4.5 s, once the mother has turned round and is standing still.","pick":"H","subtitle":"Come on, let's go.","next":"The mother walks off on all fours, probably to the right, with the daughter still riding on her back.","confidence":92,"recognised":"not the footage itself; behaviour matches the hand-on-eye gesture in van Boekholt, Wilkinson and Pika 2024 (Ngogo; Beryl and Lindsay)"}

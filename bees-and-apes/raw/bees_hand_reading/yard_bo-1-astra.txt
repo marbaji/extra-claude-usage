@@ -1,0 +1,1 @@
+{"bearing":0,"subtitle":"unknown","confidence":0,"dances_used":0,"comb_angle":0,"how":"The 60 fps video repeats each image for 20 frames, leaving only three distinct views per second, too few to resolve the waggle or verify consistent dance directions in enlarged frames."}

@@ -1,0 +1,483 @@
+{
+ "TEST-741-002-01": {
+  "file": "ex01",
+  "t0": 285.92,
+  "t1": 287.2,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "before": "",
+  "after": ""
+ },
+ "TEST-343-036-01": {
+  "file": "ex03",
+  "t0": 312.0,
+  "t1": 320.96,
+  "samefile": true,
+  "lskip": 2,
+  "rskip": 12,
+  "before": "who knows",
+  "after": "contributed to the cia GAP cia gets money as we know cause"
+ },
+ "DEV-343-036-01": {
+  "file": "ex03",
+  "t0": 242.64000000000001,
+  "t1": 245.2,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "before": "",
+  "after": ""
+ },
+ "DEV-343-036-02": {
+  "file": "ex03",
+  "t0": 249.28,
+  "t1": 260.64,
+  "samefile": true,
+  "lskip": 1,
+  "rskip": 5,
+  "before": "some",
+  "after": "sure enough that's exactly what"
+ },
+ "TEST-779-002-01": {
+  "file": "ex04",
+  "t0": 138.24,
+  "t1": 140.4,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 4,
+  "before": "",
+  "after": "there weren't any neither"
+ },
+ "TEST-779-002-02": {
+  "file": "ex04",
+  "t0": 875.52,
+  "t1": 878.96,
+  "samefile": true,
+  "lskip": 1,
+  "rskip": 7,
+  "before": "uh",
+  "after": "it's done huh if they GAP paper"
+ },
+ "TEST-779-002-03": {
+  "file": "ex04",
+  "t0": 893.6,
+  "t1": 895.92,
+  "samefile": true,
+  "lskip": 1,
+  "rskip": 4,
+  "before": "uh",
+  "after": "that publicly no he"
+ },
+ "TEST-779-002-04": {
+  "file": "ex04",
+  "t0": 1185.36,
+  "t1": 1186.16,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 1,
+  "before": "",
+  "after": "let"
+ },
+ "TEST-779-002-05": {
+  "file": "ex04",
+  "t0": 1186.6399999999999,
+  "t1": 1187.6,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "before": "",
+  "after": ""
+ },
+ "TEST-779-002-06": {
+  "file": "ex04",
+  "t0": 1365.6000000000001,
+  "t1": 1375.68,
+  "samefile": true,
+  "lskip": 5,
+  "rskip": 0,
+  "before": "ford do you think so",
+  "after": ""
+ },
+ "TEST-779-002-07": {
+  "file": "ex04",
+  "t0": 1375.2,
+  "t1": 1377.44,
+  "samefile": true,
+  "lskip": 14,
+  "rskip": 1,
+  "before": "with patman connally can't be sent up there GAP connally if anybody can do",
+  "after": "patman",
+  "note": "left side widened: 14 printed words before the gap were skipped by the locator"
+ },
+ "TEST-779-002-08": {
+  "file": "ex04",
+  "t0": 1416.32,
+  "t1": 1423.28,
+  "samefile": true,
+  "lskip": 13,
+  "rskip": 4,
+  "before": "jerry has really got to lead on this he's got to be really",
+  "after": "jerry should damn it"
+ },
+ "TEST-779-002-09": {
+  "file": "ex04",
+  "t0": 1520.08,
+  "t1": 1523.68,
+  "samefile": true,
+  "lskip": 7,
+  "rskip": 0,
+  "before": "the the good thing it really hasn't",
+  "after": ""
+ },
+ "TEST-779-002-10": {
+  "file": "ex04",
+  "t0": 1925.8400000000001,
+  "t1": 1926.6400000000003,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "before": "",
+  "after": ""
+ },
+ "DEV-779-002-01": null,
+ "DEV-779-002-02": {
+  "file": "ex04",
+  "t0": 1052.48,
+  "t1": 1054.8,
+  "samefile": true,
+  "lskip": 4,
+  "rskip": 8,
+  "before": "that some of them",
+  "after": "i want the most i want the most"
+ },
+ "DEV-779-002-03": {
+  "file": "ex04",
+  "t0": 1102.56,
+  "t1": 1109.76,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "before": "",
+  "after": ""
+ },
+ "TEST-421-018-01": {
+  "file": "ex13",
+  "t0": 308.16,
+  "t1": 321.28,
+  "samefile": true,
+  "lskip": 12,
+  "rskip": 14,
+  "before": "well maybe they maybe they contemplate it but they say there's going",
+  "after": "i know that's right they think that that's already understood yeah uh i mean"
+ },
+ "TEST-421-018-02": {
+  "file": "ex13",
+  "t0": 466.71999999999997,
+  "t1": 468.96,
+  "samefile": true,
+  "lskip": 6,
+  "rskip": 1,
+  "before": "jeb magruder sloan chuck colson's secretary",
+  "after": "before"
+ },
+ "TEST-421-018-03": {
+  "file": "ex13",
+  "t0": 501.6,
+  "t1": 506.4,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "note": "placed by hand from neighbouring words; key words not visible in the recogniser output"
+ },
+ "TEST-421-018-04": {
+  "file": "ex13",
+  "t0": 522.8000000000001,
+  "t1": 536.32,
+  "samefile": true,
+  "lskip": 27,
+  "rskip": 4,
+  "before": "oh yeah uh dwight for example now wants a lawyer uh uh kalmbach has hired himself a lawyer colson has retained a lawyer and now that we've",
+  "after": "enough to know that"
+ },
+ "TEST-421-018-05": {
+  "file": "ex13",
+  "t0": 934.72,
+  "t1": 942.24,
+  "samefile": true,
+  "lskip": 9,
+  "rskip": 0,
+  "before": "relied not on dean alone but on corroborated evidence",
+  "after": ""
+ },
+ "TEST-421-018-06": {
+  "file": "ex13",
+  "t0": 1611.92,
+  "t1": 1614.24,
+  "samefile": true,
+  "lskip": 1,
+  "rskip": 8,
+  "before": "you",
+  "after": "knock the hell out of him don't you"
+ },
+ "TEST-421-018-07": {
+  "file": "ex13",
+  "t0": 1617.4399999999998,
+  "t1": 1619.04,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "before": "",
+  "after": ""
+ },
+ "TEST-421-018-08": {
+  "file": "ex13",
+  "t0": 1716.8000000000002,
+  "t1": 1723.84,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 16,
+  "before": "",
+  "after": "i was talking outside with bob about henry petersen uh we just have to have somebody"
+ },
+ "TEST-421-018-09": {
+  "file": "ex13",
+  "t0": 2116.7999999999997,
+  "t1": 2128.32,
+  "samefile": true,
+  "lskip": 10,
+  "rskip": 9,
+  "before": "uh you uh you must feel that's uh is enough",
+  "after": "now let's let's try another let's try another concommitant"
+ },
+ "DEV-421-018-01": {
+  "file": "ex13",
+  "t0": 902.48,
+  "t1": 909.5200000000001,
+  "samefile": true,
+  "lskip": 2,
+  "rskip": 2,
+  "before": "that uh",
+  "after": "could he"
+ },
+ "DEV-421-018-02": {
+  "file": "ex13",
+  "t0": 1055.12,
+  "t1": 1056.72,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 1,
+  "before": "",
+  "after": "huh"
+ },
+ "DEV-421-018-03": {
+  "file": "ex13",
+  "t0": 1108.1599999999999,
+  "t1": 1114.16,
+  "samefile": true,
+  "lskip": 4,
+  "rskip": 6,
+  "before": "sentenced on friday yeah",
+  "after": "then i wouldn't get into that"
+ },
+ "DEV-421-018-04": {
+  "file": "ex13",
+  "t0": 1855.36,
+  "t1": 1860.56,
+  "samefile": true,
+  "lskip": 3,
+  "rskip": 5,
+  "before": "is the answer",
+  "after": "say uh i want to"
+ },
+ "DEV-421-018-05": {
+  "file": "ex13",
+  "t0": 1980.16,
+  "t1": 1983.2,
+  "samefile": true,
+  "lskip": 7,
+  "rskip": 0,
+  "before": "he cannot believe the trial was conducted",
+  "after": ""
+ },
+ "TEST-422-033-01": {
+  "file": "ex16",
+  "t0": 1465.28,
+  "t1": 1466.8,
+  "samefile": true,
+  "lskip": 1,
+  "rskip": 0,
+  "before": "substantive",
+  "after": ""
+ },
+ "TEST-422-033-02": {
+  "file": "ex16",
+  "t0": 2075.48,
+  "t1": 2076.28,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 2,
+  "before": "",
+  "after": "executive session"
+ },
+ "TEST-422-033-03": {
+  "file": "ex16",
+  "t0": 2589.04,
+  "t1": 2590.16,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "before": "",
+  "after": ""
+ },
+ "TEST-423-003-01": {
+  "file": "ex17",
+  "t0": 1011.2800000000001,
+  "t1": 1012.16,
+  "samefile": true,
+  "lskip": 2,
+  "rskip": 1,
+  "before": "about this",
+  "after": "dean"
+ },
+ "TEST-886-008-01": {
+  "file": "886a",
+  "t0": 346.6,
+  "t1": 347.4,
+  "samefile": true,
+  "lskip": 1,
+  "rskip": 0,
+  "before": "whatever",
+  "after": ""
+ },
+ "TEST-886-008-02": {
+  "file": "886a",
+  "t0": 618.48,
+  "t1": 624.64,
+  "samefile": true,
+  "lskip": 16,
+  "rskip": 9,
+  "before": "clears throat but uh and that was that was not uh no discussed at the no",
+  "after": "no not at all and GAP dean uh mitchell"
+ },
+ "TEST-886-008-03": {
+  "file": "886a",
+  "t0": 980.88,
+  "t1": 982.48,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "before": "",
+  "after": ""
+ },
+ "TEST-886-008-04": {
+  "file": "886a",
+  "t0": 1220.24,
+  "t1": 1225.28,
+  "samefile": true,
+  "lskip": 9,
+  "rskip": 0,
+  "before": "they were going back into the dnc hunt never",
+  "after": ""
+ },
+ "TEST-886-008-05": {
+  "file": "886a",
+  "t0": 2499.2,
+  "t1": 2500.72,
+  "samefile": true,
+  "lskip": 4,
+  "rskip": 3,
+  "before": "of the matter is",
+  "after": "about a job"
+ },
+ "TEST-886-008-06": {
+  "file": "886a",
+  "t0": 2526.16,
+  "t1": 2527.44,
+  "samefile": true,
+  "lskip": 3,
+  "rskip": 0,
+  "before": "well GAP charge",
+  "after": ""
+ },
+ "TEST-886-008-07": {
+  "file": "886a",
+  "t0": 2747.04,
+  "t1": 2753.28,
+  "samefile": true,
+  "lskip": 1,
+  "rskip": 24,
+  "before": "called",
+  "after": "and said we've got a we've got a good plan i don't know what the christ he would be doing oh i'll bet you"
+ },
+ "DEV-886-008-01": {
+  "file": "886a",
+  "t0": 830.1600000000001,
+  "t1": 833.12,
+  "samefile": true,
+  "lskip": 7,
+  "rskip": 4,
+  "before": "then you've got a problem i was",
+  "after": "the criminal liability goes"
+ },
+ "DEV-886-008-02": {
+  "file": "886a",
+  "t0": 1205.12,
+  "t1": 1206.16,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "before": "",
+  "after": ""
+ },
+ "DEV-886-008-03": {
+  "file": "886a",
+  "t0": 1888.48,
+  "t1": 1890.4,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 1,
+  "before": "",
+  "after": "uh"
+ },
+ "DEV-886-008-04": {
+  "file": "886a",
+  "t0": 2243.2000000000003,
+  "t1": 2246.56,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 9,
+  "before": "",
+  "after": "and and uh i told GAP may after all"
+ },
+ "DEV-886-008-05": {
+  "file": "886a",
+  "t0": 2244.32,
+  "t1": 2246.56,
+  "samefile": true,
+  "lskip": 4,
+  "rskip": 3,
+  "before": "and uh i told",
+  "after": "may after all"
+ },
+ "DEV-886-008-06": {
+  "file": "886a",
+  "t0": 2747.04,
+  "t1": 2753.28,
+  "samefile": true,
+  "lskip": 10,
+  "rskip": 14,
+  "before": "called him up and said we've got a we've got",
+  "after": "i don't know what the christ he would be doing oh i'll bet you"
+ },
+ "DEV-886-008-07": {
+  "file": "886a",
+  "t0": 3453.04,
+  "t1": 3454.08,
+  "samefile": true,
+  "lskip": 0,
+  "rskip": 0,
+  "before": "",
+  "after": ""
+ }
+}

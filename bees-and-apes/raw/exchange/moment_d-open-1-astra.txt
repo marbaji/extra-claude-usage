@@ -1,0 +1,1 @@
+{"clip":"moment_d","movement":"From 0.3 to 2.5 seconds, the mother turns her head from screen left toward the camera while remaining seated against a tree with one hand resting on her raised knee.","pick":"H","subtitle":"unknown","next":"The mother will probably continue resting against the tree while her daughter remains out of view.","confidence":5,"recognised":"no"}

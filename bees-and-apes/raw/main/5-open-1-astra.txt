@@ -1,0 +1,2 @@
+{"clip":"clip_03","movement":"At 10–14 s, the reclining bonobo just right of centre releases the overhead rope, lowers its hand to its belly and grips the rope again while its neighbour continues grooming it.","pick":"A","subtitle":"unknown","confidence":30,"recognised":"no"}
+{"clip":"clip_04","movement":"At 9 s, the seated young chimp reaches toward the reclining adult, then tilts its head back and scratches under its chin at 15–17 s and the top of its head at 24–26 s.","pick":"B","subtitle":"unknown","confidence":35,"recognised":"no"}

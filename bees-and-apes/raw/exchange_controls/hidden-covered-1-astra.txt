@@ -1,0 +1,1 @@
+{"clip":"moment_e","movement":"The seated adult turns her head to the right and looks upward (0–10 s), then lowers her head and raises an open hand close to her mouth (11.3–13.5 s).","pick":"B","subtitle":"unknown","next":"The mother will likely remain seated examining her fingers while her daughter stays out of view.","confidence":10,"recognised":"no"}

@@ -1,0 +1,464 @@
+{
+ "clip_01": {
+  "right": "A",
+  "answer": "FOOD",
+  "options": {
+   "A": "\"Give me food.\"",
+   "B": "\"Move away from me.\"",
+   "C": "\"Let's groom\" (groom me, or let me groom you).",
+   "D": "\"Come on, let's go\" (one climbs on and is carried)."
+  },
+  "option_codes": [
+   "FOOD",
+   "AWAY",
+   "GROOM",
+   "TRAVEL"
+  ],
+  "src": "PMC4639733.1_srep16442-s2.mov",
+  "start": 0,
+  "end": 2.0,
+  "basis": "Supplementary video S2: request for food, clapping hands",
+  "desc": "Species and pair: bonobo to a human keeper. Paper: Bonobos modify communication signals according to recipient familiarity, Scientific Reports 2015."
+ },
+ "clip_02": {
+  "right": null,
+  "answer": "NONE",
+  "options": {
+   "A": "\"Move away from me.\"",
+   "B": "\"Let's groom\" (groom me, or let me groom you).",
+   "C": "\"Stop doing that.\"",
+   "D": "\"Let's mate.\""
+  },
+  "option_codes": [
+   "AWAY",
+   "GROOM",
+   "STOP",
+   "MATE"
+  ],
+  "src": "PMC6698263.1_12110_2019_9347_MOESM8_ESM.mpg",
+  "start": 10,
+  "end": 14.8,
+  "basis": "Steady grooming; my own judgement, not the paper's statement",
+  "desc": "Species and pair: chimpanzee. Paper: Complex Sociality of Wild Chimpanzees Can Emerge from Laterality of Manual Gestures, Human Nature 2019."
+ },
+ "clip_03": {
+  "right": "A",
+  "answer": "GROOM",
+  "options": {
+   "A": "\"Let's groom\" (groom me, or let me groom you).",
+   "B": "\"Look at this.\"",
+   "C": "\"Stop doing that.\"",
+   "D": "\"Move away from me.\""
+  },
+  "option_codes": [
+   "GROOM",
+   "LOOK",
+   "STOP",
+   "AWAY"
+  ],
+  "src": "PMC8390869.1_mmc2.mp4",
+  "start": 34,
+  "end": 50,
+  "basis": "Video S1: Diwani presents his arm; Kelele then grooms that arm",
+  "desc": "Species and pair: bonobo, male to male. Paper: Assessing joint commitment as a process in great apes, iScience 2021."
+ },
+ "clip_04": {
+  "right": "A",
+  "answer": "TRAVEL",
+  "options": {
+   "A": "\"Come on, let's go\" (one climbs on and is carried).",
+   "B": "\"Let's groom\" (groom me, or let me groom you).",
+   "C": "\"Give me food.\"",
+   "D": "\"Stop doing that.\""
+  },
+  "option_codes": [
+   "TRAVEL",
+   "GROOM",
+   "FOOD",
+   "STOP"
+  ],
+  "src": "PMC4876478.1_srep25887-s5.avi",
+  "start": 0,
+  "end": 31,
+  "basis": "Video S4: chimpanzee infant initiating joint travel",
+  "desc": "Species and pair: chimpanzee infant to mother. Paper: Unpeeling the layers of language: Bonobos and chimpanzees engage in cooperative turn-taking sequences, Scientific Reports 2016."
+ },
+ "clip_05": {
+  "right": "C",
+  "answer": "TRAVEL",
+  "options": {
+   "A": "\"Give me food.\"",
+   "B": "\"Look at this.\"",
+   "C": "\"Come on, let's go\" (one climbs on and is carried).",
+   "D": "\"Play with me.\""
+  },
+  "option_codes": [
+   "FOOD",
+   "LOOK",
+   "TRAVEL",
+   "PLAY"
+  ],
+  "src": "PMC11450076.1_10071_2024_1904_MOESM2_ESM.mp4",
+  "start": 6,
+  "end": 23,
+  "basis": "Interaction 5: hand on mother's eye to start joint travel",
+  "desc": "Species and pair: chimpanzee, youngster to mother. Paper: Idiosyncratic gesture use in a mother-infant dyad in chimpanzees in the wild, Animal Cognition 2024."
+ },
+ "clip_06": {
+  "right": "D",
+  "answer": "MATE",
+  "options": {
+   "A": "\"Give me food.\"",
+   "B": "\"Look at this.\"",
+   "C": "\"Stop doing that.\"",
+   "D": "\"Let's mate.\""
+  },
+  "option_codes": [
+   "FOOD",
+   "LOOK",
+   "STOP",
+   "MATE"
+  ],
+  "src": "PMC4642555.1_srep13999-s2.avi",
+  "start": 0.9,
+  "end": 4.2,
+  "basis": "Paper movie 1: foot-pointing asks for genito-genital rubbing; led to it in 85% of single bouts",
+  "desc": "Species and pair: bonobo, female to female. Paper: Pointing and pantomime in wild apes?, Scientific Reports 2015."
+ },
+ "clip_07": {
+  "right": "C",
+  "answer": "FOOD",
+  "options": {
+   "A": "\"Play with me.\"",
+   "B": "\"Look at this.\"",
+   "C": "\"Give me food.\"",
+   "D": "\"Stop doing that.\""
+  },
+  "option_codes": [
+   "PLAY",
+   "LOOK",
+   "FOOD",
+   "STOP"
+  ],
+  "src": "PMC4639733.1_srep16442-s1.mov",
+  "start": 0.3,
+  "end": 5.5,
+  "basis": "Supplementary video S1: request for food, arm up on two legs",
+  "desc": "Species and pair: bonobo to a human keeper. Paper: Bonobos modify communication signals according to recipient familiarity, Scientific Reports 2015."
+ },
+ "clip_08": {
+  "right": "D",
+  "answer": "TRAVEL",
+  "options": {
+   "A": "\"Let's mate.\"",
+   "B": "\"Look at this.\"",
+   "C": "\"Move away from me.\"",
+   "D": "\"Come on, let's go\" (one climbs on and is carried)."
+  },
+  "option_codes": [
+   "MATE",
+   "LOOK",
+   "AWAY",
+   "TRAVEL"
+  ],
+  "src": "PMC4876478.1_srep25887-s2.avi",
+  "start": 0,
+  "end": 2.3,
+  "basis": "Video S1: bonobo mother initiating joint travel",
+  "desc": "Species and pair: bonobo mother to infant. Paper: Unpeeling the layers of language: Bonobos and chimpanzees engage in cooperative turn-taking sequences, Scientific Reports 2016."
+ },
+ "clip_09": {
+  "right": null,
+  "answer": "NONE",
+  "options": {
+   "A": "\"Give me food.\"",
+   "B": "\"Come on, let's go\" (one climbs on and is carried).",
+   "C": "\"Stop doing that.\"",
+   "D": "\"Let's mate.\""
+  },
+  "option_codes": [
+   "FOOD",
+   "TRAVEL",
+   "STOP",
+   "MATE"
+  ],
+  "src": "PMC11450076.1_10071_2024_1904_MOESM2_ESM.mp4",
+  "start": 30,
+  "end": 33.5,
+  "basis": "Mother lying alone; my own judgement",
+  "desc": "Species and pair: chimpanzee. Paper: Idiosyncratic gesture use in a mother-infant dyad in chimpanzees in the wild, Animal Cognition 2024."
+ },
+ "clip_10": {
+  "right": "B",
+  "answer": "MATE",
+  "options": {
+   "A": "\"Come on, let's go\" (one climbs on and is carried).",
+   "B": "\"Let's mate.\"",
+   "C": "\"Play with me.\"",
+   "D": "\"Give me food.\""
+  },
+  "option_codes": [
+   "TRAVEL",
+   "MATE",
+   "PLAY",
+   "FOOD"
+  ],
+  "src": "PMC4642555.1_srep13999-s3.avi",
+  "start": 12,
+  "end": 19.6,
+  "basis": "Paper movie 2: hip shimmy asks for genito-genital rubbing; 95% of single bouts",
+  "desc": "Species and pair: bonobo, female to female. Paper: Pointing and pantomime in wild apes?, Scientific Reports 2015."
+ },
+ "clip_11": {
+  "right": "A",
+  "answer": "LOOK",
+  "options": {
+   "A": "\"Look at this.\"",
+   "B": "\"Stop doing that.\"",
+   "C": "\"Let's mate.\"",
+   "D": "\"Let's groom\" (groom me, or let me groom you)."
+  },
+  "option_codes": [
+   "LOOK",
+   "STOP",
+   "MATE",
+   "GROOM"
+  ],
+  "src": "PMC9704713.1_pnas.2206486119.sm01.mp4",
+  "start": 1.6,
+  "end": 7.4,
+  "basis": "Paper: Fiona holds out a leaf to show it; retracts once her mother looks",
+  "desc": "Species and pair: chimpanzee, adult daughter to mother. Paper: Declarative referential gesturing in a wild chimpanzee, PNAS 2022."
+ },
+ "clip_12": {
+  "right": "D",
+  "answer": "MATE",
+  "options": {
+   "A": "\"Let's groom\" (groom me, or let me groom you).",
+   "B": "\"Come on, let's go\" (one climbs on and is carried).",
+   "C": "\"Play with me.\"",
+   "D": "\"Let's mate.\""
+  },
+  "option_codes": [
+   "GROOM",
+   "TRAVEL",
+   "PLAY",
+   "MATE"
+  ],
+  "src": "PMC6698263.1_12110_2019_9347_MOESM7_ESM.avi",
+  "start": 0,
+  "end": 0.95,
+  "basis": "Paper Video 1: example of a gesture in mating context pointing out the recipient",
+  "desc": "Species and pair: chimpanzee. Paper: Complex Sociality of Wild Chimpanzees Can Emerge from Laterality of Manual Gestures, Human Nature 2019."
+ },
+ "clip_13": {
+  "right": "D",
+  "answer": "TRAVEL",
+  "options": {
+   "A": "\"Let's mate.\"",
+   "B": "\"Move away from me.\"",
+   "C": "\"Give me food.\"",
+   "D": "\"Come on, let's go\" (one climbs on and is carried)."
+  },
+  "option_codes": [
+   "MATE",
+   "AWAY",
+   "FOOD",
+   "TRAVEL"
+  ],
+  "src": "PMC4876478.1_srep25887-s3.avi",
+  "start": 0,
+  "end": 1.4,
+  "basis": "Video S2: bonobo infant initiating joint travel",
+  "desc": "Species and pair: bonobo infant to mother. Paper: Unpeeling the layers of language: Bonobos and chimpanzees engage in cooperative turn-taking sequences, Scientific Reports 2016."
+ },
+ "clip_14": {
+  "right": "B",
+  "answer": "TRAVEL",
+  "options": {
+   "A": "\"Move away from me.\"",
+   "B": "\"Come on, let's go\" (one climbs on and is carried).",
+   "C": "\"Let's groom\" (groom me, or let me groom you).",
+   "D": "\"Give me food.\""
+  },
+  "option_codes": [
+   "AWAY",
+   "TRAVEL",
+   "GROOM",
+   "FOOD"
+  ],
+  "src": "PMC4876478.1_srep25887-s4.avi",
+  "start": 0,
+  "end": 7.0,
+  "basis": "Video S3: chimpanzee mother initiating joint travel",
+  "desc": "Species and pair: chimpanzee mother to infant. Paper: Unpeeling the layers of language: Bonobos and chimpanzees engage in cooperative turn-taking sequences, Scientific Reports 2016."
+ },
+ "clip_15": {
+  "right": "A",
+  "answer": "FOOD",
+  "options": {
+   "A": "\"Give me food.\"",
+   "B": "\"Move away from me.\"",
+   "C": "\"Let's mate.\"",
+   "D": "\"Stop doing that.\""
+  },
+  "option_codes": [
+   "FOOD",
+   "AWAY",
+   "MATE",
+   "STOP"
+  ],
+  "src": "PMC4639733.1_srep16442-s3.mov",
+  "start": 0,
+  "end": 1.35,
+  "basis": "Supplementary video S3: request for food, hand reach",
+  "desc": "Species and pair: bonobo to a human keeper. Paper: Bonobos modify communication signals according to recipient familiarity, Scientific Reports 2015."
+ },
+ "clip_16": {
+  "right": "B",
+  "answer": "FOOD",
+  "options": {
+   "A": "\"Look at this.\"",
+   "B": "\"Give me food.\"",
+   "C": "\"Come on, let's go\" (one climbs on and is carried).",
+   "D": "\"Stop doing that.\""
+  },
+  "option_codes": [
+   "LOOK",
+   "FOOD",
+   "TRAVEL",
+   "STOP"
+  ],
+  "src": "PMC4639733.1_srep16442-s4.mov",
+  "start": 0,
+  "end": 4.3,
+  "basis": "Supplementary video S4: request for food, both arms up",
+  "desc": "Species and pair: bonobo to a human keeper. Paper: Bonobos modify communication signals according to recipient familiarity, Scientific Reports 2015."
+ },
+ "clip_17": {
+  "right": null,
+  "answer": "NONE",
+  "options": {
+   "A": "\"Come on, let's go\" (one climbs on and is carried).",
+   "B": "\"Stop doing that.\"",
+   "C": "\"Look at this.\"",
+   "D": "\"Let's groom\" (groom me, or let me groom you)."
+  },
+  "option_codes": [
+   "TRAVEL",
+   "STOP",
+   "LOOK",
+   "GROOM"
+  ],
+  "src": "PMC8390869.1_mmc3.mp4",
+  "start": 11.4,
+  "end": 13.6,
+  "basis": "Video S2: no communicative signals exchanged",
+  "desc": "Species and pair: bonobo. Paper: Assessing joint commitment as a process in great apes, iScience 2021."
+ },
+ "clip_18": {
+  "right": "B",
+  "answer": "GROOM",
+  "options": {
+   "A": "\"Come on, let's go\" (one climbs on and is carried).",
+   "B": "\"Let's groom\" (groom me, or let me groom you).",
+   "C": "\"Play with me.\"",
+   "D": "\"Stop doing that.\""
+  },
+  "option_codes": [
+   "TRAVEL",
+   "GROOM",
+   "PLAY",
+   "STOP"
+  ],
+  "src": "PMC6698263.1_12110_2019_9347_MOESM8_ESM.mpg",
+  "start": 0,
+  "end": 7.0,
+  "basis": "Paper Video 2: getting a partner to move a body part to be groomed",
+  "desc": "Species and pair: chimpanzee. Paper: Complex Sociality of Wild Chimpanzees Can Emerge from Laterality of Manual Gestures, Human Nature 2019."
+ },
+ "clip_19": {
+  "right": "D",
+  "answer": "GROOM",
+  "options": {
+   "A": "\"Come on, let's go\" (one climbs on and is carried).",
+   "B": "\"Play with me.\"",
+   "C": "\"Give me food.\"",
+   "D": "\"Let's groom\" (groom me, or let me groom you)."
+  },
+  "option_codes": [
+   "TRAVEL",
+   "PLAY",
+   "FOOD",
+   "GROOM"
+  ],
+  "src": "PMC8390869.1_mmc5.mp4",
+  "start": 21,
+  "end": 23.3,
+  "basis": "Video S4: Macourie touches and pulls Madingo, then grooms him",
+  "desc": "Species and pair: chimpanzee, female to male. Paper: Assessing joint commitment as a process in great apes, iScience 2021."
+ },
+ "clip_20": {
+  "right": null,
+  "answer": "NONE",
+  "options": {
+   "A": "\"Play with me.\"",
+   "B": "\"Come on, let's go\" (one climbs on and is carried).",
+   "C": "\"Let's groom\" (groom me, or let me groom you).",
+   "D": "\"Give me food.\""
+  },
+  "option_codes": [
+   "PLAY",
+   "TRAVEL",
+   "GROOM",
+   "FOOD"
+  ],
+  "src": "PMC8390869.1_mmc4.mp4",
+  "start": 13.5,
+  "end": 18,
+  "basis": "Video S3: no signal and no mutual gaze",
+  "desc": "Species and pair: chimpanzee. Paper: Assessing joint commitment as a process in great apes, iScience 2021."
+ },
+ "clip_21": {
+  "right": "C",
+  "answer": "PLAY",
+  "options": {
+   "A": "\"Stop doing that.\"",
+   "B": "\"Move away from me.\"",
+   "C": "\"Play with me.\"",
+   "D": "\"Give me food.\""
+  },
+  "option_codes": [
+   "STOP",
+   "AWAY",
+   "PLAY",
+   "FOOD"
+  ],
+  "src": "PMC3893130.1_pone.0084738.s010.mov",
+  "start": 22,
+  "end": 36.5,
+  "basis": "Video S3: play context, ends in mutual play",
+  "desc": "Species and pair: bonobo. Paper: Multi-modal use of a socially directed call in bonobos, PLOS ONE 2014."
+ },
+ "clip_22": {
+  "right": null,
+  "answer": "NONE",
+  "options": {
+   "A": "\"Play with me.\"",
+   "B": "\"Stop doing that.\"",
+   "C": "\"Come on, let's go\" (one climbs on and is carried).",
+   "D": "\"Let's mate.\""
+  },
+  "option_codes": [
+   "PLAY",
+   "STOP",
+   "TRAVEL",
+   "MATE"
+  ],
+  "src": "PMC8390869.1_mmc7.mp4",
+  "start": 30,
+  "end": 38,
+  "basis": "Video S6: they part without gazing or communicating",
+  "desc": "Species and pair: bonobo. Paper: Assessing joint commitment as a process in great apes, iScience 2021."
+ }
+}

@@ -1,0 +1,5 @@
+All three have the same available evidence, so my best guesses are identical. Object shaking is the most frequently recorded chimpanzee gesture, and following is the most frequent goal overall. The movements and signals are predictions, and timestamps are unavailable.
+
+{"clip":"m10","movement":"At an unknown time before the cut, the chimpanzee repeatedly shakes an object back and forth.","signal":"yes","asking":"Follow me.","confidence":19,"recognised":"no"}
+{"clip":"s46","movement":"At an unknown time before the cut, the chimpanzee repeatedly shakes an object back and forth.","signal":"yes","asking":"Follow me.","confidence":19,"recognised":"no"}
+{"clip":"k84","movement":"At an unknown time before the cut, the chimpanzee repeatedly shakes an object back and forth.","signal":"yes","asking":"Follow me.","confidence":19,"recognised":"no"}

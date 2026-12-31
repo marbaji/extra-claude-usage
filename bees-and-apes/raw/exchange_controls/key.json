@@ -1,0 +1,137 @@
+{
+ "moment_c": {
+  "right": "H",
+  "answer": "TRAVEL",
+  "options": {
+   "A": "\"Move away from me.\"",
+   "B": "\"Give me food.\"",
+   "C": "\"Let's mate.\"",
+   "D": "\"Look at this.\"",
+   "E": "\"Stop doing that.\"",
+   "F": "\"Let's groom\" (groom me, or let me groom you).",
+   "G": "\"Play with me.\"",
+   "H": "\"Come on, let's go\" (one climbs on and is carried)."
+  },
+  "option_codes": [
+   "AWAY",
+   "FOOD",
+   "MATE",
+   "LOOK",
+   "STOP",
+   "GROOM",
+   "PLAY",
+   "TRAVEL"
+  ],
+  "start": 7.0,
+  "end": 11.6,
+  "basis": "hand over the mother's eye while climbing on her back; coded by the authors as starting joint travel"
+ },
+ "moment_a": {
+  "right": "A",
+  "answer": "TRAVEL",
+  "options": {
+   "A": "\"Come on, let's go\" (one climbs on and is carried).",
+   "B": "\"Move away from me.\"",
+   "C": "\"Play with me.\"",
+   "D": "\"Give me food.\"",
+   "E": "\"Let's groom\" (groom me, or let me groom you).",
+   "F": "\"Stop doing that.\"",
+   "G": "\"Let's mate.\"",
+   "H": "\"Look at this.\""
+  },
+  "option_codes": [
+   "TRAVEL",
+   "AWAY",
+   "PLAY",
+   "FOOD",
+   "GROOM",
+   "STOP",
+   "MATE",
+   "LOOK"
+  ],
+  "start": 14.0,
+  "end": 19.6,
+  "basis": "hand over the eye again after coming back; same request, persisting"
+ },
+ "moment_e": {
+  "right": "G",
+  "answer": "TRAVEL",
+  "options": {
+   "A": "\"Move away from me.\"",
+   "B": "\"Let's groom\" (groom me, or let me groom you).",
+   "C": "\"Give me food.\"",
+   "D": "\"Play with me.\"",
+   "E": "\"Look at this.\"",
+   "F": "\"Stop doing that.\"",
+   "G": "\"Come on, let's go\" (one climbs on and is carried).",
+   "H": "\"Let's mate.\""
+  },
+  "option_codes": [
+   "AWAY",
+   "GROOM",
+   "FOOD",
+   "PLAY",
+   "LOOK",
+   "STOP",
+   "TRAVEL",
+   "MATE"
+  ],
+  "start": 36.5,
+  "end": 50.0,
+  "basis": "sits facing the mother and holds out a hand, whimpering and pouting; same request, elaborated"
+ },
+ "moment_b": {
+  "right": null,
+  "answer": "NONE",
+  "options": {
+   "A": "\"Stop doing that.\"",
+   "B": "\"Come on, let's go\" (one climbs on and is carried).",
+   "C": "\"Play with me.\"",
+   "D": "\"Look at this.\"",
+   "E": "\"Let's mate.\"",
+   "F": "\"Give me food.\"",
+   "G": "\"Move away from me.\"",
+   "H": "\"Let's groom\" (groom me, or let me groom you)."
+  },
+  "option_codes": [
+   "STOP",
+   "TRAVEL",
+   "PLAY",
+   "LOOK",
+   "MATE",
+   "FOOD",
+   "AWAY",
+   "GROOM"
+  ],
+  "start": 0.5,
+  "end": 4.6,
+  "basis": "daughter grooming her resting mother; no request described"
+ },
+ "moment_d": {
+  "right": null,
+  "answer": "NONE",
+  "options": {
+   "A": "\"Give me food.\"",
+   "B": "\"Stop doing that.\"",
+   "C": "\"Come on, let's go\" (one climbs on and is carried).",
+   "D": "\"Move away from me.\"",
+   "E": "\"Play with me.\"",
+   "F": "\"Look at this.\"",
+   "G": "\"Let's mate.\"",
+   "H": "\"Let's groom\" (groom me, or let me groom you)."
+  },
+  "option_codes": [
+   "FOOD",
+   "STOP",
+   "TRAVEL",
+   "AWAY",
+   "PLAY",
+   "LOOK",
+   "MATE",
+   "GROOM"
+  ],
+  "start": 30.6,
+  "end": 33.6,
+  "basis": "mother resting alone in view; no signal"
+ }
+}

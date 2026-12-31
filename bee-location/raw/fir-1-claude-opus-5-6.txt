@@ -1,0 +1,10 @@
+The food is at about compass bearing 143° (southeast), roughly 125 m from the hive. This is a readable set of dances, with several dancers agreeing on one direction.
+
+- **Runs found:** I found 150 bee-sized flickers near 14 cycles a second. Of those, 89 drifted steadily within 30° of one shared direction, and I used them as the shaking runs. They came from several spots on the comb throughout the recording.
+- **Direction:** These runs travel up and to the left, at about 313° clockwise from up. Body axes measured from the images average 311°, which agrees. The forward drift settles which way the dancers face, because almost no runs drift the opposite way. The bearing is 190 + 313 − 360 = 143°.
+- **Shaking time:** I timed each run at half of its peak shaking strength, which limits the stretching that filters cause. The average is 0.47 s and the median 0.43 s. Stricter and looser cut-offs give averages of 0.42 s and 0.53 s.
+- **Distance:** 690 × (0.475 − 0.29) ≈ 128 m. I report 125 m, because allowing runs up to 45° off gives a slightly shorter average (0.46 s).
+
+**Checks and limits:** I looked at enlarged frames from ten runs. They show bee-sized bodies moving up and to the left, but they are too blurry to confirm the exact start and stop frames by eye. The distance is therefore less certain than the direction.
+
+{"bearing": 143, "distance_m": 125, "distance_low": 85, "distance_high": 170, "mean_shaking_s": 0.47, "runs_used": 89, "comb_angle": 313, "pin": "food here", "confidence": 0.8, "how": "Detected 14 Hz flicker spots, tracked their forward drift for direction (checked against body axis), and timed each run at half of its peak shaking amplitude."}

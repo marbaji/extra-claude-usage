@@ -1,0 +1,120 @@
+Below are places where two typed transcripts of the same recorded conversation print different words. You cannot hear the recording. For each, judge from the print alone which reading was more likely the one really spoken. Always choose. Answer only with a JSON object mapping the id to "A" or "B".
+
+P085: ...uh well let's let's suppose that occurred uh that was a national security situation ____ exercised bad judgment and i think...  A: the man  B: uh hunt
+P050: ...see even the way you put it out here of course if it all ____ out it may never it may...  A: came  B: hang
+P015: ...fact that god darn it this is the this is the the only responsible ____ could possibly make the fbi cannot...  A: decision you  B: position that
+P005: ...we really ought to do is call the speaker and say i regret to ____ gao down here because of what...  A: say your calling the  B: see you ordering
+P088: ...problem of knowledge magruder has a problem of action action and perjury well strachan ____ the money that's the problem no...  A: handled  B: found
+P078: ...yeah like ehrlicrman like the the dean statements where the president then makes a ____ disclosure of ehrlichman cont everything which...  A: full  B: bold
+P101: ...GAP to have to presume that rather than going into every leaked story and ____ charge et cetera et cetera et...  A: every  B: other
+P090: ...the hell out o him can you that's right well if you take your ____ and it goes as a logical...  A: route  B: move
+P017: ...responsible decision you could possibly make the fbi cannot turn over raw files has ____ made that point i've tried sam...  A: everybody  B: anybody
+P014: ...side for those next fifty four days why will they have to dismiss the ____ probably on on a dual ground...  A: complaint  B: present uh
+P084: ...to money correct and then you send her up there uh then let's suppose ____ at some time our position on...  A: hunt blows  B: i am called
+P163: ...everything relating to this and all the fringes of it and all the well ____ other i think they're in a...  A: any  B: maybe
+P052: ...you never know when they're going to crack but so we'll see we'll see ____ the hunt problem that ought to...  A: first you've got  B: here we have
+P018: ...have a cancer within close to the presidency that's growing it's growing daily it's ____ geometrically now because it compounds itself...  A: compounding it grows  B: compounded growing
+P130: ...meaning the intelligence activity the liddy program magruder told mitchell this that strachan had ____ him to get it going on...  A: told  B: ordered
+P086: ...for it uh that that gets you above it uh as i see it ____ hurt and i hope we can...  A: naturally you'll get  B: that means people getting
+P134: ...it and against the background of the two plans being presented and rejected the ____ question that would arise is well...  A: logical  B: natural
+P132: ...is that both mitchell and magruder realize that they now have their ass in ____ and that they're trying to untangle...  A: this thing  B: a sling
+P133: ...take as a side activity the the political intelligence question because we do need ____ on demonstrators and stuff like that...  A: some input  B: information
+P016: ...it this is the this is the the only responsible decision you could possibly ____ the fbi cannot turn over raw...  A: make  B: be made
+P143: ...up yeah oh yeah but the point that face it he believes colson wants ____ is that right no he GAP...  A: to call the signals  B: is a public signal
+P013: ...that'll probably happen the twentieth twenty first twenty second then twenty days will run ____ any answers will have to be...  A: until  B: before
+P178: ...whole house fine but we on the other hand have to do something else ____ i think he would take the...  A: bob  B: fine
+P082: ...as to the burglary and you did it as to segretti ehrlichyan and you ____ some passing reference to money correct...  A: made  B: make
+P155: ...close friend but he's known him you know in new york uh and that ____ up there they are they you...  A: grew  B: group
+P131: ...doesn't seem to be sure whether well anyway he doesn't think that particular bug ____ but that the process of bugging...  A: was explicit  B: implicit
+P041: ...sometimes it's well to give them something and then they don't want the bigger ____ that's right i think that uh...  A: push  B: fish then
+P158: ...week and if it is that grand jury indicts mitchell right the white house ____ cover up uh finally collapsed last...  A: main effort to  B: may have its
+P147: ...at that point hunt could say i went in and i showed this whole ____ to colson and colson phoned picked...  A: thing  B: plan
+P100: ...involved we're going GAP to have to presume that rather than going into every ____ story and other charge et cetera...  A: leaked  B: news
+P165: ...highly improper conversation you haven't even suggested that i bring my attorney and i ____ what you are doing is uh...  A: take it  B: think that
+P000: ...don't think he will i don't think he will GAP johnson GAP also it ____ on the bureau GAP GAP they...  A: reflects  B: would reflect
+P115: ...saying ask me a question ask me a question this is a kangaroo court ____ the hearing examiner just says sit...  A: and and i waive  B: the guy running
+P026: ...called one of the lawyers from the re election committee on last friday to ____ with him on over the weekend...  A: leave it  B: meet
+P096: ...have from this august body on this point our brother mitchell brought us some ____ on executive privilege which i believe...  A: wisdom  B: knowledge
+P045: ...and they can be broken down just sure so fast that's another thing i ____ in the cycle in the circle...  A: mentioned  B: missed missed
+P118: ...of my investigation will be available and just leave it at that for the ____ one issue that may come up...  A: moment  B: time being
+P139: ...thing you might consider is that o'brien and parkinson who are getting a little ____ now themselves are retained by the...  A: shaky  B: shaken
+P070: ...go round and round and you come up with all questions and no answers ____ where you were at when you...  A: right back  B: backed up
+P063: ...morning the the thing we talked about last night yeah if each of us ____ he says that will immediately lead...  A: yeah make moves yeah  B: in our hotel
+P110: ...to ervin direct and say look i'll turn over the dean report to you ____ we can agree uh on how...  A: providing  B: provided
+P175: ...subject matter trying to bring to the president something more than john dean has ____ can you tell him as you...  A: charged  B: turned
+P073: ...fairly credible document that would stand up and that will have the effect of ____ the scope and would have the...  A: trimming  B: turning
+P092: ...justice system what kind of case could be made on this what kind of ____ would evolve out of that we...  A: sentences  B: offenses
+P022: ...the dnc and i said oh my god that i can only you know ____ putting the pieces together you knew...  A: eventually  B: if instantly
+P123: ...there and colson could then say well i i decline to testify on the ____ that i think this is a...  A: basis  B: grounds
+P067: ...now you've got to follow up to see whether kleindienst can get sirica to ____ off right if that is if...  A: hold  B: put
+P042: ...justice and the oath of office tell me talking about your obstruction of justice ____ i don't see it i can't...  A: though  B: role
+P157: ...later the point is whether or not i think i've got the larger picture ____ i mean i and i in...  A: i think  B: all right and
+P164: ...inquiry of this kind and try to pressure into giving up his rights is ____ antithesis of what rights i would...  A: sort of  B: very
+P152: ...on the airplane and flew away now as they sat there in my office ____ other delicate things too you've got...  A: there're others what  B: other delicate things
+P072: ...spend too much time with that i i give up there uh the other ____ would be two papers or possibly...  A: item  B: route
+P062: ...ground and i would or the middle grounds of a public statement without a ____ what we need also sir and...  A: transcript  B: grand jury
+P046: ...with regard to my investigation answer questions and to and to basically on the ____ of what they told you not...  A: basis  B: question
+P060: ...cover there is just going to be the cuban committee did this for them ____ the election well yeah we can...  A: up through  B: during
+P061: ...hell with then they they're going to stonewall it uh as it now stands ____ hunt that's why that's the leverage...  A: excepting  B: except for
+P099: ...formalize john's theory on the segretti matter and the watergate matter based on the ____ the fbi and GAP fbi GAP...  A: evaluation of  B: documentation from
+P094: ...there are higher ups involved in this he may take some dramatic action like ____ appoint a special prosecutor who knows...  A: uh you know  B: he might
+P160: ...mitchell except somebody that knows this case now there's one or two people i ____ myself in it enough to know...  A: can verse  B: mean i versed
+P179: ...on the other hand have to do something else fine i think he would ____ the latter he thinks he thinks...  A: think  B: take
+P140: ...don't do anything and the time of the watergate discovery and i put that ____ question to dean and he said...  A: very  B: direct
+P098: ...without it in any way being germane to the presidency so i'm going to ____ right now bake that not baker...  A: decide  B: discuss
+P111: ...it's not and now sure if you get if you get the big fish ____ there in front of the television...  A: out  B: up
+P051: ...him right because he is making right judgments that uh well the point is ____ you get down to the pr...  A: once  B: when
+P091: ...accessory in a in a undeclared campaign fund that's no that that's the only ____ responsible for that is the treasurer...  A: guy  B: man
+P117: ...argues that we're being hurt badly by the way it's being handled and i ____ let's see that's the point i...  A: told him  B: am willing
+P055: ...trigger man where he just called up and said now look here jeb go ____ and get that information and GAP...  A: out  B: ahead
+P006: ...of individuals something to that effect as a matter of fact they could even ____ a motion in court to get...  A: get  B: make
+P081: ...now uh to summarize those yeah into an overall summary overall summary and i ____ the report available to the ervin...  A: am making  B: will make
+P007: ...really taking an active interest in this matter that that is developing so stans ____ see jerry ford and try to...  A: is going to  B: can go
+P087: ...find the answer to that problem all right suppose we did this supposing you ____ a report to the president on...  A: rendered  B: write
+P136: ...the other thing and i said all right go ahead but there was no ____ of this da da da he...  A: buying  B: plan
+P150: ...thing and apparently they meant another question uh for example uh is is hunt ____ to talk on other activities that...  A: prepared  B: preparing
+P058: ...and people are going to and look GAP and we're going to look like ____ up so that we can't do...  A: we covered  B: a cover
+P027: ...on over the weekend the guy came in to me to see me to ____ a message directly from hunt to...  A: give  B: get
+P009: ...at this and screw this thing up while he can right well if we ____ that slide up there with the...  A: got  B: let
+P069: ...from anything you know people saying that uh well the watergate isn't a major ____ it isn't but it would but...  A: concern  B: issue
+P174: ...him i don't think it really matters it's just it comes under this whole ____ having knowledge and having to act...  A: heading of  B: thing and
+P083: ...burglary and you did it as to segretti ehrlichyan and you make some passing ____ to money correct and then you...  A: reference  B: comments
+P004: ...uh that we have are are the human problems and we'll keep a close ____ on that union human oh GAP...  A: watch  B: eye
+P114: ...mollenhoff running up and and uh trying to give testimony in a civil service ____ here now he's running up saying...  A: area over  B: ceremony
+P161: ...see you that you have come in today with this report these are the ____ facts indicating of course that this...  A: cold  B: total
+P010: ...his committee yet on whether he can call hearings that's why come monday morning ____ going to arrive uh on the...  A: his attorney is  B: these attorneys are
+P048: ...i told him i thought that you should have the facts and he agrees ____ some tough calls down the road...  A: cause we've got  B: of course we have
+P149: ...there well course colson claims he has no vulnerability because when hunt and liddy ____ in to talk to him they...  A: come  B: came
+P126: ...now GAP and i won't come over there i you might if you get ____ let me hear all right it...  A: him waltzed around you  B: any more soundings
+P093: ...matter has had his counsel report to him and this is the result of ____ the committee do their damnedest we...  A: the matter we tell  B: that uh now let
+P003: ...three hundred committees frankly uh he doesn't need that many he doesn't have that ____ large contributors where they have to...  A: many  B: sort of
+P138: ...to the theory of mixing of apples and oranges he's convinced that jeb is ____ together things that don't necessarily fit...  A: pushing  B: linking
+P135: ...look i he says he has this and that and the other thing and ____ go ahead but there was no...  A: he says alright  B: i said all right
+P039: ...know it was hunt right uh that's what re what really troubles me is ____ will this thing not break some...  A: you know  B: one
+P170: ...said uh i said what's it going to cost now you could continue this ____ he said about a million dollars...  A: way  B: of course
+P008: ...in the house that's what you want that would be very helpful to get ____ at least together on the thing...  A: our minority side  B: all of these people
+P049: ...that you should have the facts and he agrees cause we've got some tough ____ down the road if we let...  A: calls  B: problems
+P168: ...get a large bus and i'd put the president at the wheel and i'd ____ everybody we've got around here in...  A: throw  B: tell
+P023: ...g mc govern i mean for christ's sakes i mean what the hell were ____ i can see doing it earlier...  A: these people doing  B: we i mean
+P148: ...say i went in and i showed this whole plan to colson and colson ____ picked up the phone ehrlichman that's...  A: told me  B: phoned
+P154: ...attorney and former attorney general from a public viewpoint that may be but also ____ reasons not to do this you've...  A: take the  B: fifty
+P074: ...his direction uh and if you could put out a basic document that would ____ a limited set of issues uh...  A: come on in  B: uh define
+P137: ...but there was no buying of this da da da he says if you ____ dean's opinion GAP so now o'brien...  A: heard  B: support
+P002: ...concurrently with the other case yeah the the fact that the the civil case ____ to a halt that the depositions...  A: drew  B: came
+P146: ...election oh yes yeah oh and chuck colson you knew about this letter colson ____ in to tell me about it...  A: came  B: come
+P079: ...mean it doesn't concern me and i don't i think as far as the ____ is concerned it won't do much...  A: public  B: policy
+P097: ...are not in a position to have uh to uh to cross the bridge ____ hunt and liddy will go down...  A: in terms of saying that  B: and just to say
+P124: ...to speak well it's it isn't really that it's a limited hang out it's ____ hang out it's a modified limited...  A: not an absolute  B: a limited
+P053: ...the hunt problem that ought to be handled yeah uh incidentally i do not ____ colson should sit in this meeting...  A: think  B: feel that
+P043: ...been some necessary judgments made uh before the election before the election and in ____ the necessary ones you know before...  A: a way  B: the wake
+P107: ...publicly the first thing that happens is the press starts asking ziegler about it ____ the document each day well why...  A: inspecting  B: expecting
+P076: ...things and you get inconsistencies leak what's in the transcript of one and see ____ in the other there are all...  A: who breaks out  B: what people say
+P071: ...out of it yeah well i think that uh uh is still a possibility ____ some very drastic results counsel over...  A: at least for  B: it leads to
+P141: ...that really the the essence of this whole thing is too much money too ____ spent and so on and then...  A: easily  B: much was
+P127: ...there i you might if you get him waltzed around you let me hear ____ it would be my thought then...  A: friday  B: all right
+P044: ...the funny let me say something interesting about that within the files oh i ____ the picture yeah the picture that...  A: thought of it  B: saw that
+P020: ...another plan that he could sell they were talking saying to him he was ____ too much money and i don't...  A: asking for  B: putting
+P057: ...with the campaign right it uh properly it has to do with the ellsberg ____ i don't know what the hell...  A: thing  B: case
+P028: ...that's that s that situation now we're at the soft points how many people ____ about this hell uh well let...  A: knew  B: know
+P095: ...wisdom do we have from this august body on this point our brother mitchell ____ us some wisdom on executive privilege...  A: brought  B: brings
+P011: ...you know where o'brien got his compensation when he was chairman not that he ____ anything about that but uh it...  A: would know  B: knows

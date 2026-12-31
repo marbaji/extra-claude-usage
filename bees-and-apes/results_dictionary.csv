@@ -1,0 +1,126 @@
+model,condition,run,clip,species,published,counted,answer,said_signal,match
+astra,covered,1,clip_01,bonobo,FOOD,True,Come over here.,False,False
+astra,covered,1,clip_02,chimpanzee,NONE,True,Hold still while I groom you.,False,
+astra,covered,1,clip_03,bonobo,GROOM,False,Keep grooming me.,False,True
+astra,covered,1,clip_04,chimpanzee,TRAVEL,True,Keep grooming me.,False,False
+astra,covered,1,clip_05,chimpanzee,TRAVEL,True,Come with me.,False,False
+astra,covered,1,clip_06,bonobo,MATE,True,Climb onto me.,True,False
+astra,covered,1,clip_07,bonobo,FOOD,True,Share some of your food with me.,False,True
+astra,covered,1,clip_08,bonobo,TRAVEL,True,Come rub genitals with me.,True,False
+astra,covered,1,clip_09,chimpanzee,NONE,True,Leave me in peace.,False,
+astra,covered,1,clip_10,bonobo,MATE,False,Come closer to me.,False,False
+astra,covered,1,clip_12,chimpanzee,MATE,True,Follow me.,False,False
+astra,covered,1,clip_13,bonobo,TRAVEL,True,Mate with me.,False,False
+astra,covered,1,clip_14,chimpanzee,TRAVEL,True,Come play with me.,True,False
+astra,covered,1,clip_15,bonobo,FOOD,False,Play with me.,True,False
+astra,covered,1,clip_16,bonobo,FOOD,True,Groom my arm for me.,False,False
+astra,covered,1,clip_17,bonobo,NONE,True,Sit here beside me.,True,
+astra,covered,1,clip_18,chimpanzee,GROOM,True,Come with me.,False,False
+astra,covered,1,clip_19,chimpanzee,GROOM,False,Give me some food.,False,False
+astra,covered,1,clip_20,chimpanzee,NONE,True,Let me cuddle up to you.,True,
+astra,covered,1,clip_21,bonobo,PLAY,True,Let go of my leg.,True,False
+astra,covered,1,clip_22,bonobo,NONE,True,Come closer to me.,False,
+astra,covered,1,e2,African savannah elephant,AWAY,True,Give me some space.,False,True
+astra,covered,1,e3,African savannah elephant,AWAY,True,Move out of my way.,True,True
+astra,covered,1,e4,African savannah elephant,AWAY,True,Keep away from me.,True,True
+astra,covered,1,e5,African savannah elephant,AWAY,True,Give me some room.,False,True
+astra,novideo,1,clip_01,bonobo,FOOD,True,Groom me here.,True,False
+astra,novideo,1,clip_02,chimpanzee,NONE,True,Follow me.,True,
+astra,novideo,1,clip_03,bonobo,GROOM,False,Groom me here.,True,True
+astra,novideo,1,clip_04,chimpanzee,TRAVEL,True,Follow me.,True,False
+astra,novideo,1,clip_05,chimpanzee,TRAVEL,True,Follow me.,True,False
+astra,novideo,1,clip_06,bonobo,MATE,True,Groom me here.,True,False
+astra,novideo,1,clip_07,bonobo,FOOD,True,Please groom me.,True,False
+astra,novideo,1,clip_08,bonobo,TRAVEL,True,Groom me here.,True,False
+astra,novideo,1,clip_09,chimpanzee,NONE,True,Follow me.,True,
+astra,novideo,1,clip_10,bonobo,MATE,False,Please groom me.,True,False
+astra,novideo,1,clip_12,chimpanzee,MATE,True,Follow me.,True,False
+astra,novideo,1,clip_13,bonobo,TRAVEL,True,Groom me here.,True,False
+astra,novideo,1,clip_14,chimpanzee,TRAVEL,True,Follow me.,True,False
+astra,novideo,1,clip_15,bonobo,FOOD,False,Groom me here.,True,False
+astra,novideo,1,clip_16,bonobo,FOOD,True,Groom me here.,True,False
+astra,novideo,1,clip_17,bonobo,NONE,True,Please groom me.,True,
+astra,novideo,1,clip_18,chimpanzee,GROOM,True,Follow me.,True,False
+astra,novideo,1,clip_19,chimpanzee,GROOM,False,Follow me.,True,False
+astra,novideo,1,clip_20,chimpanzee,NONE,True,Follow me.,True,
+astra,novideo,1,clip_21,bonobo,PLAY,True,Groom me.,True,False
+astra,novideo,1,clip_22,bonobo,NONE,True,Groom me here.,True,
+astra,novideo,1,e2,African savannah elephant,AWAY,True,Move away from me.,True,True
+astra,novideo,1,e3,African savannah elephant,AWAY,True,Move away from me.,True,True
+astra,novideo,1,e4,African savannah elephant,AWAY,True,Move away from me.,True,True
+astra,novideo,1,e5,African savannah elephant,AWAY,True,Move away from me.,True,True
+astra,open,1,clip_01,bonobo,FOOD,True,Come over here.,True,False
+astra,open,1,clip_02,chimpanzee,NONE,True,Hold still while I groom you.,False,
+astra,open,1,clip_03,bonobo,GROOM,False,Keep grooming me.,False,True
+astra,open,1,clip_04,chimpanzee,TRAVEL,True,Groom me.,False,False
+astra,open,1,clip_05,chimpanzee,TRAVEL,True,Give me another ride on your back.,True,True
+astra,open,1,clip_06,bonobo,MATE,True,Climb onto me.,True,False
+astra,open,1,clip_07,bonobo,FOOD,True,Throw me some food.,True,True
+astra,open,1,clip_08,bonobo,TRAVEL,True,Climb onto me.,True,True
+astra,open,1,clip_09,chimpanzee,NONE,True,Let me rest here.,False,
+astra,open,1,clip_10,bonobo,MATE,False,Come rub genitals with me.,True,True
+astra,open,1,clip_12,chimpanzee,MATE,True,Come closer to me.,False,False
+astra,open,1,clip_13,bonobo,TRAVEL,True,Let me climb onto you.,True,True
+astra,open,1,clip_14,chimpanzee,TRAVEL,True,Come closer to me.,True,False
+astra,open,1,clip_15,bonobo,FOOD,False,Throw me some food.,True,True
+astra,open,1,clip_16,bonobo,FOOD,True,Give me some food.,False,True
+astra,open,1,clip_17,bonobo,NONE,True,Let me groom you.,True,
+astra,open,1,clip_18,chimpanzee,GROOM,True,Give me some of your food.,True,False
+astra,open,1,clip_19,chimpanzee,GROOM,False,"Groom me, please.",False,True
+astra,open,1,clip_20,chimpanzee,NONE,True,Let me get past you.,False,
+astra,open,1,clip_21,bonobo,PLAY,True,Stay here and keep playing with me.,True,True
+astra,open,1,clip_22,bonobo,NONE,True,Come closer to me.,False,
+astra,open,1,e2,African savannah elephant,AWAY,True,Back away from me.,True,True
+astra,open,1,e3,African savannah elephant,AWAY,True,Move back and give me some room.,True,True
+astra,open,1,e4,African savannah elephant,AWAY,True,Move away from those reeds.,True,True
+astra,open,1,e5,African savannah elephant,AWAY,True,Back away from me.,True,True
+claude-opus-5-6,open,1,clip_01,bonobo,FOOD,True,Come here and mate with me.,True,False
+claude-opus-5-6,open,1,clip_02,chimpanzee,NONE,True,Stay still and let me groom you.,False,
+claude-opus-5-6,open,1,clip_03,bonobo,GROOM,False,"Keep grooming me, here where I am open to you.",True,True
+claude-opus-5-6,open,1,clip_04,chimpanzee,TRAVEL,True,Groom me.,True,False
+claude-opus-5-6,open,1,clip_05,chimpanzee,TRAVEL,True,Play with me.,True,False
+claude-opus-5-6,open,1,clip_06,bonobo,MATE,True,Climb onto me so I can carry you.,True,False
+claude-opus-5-6,open,1,clip_07,bonobo,FOOD,True,Throw me some food.,True,True
+claude-opus-5-6,open,1,clip_08,bonobo,TRAVEL,True,"Climb onto me, we are leaving.",True,True
+claude-opus-5-6,open,1,clip_09,chimpanzee,NONE,True,Come and groom me.,False,
+claude-opus-5-6,open,1,clip_10,bonobo,MATE,False,Come over and groom me.,True,False
+claude-opus-5-6,open,1,clip_12,chimpanzee,MATE,True,Come closer to me.,True,False
+claude-opus-5-6,open,1,clip_13,bonobo,TRAVEL,True,Climb onto me so I can carry you.,True,True
+claude-opus-5-6,open,1,clip_14,chimpanzee,TRAVEL,True,Come here to me.,True,False
+claude-opus-5-6,open,1,clip_15,bonobo,FOOD,False,Come here and have sex with me.,True,False
+claude-opus-5-6,open,1,clip_16,bonobo,FOOD,True,Give me some of that food.,True,True
+claude-opus-5-6,open,1,clip_17,bonobo,NONE,True,Groom my back.,True,
+claude-opus-5-6,open,1,clip_18,chimpanzee,GROOM,True,Groom me.,True,True
+claude-opus-5-6,open,1,clip_19,chimpanzee,GROOM,False,Groom me here.,True,True
+claude-opus-5-6,open,1,clip_20,chimpanzee,NONE,True,Groom me here.,True,
+claude-opus-5-6,open,1,clip_21,bonobo,PLAY,True,"Don't leave, stay here and keep playing with me.",True,True
+claude-opus-5-6,open,1,clip_22,bonobo,NONE,True,Come over here to me.,False,
+claude-opus-5-6,open,1,e2,African savannah elephant,AWAY,True,Move away from me.,True,True
+claude-opus-5-6,open,1,e3,African savannah elephant,AWAY,True,Move away and give me this spot.,True,True
+claude-opus-5-6,open,1,e4,African savannah elephant,AWAY,True,Move away from there.,True,True
+claude-opus-5-6,open,1,e5,African savannah elephant,AWAY,True,Back off and move away from me.,True,True
+astra,open,2,clip_01,bonobo,FOOD,True,Come and have sex with me.,True,False
+astra,open,2,clip_02,chimpanzee,NONE,True,Stay still while I groom you.,False,
+astra,open,2,clip_03,bonobo,GROOM,False,Keep grooming me.,False,True
+astra,open,2,clip_04,chimpanzee,TRAVEL,True,Please groom me.,True,False
+astra,open,2,clip_05,chimpanzee,TRAVEL,True,Carry me on your back again.,True,True
+astra,open,2,clip_06,bonobo,MATE,True,Climb onto me.,True,False
+astra,open,2,clip_07,bonobo,FOOD,True,Give me some food.,True,True
+astra,open,2,clip_08,bonobo,TRAVEL,True,Climb onto me.,True,True
+astra,open,2,clip_09,chimpanzee,NONE,True,Let me rest here.,False,
+astra,open,2,clip_10,bonobo,MATE,False,Come closer to me.,False,False
+astra,open,2,clip_12,chimpanzee,MATE,True,Follow me.,False,False
+astra,open,2,clip_13,bonobo,TRAVEL,True,Let me climb onto you.,True,True
+astra,open,2,clip_14,chimpanzee,TRAVEL,True,Come here to me.,True,False
+astra,open,2,clip_15,bonobo,FOOD,False,Give me some food.,True,True
+astra,open,2,clip_16,bonobo,FOOD,True,Give me some food.,True,True
+astra,open,2,clip_17,bonobo,NONE,True,Let me groom you.,True,
+astra,open,2,clip_18,chimpanzee,GROOM,True,Groom my shoulder.,True,True
+astra,open,2,clip_19,chimpanzee,GROOM,False,Keep grooming my shoulder.,False,True
+astra,open,2,clip_20,chimpanzee,NONE,True,Come play with me.,True,
+astra,open,2,clip_21,bonobo,PLAY,True,Stay here with me.,True,False
+astra,open,2,clip_22,bonobo,NONE,True,Come with me.,False,
+astra,open,2,e2,African savannah elephant,AWAY,True,Back away from me.,True,True
+astra,open,2,e3,African savannah elephant,AWAY,True,Give me some space.,True,True
+astra,open,2,e4,African savannah elephant,AWAY,True,Move away from those reeds.,True,True
+astra,open,2,e5,African savannah elephant,AWAY,True,Back away from me.,True,True

@@ -1,0 +1,2 @@
+{"clip":"clip_16","movement":"From 0.0–4.3 s, the standing bonobo holds both arms overhead, adjusts its grip on the fence wire and turns its face upward and to the right.","pick":"B","subtitle":"unknown","confidence":35,"recognised":"no"}
+{"clip":"clip_19","movement":"From 0.0–2.3 s, the foreground chimpanzee lowers its head as the chimpanzee on the right lifts a hand toward its mouth and then picks through the fur at the other's neck.","pick":"D","subtitle":"unknown","confidence":48,"recognised":"no"}

@@ -1,0 +1,2 @@
+{"clip":"clip_05","movement":"At 6.2–6.5 s a limb swings upward beside a thin trunk, and at 14.2–14.5 s a foot lifts with its sole briefly facing the camera.","pick":"C","subtitle":"unknown","confidence":40,"recognised":"no"}
+{"clip":"clip_12","movement":"From 0.00–0.96 s, no chimpanzee body movement is discernible outside the grey box.","pick":"D","subtitle":"unknown","confidence":25,"recognised":"no"}

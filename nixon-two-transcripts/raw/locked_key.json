@@ -1,0 +1,6047 @@
+[
+ {
+  "conv": "886-008",
+  "i": 365,
+  "frac": 0.018702602992416478,
+  "official": "decision you",
+  "wh": "position that",
+  "pre": [
+   "fact",
+   "that",
+   "god",
+   "darn",
+   "it",
+   "this",
+   "is",
+   "the",
+   "this",
+   "is",
+   "the",
+   "the",
+   "only",
+   "responsible"
+  ],
+  "post": [
+   "could",
+   "possibly",
+   "make",
+   "the",
+   "fbi",
+   "cannot"
+  ],
+  "both_official": true,
+  "sim": 0.35,
+  "set": "TEST",
+  "syl": [
+   4,
+   4
+  ],
+  "id": "T015"
+ },
+ {
+  "conv": "886-008",
+  "i": 369,
+  "frac": 0.018907563025210083,
+  "official": "make",
+  "wh": "be made",
+  "pre": [
+   "it",
+   "this",
+   "is",
+   "the",
+   "this",
+   "is",
+   "the",
+   "the",
+   "only",
+   "responsible",
+   "decision",
+   "you",
+   "could",
+   "possibly"
+  ],
+  "post": [
+   "the",
+   "fbi",
+   "cannot",
+   "turn",
+   "over",
+   "raw"
+  ],
+  "both_official": true,
+  "sim": 0.6,
+  "set": "TEST",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "T016"
+ },
+ {
+  "conv": "886-008",
+  "i": 378,
+  "frac": 0.019368723098995694,
+  "official": "anybody",
+  "wh": "everybody",
+  "pre": [
+   "responsible",
+   "decision",
+   "you",
+   "could",
+   "possibly",
+   "make",
+   "the",
+   "fbi",
+   "cannot",
+   "turn",
+   "over",
+   "raw",
+   "files",
+   "has"
+  ],
+  "post": [
+   "made",
+   "that",
+   "point",
+   "i've",
+   "tried",
+   "sam"
+  ],
+  "both_official": true,
+  "sim": 0.62,
+  "set": "TEST",
+  "syl": [
+   4,
+   5
+  ],
+  "id": "T017"
+ },
+ {
+  "conv": "886-008",
+  "i": 743,
+  "frac": 0.03807132609141217,
+  "official": "compounding it grows",
+  "wh": "compounded growing",
+  "pre": [
+   "have",
+   "a",
+   "cancer",
+   "within",
+   "close",
+   "to",
+   "the",
+   "presidency",
+   "that's",
+   "growing",
+   "it's",
+   "growing",
+   "daily",
+   "it's"
+  ],
+  "post": [
+   "geometrically",
+   "now",
+   "because",
+   "it",
+   "compounds",
+   "itself"
+  ],
+  "both_official": true,
+  "sim": 0.69,
+  "set": "TEST",
+  "syl": [
+   5,
+   5
+  ],
+  "id": "T018"
+ },
+ {
+  "conv": "886-008",
+  "i": 1944,
+  "frac": 0.09961057593769215,
+  "official": "asking for",
+  "wh": "putting",
+  "pre": [
+   "another",
+   "plan",
+   "that",
+   "he",
+   "could",
+   "sell",
+   "they",
+   "were",
+   "talking",
+   "saying",
+   "to",
+   "him",
+   "he",
+   "was"
+  ],
+  "post": [
+   "too",
+   "much",
+   "money",
+   "and",
+   "i",
+   "don't"
+  ],
+  "both_official": true,
+  "sim": 0.38,
+  "set": "TEST",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "T020"
+ },
+ {
+  "conv": "886-008",
+  "i": 2743,
+  "frac": 0.1405513424882148,
+  "official": "if instantly",
+  "wh": "eventually",
+  "pre": [
+   "the",
+   "dnc",
+   "and",
+   "i",
+   "said",
+   "oh",
+   "my",
+   "god",
+   "that",
+   "i",
+   "can",
+   "only",
+   "you",
+   "know"
+  ],
+  "post": [
+   "putting",
+   "the",
+   "pieces",
+   "together",
+   "you",
+   "knew"
+  ],
+  "both_official": true,
+  "sim": 0.38,
+  "set": "TEST",
+  "syl": [
+   4,
+   4
+  ],
+  "id": "T022"
+ },
+ {
+  "conv": "886-008",
+  "i": 2945,
+  "frac": 0.15090182414429187,
+  "official": "we i mean",
+  "wh": "these people doing",
+  "pre": [
+   "g",
+   "mc",
+   "govern",
+   "i",
+   "mean",
+   "for",
+   "christ's",
+   "sakes",
+   "i",
+   "mean",
+   "what",
+   "the",
+   "hell",
+   "were"
+  ],
+  "post": [
+   "i",
+   "can",
+   "see",
+   "doing",
+   "it",
+   "earlier"
+  ],
+  "both_official": true,
+  "sim": 0.26,
+  "set": "TEST",
+  "syl": [
+   3,
+   4
+  ],
+  "id": "T023"
+ },
+ {
+  "conv": "886-008",
+  "i": 4834,
+  "frac": 0.24769419963107195,
+  "official": "meet",
+  "wh": "leave it",
+  "pre": [
+   "called",
+   "one",
+   "of",
+   "the",
+   "lawyers",
+   "from",
+   "the",
+   "re",
+   "election",
+   "committee",
+   "on",
+   "last",
+   "friday",
+   "to"
+  ],
+  "post": [
+   "with",
+   "him",
+   "on",
+   "over",
+   "the",
+   "weekend"
+  ],
+  "both_official": true,
+  "sim": 0.55,
+  "set": "TEST",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "T026"
+ },
+ {
+  "conv": "886-008",
+  "i": 4851,
+  "frac": 0.24856527977044476,
+  "official": "get",
+  "wh": "give",
+  "pre": [
+   "on",
+   "over",
+   "the",
+   "weekend",
+   "the",
+   "guy",
+   "came",
+   "in",
+   "to",
+   "me",
+   "to",
+   "see",
+   "me",
+   "to"
+  ],
+  "post": [
+   "a",
+   "message",
+   "directly",
+   "from",
+   "hunt",
+   "to"
+  ],
+  "both_official": true,
+  "sim": 0.57,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T027"
+ },
+ {
+  "conv": "886-008",
+  "i": 5138,
+  "frac": 0.2632711621233859,
+  "official": "know",
+  "wh": "knew",
+  "pre": [
+   "that's",
+   "that",
+   "s",
+   "that",
+   "situation",
+   "now",
+   "we're",
+   "at",
+   "the",
+   "soft",
+   "points",
+   "how",
+   "many",
+   "people"
+  ],
+  "post": [
+   "about",
+   "this",
+   "hell",
+   "uh",
+   "well",
+   "let"
+  ],
+  "both_official": true,
+  "sim": 0.75,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T028"
+ },
+ {
+  "conv": "886-008",
+  "i": 8438,
+  "frac": 0.4323631891781103,
+  "official": "you know",
+  "wh": "one",
+  "pre": [
+   "know",
+   "it",
+   "was",
+   "hunt",
+   "right",
+   "uh",
+   "that's",
+   "what",
+   "re",
+   "what",
+   "really",
+   "troubles",
+   "me",
+   "is"
+  ],
+  "post": [
+   "will",
+   "this",
+   "thing",
+   "not",
+   "break",
+   "some"
+  ],
+  "both_official": true,
+  "sim": 0.4,
+  "set": "TEST",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "T039"
+ },
+ {
+  "conv": "886-008",
+  "i": 9185,
+  "frac": 0.47063947530231603,
+  "official": "fish then",
+  "wh": "push",
+  "pre": [
+   "sometimes",
+   "it's",
+   "well",
+   "to",
+   "give",
+   "them",
+   "something",
+   "and",
+   "then",
+   "they",
+   "don't",
+   "want",
+   "the",
+   "bigger"
+  ],
+  "post": [
+   "that's",
+   "right",
+   "i",
+   "think",
+   "that",
+   "uh"
+  ],
+  "both_official": true,
+  "sim": 0.33,
+  "set": "TEST",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "T041"
+ },
+ {
+  "conv": "886-008",
+  "i": 9329,
+  "frac": 0.4780180364828858,
+  "official": "role",
+  "wh": "though",
+  "pre": [
+   "justice",
+   "and",
+   "the",
+   "oath",
+   "of",
+   "office",
+   "tell",
+   "me",
+   "talking",
+   "about",
+   "your",
+   "obstruction",
+   "of",
+   "justice"
+  ],
+  "post": [
+   "i",
+   "don't",
+   "see",
+   "it",
+   "i",
+   "can't"
+  ],
+  "both_official": true,
+  "sim": 0.2,
+  "set": "TEST",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "T042"
+ },
+ {
+  "conv": "886-008",
+  "i": 9639,
+  "frac": 0.49390243902439024,
+  "official": "a way",
+  "wh": "the wake",
+  "pre": [
+   "been",
+   "some",
+   "necessary",
+   "judgments",
+   "made",
+   "uh",
+   "before",
+   "the",
+   "election",
+   "before",
+   "the",
+   "election",
+   "and",
+   "in"
+  ],
+  "post": [
+   "the",
+   "necessary",
+   "ones",
+   "you",
+   "know",
+   "before"
+  ],
+  "both_official": true,
+  "sim": 0.36,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T043"
+ },
+ {
+  "conv": "886-008",
+  "i": 9893,
+  "frac": 0.5069174011067842,
+  "official": "saw that",
+  "wh": "thought of it",
+  "pre": [
+   "the",
+   "funny",
+   "let",
+   "me",
+   "say",
+   "something",
+   "interesting",
+   "about",
+   "that",
+   "within",
+   "the",
+   "files",
+   "oh",
+   "i"
+  ],
+  "post": [
+   "the",
+   "picture",
+   "yeah",
+   "the",
+   "picture",
+   "that"
+  ],
+  "both_official": true,
+  "sim": 0.33,
+  "set": "TEST",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "T044"
+ },
+ {
+  "conv": "886-008",
+  "i": 9991,
+  "frac": 0.5119389219102275,
+  "official": "missed missed",
+  "wh": "mentioned",
+  "pre": [
+   "and",
+   "they",
+   "can",
+   "be",
+   "broken",
+   "down",
+   "just",
+   "sure",
+   "so",
+   "fast",
+   "that's",
+   "another",
+   "thing",
+   "i"
+  ],
+  "post": [
+   "in",
+   "the",
+   "cycle",
+   "in",
+   "the",
+   "circle"
+  ],
+  "both_official": true,
+  "sim": 0.38,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T045"
+ },
+ {
+  "conv": "886-008",
+  "i": 10592,
+  "frac": 0.5427341668374667,
+  "official": "question",
+  "wh": "basis",
+  "pre": [
+   "with",
+   "regard",
+   "to",
+   "my",
+   "investigation",
+   "answer",
+   "questions",
+   "and",
+   "to",
+   "and",
+   "to",
+   "basically",
+   "on",
+   "the"
+  ],
+  "post": [
+   "of",
+   "what",
+   "they",
+   "told",
+   "you",
+   "not"
+  ],
+  "both_official": true,
+  "sim": 0.31,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T046"
+ },
+ {
+  "conv": "886-008",
+  "i": 11064,
+  "frac": 0.5669194507071121,
+  "official": "cause we've got",
+  "wh": "of course we have",
+  "pre": [
+   "i",
+   "told",
+   "him",
+   "i",
+   "thought",
+   "that",
+   "you",
+   "should",
+   "have",
+   "the",
+   "facts",
+   "and",
+   "he",
+   "agrees"
+  ],
+  "post": [
+   "some",
+   "tough",
+   "calls",
+   "down",
+   "the",
+   "road"
+  ],
+  "both_official": true,
+  "sim": 0.62,
+  "set": "TEST",
+  "syl": [
+   3,
+   4
+  ],
+  "id": "T048"
+ },
+ {
+  "conv": "886-008",
+  "i": 11069,
+  "frac": 0.5671756507481042,
+  "official": "calls",
+  "wh": "problems",
+  "pre": [
+   "that",
+   "you",
+   "should",
+   "have",
+   "the",
+   "facts",
+   "and",
+   "he",
+   "agrees",
+   "cause",
+   "we've",
+   "got",
+   "some",
+   "tough"
+  ],
+  "post": [
+   "down",
+   "the",
+   "road",
+   "if",
+   "we",
+   "let"
+  ],
+  "both_official": true,
+  "sim": 0.31,
+  "set": "TEST",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "T049"
+ },
+ {
+  "conv": "886-008",
+  "i": 11154,
+  "frac": 0.5715310514449682,
+  "official": "came",
+  "wh": "hang",
+  "pre": [
+   "see",
+   "even",
+   "the",
+   "way",
+   "you",
+   "put",
+   "it",
+   "out",
+   "here",
+   "of",
+   "course",
+   "if",
+   "it",
+   "all"
+  ],
+  "post": [
+   "out",
+   "it",
+   "may",
+   "never",
+   "it",
+   "may"
+  ],
+  "both_official": true,
+  "sim": 0.25,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T050"
+ },
+ {
+  "conv": "886-008",
+  "i": 11392,
+  "frac": 0.5837261733961877,
+  "official": "once",
+  "wh": "when",
+  "pre": [
+   "him",
+   "right",
+   "because",
+   "he",
+   "is",
+   "making",
+   "right",
+   "judgments",
+   "that",
+   "uh",
+   "well",
+   "the",
+   "point",
+   "is"
+  ],
+  "post": [
+   "you",
+   "get",
+   "down",
+   "to",
+   "the",
+   "pr"
+  ],
+  "both_official": true,
+  "sim": 0.25,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T051"
+ },
+ {
+  "conv": "886-008",
+  "i": 11876,
+  "frac": 0.608526337364214,
+  "official": "first you've got",
+  "wh": "here we have",
+  "pre": [
+   "you",
+   "never",
+   "know",
+   "when",
+   "they're",
+   "going",
+   "to",
+   "crack",
+   "but",
+   "so",
+   "we'll",
+   "see",
+   "we'll",
+   "see"
+  ],
+  "post": [
+   "the",
+   "hunt",
+   "problem",
+   "that",
+   "ought",
+   "to"
+  ],
+  "both_official": true,
+  "sim": 0.26,
+  "set": "TEST",
+  "syl": [
+   3,
+   3
+  ],
+  "id": "T052"
+ },
+ {
+  "conv": "886-008",
+  "i": 11893,
+  "frac": 0.6093974175035868,
+  "official": "think",
+  "wh": "feel that",
+  "pre": [
+   "the",
+   "hunt",
+   "problem",
+   "that",
+   "ought",
+   "to",
+   "be",
+   "handled",
+   "yeah",
+   "uh",
+   "incidentally",
+   "i",
+   "do",
+   "not"
+  ],
+  "post": [
+   "colson",
+   "should",
+   "sit",
+   "in",
+   "this",
+   "meeting"
+  ],
+  "both_official": true,
+  "sim": 0.31,
+  "set": "TEST",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "T053"
+ },
+ {
+  "conv": "886-008",
+  "i": 12409,
+  "frac": 0.6358372617339618,
+  "official": "ahead",
+  "wh": "out",
+  "pre": [
+   "trigger",
+   "man",
+   "where",
+   "he",
+   "just",
+   "called",
+   "up",
+   "and",
+   "said",
+   "now",
+   "look",
+   "here",
+   "jeb",
+   "go"
+  ],
+  "post": [
+   "and",
+   "get",
+   "that",
+   "information",
+   "and",
+   "GAP"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "TEST",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "T055"
+ },
+ {
+  "conv": "886-008",
+  "i": 12665,
+  "frac": 0.6489547038327527,
+  "official": "thing",
+  "wh": "case",
+  "pre": [
+   "with",
+   "the",
+   "campaign",
+   "right",
+   "it",
+   "uh",
+   "properly",
+   "it",
+   "has",
+   "to",
+   "do",
+   "with",
+   "the",
+   "ellsberg"
+  ],
+  "post": [
+   "i",
+   "don't",
+   "know",
+   "what",
+   "the",
+   "hell"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T057"
+ },
+ {
+  "conv": "886-008",
+  "i": 13600,
+  "frac": 0.6968641114982579,
+  "official": "we covered",
+  "wh": "a cover",
+  "pre": [
+   "and",
+   "people",
+   "are",
+   "going",
+   "to",
+   "and",
+   "look",
+   "GAP",
+   "and",
+   "we're",
+   "going",
+   "to",
+   "look",
+   "like"
+  ],
+  "post": [
+   "up",
+   "so",
+   "that",
+   "we",
+   "can't",
+   "do"
+  ],
+  "both_official": true,
+  "sim": 0.67,
+  "set": "TEST",
+  "syl": [
+   3,
+   3
+  ],
+  "id": "T058"
+ },
+ {
+  "conv": "886-008",
+  "i": 15364,
+  "frac": 0.7872514859602378,
+  "official": "up through",
+  "wh": "during",
+  "pre": [
+   "cover",
+   "there",
+   "is",
+   "just",
+   "going",
+   "to",
+   "be",
+   "the",
+   "cuban",
+   "committee",
+   "did",
+   "this",
+   "for",
+   "them"
+  ],
+  "post": [
+   "the",
+   "election",
+   "well",
+   "yeah",
+   "we",
+   "can"
+  ],
+  "both_official": true,
+  "sim": 0.4,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T060"
+ },
+ {
+  "conv": "886-008",
+  "i": 16189,
+  "frac": 0.8295244927239188,
+  "official": "except for",
+  "wh": "excepting",
+  "pre": [
+   "hell",
+   "with",
+   "then",
+   "they",
+   "they're",
+   "going",
+   "to",
+   "stonewall",
+   "it",
+   "uh",
+   "as",
+   "it",
+   "now",
+   "stands"
+  ],
+  "post": [
+   "hunt",
+   "that's",
+   "why",
+   "that's",
+   "the",
+   "leverage"
+  ],
+  "both_official": true,
+  "sim": 0.67,
+  "set": "TEST",
+  "syl": [
+   3,
+   3
+  ],
+  "id": "T061"
+ },
+ {
+  "conv": "886-008",
+  "i": 18375,
+  "frac": 0.9415351506456241,
+  "official": "grand jury",
+  "wh": "transcript",
+  "pre": [
+   "ground",
+   "and",
+   "i",
+   "would",
+   "or",
+   "the",
+   "middle",
+   "grounds",
+   "of",
+   "a",
+   "public",
+   "statement",
+   "without",
+   "a"
+  ],
+  "post": [
+   "what",
+   "we",
+   "need",
+   "also",
+   "sir",
+   "and"
+  ],
+  "both_official": true,
+  "sim": 0.42,
+  "set": "TEST",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "T062"
+ },
+ {
+  "conv": "886-008",
+  "i": 18416,
+  "frac": 0.9436359909817585,
+  "official": "yeah make moves yeah",
+  "wh": "in our hotel",
+  "pre": [
+   "morning",
+   "the",
+   "the",
+   "thing",
+   "we",
+   "talked",
+   "about",
+   "last",
+   "night",
+   "yeah",
+   "if",
+   "each",
+   "of",
+   "us"
+  ],
+  "post": [
+   "he",
+   "says",
+   "that",
+   "will",
+   "immediately",
+   "lead"
+  ],
+  "both_official": true,
+  "sim": 0.07,
+  "set": "TEST",
+  "syl": [
+   5,
+   4
+  ],
+  "id": "T063"
+ },
+ {
+  "conv": "886-008",
+  "i": 19054,
+  "frac": 0.9763271162123386,
+  "official": "put",
+  "wh": "hold",
+  "pre": [
+   "now",
+   "you've",
+   "got",
+   "to",
+   "follow",
+   "up",
+   "to",
+   "see",
+   "whether",
+   "kleindienst",
+   "can",
+   "get",
+   "sirica",
+   "to"
+  ],
+  "post": [
+   "off",
+   "right",
+   "if",
+   "that",
+   "is",
+   "if"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T067"
+ },
+ {
+  "conv": "886-008",
+  "i": 19452,
+  "frac": 0.9967206394753023,
+  "official": "concern",
+  "wh": "issue",
+  "pre": [
+   "from",
+   "anything",
+   "you",
+   "know",
+   "people",
+   "saying",
+   "that",
+   "uh",
+   "well",
+   "the",
+   "watergate",
+   "isn't",
+   "a",
+   "major"
+  ],
+  "post": [
+   "it",
+   "isn't",
+   "but",
+   "it",
+   "would",
+   "but"
+  ],
+  "both_official": true,
+  "sim": 0.17,
+  "set": "TEST",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "T069"
+ },
+ {
+  "conv": "ex18",
+  "i": 116,
+  "frac": 0.006138540509075515,
+  "official": "easily",
+  "wh": "much was",
+  "pre": [
+   "that",
+   "really",
+   "the",
+   "the",
+   "essence",
+   "of",
+   "this",
+   "whole",
+   "thing",
+   "is",
+   "too",
+   "much",
+   "money",
+   "too"
+  ],
+  "post": [
+   "spent",
+   "and",
+   "so",
+   "on",
+   "and",
+   "then"
+  ],
+  "both_official": true,
+  "sim": 0.31,
+  "set": "TEST",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "T141"
+ },
+ {
+  "conv": "ex18",
+  "i": 789,
+  "frac": 0.04175265915224639,
+  "official": "is a public signal",
+  "wh": "to call the signals",
+  "pre": [
+   "up",
+   "yeah",
+   "oh",
+   "yeah",
+   "but",
+   "the",
+   "point",
+   "that",
+   "face",
+   "it",
+   "he",
+   "believes",
+   "colson",
+   "wants"
+  ],
+  "post": [
+   "is",
+   "that",
+   "right",
+   "no",
+   "he",
+   "GAP"
+  ],
+  "both_official": true,
+  "sim": 0.52,
+  "set": "TEST",
+  "syl": [
+   6,
+   5
+  ],
+  "id": "T143"
+ },
+ {
+  "conv": "ex18",
+  "i": 2372,
+  "frac": 0.12552256972006137,
+  "official": "come",
+  "wh": "came",
+  "pre": [
+   "election",
+   "oh",
+   "yes",
+   "yeah",
+   "oh",
+   "and",
+   "chuck",
+   "colson",
+   "you",
+   "knew",
+   "about",
+   "this",
+   "letter",
+   "colson"
+  ],
+  "post": [
+   "in",
+   "to",
+   "tell",
+   "me",
+   "about",
+   "it"
+  ],
+  "both_official": true,
+  "sim": 0.75,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T146"
+ },
+ {
+  "conv": "ex18",
+  "i": 3047,
+  "frac": 0.16124252526856114,
+  "official": "plan",
+  "wh": "thing",
+  "pre": [
+   "at",
+   "that",
+   "point",
+   "hunt",
+   "could",
+   "say",
+   "i",
+   "went",
+   "in",
+   "and",
+   "i",
+   "showed",
+   "this",
+   "whole"
+  ],
+  "post": [
+   "to",
+   "colson",
+   "and",
+   "colson",
+   "phoned",
+   "picked"
+  ],
+  "both_official": true,
+  "sim": 0.22,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T147"
+ },
+ {
+  "conv": "ex18",
+  "i": 3052,
+  "frac": 0.16150711753188338,
+  "official": "phoned",
+  "wh": "told me",
+  "pre": [
+   "say",
+   "i",
+   "went",
+   "in",
+   "and",
+   "i",
+   "showed",
+   "this",
+   "whole",
+   "plan",
+   "to",
+   "colson",
+   "and",
+   "colson"
+  ],
+  "post": [
+   "picked",
+   "up",
+   "the",
+   "phone",
+   "ehrlichman",
+   "that's"
+  ],
+  "both_official": true,
+  "sim": 0.33,
+  "set": "TEST",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "T148"
+ },
+ {
+  "conv": "ex18",
+  "i": 3088,
+  "frac": 0.16341218182780334,
+  "official": "come",
+  "wh": "came",
+  "pre": [
+   "there",
+   "well",
+   "course",
+   "colson",
+   "claims",
+   "he",
+   "has",
+   "no",
+   "vulnerability",
+   "because",
+   "when",
+   "hunt",
+   "and",
+   "liddy"
+  ],
+  "post": [
+   "in",
+   "to",
+   "talk",
+   "to",
+   "him",
+   "they"
+  ],
+  "both_official": true,
+  "sim": 0.75,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T149"
+ },
+ {
+  "conv": "ex18",
+  "i": 3209,
+  "frac": 0.16981531460020108,
+  "official": "preparing",
+  "wh": "prepared",
+  "pre": [
+   "thing",
+   "and",
+   "apparently",
+   "they",
+   "meant",
+   "another",
+   "question",
+   "uh",
+   "for",
+   "example",
+   "uh",
+   "is",
+   "is",
+   "hunt"
+  ],
+  "post": [
+   "to",
+   "talk",
+   "on",
+   "other",
+   "activities",
+   "that"
+  ],
+  "both_official": true,
+  "sim": 0.71,
+  "set": "TEST",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "T150"
+ },
+ {
+  "conv": "ex18",
+  "i": 3445,
+  "frac": 0.1823040694290099,
+  "official": "there're others what",
+  "wh": "other delicate things",
+  "pre": [
+   "on",
+   "the",
+   "airplane",
+   "and",
+   "flew",
+   "away",
+   "now",
+   "as",
+   "they",
+   "sat",
+   "there",
+   "in",
+   "my",
+   "office"
+  ],
+  "post": [
+   "other",
+   "delicate",
+   "things",
+   "too",
+   "you've",
+   "got"
+  ],
+  "both_official": true,
+  "sim": 0.39,
+  "set": "TEST",
+  "syl": [
+   5,
+   6
+  ],
+  "id": "T152"
+ },
+ {
+  "conv": "ex18",
+  "i": 4941,
+  "frac": 0.26147007461501826,
+  "official": "fifty",
+  "wh": "take the",
+  "pre": [
+   "attorney",
+   "and",
+   "former",
+   "attorney",
+   "general",
+   "from",
+   "a",
+   "public",
+   "viewpoint",
+   "that",
+   "may",
+   "be",
+   "but",
+   "also"
+  ],
+  "post": [
+   "reasons",
+   "not",
+   "to",
+   "do",
+   "this",
+   "you've"
+  ],
+  "both_official": true,
+  "sim": 0.17,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T154"
+ },
+ {
+  "conv": "ex18",
+  "i": 5102,
+  "frac": 0.26998994549399374,
+  "official": "grew",
+  "wh": "group",
+  "pre": [
+   "close",
+   "friend",
+   "but",
+   "he's",
+   "known",
+   "him",
+   "you",
+   "know",
+   "in",
+   "new",
+   "york",
+   "uh",
+   "and",
+   "that"
+  ],
+  "post": [
+   "up",
+   "there",
+   "they",
+   "are",
+   "they",
+   "you"
+  ],
+  "both_official": true,
+  "sim": 0.44,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T155"
+ },
+ {
+  "conv": "ex18",
+  "i": 6085,
+  "frac": 0.3220087844631423,
+  "official": "i think",
+  "wh": "all right and",
+  "pre": [
+   "later",
+   "the",
+   "point",
+   "is",
+   "whether",
+   "or",
+   "not",
+   "i",
+   "think",
+   "i've",
+   "got",
+   "the",
+   "larger",
+   "picture"
+  ],
+  "post": [
+   "i",
+   "mean",
+   "i",
+   "and",
+   "i",
+   "in"
+  ],
+  "both_official": true,
+  "sim": 0.35,
+  "set": "TEST",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "T157"
+ },
+ {
+  "conv": "ex18",
+  "i": 6410,
+  "frac": 0.33920728157908664,
+  "official": "main effort to",
+  "wh": "may have its",
+  "pre": [
+   "week",
+   "and",
+   "if",
+   "it",
+   "is",
+   "that",
+   "grand",
+   "jury",
+   "indicts",
+   "mitchell",
+   "right",
+   "the",
+   "white",
+   "house"
+  ],
+  "post": [
+   "cover",
+   "up",
+   "uh",
+   "finally",
+   "collapsed",
+   "last"
+  ],
+  "both_official": true,
+  "sim": 0.36,
+  "set": "TEST",
+  "syl": [
+   4,
+   3
+  ],
+  "id": "T158"
+ },
+ {
+  "conv": "ex18",
+  "i": 8908,
+  "frac": 0.47139757633486795,
+  "official": "mean i versed",
+  "wh": "can verse",
+  "pre": [
+   "mitchell",
+   "except",
+   "somebody",
+   "that",
+   "knows",
+   "this",
+   "case",
+   "now",
+   "there's",
+   "one",
+   "or",
+   "two",
+   "people",
+   "i"
+  ],
+  "post": [
+   "myself",
+   "in",
+   "it",
+   "enough",
+   "to",
+   "know"
+  ],
+  "both_official": true,
+  "sim": 0.74,
+  "set": "TEST",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "T160"
+ },
+ {
+  "conv": "ex18",
+  "i": 9090,
+  "frac": 0.4810287347197968,
+  "official": "cold",
+  "wh": "total",
+  "pre": [
+   "see",
+   "you",
+   "that",
+   "you",
+   "have",
+   "come",
+   "in",
+   "today",
+   "with",
+   "this",
+   "report",
+   "these",
+   "are",
+   "the"
+  ],
+  "post": [
+   "facts",
+   "indicating",
+   "of",
+   "course",
+   "that",
+   "this"
+  ],
+  "both_official": true,
+  "sim": 0.44,
+  "set": "TEST",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "T161"
+ },
+ {
+  "conv": "ex18",
+  "i": 10319,
+  "frac": 0.5460655130443985,
+  "official": "any",
+  "wh": "maybe",
+  "pre": [
+   "everything",
+   "relating",
+   "to",
+   "this",
+   "and",
+   "all",
+   "the",
+   "fringes",
+   "of",
+   "it",
+   "and",
+   "all",
+   "the",
+   "well"
+  ],
+  "post": [
+   "other",
+   "i",
+   "think",
+   "they're",
+   "in",
+   "a"
+  ],
+  "both_official": true,
+  "sim": 0.5,
+  "set": "TEST",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "T163"
+ },
+ {
+  "conv": "ex18",
+  "i": 10548,
+  "frac": 0.5581838387045562,
+  "official": "very",
+  "wh": "sort of",
+  "pre": [
+   "inquiry",
+   "of",
+   "this",
+   "kind",
+   "and",
+   "try",
+   "to",
+   "pressure",
+   "into",
+   "giving",
+   "up",
+   "his",
+   "rights",
+   "is"
+  ],
+  "post": [
+   "antithesis",
+   "of",
+   "what",
+   "rights",
+   "i",
+   "would"
+  ],
+  "both_official": true,
+  "sim": 0.2,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T164"
+ },
+ {
+  "conv": "ex18",
+  "i": 10682,
+  "frac": 0.5652749113615918,
+  "official": "take it",
+  "wh": "think that",
+  "pre": [
+   "highly",
+   "improper",
+   "conversation",
+   "you",
+   "haven't",
+   "even",
+   "suggested",
+   "that",
+   "i",
+   "bring",
+   "my",
+   "attorney",
+   "and",
+   "i"
+  ],
+  "post": [
+   "what",
+   "you",
+   "are",
+   "doing",
+   "is",
+   "uh"
+  ],
+  "both_official": true,
+  "sim": 0.4,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T165"
+ },
+ {
+  "conv": "ex18",
+  "i": 12272,
+  "frac": 0.6494152510980579,
+  "official": "throw",
+  "wh": "tell",
+  "pre": [
+   "get",
+   "a",
+   "large",
+   "bus",
+   "and",
+   "i'd",
+   "put",
+   "the",
+   "president",
+   "at",
+   "the",
+   "wheel",
+   "and",
+   "i'd"
+  ],
+  "post": [
+   "everybody",
+   "we've",
+   "got",
+   "around",
+   "here",
+   "in"
+  ],
+  "both_official": true,
+  "sim": 0.22,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T168"
+ },
+ {
+  "conv": "ex18",
+  "i": 13305,
+  "frac": 0.7040800127004286,
+  "official": "of course",
+  "wh": "way",
+  "pre": [
+   "said",
+   "uh",
+   "i",
+   "said",
+   "what's",
+   "it",
+   "going",
+   "to",
+   "cost",
+   "now",
+   "you",
+   "could",
+   "continue",
+   "this"
+  ],
+  "post": [
+   "he",
+   "said",
+   "about",
+   "a",
+   "million",
+   "dollars"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "TEST",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "T170"
+ },
+ {
+  "conv": "ex18",
+  "i": 16179,
+  "frac": 0.8561676456580409,
+  "official": "heading of",
+  "wh": "thing and",
+  "pre": [
+   "him",
+   "i",
+   "don't",
+   "think",
+   "it",
+   "really",
+   "matters",
+   "it's",
+   "just",
+   "it",
+   "comes",
+   "under",
+   "this",
+   "whole"
+  ],
+  "post": [
+   "having",
+   "knowledge",
+   "and",
+   "having",
+   "to",
+   "act"
+  ],
+  "both_official": true,
+  "sim": 0.47,
+  "set": "TEST",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "T174"
+ },
+ {
+  "conv": "ex18",
+  "i": 16451,
+  "frac": 0.8705614647827697,
+  "official": "charged",
+  "wh": "turned",
+  "pre": [
+   "subject",
+   "matter",
+   "trying",
+   "to",
+   "bring",
+   "to",
+   "the",
+   "president",
+   "something",
+   "more",
+   "than",
+   "john",
+   "dean",
+   "has"
+  ],
+  "post": [
+   "can",
+   "you",
+   "tell",
+   "him",
+   "as",
+   "you"
+  ],
+  "both_official": true,
+  "sim": 0.46,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T175"
+ },
+ {
+  "conv": "ex18",
+  "i": 17709,
+  "frac": 0.9371328782346404,
+  "official": "fine",
+  "wh": "bob",
+  "pre": [
+   "whole",
+   "house",
+   "fine",
+   "but",
+   "we",
+   "on",
+   "the",
+   "other",
+   "hand",
+   "have",
+   "to",
+   "do",
+   "something",
+   "else"
+  ],
+  "post": [
+   "i",
+   "think",
+   "he",
+   "would",
+   "take",
+   "the"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T178"
+ },
+ {
+  "conv": "ex18",
+  "i": 17714,
+  "frac": 0.9373974704979626,
+  "official": "take",
+  "wh": "think",
+  "pre": [
+   "on",
+   "the",
+   "other",
+   "hand",
+   "have",
+   "to",
+   "do",
+   "something",
+   "else",
+   "fine",
+   "i",
+   "think",
+   "he",
+   "would"
+  ],
+  "post": [
+   "the",
+   "latter",
+   "he",
+   "thinks",
+   "he",
+   "thinks"
+  ],
+  "both_official": true,
+  "sim": 0.44,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T179"
+ },
+ {
+  "conv": "779-002",
+  "i": 1011,
+  "frac": 0.1780243000528262,
+  "official": "reflects",
+  "wh": "would reflect",
+  "pre": [
+   "don't",
+   "think",
+   "he",
+   "will",
+   "i",
+   "don't",
+   "think",
+   "he",
+   "will",
+   "GAP",
+   "johnson",
+   "GAP",
+   "also",
+   "it"
+  ],
+  "post": [
+   "on",
+   "the",
+   "bureau",
+   "GAP",
+   "GAP",
+   "they"
+  ],
+  "both_official": true,
+  "sim": 0.7,
+  "set": "DEV",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "D000"
+ },
+ {
+  "conv": "779-002",
+  "i": 1443,
+  "frac": 0.25409403063919705,
+  "official": "came",
+  "wh": "drew",
+  "pre": [
+   "concurrently",
+   "with",
+   "the",
+   "other",
+   "case",
+   "yeah",
+   "the",
+   "the",
+   "fact",
+   "that",
+   "the",
+   "the",
+   "civil",
+   "case"
+  ],
+  "post": [
+   "to",
+   "a",
+   "halt",
+   "that",
+   "the",
+   "depositions"
+  ],
+  "both_official": true,
+  "sim": 0.25,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D002"
+ },
+ {
+  "conv": "779-002",
+  "i": 2223,
+  "frac": 0.39144215530903326,
+  "official": "sort of",
+  "wh": "many",
+  "pre": [
+   "three",
+   "hundred",
+   "committees",
+   "frankly",
+   "uh",
+   "he",
+   "doesn't",
+   "need",
+   "that",
+   "many",
+   "he",
+   "doesn't",
+   "have",
+   "that"
+  ],
+  "post": [
+   "large",
+   "contributors",
+   "where",
+   "they",
+   "have",
+   "to"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D003"
+ },
+ {
+  "conv": "779-002",
+  "i": 2353,
+  "frac": 0.41433350942067265,
+  "official": "eye",
+  "wh": "watch",
+  "pre": [
+   "uh",
+   "that",
+   "we",
+   "have",
+   "are",
+   "are",
+   "the",
+   "human",
+   "problems",
+   "and",
+   "we'll",
+   "keep",
+   "a",
+   "close"
+  ],
+  "post": [
+   "on",
+   "that",
+   "union",
+   "human",
+   "oh",
+   "GAP"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D004"
+ },
+ {
+  "conv": "779-002",
+  "i": 3138,
+  "frac": 0.5525620707871104,
+  "official": "see you ordering",
+  "wh": "say your calling the",
+  "pre": [
+   "we",
+   "really",
+   "ought",
+   "to",
+   "do",
+   "is",
+   "call",
+   "the",
+   "speaker",
+   "and",
+   "say",
+   "i",
+   "regret",
+   "to"
+  ],
+  "post": [
+   "gao",
+   "down",
+   "here",
+   "because",
+   "of",
+   "what"
+  ],
+  "both_official": true,
+  "sim": 0.52,
+  "set": "DEV",
+  "syl": [
+   5,
+   5
+  ],
+  "id": "D005"
+ },
+ {
+  "conv": "779-002",
+  "i": 3419,
+  "frac": 0.6020426131361155,
+  "official": "make",
+  "wh": "get",
+  "pre": [
+   "of",
+   "individuals",
+   "something",
+   "to",
+   "that",
+   "effect",
+   "as",
+   "a",
+   "matter",
+   "of",
+   "fact",
+   "they",
+   "could",
+   "even"
+  ],
+  "post": [
+   "a",
+   "motion",
+   "in",
+   "court",
+   "to",
+   "get"
+  ],
+  "both_official": true,
+  "sim": 0.29,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D006"
+ },
+ {
+  "conv": "779-002",
+  "i": 3616,
+  "frac": 0.6367318189822152,
+  "official": "can go",
+  "wh": "is going to",
+  "pre": [
+   "really",
+   "taking",
+   "an",
+   "active",
+   "interest",
+   "in",
+   "this",
+   "matter",
+   "that",
+   "that",
+   "is",
+   "developing",
+   "so",
+   "stans"
+  ],
+  "post": [
+   "see",
+   "jerry",
+   "ford",
+   "and",
+   "try",
+   "to"
+  ],
+  "both_official": true,
+  "sim": 0.43,
+  "set": "DEV",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "D007"
+ },
+ {
+  "conv": "779-002",
+  "i": 3868,
+  "frac": 0.6811058284909315,
+  "official": "our minority side",
+  "wh": "all of these people",
+  "pre": [
+   "in",
+   "the",
+   "house",
+   "that's",
+   "what",
+   "you",
+   "want",
+   "that",
+   "would",
+   "be",
+   "very",
+   "helpful",
+   "to",
+   "get"
+  ],
+  "post": [
+   "at",
+   "least",
+   "together",
+   "on",
+   "the",
+   "thing"
+  ],
+  "both_official": true,
+  "sim": 0.19,
+  "set": "DEV",
+  "syl": [
+   6,
+   5
+  ],
+  "id": "D008"
+ },
+ {
+  "conv": "779-002",
+  "i": 4890,
+  "frac": 0.8610670892762811,
+  "official": "let",
+  "wh": "got",
+  "pre": [
+   "at",
+   "this",
+   "and",
+   "screw",
+   "this",
+   "thing",
+   "up",
+   "while",
+   "he",
+   "can",
+   "right",
+   "well",
+   "if",
+   "we"
+  ],
+  "post": [
+   "that",
+   "slide",
+   "up",
+   "there",
+   "with",
+   "the"
+  ],
+  "both_official": true,
+  "sim": 0.33,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D009"
+ },
+ {
+  "conv": "779-002",
+  "i": 4956,
+  "frac": 0.872688853671421,
+  "official": "these attorneys are",
+  "wh": "his attorney is",
+  "pre": [
+   "his",
+   "committee",
+   "yet",
+   "on",
+   "whether",
+   "he",
+   "can",
+   "call",
+   "hearings",
+   "that's",
+   "why",
+   "come",
+   "monday",
+   "morning"
+  ],
+  "post": [
+   "going",
+   "to",
+   "arrive",
+   "uh",
+   "on",
+   "the"
+  ],
+  "both_official": true,
+  "sim": 0.73,
+  "set": "DEV",
+  "syl": [
+   5,
+   5
+  ],
+  "id": "D010"
+ },
+ {
+  "conv": "779-002",
+  "i": 5311,
+  "frac": 0.9351998591301286,
+  "official": "knows",
+  "wh": "would know",
+  "pre": [
+   "you",
+   "know",
+   "where",
+   "o'brien",
+   "got",
+   "his",
+   "compensation",
+   "when",
+   "he",
+   "was",
+   "chairman",
+   "not",
+   "that",
+   "he"
+  ],
+  "post": [
+   "anything",
+   "about",
+   "that",
+   "but",
+   "uh",
+   "it"
+  ],
+  "both_official": true,
+  "sim": 0.57,
+  "set": "DEV",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "D011"
+ },
+ {
+  "conv": "779-002",
+  "i": 5471,
+  "frac": 0.9633738334213771,
+  "official": "until",
+  "wh": "before",
+  "pre": [
+   "that'll",
+   "probably",
+   "happen",
+   "the",
+   "twentieth",
+   "twenty",
+   "first",
+   "twenty",
+   "second",
+   "then",
+   "twenty",
+   "days",
+   "will",
+   "run"
+  ],
+  "post": [
+   "any",
+   "answers",
+   "will",
+   "have",
+   "to",
+   "be"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D013"
+ },
+ {
+  "conv": "779-002",
+  "i": 5512,
+  "frac": 0.9705934143335094,
+  "official": "present uh",
+  "wh": "complaint",
+  "pre": [
+   "side",
+   "for",
+   "those",
+   "next",
+   "fifty",
+   "four",
+   "days",
+   "why",
+   "will",
+   "they",
+   "have",
+   "to",
+   "dismiss",
+   "the"
+  ],
+  "post": [
+   "probably",
+   "on",
+   "on",
+   "a",
+   "dual",
+   "ground"
+  ],
+  "both_official": true,
+  "sim": 0.33,
+  "set": "DEV",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "D014"
+ },
+ {
+  "conv": "421-018",
+  "i": 46,
+  "frac": 0.007778153533987149,
+  "official": "backed up",
+  "wh": "right back",
+  "pre": [
+   "go",
+   "round",
+   "and",
+   "round",
+   "and",
+   "you",
+   "come",
+   "up",
+   "with",
+   "all",
+   "questions",
+   "and",
+   "no",
+   "answers"
+  ],
+  "post": [
+   "where",
+   "you",
+   "were",
+   "at",
+   "when",
+   "you"
+  ],
+  "both_official": true,
+  "sim": 0.47,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D070"
+ },
+ {
+  "conv": "421-018",
+  "i": 271,
+  "frac": 0.04582346973283734,
+  "official": "it leads to",
+  "wh": "at least for",
+  "pre": [
+   "out",
+   "of",
+   "it",
+   "yeah",
+   "well",
+   "i",
+   "think",
+   "that",
+   "uh",
+   "uh",
+   "is",
+   "still",
+   "a",
+   "possibility"
+  ],
+  "post": [
+   "some",
+   "very",
+   "drastic",
+   "results",
+   "counsel",
+   "over"
+  ],
+  "both_official": true,
+  "sim": 0.74,
+  "set": "DEV",
+  "syl": [
+   3,
+   3
+  ],
+  "id": "D071"
+ },
+ {
+  "conv": "421-018",
+  "i": 362,
+  "frac": 0.061210686506594524,
+  "official": "route",
+  "wh": "item",
+  "pre": [
+   "spend",
+   "too",
+   "much",
+   "time",
+   "with",
+   "that",
+   "i",
+   "i",
+   "give",
+   "up",
+   "there",
+   "uh",
+   "the",
+   "other"
+  ],
+  "post": [
+   "would",
+   "be",
+   "two",
+   "papers",
+   "or",
+   "possibly"
+  ],
+  "both_official": true,
+  "sim": 0.44,
+  "set": "DEV",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "D072"
+ },
+ {
+  "conv": "421-018",
+  "i": 442,
+  "frac": 0.07473791004396348,
+  "official": "trimming",
+  "wh": "turning",
+  "pre": [
+   "fairly",
+   "credible",
+   "document",
+   "that",
+   "would",
+   "stand",
+   "up",
+   "and",
+   "that",
+   "will",
+   "have",
+   "the",
+   "effect",
+   "of"
+  ],
+  "post": [
+   "the",
+   "scope",
+   "and",
+   "would",
+   "have",
+   "the"
+  ],
+  "both_official": true,
+  "sim": 0.67,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D073"
+ },
+ {
+  "conv": "421-018",
+  "i": 523,
+  "frac": 0.08843422387554954,
+  "official": "uh define",
+  "wh": "come on in",
+  "pre": [
+   "his",
+   "direction",
+   "uh",
+   "and",
+   "if",
+   "you",
+   "could",
+   "put",
+   "out",
+   "a",
+   "basic",
+   "document",
+   "that",
+   "would"
+  ],
+  "post": [
+   "a",
+   "limited",
+   "set",
+   "of",
+   "issues",
+   "uh"
+  ],
+  "both_official": true,
+  "sim": 0.38,
+  "set": "DEV",
+  "syl": [
+   3,
+   3
+  ],
+  "id": "D074"
+ },
+ {
+  "conv": "421-018",
+  "i": 1325,
+  "frac": 0.2240446398376733,
+  "official": "who breaks out",
+  "wh": "what people say",
+  "pre": [
+   "things",
+   "and",
+   "you",
+   "get",
+   "inconsistencies",
+   "leak",
+   "what's",
+   "in",
+   "the",
+   "transcript",
+   "of",
+   "one",
+   "and",
+   "see"
+  ],
+  "post": [
+   "in",
+   "the",
+   "other",
+   "there",
+   "are",
+   "all"
+  ],
+  "both_official": true,
+  "sim": 0.4,
+  "set": "DEV",
+  "syl": [
+   3,
+   4
+  ],
+  "id": "D076"
+ },
+ {
+  "conv": "421-018",
+  "i": 2177,
+  "frac": 0.3681095705106527,
+  "official": "full",
+  "wh": "bold",
+  "pre": [
+   "yeah",
+   "like",
+   "ehrlicrman",
+   "like",
+   "the",
+   "the",
+   "dean",
+   "statements",
+   "where",
+   "the",
+   "president",
+   "then",
+   "makes",
+   "a"
+  ],
+  "post": [
+   "disclosure",
+   "of",
+   "ehrlichman",
+   "cont",
+   "everything",
+   "which"
+  ],
+  "both_official": true,
+  "sim": 0.25,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D078"
+ },
+ {
+  "conv": "421-018",
+  "i": 2312,
+  "frac": 0.3909367602299628,
+  "official": "public",
+  "wh": "policy",
+  "pre": [
+   "mean",
+   "it",
+   "doesn't",
+   "concern",
+   "me",
+   "and",
+   "i",
+   "don't",
+   "i",
+   "think",
+   "as",
+   "far",
+   "as",
+   "the"
+  ],
+  "post": [
+   "is",
+   "concerned",
+   "it",
+   "won't",
+   "do",
+   "much"
+  ],
+  "both_official": true,
+  "sim": 0.67,
+  "set": "DEV",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "D079"
+ },
+ {
+  "conv": "421-018",
+  "i": 3299,
+  "frac": 0.5578288806222523,
+  "official": "am making",
+  "wh": "will make",
+  "pre": [
+   "now",
+   "uh",
+   "to",
+   "summarize",
+   "those",
+   "yeah",
+   "into",
+   "an",
+   "overall",
+   "summary",
+   "overall",
+   "summary",
+   "and",
+   "i"
+  ],
+  "post": [
+   "the",
+   "report",
+   "available",
+   "to",
+   "the",
+   "ervin"
+  ],
+  "both_official": true,
+  "sim": 0.38,
+  "set": "DEV",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "D081"
+ },
+ {
+  "conv": "421-018",
+  "i": 3440,
+  "frac": 0.5816706121068651,
+  "official": "make",
+  "wh": "made",
+  "pre": [
+   "as",
+   "to",
+   "the",
+   "burglary",
+   "and",
+   "you",
+   "did",
+   "it",
+   "as",
+   "to",
+   "segretti",
+   "ehrlichyan",
+   "and",
+   "you"
+  ],
+  "post": [
+   "some",
+   "passing",
+   "reference",
+   "to",
+   "money",
+   "correct"
+  ],
+  "both_official": true,
+  "sim": 0.75,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D082"
+ },
+ {
+  "conv": "421-018",
+  "i": 3443,
+  "frac": 0.5821778829895164,
+  "official": "reference",
+  "wh": "comments",
+  "pre": [
+   "burglary",
+   "and",
+   "you",
+   "did",
+   "it",
+   "as",
+   "to",
+   "segretti",
+   "ehrlichyan",
+   "and",
+   "you",
+   "make",
+   "some",
+   "passing"
+  ],
+  "post": [
+   "to",
+   "money",
+   "correct",
+   "and",
+   "then",
+   "you"
+  ],
+  "both_official": true,
+  "sim": 0.24,
+  "set": "DEV",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "D083"
+ },
+ {
+  "conv": "421-018",
+  "i": 3458,
+  "frac": 0.5847142374027731,
+  "official": "hunt blows",
+  "wh": "i am called",
+  "pre": [
+   "to",
+   "money",
+   "correct",
+   "and",
+   "then",
+   "you",
+   "send",
+   "her",
+   "up",
+   "there",
+   "uh",
+   "then",
+   "let's",
+   "suppose"
+  ],
+  "post": [
+   "at",
+   "some",
+   "time",
+   "our",
+   "position",
+   "on"
+  ],
+  "both_official": true,
+  "sim": 0.11,
+  "set": "DEV",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "D084"
+ },
+ {
+  "conv": "421-018",
+  "i": 3565,
+  "frac": 0.6028068988840041,
+  "official": "uh hunt",
+  "wh": "the man",
+  "pre": [
+   "uh",
+   "well",
+   "let's",
+   "let's",
+   "suppose",
+   "that",
+   "occurred",
+   "uh",
+   "that",
+   "was",
+   "a",
+   "national",
+   "security",
+   "situation"
+  ],
+  "post": [
+   "exercised",
+   "bad",
+   "judgment",
+   "and",
+   "i",
+   "think"
+  ],
+  "both_official": true,
+  "sim": 0.33,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D085"
+ },
+ {
+  "conv": "421-018",
+  "i": 3935,
+  "frac": 0.6653703077443355,
+  "official": "that means people getting",
+  "wh": "naturally you'll get",
+  "pre": [
+   "for",
+   "it",
+   "uh",
+   "that",
+   "that",
+   "gets",
+   "you",
+   "above",
+   "it",
+   "uh",
+   "as",
+   "i",
+   "see",
+   "it"
+  ],
+  "post": [
+   "hurt",
+   "and",
+   "i",
+   "hope",
+   "we",
+   "can"
+  ],
+  "both_official": true,
+  "sim": 0.41,
+  "set": "DEV",
+  "syl": [
+   6,
+   6
+  ],
+  "id": "D086"
+ },
+ {
+  "conv": "421-018",
+  "i": 3959,
+  "frac": 0.6694284748055461,
+  "official": "rendered",
+  "wh": "write",
+  "pre": [
+   "find",
+   "the",
+   "answer",
+   "to",
+   "that",
+   "problem",
+   "all",
+   "right",
+   "suppose",
+   "we",
+   "did",
+   "this",
+   "supposing",
+   "you"
+  ],
+  "post": [
+   "a",
+   "report",
+   "to",
+   "the",
+   "president",
+   "on"
+  ],
+  "both_official": true,
+  "sim": 0.31,
+  "set": "DEV",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "D087"
+ },
+ {
+  "conv": "421-018",
+  "i": 4241,
+  "frac": 0.7171119377747718,
+  "official": "found",
+  "wh": "handled",
+  "pre": [
+   "problem",
+   "of",
+   "knowledge",
+   "magruder",
+   "has",
+   "a",
+   "problem",
+   "of",
+   "action",
+   "action",
+   "and",
+   "perjury",
+   "well",
+   "strachan"
+  ],
+  "post": [
+   "the",
+   "money",
+   "that's",
+   "the",
+   "problem",
+   "no"
+  ],
+  "both_official": true,
+  "sim": 0.33,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D088"
+ },
+ {
+  "conv": "421-018",
+  "i": 4482,
+  "frac": 0.7578626986810957,
+  "official": "route",
+  "wh": "move",
+  "pre": [
+   "the",
+   "hell",
+   "out",
+   "o",
+   "him",
+   "can",
+   "you",
+   "that's",
+   "right",
+   "well",
+   "if",
+   "you",
+   "take",
+   "your"
+  ],
+  "post": [
+   "and",
+   "it",
+   "goes",
+   "as",
+   "a",
+   "logical"
+  ],
+  "both_official": true,
+  "sim": 0.44,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D090"
+ },
+ {
+  "conv": "421-018",
+  "i": 4583,
+  "frac": 0.774940818397024,
+  "official": "guy",
+  "wh": "man",
+  "pre": [
+   "accessory",
+   "in",
+   "a",
+   "in",
+   "a",
+   "undeclared",
+   "campaign",
+   "fund",
+   "that's",
+   "no",
+   "that",
+   "that's",
+   "the",
+   "only"
+  ],
+  "post": [
+   "responsible",
+   "for",
+   "that",
+   "is",
+   "the",
+   "treasurer"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D091"
+ },
+ {
+  "conv": "421-018",
+  "i": 4773,
+  "frac": 0.8070679742982753,
+  "official": "offenses",
+  "wh": "sentences",
+  "pre": [
+   "justice",
+   "system",
+   "what",
+   "kind",
+   "of",
+   "case",
+   "could",
+   "be",
+   "made",
+   "on",
+   "this",
+   "what",
+   "kind",
+   "of"
+  ],
+  "post": [
+   "would",
+   "evolve",
+   "out",
+   "of",
+   "that",
+   "we"
+  ],
+  "both_official": true,
+  "sim": 0.47,
+  "set": "DEV",
+  "syl": [
+   3,
+   3
+  ],
+  "id": "D092"
+ },
+ {
+  "conv": "421-018",
+  "i": 5301,
+  "frac": 0.8963476496449104,
+  "official": "that uh now let",
+  "wh": "the matter we tell",
+  "pre": [
+   "matter",
+   "has",
+   "had",
+   "his",
+   "counsel",
+   "report",
+   "to",
+   "him",
+   "and",
+   "this",
+   "is",
+   "the",
+   "result",
+   "of"
+  ],
+  "post": [
+   "the",
+   "committee",
+   "do",
+   "their",
+   "damnedest",
+   "we"
+  ],
+  "both_official": true,
+  "sim": 0.52,
+  "set": "DEV",
+  "syl": [
+   4,
+   5
+  ],
+  "id": "D093"
+ },
+ {
+  "conv": "421-018",
+  "i": 5430,
+  "frac": 0.9181602975989178,
+  "official": "uh you know",
+  "wh": "he might",
+  "pre": [
+   "there",
+   "are",
+   "higher",
+   "ups",
+   "involved",
+   "in",
+   "this",
+   "he",
+   "may",
+   "take",
+   "some",
+   "dramatic",
+   "action",
+   "like"
+  ],
+  "post": [
+   "appoint",
+   "a",
+   "special",
+   "prosecutor",
+   "who",
+   "knows"
+  ],
+  "both_official": true,
+  "sim": 0.12,
+  "set": "DEV",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "D094"
+ },
+ {
+  "conv": "422-033",
+  "i": 54,
+  "frac": 0.006806150743634989,
+  "official": "brought",
+  "wh": "brings",
+  "pre": [
+   "wisdom",
+   "do",
+   "we",
+   "have",
+   "from",
+   "this",
+   "august",
+   "body",
+   "on",
+   "this",
+   "point",
+   "our",
+   "brother",
+   "mitchell"
+  ],
+  "post": [
+   "us",
+   "some",
+   "wisdom",
+   "on",
+   "executive",
+   "privilege"
+  ],
+  "both_official": true,
+  "sim": 0.46,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D095"
+ },
+ {
+  "conv": "422-033",
+  "i": 57,
+  "frac": 0.007184270229392488,
+  "official": "wisdom",
+  "wh": "knowledge",
+  "pre": [
+   "have",
+   "from",
+   "this",
+   "august",
+   "body",
+   "on",
+   "this",
+   "point",
+   "our",
+   "brother",
+   "mitchell",
+   "brought",
+   "us",
+   "some"
+  ],
+  "post": [
+   "on",
+   "executive",
+   "privilege",
+   "which",
+   "i",
+   "believe"
+  ],
+  "both_official": true,
+  "sim": 0.27,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D096"
+ },
+ {
+  "conv": "422-033",
+  "i": 243,
+  "frac": 0.030627678346357448,
+  "official": "in terms of saying that",
+  "wh": "and just to say",
+  "pre": [
+   "are",
+   "not",
+   "in",
+   "a",
+   "position",
+   "to",
+   "have",
+   "uh",
+   "to",
+   "uh",
+   "to",
+   "cross",
+   "the",
+   "bridge"
+  ],
+  "post": [
+   "hunt",
+   "and",
+   "liddy",
+   "will",
+   "go",
+   "down"
+  ],
+  "both_official": true,
+  "sim": 0.39,
+  "set": "DEV",
+  "syl": [
+   5,
+   4
+  ],
+  "id": "D097"
+ },
+ {
+  "conv": "422-033",
+  "i": 504,
+  "frac": 0.0635240736072599,
+  "official": "decide",
+  "wh": "discuss",
+  "pre": [
+   "without",
+   "it",
+   "in",
+   "any",
+   "way",
+   "being",
+   "germane",
+   "to",
+   "the",
+   "presidency",
+   "so",
+   "i'm",
+   "going",
+   "to"
+  ],
+  "post": [
+   "right",
+   "now",
+   "bake",
+   "that",
+   "not",
+   "baker"
+  ],
+  "both_official": true,
+  "sim": 0.31,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D098"
+ },
+ {
+  "conv": "422-033",
+  "i": 678,
+  "frac": 0.08545500378119486,
+  "official": "documentation from",
+  "wh": "evaluation of",
+  "pre": [
+   "formalize",
+   "john's",
+   "theory",
+   "on",
+   "the",
+   "segretti",
+   "matter",
+   "and",
+   "the",
+   "watergate",
+   "matter",
+   "based",
+   "on",
+   "the"
+  ],
+  "post": [
+   "the",
+   "fbi",
+   "and",
+   "GAP",
+   "fbi",
+   "GAP"
+  ],
+  "both_official": true,
+  "sim": 0.48,
+  "set": "DEV",
+  "syl": [
+   6,
+   5
+  ],
+  "id": "D099"
+ },
+ {
+  "conv": "422-033",
+  "i": 1087,
+  "frac": 0.1370052936728006,
+  "official": "leaked",
+  "wh": "news",
+  "pre": [
+   "involved",
+   "we're",
+   "going",
+   "GAP",
+   "to",
+   "have",
+   "to",
+   "presume",
+   "that",
+   "rather",
+   "than",
+   "going",
+   "into",
+   "every"
+  ],
+  "post": [
+   "story",
+   "and",
+   "other",
+   "charge",
+   "et",
+   "cetera"
+  ],
+  "both_official": true,
+  "sim": 0.2,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D100"
+ },
+ {
+  "conv": "422-033",
+  "i": 1090,
+  "frac": 0.1373834131585581,
+  "official": "other",
+  "wh": "every",
+  "pre": [
+   "GAP",
+   "to",
+   "have",
+   "to",
+   "presume",
+   "that",
+   "rather",
+   "than",
+   "going",
+   "into",
+   "every",
+   "leaked",
+   "story",
+   "and"
+  ],
+  "post": [
+   "charge",
+   "et",
+   "cetera",
+   "et",
+   "cetera",
+   "et"
+  ],
+  "both_official": true,
+  "sim": 0.4,
+  "set": "DEV",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "D101"
+ },
+ {
+  "conv": "422-033",
+  "i": 2025,
+  "frac": 0.2552306528863121,
+  "official": "inspecting",
+  "wh": "expecting",
+  "pre": [
+   "publicly",
+   "the",
+   "first",
+   "thing",
+   "that",
+   "happens",
+   "is",
+   "the",
+   "press",
+   "starts",
+   "asking",
+   "ziegler",
+   "about",
+   "it"
+  ],
+  "post": [
+   "the",
+   "document",
+   "each",
+   "day",
+   "well",
+   "why"
+  ],
+  "both_official": true,
+  "sim": 0.74,
+  "set": "DEV",
+  "syl": [
+   3,
+   3
+  ],
+  "id": "D107"
+ },
+ {
+  "conv": "422-033",
+  "i": 2525,
+  "frac": 0.3182505671792286,
+  "official": "provided",
+  "wh": "providing",
+  "pre": [
+   "to",
+   "ervin",
+   "direct",
+   "and",
+   "say",
+   "look",
+   "i'll",
+   "turn",
+   "over",
+   "the",
+   "dean",
+   "report",
+   "to",
+   "you"
+  ],
+  "post": [
+   "we",
+   "can",
+   "agree",
+   "uh",
+   "on",
+   "how"
+  ],
+  "both_official": true,
+  "sim": 0.71,
+  "set": "DEV",
+  "syl": [
+   3,
+   3
+  ],
+  "id": "D110"
+ },
+ {
+  "conv": "422-033",
+  "i": 2754,
+  "frac": 0.34711368792538444,
+  "official": "up",
+  "wh": "out",
+  "pre": [
+   "it's",
+   "not",
+   "and",
+   "now",
+   "sure",
+   "if",
+   "you",
+   "get",
+   "if",
+   "you",
+   "get",
+   "the",
+   "big",
+   "fish"
+  ],
+  "post": [
+   "there",
+   "in",
+   "front",
+   "of",
+   "the",
+   "television"
+  ],
+  "both_official": true,
+  "sim": 0.4,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D111"
+ },
+ {
+  "conv": "422-033",
+  "i": 3382,
+  "frac": 0.42626670027728764,
+  "official": "area over",
+  "wh": "ceremony",
+  "pre": [
+   "mollenhoff",
+   "running",
+   "up",
+   "and",
+   "and",
+   "uh",
+   "trying",
+   "to",
+   "give",
+   "testimony",
+   "in",
+   "a",
+   "civil",
+   "service"
+  ],
+  "post": [
+   "here",
+   "now",
+   "he's",
+   "running",
+   "up",
+   "saying"
+  ],
+  "both_official": true,
+  "sim": 0.38,
+  "set": "DEV",
+  "syl": [
+   4,
+   4
+  ],
+  "id": "D114"
+ },
+ {
+  "conv": "422-033",
+  "i": 3403,
+  "frac": 0.42891353667759013,
+  "official": "and and i waive",
+  "wh": "the guy running",
+  "pre": [
+   "saying",
+   "ask",
+   "me",
+   "a",
+   "question",
+   "ask",
+   "me",
+   "a",
+   "question",
+   "this",
+   "is",
+   "a",
+   "kangaroo",
+   "court"
+  ],
+  "post": [
+   "the",
+   "hearing",
+   "examiner",
+   "just",
+   "says",
+   "sit"
+  ],
+  "both_official": true,
+  "sim": 0.24,
+  "set": "DEV",
+  "syl": [
+   4,
+   4
+  ],
+  "id": "D115"
+ },
+ {
+  "conv": "422-033",
+  "i": 3675,
+  "frac": 0.46319637005293673,
+  "official": "am willing",
+  "wh": "told him",
+  "pre": [
+   "argues",
+   "that",
+   "we're",
+   "being",
+   "hurt",
+   "badly",
+   "by",
+   "the",
+   "way",
+   "it's",
+   "being",
+   "handled",
+   "and",
+   "i"
+  ],
+  "post": [
+   "let's",
+   "see",
+   "that's",
+   "the",
+   "point",
+   "i"
+  ],
+  "both_official": true,
+  "sim": 0.12,
+  "set": "DEV",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "D117"
+ },
+ {
+  "conv": "422-033",
+  "i": 4176,
+  "frac": 0.5263423241744392,
+  "official": "moment",
+  "wh": "time being",
+  "pre": [
+   "of",
+   "my",
+   "investigation",
+   "will",
+   "be",
+   "available",
+   "and",
+   "just",
+   "leave",
+   "it",
+   "at",
+   "that",
+   "for",
+   "the"
+  ],
+  "post": [
+   "one",
+   "issue",
+   "that",
+   "may",
+   "come",
+   "up"
+  ],
+  "both_official": true,
+  "sim": 0.4,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D118"
+ },
+ {
+  "conv": "422-033",
+  "i": 4739,
+  "frac": 0.5973027476682632,
+  "official": "basis",
+  "wh": "grounds",
+  "pre": [
+   "there",
+   "and",
+   "colson",
+   "could",
+   "then",
+   "say",
+   "well",
+   "i",
+   "i",
+   "decline",
+   "to",
+   "testify",
+   "on",
+   "the"
+  ],
+  "post": [
+   "that",
+   "i",
+   "think",
+   "this",
+   "is",
+   "a"
+  ],
+  "both_official": true,
+  "sim": 0.17,
+  "set": "DEV",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "D123"
+ },
+ {
+  "conv": "422-033",
+  "i": 5184,
+  "frac": 0.6533904713889589,
+  "official": "a limited",
+  "wh": "not an absolute",
+  "pre": [
+   "to",
+   "speak",
+   "well",
+   "it's",
+   "it",
+   "isn't",
+   "really",
+   "that",
+   "it's",
+   "a",
+   "limited",
+   "hang",
+   "out",
+   "it's"
+  ],
+  "post": [
+   "hang",
+   "out",
+   "it's",
+   "a",
+   "modified",
+   "limited"
+  ],
+  "both_official": true,
+  "sim": 0.38,
+  "set": "DEV",
+  "syl": [
+   4,
+   5
+  ],
+  "id": "D124"
+ },
+ {
+  "conv": "422-033",
+  "i": 5481,
+  "frac": 0.6908243004789514,
+  "official": "him waltzed around you",
+  "wh": "any more soundings",
+  "pre": [
+   "now",
+   "GAP",
+   "and",
+   "i",
+   "won't",
+   "come",
+   "over",
+   "there",
+   "i",
+   "you",
+   "might",
+   "if",
+   "you",
+   "get"
+  ],
+  "post": [
+   "let",
+   "me",
+   "hear",
+   "all",
+   "right",
+   "it"
+  ],
+  "both_official": true,
+  "sim": 0.34,
+  "set": "DEV",
+  "syl": [
+   5,
+   5
+  ],
+  "id": "D126"
+ },
+ {
+  "conv": "422-033",
+  "i": 5488,
+  "frac": 0.6917065792790522,
+  "official": "all right",
+  "wh": "friday",
+  "pre": [
+   "there",
+   "i",
+   "you",
+   "might",
+   "if",
+   "you",
+   "get",
+   "him",
+   "waltzed",
+   "around",
+   "you",
+   "let",
+   "me",
+   "hear"
+  ],
+  "post": [
+   "it",
+   "would",
+   "be",
+   "my",
+   "thought",
+   "then"
+  ],
+  "both_official": true,
+  "sim": 0.29,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D127"
+ },
+ {
+  "conv": "423-003",
+  "i": 956,
+  "frac": 0.2224290367612843,
+  "official": "ordered",
+  "wh": "told",
+  "pre": [
+   "meaning",
+   "the",
+   "intelligence",
+   "activity",
+   "the",
+   "liddy",
+   "program",
+   "magruder",
+   "told",
+   "mitchell",
+   "this",
+   "that",
+   "strachan",
+   "had"
+  ],
+  "post": [
+   "him",
+   "to",
+   "get",
+   "it",
+   "going",
+   "on"
+  ],
+  "both_official": true,
+  "sim": 0.36,
+  "set": "DEV",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "D130"
+ },
+ {
+  "conv": "423-003",
+  "i": 1024,
+  "frac": 0.23825034899953468,
+  "official": "was explicit",
+  "wh": "implicit",
+  "pre": [
+   "doesn't",
+   "seem",
+   "to",
+   "be",
+   "sure",
+   "whether",
+   "well",
+   "anyway",
+   "he",
+   "doesn't",
+   "think",
+   "that",
+   "particular",
+   "bug"
+  ],
+  "post": [
+   "but",
+   "that",
+   "the",
+   "process",
+   "of",
+   "bugging"
+  ],
+  "both_official": true,
+  "sim": 0.63,
+  "set": "DEV",
+  "syl": [
+   4,
+   3
+  ],
+  "id": "D131"
+ },
+ {
+  "conv": "423-003",
+  "i": 1165,
+  "frac": 0.27105630525825963,
+  "official": "a sling",
+  "wh": "this thing",
+  "pre": [
+   "is",
+   "that",
+   "both",
+   "mitchell",
+   "and",
+   "magruder",
+   "realize",
+   "that",
+   "they",
+   "now",
+   "have",
+   "their",
+   "ass",
+   "in"
+  ],
+  "post": [
+   "and",
+   "that",
+   "they're",
+   "trying",
+   "to",
+   "untangle"
+  ],
+  "both_official": true,
+  "sim": 0.53,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D132"
+ },
+ {
+  "conv": "423-003",
+  "i": 1292,
+  "frac": 0.30060493252675663,
+  "official": "some input",
+  "wh": "information",
+  "pre": [
+   "take",
+   "as",
+   "a",
+   "side",
+   "activity",
+   "the",
+   "the",
+   "political",
+   "intelligence",
+   "question",
+   "because",
+   "we",
+   "do",
+   "need"
+  ],
+  "post": [
+   "on",
+   "demonstrators",
+   "and",
+   "stuff",
+   "like",
+   "that"
+  ],
+  "both_official": true,
+  "sim": 0.3,
+  "set": "DEV",
+  "syl": [
+   3,
+   4
+  ],
+  "id": "D133"
+ },
+ {
+  "conv": "423-003",
+  "i": 1728,
+  "frac": 0.40204746393671476,
+  "official": "natural",
+  "wh": "logical",
+  "pre": [
+   "it",
+   "and",
+   "against",
+   "the",
+   "background",
+   "of",
+   "the",
+   "two",
+   "plans",
+   "being",
+   "presented",
+   "and",
+   "rejected",
+   "the"
+  ],
+  "post": [
+   "question",
+   "that",
+   "would",
+   "arise",
+   "is",
+   "well"
+  ],
+  "both_official": true,
+  "sim": 0.29,
+  "set": "DEV",
+  "syl": [
+   3,
+   3
+  ],
+  "id": "D134"
+ },
+ {
+  "conv": "423-003",
+  "i": 1815,
+  "frac": 0.4222894369474174,
+  "official": "i said all right",
+  "wh": "he says alright",
+  "pre": [
+   "look",
+   "i",
+   "he",
+   "says",
+   "he",
+   "has",
+   "this",
+   "and",
+   "that",
+   "and",
+   "the",
+   "other",
+   "thing",
+   "and"
+  ],
+  "post": [
+   "go",
+   "ahead",
+   "but",
+   "there",
+   "was",
+   "no"
+  ],
+  "both_official": true,
+  "sim": 0.69,
+  "set": "DEV",
+  "syl": [
+   4,
+   4
+  ],
+  "id": "D135"
+ },
+ {
+  "conv": "423-003",
+  "i": 1825,
+  "frac": 0.424616100511866,
+  "official": "buying",
+  "wh": "plan",
+  "pre": [
+   "the",
+   "other",
+   "thing",
+   "and",
+   "i",
+   "said",
+   "all",
+   "right",
+   "go",
+   "ahead",
+   "but",
+   "there",
+   "was",
+   "no"
+  ],
+  "post": [
+   "of",
+   "this",
+   "da",
+   "da",
+   "da",
+   "he"
+  ],
+  "both_official": true,
+  "sim": 0.2,
+  "set": "DEV",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "D136"
+ },
+ {
+  "conv": "423-003",
+  "i": 1835,
+  "frac": 0.42694276407631454,
+  "official": "heard",
+  "wh": "support",
+  "pre": [
+   "but",
+   "there",
+   "was",
+   "no",
+   "buying",
+   "of",
+   "this",
+   "da",
+   "da",
+   "da",
+   "he",
+   "says",
+   "if",
+   "you"
+  ],
+  "post": [
+   "dean's",
+   "opinion",
+   "GAP",
+   "so",
+   "now",
+   "o'brien"
+  ],
+  "both_official": true,
+  "sim": 0.17,
+  "set": "DEV",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "D137"
+ },
+ {
+  "conv": "423-003",
+  "i": 1927,
+  "frac": 0.4483480688692415,
+  "official": "pushing",
+  "wh": "linking",
+  "pre": [
+   "to",
+   "the",
+   "theory",
+   "of",
+   "mixing",
+   "of",
+   "apples",
+   "and",
+   "oranges",
+   "he's",
+   "convinced",
+   "that",
+   "jeb",
+   "is"
+  ],
+  "post": [
+   "together",
+   "things",
+   "that",
+   "don't",
+   "necessarily",
+   "fit"
+  ],
+  "both_official": true,
+  "sim": 0.43,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D138"
+ },
+ {
+  "conv": "423-003",
+  "i": 1991,
+  "frac": 0.46323871568171243,
+  "official": "shaky",
+  "wh": "shaken",
+  "pre": [
+   "thing",
+   "you",
+   "might",
+   "consider",
+   "is",
+   "that",
+   "o'brien",
+   "and",
+   "parkinson",
+   "who",
+   "are",
+   "getting",
+   "a",
+   "little"
+  ],
+  "post": [
+   "now",
+   "themselves",
+   "are",
+   "retained",
+   "by",
+   "the"
+  ],
+  "both_official": true,
+  "sim": 0.73,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D139"
+ },
+ {
+  "conv": "423-003",
+  "i": 2711,
+  "frac": 0.6307584923220102,
+  "official": "direct",
+  "wh": "very",
+  "pre": [
+   "don't",
+   "do",
+   "anything",
+   "and",
+   "the",
+   "time",
+   "of",
+   "the",
+   "watergate",
+   "discovery",
+   "and",
+   "i",
+   "put",
+   "that"
+  ],
+  "post": [
+   "question",
+   "to",
+   "dean",
+   "and",
+   "he",
+   "said"
+  ],
+  "both_official": true,
+  "sim": 0.2,
+  "set": "DEV",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "D140"
+ },
+ {
+  "conv": "x20",
+  "i": 490,
+  "frac": 0.13972055888223553,
+  "official": "indeed",
+  "wh": "in being",
+  "pre": [
+   "did",
+   "not",
+   "say",
+   "wire",
+   "taps",
+   "he",
+   "used",
+   "the",
+   "word",
+   "projects",
+   "in",
+   "fact",
+   "there",
+   "was"
+  ],
+  "post": [
+   "a",
+   "budget",
+   "for",
+   "this",
+   "quarter",
+   "million"
+  ],
+  "both_official": true,
+  "sim": 0.46,
+  "set": "TEST",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "T300"
+ },
+ {
+  "conv": "x20",
+  "i": 916,
+  "frac": 0.26119190191046476,
+  "official": "motion but",
+  "wh": "notion",
+  "pre": [
+   "all",
+   "that",
+   "was",
+   "said",
+   "so",
+   "the",
+   "next",
+   "break",
+   "in",
+   "was",
+   "entirely",
+   "on",
+   "liddy's",
+   "own"
+  ],
+  "post": [
+   "magruder",
+   "says",
+   "neither",
+   "mitchell",
+   "nor",
+   "magruder"
+  ],
+  "both_official": true,
+  "sim": 0.67,
+  "set": "TEST",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "T302"
+ },
+ {
+  "conv": "x20",
+  "i": 1525,
+  "frac": 0.43484459652124324,
+  "official": "burglary",
+  "wh": "break in",
+  "pre": [
+   "events",
+   "the",
+   "saturday",
+   "events",
+   "are",
+   "the",
+   "events",
+   "that",
+   "took",
+   "place",
+   "the",
+   "day",
+   "after",
+   "the"
+  ],
+  "post": [
+   "liddy",
+   "went",
+   "out",
+   "to",
+   "find",
+   "kleindienst"
+  ],
+  "both_official": true,
+  "sim": 0.4,
+  "set": "TEST",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "T304"
+ },
+ {
+  "conv": "x20",
+  "i": 1956,
+  "frac": 0.5577416595380668,
+  "official": "fair",
+  "wh": "better",
+  "pre": [
+   "the",
+   "headlines",
+   "GAP",
+   "he",
+   "goes",
+   "to",
+   "the",
+   "grand",
+   "jury",
+   "monday",
+   "morning",
+   "that's",
+   "why",
+   "it's"
+  ],
+  "post": [
+   "that",
+   "he",
+   "be",
+   "given",
+   "this",
+   "information"
+  ],
+  "both_official": true,
+  "sim": 0.2,
+  "set": "TEST",
+  "syl": [
+   1,
+   2
+  ],
+  "id": "T306"
+ },
+ {
+  "conv": "x20",
+  "i": 1993,
+  "frac": 0.568291987453664,
+  "official": "build",
+  "wh": "prove",
+  "pre": [
+   "i",
+   "don't",
+   "think",
+   "he",
+   "has",
+   "any",
+   "perjury",
+   "problem",
+   "what",
+   "he's",
+   "got",
+   "to",
+   "do",
+   "is"
+  ],
+  "post": [
+   "the",
+   "defense",
+   "that",
+   "that",
+   "ah",
+   "meets"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T307"
+ },
+ {
+  "conv": "x20",
+  "i": 2026,
+  "frac": 0.5777017393783861,
+  "official": "a conference",
+  "wh": "an office",
+  "pre": [
+   "can",
+   "keep",
+   "himself",
+   "as",
+   "a",
+   "as",
+   "an",
+   "office",
+   "boy",
+   "which",
+   "is",
+   "what",
+   "he",
+   "was"
+  ],
+  "post": [
+   "boy",
+   "if",
+   "he",
+   "lied",
+   "about",
+   "a"
+  ],
+  "both_official": true,
+  "sim": 0.53,
+  "set": "TEST",
+  "syl": [
+   4,
+   3
+  ],
+  "id": "T308"
+ },
+ {
+  "conv": "x21",
+  "i": 623,
+  "frac": 0.4267123287671233,
+  "official": "now not",
+  "wh": "without",
+  "pre": [
+   "isn't",
+   "not",
+   "only",
+   "fair",
+   "but",
+   "in",
+   "our",
+   "interest",
+   "uh",
+   "for",
+   "either",
+   "you",
+   "or",
+   "john"
+  ],
+  "post": [
+   "going",
+   "into",
+   "too",
+   "much",
+   "detail",
+   "to"
+  ],
+  "both_official": true,
+  "sim": 0.31,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T310"
+ },
+ {
+  "conv": "x21",
+  "i": 858,
+  "frac": 0.5876712328767123,
+  "official": "get in a",
+  "wh": "getting the",
+  "pre": [
+   "minds",
+   "on",
+   "what",
+   "the",
+   "hell",
+   "ehrlich",
+   "get",
+   "at",
+   "that",
+   "i",
+   "want",
+   "to",
+   "get",
+   "at"
+  ],
+  "post": [
+   "statement",
+   "done",
+   "and",
+   "we",
+   "again",
+   "we"
+  ],
+  "both_official": true,
+  "sim": 0.62,
+  "set": "TEST",
+  "syl": [
+   3,
+   3
+  ],
+  "id": "T313"
+ },
+ {
+  "conv": "x21",
+  "i": 946,
+  "frac": 0.647945205479452,
+  "official": "way",
+  "wh": "more",
+  "pre": [
+   "minuses",
+   "and",
+   "i",
+   "it's",
+   "hard",
+   "to",
+   "be",
+   "sure",
+   "which",
+   "out",
+   "weigh",
+   "the",
+   "other",
+   "one"
+  ],
+  "post": [
+   "scenario",
+   "would",
+   "be",
+   "simply",
+   "say",
+   "they"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T314"
+ },
+ {
+  "conv": "x21",
+  "i": 1089,
+  "frac": 0.7458904109589041,
+  "official": "by all this by all",
+  "wh": "i would just say",
+  "pre": [
+   "of",
+   "being",
+   "associated",
+   "you",
+   "just",
+   "that",
+   "by",
+   "all",
+   "this",
+   "been",
+   "in",
+   "enough",
+   "battles",
+   "anyway"
+  ],
+  "post": [
+   "because",
+   "of",
+   "all",
+   "of",
+   "these",
+   "charges"
+  ],
+  "both_official": true,
+  "sim": 0.07,
+  "set": "TEST",
+  "syl": [
+   5,
+   4
+  ],
+  "id": "T315"
+ },
+ {
+  "conv": "x24",
+  "i": 624,
+  "frac": 0.19070904645476772,
+  "official": "said you",
+  "wh": "thought he",
+  "pre": [
+   "bureau",
+   "or",
+   "something",
+   "like",
+   "that",
+   "i",
+   "said",
+   "dean",
+   "what",
+   "should",
+   "i",
+   "do",
+   "well",
+   "he"
+  ],
+  "post": [
+   "ought",
+   "to",
+   "get",
+   "ahold",
+   "of",
+   "his"
+  ],
+  "both_official": true,
+  "sim": 0.25,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T319"
+ },
+ {
+  "conv": "x24",
+  "i": 1065,
+  "frac": 0.3254889975550122,
+  "official": "sit in",
+  "wh": "set",
+  "pre": [
+   "it",
+   "will",
+   "be",
+   "too",
+   "late",
+   "now",
+   "for",
+   "that",
+   "reason",
+   "i",
+   "would",
+   "suggest",
+   "that",
+   "ziegler"
+  ],
+  "post": [
+   "a",
+   "meeting",
+   "with",
+   "petersen",
+   "and",
+   "that"
+  ],
+  "both_official": true,
+  "sim": 0.5,
+  "set": "TEST",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "T320"
+ },
+ {
+  "conv": "x24",
+  "i": 1792,
+  "frac": 0.5476772616136919,
+  "official": "telling",
+  "wh": "talking to",
+  "pre": [
+   "report",
+   "found",
+   "out",
+   "that",
+   "ehrlichman",
+   "right",
+   "no",
+   "no",
+   "now",
+   "query",
+   "uh",
+   "would",
+   "you",
+   "mind"
+  ],
+  "post": [
+   "moore",
+   "to",
+   "see",
+   "gray",
+   "or",
+   "is"
+  ],
+  "both_official": true,
+  "sim": 0.62,
+  "set": "TEST",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "T321"
+ },
+ {
+  "conv": "x24",
+  "i": 2045,
+  "frac": 0.625,
+  "official": "dragged this",
+  "wh": "drag it",
+  "pre": [
+   "not",
+   "going",
+   "to",
+   "let",
+   "him",
+   "uh",
+   "him",
+   "put",
+   "this",
+   "out",
+   "that",
+   "the",
+   "justice",
+   "department"
+  ],
+  "post": [
+   "out",
+   "of",
+   "the",
+   "white",
+   "house",
+   "you"
+  ],
+  "both_official": true,
+  "sim": 0.59,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T322"
+ },
+ {
+  "conv": "x24",
+  "i": 2235,
+  "frac": 0.6830684596577017,
+  "official": "in uh taking",
+  "wh": "picking up",
+  "pre": [
+   "yeah",
+   "but",
+   "the",
+   "question",
+   "is",
+   "i",
+   "think",
+   "uh",
+   "uh",
+   "the",
+   "point",
+   "is",
+   "that",
+   "in"
+  ],
+  "post": [
+   "these",
+   "letters",
+   "from",
+   "him",
+   "uh",
+   "it"
+  ],
+  "both_official": true,
+  "sim": 0.53,
+  "set": "TEST",
+  "syl": [
+   4,
+   3
+  ],
+  "id": "T323"
+ },
+ {
+  "conv": "x25",
+  "i": 941,
+  "frac": 0.1156019656019656,
+  "official": "put it",
+  "wh": "putting",
+  "pre": [
+   "would",
+   "like",
+   "to",
+   "do",
+   "is",
+   "is",
+   "to",
+   "draft",
+   "up",
+   "for",
+   "you",
+   "an",
+   "alternative",
+   "letter"
+  ],
+  "post": [
+   "in",
+   "both",
+   "options",
+   "and",
+   "you",
+   "can"
+  ],
+  "both_official": true,
+  "sim": 0.67,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T325"
+ },
+ {
+  "conv": "x25",
+  "i": 1911,
+  "frac": 0.23476658476658477,
+  "official": "cover the record",
+  "wh": "with head erect",
+  "pre": [
+   "told",
+   "me",
+   "last",
+   "night",
+   "orally",
+   "just",
+   "as",
+   "you",
+   "did",
+   "that",
+   "uh",
+   "they",
+   "stand",
+   "ready"
+  ],
+  "post": [
+   "they",
+   "said",
+   "look",
+   "we",
+   "will",
+   "leave"
+  ],
+  "both_official": true,
+  "sim": 0.44,
+  "set": "TEST",
+  "syl": [
+   5,
+   4
+  ],
+  "id": "T327"
+ },
+ {
+  "conv": "x25",
+  "i": 2362,
+  "frac": 0.2901719901719902,
+  "official": "says",
+  "wh": "said",
+  "pre": [
+   "i",
+   "talked",
+   "to",
+   "petersen",
+   "last",
+   "night",
+   "and",
+   "he",
+   "made",
+   "exactly",
+   "the",
+   "same",
+   "point",
+   "he"
+  ],
+  "post": [
+   "the",
+   "obstruction",
+   "was",
+   "morally",
+   "wrong",
+   "no"
+  ],
+  "both_official": true,
+  "sim": 0.5,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T328"
+ },
+ {
+  "conv": "x25",
+  "i": 3312,
+  "frac": 0.4068796068796069,
+  "official": "let me say",
+  "wh": "the privilege",
+  "pre": [
+   "uh",
+   "no",
+   "i",
+   "think",
+   "you",
+   "should",
+   "let",
+   "me",
+   "ask",
+   "you",
+   "this",
+   "unless",
+   "you",
+   "waive"
+  ],
+  "post": [
+   "on",
+   "this",
+   "point",
+   "i",
+   "would",
+   "uh"
+  ],
+  "both_official": true,
+  "sim": 0.3,
+  "set": "TEST",
+  "syl": [
+   3,
+   4
+  ],
+  "id": "T329"
+ },
+ {
+  "conv": "x25",
+  "i": 3762,
+  "frac": 0.46216216216216216,
+  "official": "time",
+  "wh": "night",
+  "pre": [
+   "is",
+   "i",
+   "didn't",
+   "know",
+   "that",
+   "is",
+   "absolutely",
+   "correct",
+   "that's",
+   "what",
+   "you",
+   "told",
+   "me",
+   "last"
+  ],
+  "post": [
+   "you",
+   "see",
+   "i",
+   "don't",
+   "want",
+   "you"
+  ],
+  "both_official": true,
+  "sim": 0.22,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T331"
+ },
+ {
+  "conv": "x25",
+  "i": 4591,
+  "frac": 0.564004914004914,
+  "official": "go",
+  "wh": "break",
+  "pre": [
+   "got",
+   "he",
+   "must",
+   "have",
+   "he",
+   "seems",
+   "he",
+   "seems",
+   "to",
+   "think",
+   "that",
+   "something's",
+   "going",
+   "to"
+  ],
+  "post": [
+   "he",
+   "hasn't",
+   "been",
+   "in",
+   "to",
+   "see"
+  ],
+  "both_official": true,
+  "sim": 0.0,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T333"
+ },
+ {
+  "conv": "x25",
+  "i": 5788,
+  "frac": 0.711056511056511,
+  "official": "says",
+  "wh": "said",
+  "pre": [
+   "petersen",
+   "made",
+   "the",
+   "point",
+   "i",
+   "said",
+   "tell",
+   "me",
+   "what",
+   "the",
+   "facts",
+   "are",
+   "and",
+   "he"
+  ],
+  "post": [
+   "the",
+   "problem",
+   "is",
+   "the",
+   "problem",
+   "here"
+  ],
+  "both_official": true,
+  "sim": 0.5,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T334"
+ },
+ {
+  "conv": "x25",
+  "i": 6733,
+  "frac": 0.8271498771498772,
+  "official": "post",
+  "wh": "close",
+  "pre": [
+   "get",
+   "him",
+   "into",
+   "this",
+   "huh",
+   "i",
+   "think",
+   "i",
+   "think",
+   "he",
+   "has",
+   "some",
+   "technical",
+   "problems"
+  ],
+  "post": [
+   "also",
+   "i",
+   "don't",
+   "know",
+   "if",
+   "he"
+  ],
+  "both_official": true,
+  "sim": 0.44,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T335"
+ },
+ {
+  "conv": "x25",
+  "i": 7015,
+  "frac": 0.8617936117936118,
+  "official": "sit",
+  "wh": "say",
+  "pre": [
+   "but",
+   "first",
+   "if",
+   "an",
+   "individual",
+   "if",
+   "it's",
+   "no",
+   "commitment",
+   "i've",
+   "got",
+   "a",
+   "right",
+   "to"
+  ],
+  "post": [
+   "here",
+   "take",
+   "a",
+   "fellow",
+   "like",
+   "hunt"
+  ],
+  "both_official": true,
+  "sim": 0.33,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T336"
+ },
+ {
+  "conv": "x25",
+  "i": 7227,
+  "frac": 0.8878378378378379,
+  "official": "petersen will",
+  "wh": "the issue should",
+  "pre": [
+   "the",
+   "things",
+   "i",
+   "think",
+   "yowl",
+   "have",
+   "to",
+   "be",
+   "very",
+   "careful",
+   "and",
+   "this",
+   "is",
+   "why"
+  ],
+  "post": [
+   "be",
+   "very",
+   "good",
+   "is",
+   "if",
+   "you"
+  ],
+  "both_official": true,
+  "sim": 0.31,
+  "set": "TEST",
+  "syl": [
+   4,
+   3
+  ],
+  "id": "T337"
+ },
+ {
+  "conv": "x25",
+  "i": 7391,
+  "frac": 0.907985257985258,
+  "official": "judge that",
+  "wh": "think",
+  "pre": [
+   "uncork",
+   "in",
+   "yeah",
+   "i'm",
+   "having",
+   "him",
+   "report",
+   "to",
+   "me",
+   "daily",
+   "now",
+   "right",
+   "which",
+   "i"
+  ],
+  "post": [
+   "i",
+   "should",
+   "do",
+   "and",
+   "uh",
+   "so"
+  ],
+  "both_official": true,
+  "sim": 0.29,
+  "set": "TEST",
+  "syl": [
+   2,
+   1
+  ],
+  "id": "T338"
+ },
+ {
+  "conv": "x25",
+  "i": 7411,
+  "frac": 0.9104422604422604,
+  "official": "had a talk",
+  "wh": "have talked",
+  "pre": [
+   "uh",
+   "so",
+   "all",
+   "that",
+   "i'll",
+   "say",
+   "is",
+   "i'm",
+   "going",
+   "to",
+   "tell",
+   "him",
+   "that",
+   "we"
+  ],
+  "post": [
+   "today",
+   "and",
+   "i",
+   "went",
+   "over",
+   "again"
+  ],
+  "both_official": true,
+  "sim": 0.67,
+  "set": "TEST",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "T339"
+ },
+ {
+  "conv": "x25",
+  "i": 7501,
+  "frac": 0.9214987714987715,
+  "official": "these things",
+  "wh": "the events",
+  "pre": [
+   "they",
+   "may",
+   "decide",
+   "not",
+   "i",
+   "did",
+   "not",
+   "do",
+   "it",
+   "and",
+   "then",
+   "nothing",
+   "none",
+   "of"
+  ],
+  "post": [
+   "are",
+   "even",
+   "released",
+   "it",
+   "could",
+   "very"
+  ],
+  "both_official": true,
+  "sim": 0.4,
+  "set": "TEST",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "T340"
+ },
+ {
+  "conv": "x25",
+  "i": 7515,
+  "frac": 0.9232186732186732,
+  "official": "want i mean",
+  "wh": "hope and",
+  "pre": [
+   "these",
+   "things",
+   "are",
+   "even",
+   "released",
+   "it",
+   "could",
+   "very",
+   "well",
+   "happen",
+   "well",
+   "that's",
+   "what",
+   "i"
+  ],
+  "post": [
+   "i",
+   "understand",
+   "the",
+   "reason",
+   "i",
+   "have"
+  ],
+  "both_official": true,
+  "sim": 0.38,
+  "set": "TEST",
+  "syl": [
+   3,
+   2
+  ],
+  "id": "T341"
+ },
+ {
+  "conv": "x26",
+  "i": 22,
+  "frac": 0.009450171821305841,
+  "official": "works",
+  "wh": "worked",
+  "pre": [
+   "the",
+   "president",
+   "h",
+   "r",
+   "haldeman",
+   "and",
+   "john",
+   "ehrlichman",
+   "in",
+   "the",
+   "oval",
+   "office",
+   "the",
+   "scenario"
+  ],
+  "post": [
+   "out",
+   "pretty",
+   "well",
+   "yeah",
+   "GAP",
+   "well"
+  ],
+  "both_official": true,
+  "sim": 0.73,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T342"
+ },
+ {
+  "conv": "x26",
+  "i": 501,
+  "frac": 0.21520618556701032,
+  "official": "further",
+  "wh": "better",
+  "pre": [
+   "i'm",
+   "sure",
+   "nothing",
+   "nobody's",
+   "going",
+   "to",
+   "resign",
+   "around",
+   "here",
+   "until",
+   "somebody's",
+   "until",
+   "i",
+   "get"
+  ],
+  "post": [
+   "information",
+   "until",
+   "i",
+   "uh",
+   "satisfy",
+   "myself"
+  ],
+  "both_official": true,
+  "sim": 0.46,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T343"
+ },
+ {
+  "conv": "x26",
+  "i": 719,
+  "frac": 0.3088487972508591,
+  "official": "get",
+  "wh": "hits",
+  "pre": [
+   "he",
+   "said",
+   "well",
+   "my",
+   "lawyers",
+   "would",
+   "uh",
+   "would",
+   "work",
+   "that",
+   "out",
+   "but",
+   "he",
+   "also"
+  ],
+  "post": [
+   "this",
+   "again",
+   "john",
+   "that",
+   "that",
+   "his"
+  ],
+  "both_official": true,
+  "sim": 0.29,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T344"
+ },
+ {
+  "conv": "x26",
+  "i": 1023,
+  "frac": 0.43943298969072164,
+  "official": "thing",
+  "wh": "end",
+  "pre": [
+   "that",
+   "that",
+   "petersen",
+   "didn't",
+   "think",
+   "they",
+   "that's",
+   "right",
+   "uh",
+   "he",
+   "said",
+   "that",
+   "the",
+   "legal"
+  ],
+  "post": [
+   "is",
+   "just",
+   "terribly",
+   "difficult",
+   "he",
+   "said"
+  ],
+  "both_official": true,
+  "sim": 0.25,
+  "set": "TEST",
+  "syl": [
+   1,
+   1
+  ],
+  "id": "T345"
+ },
+ {
+  "conv": "x26",
+  "i": 1270,
+  "frac": 0.5455326460481099,
+  "official": "pissing",
+  "wh": "dumping",
+  "pre": [
+   "i",
+   "don't",
+   "want",
+   "to",
+   "i",
+   "don't",
+   "think",
+   "it",
+   "it",
+   "is",
+   "gaining",
+   "us",
+   "anything",
+   "by"
+  ],
+  "post": [
+   "on",
+   "the",
+   "dean",
+   "report",
+   "as",
+   "such"
+  ],
+  "both_official": true,
+  "sim": 0.57,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T346"
+ },
+ {
+  "conv": "x26",
+  "i": 1573,
+  "frac": 0.6756872852233677,
+  "official": "phone i",
+  "wh": "telephone",
+  "pre": [
+   "while",
+   "i",
+   "was",
+   "out",
+   "there",
+   "i",
+   "talked",
+   "to",
+   "a",
+   "lot",
+   "of",
+   "people",
+   "on",
+   "the"
+  ],
+  "post": [
+   "talked",
+   "to",
+   "several",
+   "witnesses",
+   "in",
+   "person"
+  ],
+  "both_official": true,
+  "sim": 0.67,
+  "set": "TEST",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "T348"
+ },
+ {
+  "conv": "x26",
+  "i": 1613,
+  "frac": 0.6928694158075601,
+  "official": "digging",
+  "wh": "getting",
+  "pre": [
+   "of",
+   "this",
+   "thing",
+   "from",
+   "the",
+   "reports",
+   "you",
+   "were",
+   "getting",
+   "from",
+   "the",
+   "staff",
+   "who",
+   "were"
+  ],
+  "post": [
+   "into",
+   "it",
+   "moore",
+   "me",
+   "garment",
+   "and"
+  ],
+  "both_official": true,
+  "sim": 0.57,
+  "set": "TEST",
+  "syl": [
+   2,
+   2
+  ],
+  "id": "T349"
+ },
+ {
+  "conv": "x26",
+  "i": 1826,
+  "frac": 0.7843642611683849,
+  "official": "then john",
+  "wh": "to tell him",
+  "pre": [
+   "how",
+   "does",
+   "that",
+   "happen",
+   "well",
+   "how",
+   "do",
+   "you",
+   "n",
+   "why",
+   "wasn't",
+   "he",
+   "called",
+   "in"
+  ],
+  "post": [
+   "you",
+   "had",
+   "made",
+   "a",
+   "report",
+   "well"
+  ],
+  "both_official": true,
+  "sim": 0.24,
+  "set": "TEST",
+  "syl": [
+   2,
+   3
+  ],
+  "id": "T350"
+ }
+]

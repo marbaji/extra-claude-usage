@@ -1,0 +1,3 @@
+{"clip":"p45","movement":"At 0.0–1.3 s, the standing bonobo extends one arm with its palm open and upward, then brings its other open hand forward beneath it.","signal":"yes","asking":"Give me some food.","confidence":98,"recognised":"no"}
+{"clip":"s67","movement":"From 0.0–14.5 s, the seated bonobo grips the other bonobo's ankle with both hands and repeatedly pulls it back as the other tries to walk away.","signal":"yes","asking":"Stay here with me.","confidence":65,"recognised":"no"}
+{"clip":"h32","movement":"At 0.0–3.5 s, the chimpanzee remains seated against a tree, slowly turning its head from the left to look ahead while keeping its limbs still.","signal":"no","asking":"Let me rest here.","confidence":12,"recognised":"no"}

@@ -1,0 +1,2 @@
+{"clip":"d60","movement":"At 1.6–4.1 seconds, the larger bonobo lifts its free arm, extends it towards the youngster and draws the youngster against its body.","signal":"yes","asking":"Climb onto me.","confidence":96,"recognised":"no"}
+{"clip":"p64","movement":"At 0–18 seconds, the seated bonobo grips the other's ankle with both hands, repeatedly tugs backwards, then gets up and reaches over its back.","signal":"yes","asking":"Keep playing with me.","confidence":68,"recognised":"no"}

@@ -1,0 +1,1 @@
+{"bearing":317,"subtitle":"food this way","confidence":0.95,"dances_used":16,"comb_angle":310,"how":"I tracked 16 waggle runs, verified their upper-left travel in enlarged frames, checked that shaking was perpendicular to travel, and added the sun’s 7-degree bearing to their mean direction."}

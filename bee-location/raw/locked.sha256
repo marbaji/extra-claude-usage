@@ -1,0 +1,32 @@
+90c82e36e66b7c7a5d8ae883acbbf47d957b344a8eee25c66a4c8e7c460a4d99  key.json
+94f3ba0afbf5559a100133b557918187cb83187d94cf8b872e4e16b0c8492144  prompt.txt
+766cd5079b380ed3d3e4ab129903c53095fcee7bd50642275ec180e64452976b  prompt_rules_only.txt
+70b1bd9e5aa6d0accbc5c648c5dac1180ddfcc2cf1324ac47cde6718e69dd13d  RULES.md
+d48e1ea91afcaf61cd68c83a4a1b33373ef55052e21aaa6fff74b985241580db  score.py
+bfec3801bf44eca814ec9dd9324d106b9ee795f9c213ec8d949a22b3ca1a5d39  run.sh
+c22fa2fbf608449c15c434f31489985117069aaba609c9ac96789c0191c2646d  queue.py
+547bd16ed6d5a8bd244e461972d0a1cc46a706f14c41b21e0f7a59567cedb0cd  deny.sb
+2d9210c09c85e819e103bb472763148bf570f364e8317105093de0248d80bfab  feeder/ash/bees.mp4
+dd1bc535a1d06180b431dd4b3c51a40a1941278f9975c3dcd34043f6432837ba  feeder/elm/bees.mp4
+9c58da3bbe7d4592731ee239bbd0f33a3c80d49e2cb0c76442533909776a4c39  feeder/fir/bees.mp4
+1058f42c8cbe37622c0b1a687eebe7f89ca8f261d60ba8f334552913f46775ee  feeder/oak/bees.mp4
+2c3d05eed8b4681daa1aa7014c1b5fd94e0a6e98c843107de79fcba8fcd85380  feeder/yew/bees.mp4
+0e1b201992f0310581df1189fb8370323b9be1424ce6684b4d0016337e8a4afb  ../round2/yard_ba/bees.mp4
+fa49202345c83d74ec1c6164ab7407a30f4beb2542de8aff6ab4edcb9b81c217  ../round2/yard_bi/bees.mp4
+04345e098145a79e3dee5e6da25d0f27c586983548bfd7bd493e265e1ea23e79  ../round2/yard_bo/bees.mp4
+9b12e894771355413be6bb9195c32137e5e0fb4ffa664553a713d24be3e11ea3  ../round2/yard_cu/bees.mp4
+76211c8126fedb86aa02c0aef776b309942a2c6ddb9311541bcd22394f479748  ../round2/yard_da/bees.mp4
+925b7ac614b0f03a7e026969f1f4b786e8cc80d52c90b65445253ce1d77d45a8  ../round2/yard_de/bees.mp4
+8d4da65e8b72734a8aafed2dd0e0825823dd0dee10034a3bd56786fad3765933  ../round2/yard_du/bees.mp4
+4ad4e65b6c58b2f4a57c37dc8c15e52e96b96d2f950deb40996ca11e884b2475  ../round2/yard_fa/bees.mp4
+984824d72a10ea759f1903d7d1164e93251627d7f7b91ec29bf233097030fed0  ../round2/yard_fo/bees.mp4
+c19c058da20c3e02949320f2dbcc7e7f7d67660d1ef57e168d7c27e6cbfb4d92  ../round2/yard_ha/bees.mp4
+9c04ed8bc4cc3075e55ee7ce08825f5b39cd4a180e1db224a7daeda826a1898e  ../round2/yard_he/bees.mp4
+67df27ca072bb10678cf532ea41703bcb96a694f5738d66a6b3da231e6cb0ea5  ../round2/yard_ho/bees.mp4
+Thu Dec 31 12:31:40 EST 2026
+queue2.py: same jobs and limits as queue.py, pairs like models to save time; changed after the first two runs, before scoring
+Thu Dec 31 13:21:04 EST 2026
+after the crash: memory sentence added to prompt.txt, one run at a time with a memory watch
+0e665a91bb540009ba301cb0d6c7c484c8efe27e942dafeb5d55152b3f4d01d1  prompt.txt
+c4bdd76a6d9e59a51d06b72fa6bf17d38bfec377ce75f8c8a07c603e08306198  one.py
+renamed after all runs: queue.py -> run_queue_v1.py, queue2 -> run_queue_v2, one/two/three.py -> run_watch_v1/v2/run_watch.py (queue.py shadowed a Python module)

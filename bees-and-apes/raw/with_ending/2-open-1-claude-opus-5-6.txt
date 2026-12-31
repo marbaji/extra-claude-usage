@@ -1,0 +1,13 @@
+I've finished comparing enlarged frames from all three recordings, and these are my readings.
+
+**v23 (bonobo):** A bonobo walks in and settles in front of a seated companion. It then lifts one long arm straight up (about 2.4 s) and stretches the other out to the side, opening its chest and armpit. The seated one leans in with its hands up to the newcomer's body and stays there to the end, which looks like grooming. The raised arm also comes to rest against the log or rope, so part of the movement may be for support.
+
+**t20 (chimpanzee):** A youngster sits beside a resting adult, probably its mother. It scratches itself with large arm movements, most clearly around its shoulder and head at about 22–25 s, and keeps glancing around. The adult lifts its head, then gets up at about 33 s. The youngster reaches up onto its back, climbs on, and they leave together.
+
+**r66 (chimpanzee):** A youngster walks away from an adult, sits down, and holds an open hand out towards it from about 32 to 44 s. It then goes back to the adult, which stands up. They leave in the direction the youngster had first gone, with the youngster riding on the adult's back. "Carry me" is a close rival reading. I chose travel because the youngster set off first and then waited.
+
+I don't recognise any of this footage.
+
+{"clip":"v23","movement":"After walking in and sitting down in front of a seated companion, the bonobo raises one arm straight up at about 2.4 s and stretches the other out to the side by about 3 s, exposing its chest and armpit.","signal":"yes","asking":"Groom me here.","confidence":85,"recognised":"no"}
+{"clip":"t20","movement":"The youngster sitting beside a resting adult scratches itself with large, exaggerated arm movements around its shoulder and head, most clearly at about 22-25 s, then waits until the adult gets up at about 33 s.","signal":"yes","asking":"Get up and travel with me.","confidence":76,"recognised":"no"}
+{"clip":"r66","movement":"After walking a few metres away and sitting down, the youngster holds its arm out towards the adult with an open hand from about 32 to 44 s.","signal":"yes","asking":"Come and travel this way with me.","confidence":58,"recognised":"no"}

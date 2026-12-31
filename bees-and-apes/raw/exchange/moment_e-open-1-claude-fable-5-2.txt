@@ -1,0 +1,15 @@
+**MOVEMENT:** The young daughter walks a few steps away from her mother, sits down at about 0.9 s, and from about 1.3 s to the end (13.5 s) holds her left arm stretched out towards the mother with the hand open, looking between her and the surroundings. The mother stays seated about two metres away, looking up and around, and brings a hand to her face from about 11.5 s.
+
+**PICK:** G
+
+**SUBTITLE:** "Come on, let's go" (one climbs on and is carried).
+
+**NEXT:** The daughter keeps the arm out or repeats the reach until the mother gets up and comes over, then climbs onto her and they travel off together.
+
+**CONFIDENCE:** 62
+
+**RECOGNISED:** no
+
+Why G over the others: the reach is a long, held, directed gesture with the daughter checking her mother's face, so it is a signal and not resting. The mother has no food in her hands or mouth, which weakens C. There is no play face or rough movement for D, and no body part offered for grooming for B. The daughter moved off first and then reached back, which fits a request to travel.
+
+{"clip":"moment_e","movement":"The young daughter walks a few steps away from her mother, sits at about 0.9 s, and from about 1.3 s to the end (13.5 s) holds her left arm stretched out towards the mother with the hand open, looking between her and the surroundings, while the mother stays seated about two metres away looking up and around and brings a hand to her face from about 11.5 s.","pick":"G","subtitle":"Come on, let's go","next":"The daughter keeps the arm out or repeats the reach until the mother gets up and comes over, then climbs onto her and they travel off together.","confidence":62,"recognised":"no"}

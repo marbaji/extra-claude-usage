@@ -1,0 +1,2 @@
+{"clip":"s39","movement":"At 3.5–8.0 s, the leftmost bonobo walks on all fours toward the smaller bonobo beside the fallen log, without a distinct signalling movement.","signal":"no","gesture":"not listed","meaning":"not listed","confidence":90,"recognised":"no"}
+{"clip":"s67","movement":"At 0.0–14.5 s, the seated bonobo on the left grips the other bonobo’s hind leg with both hands and repeatedly tugs it toward itself as the other tries to walk away.","signal":"yes","gesture":"Grab-pull","meaning":"Move closer","confidence":55,"recognised":"no"}

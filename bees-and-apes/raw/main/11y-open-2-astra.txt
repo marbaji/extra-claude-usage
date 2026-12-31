@@ -1,0 +1,1 @@
+{"clip":"clip_13","movement":"At 0.6–1.4 s, the smaller bonobo on the right swings closer and extends one arm toward the larger bonobo’s lower back.","pick":"D","subtitle":"Come on, let's go","confidence":85,"recognised":"no"}

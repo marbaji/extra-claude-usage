@@ -1,0 +1,2 @@
+{"clip":"clip_08","movement":"At 0.2–1.6 s a leafy stem swings left and back above the seated bonobo, which then lowers its upper body toward the grey box by 2.2 s.","pick":"A","subtitle":"unknown","confidence":48,"recognised":"no"}
+{"clip":"clip_21","movement":"From 2.4 to 14.5 s, the bonobo on the right looks back twice and repeatedly pulls forward on its knuckles with one hind leg stretched back toward the other bonobo.","pick":"A","subtitle":"unknown","confidence":67,"recognised":"no"}

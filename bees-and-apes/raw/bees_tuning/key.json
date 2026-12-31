@@ -1,0 +1,16 @@
+{
+ "piece_a": {
+  "answer": 278,
+  "told_sun": 40,
+  "turn": 70,
+  "mirror": 0,
+  "hand_angle": 168
+ },
+ "piece_b": {
+  "answer": 323,
+  "told_sun": 310,
+  "turn": 200,
+  "mirror": 1,
+  "hand_angle": 187
+ }
+}

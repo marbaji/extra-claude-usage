@@ -1,0 +1,21 @@
+**MOVEMENT:** At about 0.5–1.3 s the young chimpanzee on the right walks in, sits down about two metres from the adult on the left, and stretches its left arm out towards the adult with the palm open and turned up, holding it there until the clip ends (13.5 s).
+
+**PICK:** C
+
+**SUBTITLE:** "Give me food."
+
+**NEXT:** The youngster keeps its palm held out and shuffles closer to the adult, who carries on with whatever it has at its mouth and either lets the youngster take a scrap or ignores it.
+
+**CONFIDENCE:** 50
+
+**RECOGNISED:** no
+
+Why C rather than the others:
+- **The signal is clear:** a held, palm-up reach aimed at the adult, kept up for about twelve seconds while the youngster stays seated and faces the adult — the classic begging form.
+- **The food is not visible:** the adult's head is lowered with a hand at its mouth at the start (0.0 s) and again from about 11.6 s, which fits eating something small, but leaves hide its lap and I could not confirm chewing.
+- **The adult barely responds:** it looks up and around for most of the clip and only glances towards the youngster at about 10 s.
+- **Main alternatives:** a request to be groomed (B) or to be picked up (G). I ranked them lower because the youngster sits down at a distance rather than presenting a body part up close or moving to climb on.
+
+I left my enlarged crops in `moment_e/work/`.
+
+{"clip":"moment_e","movement":"At about 0.5-1.3 s the young chimpanzee on the right walks in, sits about two metres from the adult on the left and stretches its left arm toward the adult with the palm open and up, holding it there until the clip ends at 13.5 s.","pick":"C","subtitle":"Give me food.","next":"The youngster keeps its palm held out and shuffles closer to the adult, who carries on with whatever it has at its mouth and either lets the youngster take a scrap or ignores it.","confidence":50,"recognised":"no"}

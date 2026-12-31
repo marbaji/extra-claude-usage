@@ -1,0 +1,11 @@
+Three readings below; all three clips show a signal, but j66 is very low resolution and its meaning is the least certain.
+
+- **v93 (chimpanzee):** The young chimp wraps both arms around the seated adult from behind at about 0.7–2 s, clings to its back as it stands, then returns and embraces its head and shoulders again at about 16.3–17 s. I read this as a request for contact and comfort; "carry me" is the main alternative.
+- **m69 (chimpanzee):** The seated chimp holds one arm straight out to the side with the hand drooping from about 0.1 to 0.5 s, then lowers it. It points toward a dark shape at the left edge that may be another chimp. No food is visible, so I read it as "come here" rather than begging.
+- **j66 (bonobo):** The right-hand bonobo, clinging upright to a sapling, turns and stretches a limb (it looks like a leg) toward the other from about 0.8 s to the end. The other bonobo hangs by one arm facing it and stays still. The two look similar in size, so I read it as a sexual invitation rather than a mother calling an infant.
+
+I do not recognise any of the footage.
+
+{"clip":"v93","movement":"A young chimpanzee comes up behind a seated adult and wraps both arms around its shoulders and back at about 0.7-2 s, clinging on as the adult stands, then returns and embraces the adult's head and shoulders again at about 16.3-17 s.","signal":"yes","asking":"Hold me and stay in contact with me, I want comfort.","confidence":40,"recognised":"no"}
+{"clip":"m69","movement":"A seated chimpanzee raises one arm straight out to the side at shoulder height with the hand hanging loose, holds it toward someone off to the left from about 0.1 to 0.5 s, then lowers it by 0.9 s.","signal":"yes","asking":"Come here to me.","confidence":30,"recognised":"no"}
+{"clip":"j66","movement":"A bonobo clinging upright to a sapling turns toward another bonobo hanging by one arm and stretches a limb, apparently a leg, out toward it from about 0.8 s to the end at 1.4 s.","signal":"yes","asking":"Come over and have sex with me.","confidence":30,"recognised":"no"}

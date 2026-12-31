@@ -1,0 +1,7 @@
+**Best estimate: 3.9 km from the hive at compass bearing 74° (east-northeast).**
+
+The most consistent dance sequence contained 16 complete shaking runs, averaging 4.73 seconds. The bees travelled upward and right, averaging 24.4° clockwise from vertical.
+
+A second group pointed farther left, so the majority destination is less certain than the distance measurement.
+
+{"bearing":74.4,"distance_m":3910,"distance_low":3400,"distance_high":4300,"mean_shaking_s":4.728,"runs_used":16,"comb_angle":24.4,"pin":"food here","confidence":0.72,"how":"I tracked repeated 14 Hz flicker, verified forward travel and shaking boundaries in enlarged frames, and applied the supplied calibration to the most consistent group of runs."}

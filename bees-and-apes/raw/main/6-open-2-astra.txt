@@ -1,0 +1,2 @@
+{"clip":"clip_01","movement":"At 0.4–1.0 s, the seated bonobo raises its hands, claps them together once in front of its belly, then separates and lowers them.","pick":"A","subtitle":"Give me food.","confidence":85,"recognised":"no"}
+{"clip":"clip_14","movement":"At 1.3–7.0 s, the larger chimpanzee looks toward the smaller one, extends an arm palm up, draws the hand upward and inward, then lowers it and reaches out again.","pick":"B","subtitle":"Come on, let's go","confidence":95,"recognised":"no"}

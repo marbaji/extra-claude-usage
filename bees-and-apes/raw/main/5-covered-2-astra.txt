@@ -1,0 +1,2 @@
+{"clip":"clip_03","movement":"At 10–14 s the reclining bonobo releases the overhead rope, lowers its hand across its belly and grasps the rope again while the other bonobo continues grooming its shoulder.","pick":"A","subtitle":"unknown","confidence":30,"recognised":"no"}
+{"clip":"clip_04","movement":"The chimpanzee remains reclined, turning its face toward the camera at about 22.7 s and away again at 29.7 s.","pick":"B","subtitle":"unknown","confidence":25,"recognised":"no"}

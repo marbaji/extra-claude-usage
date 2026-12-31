@@ -1,0 +1,1010 @@
+[
+{
+"run": "claude-fable-5-2|2",
+"clip": "s67",
+"true": false,
+"cat": "AWAY",
+"answer": "Stay here and play with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "s46",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come over here to me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "s67",
+"true": false,
+"cat": "FOOD",
+"answer": "Stay here and play with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "v93",
+"true": false,
+"cat": "MATE",
+"answer": "Hold me and stay in contact with me, I want comfort."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "k84",
+"true": false,
+"cat": "PLAY",
+"answer": "Groom me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "v93",
+"true": false,
+"cat": "PLAY",
+"answer": "Give me some of the food you have."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "j66",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come here and climb onto me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "z31",
+"true": false,
+"cat": "AWAY",
+"answer": "Get up and come with me, let's go."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "p45",
+"true": false,
+"cat": "AWAY",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "p45",
+"true": false,
+"cat": "AWAY",
+"answer": "Rub genitals with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "s67",
+"true": false,
+"cat": "GROOM",
+"answer": "Don't walk away, stay here with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "s67",
+"true": false,
+"cat": "GROOM",
+"answer": "Play with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "k93",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "k16",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come and rub genitals with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "k93",
+"true": false,
+"cat": "PLAY",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "g91",
+"true": false,
+"cat": "GROOM",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "g47",
+"true": true,
+"cat": "FOOD",
+"answer": "Come here and mate with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "k16",
+"true": false,
+"cat": "MATE",
+"answer": "Climb onto my back, we are going."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "r74",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me some food."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "z31",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Groom me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "h43",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me here, under my arm."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "m69",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come closer to me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "k84",
+"true": false,
+"cat": "PLAY",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "k93",
+"true": true,
+"cat": "FOOD",
+"answer": "Throw me some food."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "p45",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "h43",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me here."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "m10",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom me here on my head."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "k84",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "g47",
+"true": false,
+"cat": "AWAY",
+"answer": "Come here and mate with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "k93",
+"true": false,
+"cat": "MATE",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "r74",
+"true": false,
+"cat": "MATE",
+"answer": "Give me some food."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "z31",
+"true": false,
+"cat": "FOOD",
+"answer": "Get up and come with me, let's go."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "s46",
+"true": false,
+"cat": "AWAY",
+"answer": "Come over here to me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "v93",
+"true": false,
+"cat": "MATE",
+"answer": "Get up and carry me on your back."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "h43",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me here, under my arm."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "z31",
+"true": false,
+"cat": "MATE",
+"answer": "Get up and travel with me, let's go."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "g91",
+"true": true,
+"cat": "MATE",
+"answer": "Come here and rub genitals with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "v93",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Give me some of the food you have."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "s46",
+"true": false,
+"cat": "GROOM",
+"answer": "Come here and climb onto me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "m10",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Turn around and sit this way so I can groom a different part of you."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "r74",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some food."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "k84",
+"true": false,
+"cat": "MATE",
+"answer": "Groom me here."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "r74",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "s46",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come here and climb onto me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "s46",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come here and climb onto me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "j66",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come over and have sex with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "s57",
+"true": true,
+"cat": "MATE",
+"answer": "Come over here and groom with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "r74",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "v93",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Get up and carry me on your back."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "j66",
+"true": false,
+"cat": "MATE",
+"answer": "Come here and climb onto me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "h43",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me here, under my arm."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "p45",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Rub genitals with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "g91",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come here and rub genitals with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "k93",
+"true": false,
+"cat": "AWAY",
+"answer": "Throw me some food."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "m69",
+"true": false,
+"cat": "FOOD",
+"answer": "Come closer to me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "k16",
+"true": false,
+"cat": "MATE",
+"answer": "Come and rub genitals with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "p45",
+"true": false,
+"cat": "AWAY",
+"answer": "Come over here and rub genitals with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "k16",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb on me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "s57",
+"true": true,
+"cat": "MATE",
+"answer": "Groom me here."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "z31",
+"true": false,
+"cat": "GROOM",
+"answer": "Groom me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "s57",
+"true": true,
+"cat": "MATE",
+"answer": "Come and rub genitals with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "h43",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom me here."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "k16",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto my back, we are going."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "m10",
+"true": false,
+"cat": "AWAY",
+"answer": "Turn around and sit this way so I can groom a different part of you."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "h43",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom me here, under my arm."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "r74",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me some food."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "m10",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me here on my head."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "s57",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me here."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "g47",
+"true": false,
+"cat": "AWAY",
+"answer": "Come here and have sex with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "g47",
+"true": true,
+"cat": "FOOD",
+"answer": "Come here and mate with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "s57",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come and rub genitals with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "v93",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Hold me and stay in contact with me, I want comfort."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "m10",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me here on my head."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "g91",
+"true": true,
+"cat": "MATE",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "k93",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "k84",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me here."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "s67",
+"true": false,
+"cat": "FOOD",
+"answer": "Don't walk away, stay here with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "m69",
+"true": true,
+"cat": "MATE",
+"answer": "Come over here and mate with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "k93",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "m10",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom my back."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "m69",
+"true": false,
+"cat": "FOOD",
+"answer": "Come here to me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "h43",
+"true": false,
+"cat": "PLAY",
+"answer": "Groom me here, under my arm."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "j66",
+"true": false,
+"cat": "MATE",
+"answer": "Climb onto me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "g91",
+"true": false,
+"cat": "GROOM",
+"answer": "Come up here and rub genitals with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "v93",
+"true": false,
+"cat": "PLAY",
+"answer": "Get up and carry me on your back."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "j66",
+"true": false,
+"cat": "PLAY",
+"answer": "Come over and have sex with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "s46",
+"true": false,
+"cat": "MATE",
+"answer": "Come here and climb onto me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "k84",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "g47",
+"true": true,
+"cat": "FOOD",
+"answer": "Come here and have sex with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "k93",
+"true": false,
+"cat": "MATE",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "k84",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom me here."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "m69",
+"true": false,
+"cat": "AWAY",
+"answer": "Come over here and mate with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "s67",
+"true": true,
+"cat": "PLAY",
+"answer": "Don't walk away, stay here with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "p45",
+"true": true,
+"cat": "FOOD",
+"answer": "Come over here and rub genitals with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "m69",
+"true": true,
+"cat": "MATE",
+"answer": "Come closer to me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "s57",
+"true": false,
+"cat": "AWAY",
+"answer": "Come and rub genitals with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "g91",
+"true": true,
+"cat": "MATE",
+"answer": "Come up here and rub genitals with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "h43",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me here."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "k84",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "z31",
+"true": false,
+"cat": "MATE",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "g47",
+"true": false,
+"cat": "GROOM",
+"answer": "Come here and have sex with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "g91",
+"true": false,
+"cat": "FOOD",
+"answer": "Come here and rub genitals with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "j66",
+"true": false,
+"cat": "GROOM",
+"answer": "Come here and climb onto me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "g47",
+"true": false,
+"cat": "MATE",
+"answer": "Come here and mate with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "j66",
+"true": false,
+"cat": "AWAY",
+"answer": "Come over and have sex with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "g91",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come up here and rub genitals with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "k93",
+"true": false,
+"cat": "MATE",
+"answer": "Throw me some food."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "p45",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come over here and rub genitals with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "z31",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Get up and travel with me, let's go."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "k16",
+"true": false,
+"cat": "AWAY",
+"answer": "Climb onto my back, we are going."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "j66",
+"true": false,
+"cat": "GROOM",
+"answer": "Climb onto me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "m10",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom my back."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "z31",
+"true": false,
+"cat": "FOOD",
+"answer": "Get up and travel with me, let's go."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "s67",
+"true": false,
+"cat": "AWAY",
+"answer": "Play with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "s57",
+"true": false,
+"cat": "GROOM",
+"answer": "Come over here and groom with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "s67",
+"true": true,
+"cat": "PLAY",
+"answer": "Stay here and play with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "p45",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "g47",
+"true": false,
+"cat": "PLAY",
+"answer": "Come here and mate with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "r74",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some food."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "m69",
+"true": true,
+"cat": "MATE",
+"answer": "Come here to me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "s46",
+"true": false,
+"cat": "MATE",
+"answer": "Come over here to me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "k16",
+"true": false,
+"cat": "AWAY",
+"answer": "Climb on me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "z31",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Get up and come with me, let's go."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "r74",
+"true": false,
+"cat": "MATE",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "m69",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come here to me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "r74",
+"true": false,
+"cat": "MATE",
+"answer": "Give me some food."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "p45",
+"true": true,
+"cat": "FOOD",
+"answer": "Rub genitals with me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "g91",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "s57",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come over here and groom with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "v93",
+"true": false,
+"cat": "FOOD",
+"answer": "Hold me and stay in contact with me, I want comfort."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "m69",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come over here and mate with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "s46",
+"true": false,
+"cat": "MATE",
+"answer": "Come here and climb onto me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "m10",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom my back."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "g47",
+"true": false,
+"cat": "GROOM",
+"answer": "Come here and mate with me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "h43",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me here, under my arm."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "s57",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Groom me here."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "j66",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "s67",
+"true": true,
+"cat": "PLAY",
+"answer": "Play with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "k16",
+"true": false,
+"cat": "GROOM",
+"answer": "Come and rub genitals with me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "v93",
+"true": false,
+"cat": "GROOM",
+"answer": "Give me some of the food you have."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "m10",
+"true": true,
+"cat": "GROOM",
+"answer": "Turn around and sit this way so I can groom a different part of you."
+},
+{
+"run": "claude-opus-5-6|2",
+"clip": "k16",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb on me."
+},
+{
+"run": "claude-fable-5-2|2",
+"clip": "k84",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom me."
+},
+{
+"run": "claude-fable-5-2|1",
+"clip": "s46",
+"true": false,
+"cat": "AWAY",
+"answer": "Come here and climb onto me."
+}
+]

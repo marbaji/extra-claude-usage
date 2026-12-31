@@ -1,0 +1,1 @@
+{"bearing":354,"distance_m":108,"distance_low":85,"distance_high":135,"mean_shaking_s":0.5902,"runs_used":122,"comb_angle":162.7,"pin":"food here","confidence":0.9,"how":"I tracked recurring 13–15 Hz flickers, verified forward travel and shaking boundaries in enlarged frames, and converted the mean direction and duration of 122 runs using the supplied calibration."}

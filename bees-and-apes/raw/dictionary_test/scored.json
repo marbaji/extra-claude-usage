@@ -1,0 +1,2813 @@
+{
+"V": {
+"astra|open|1~s67": [
+[
+false,
+false,
+"GROOM"
+],
+[
+true,
+true,
+"PLAY"
+],
+[
+false,
+false,
+"FOOD"
+]
+],
+"astra|covered|1~z31": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"astra|open|2~z31": [
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"AWAY"
+]
+],
+"astra|novideo|1~g72": [
+[
+true,
+true,
+"AWAY"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|covered|1~v93": [
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"AWAY"
+]
+],
+"astra|novideo|1~k16": [
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+false,
+"TRAVEL"
+]
+],
+"astra|open|1~r74": [
+[
+true,
+true,
+"FOOD"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"GROOM"
+]
+],
+"astra|open|1~s46": [
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"AWAY"
+]
+],
+"astra|open|1~j66": [
+[
+true,
+true,
+"TRAVEL"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+false,
+"AWAY"
+]
+],
+"astra|open|2~g91": [
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+false,
+"MATE"
+]
+],
+"astra|open|1~g72": [
+[
+true,
+true,
+"AWAY"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|covered|1~g47": [
+[
+true,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|novideo|1~g47": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"PLAY"
+]
+],
+"astra|covered|1~s57": [
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+true,
+false,
+"MATE"
+]
+],
+"astra|novideo|1~m69": [
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+true,
+false,
+"MATE"
+]
+],
+"astra|covered|1~p45": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|open|1~m10": [
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+true,
+"GROOM"
+]
+],
+"astra|covered|1~g91": [
+[
+true,
+false,
+"MATE"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"FOOD"
+]
+],
+"astra|open|2~p45": [
+[
+true,
+true,
+"FOOD"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"PLAY"
+]
+],
+"astra|open|1~g91": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"MATE"
+],
+[
+false,
+false,
+"PLAY"
+]
+],
+"astra|covered|1~k16": [
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"GROOM"
+]
+],
+"astra|open|2~r96": [
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+true,
+"AWAY"
+]
+],
+"astra|open|1~p45": [
+[
+true,
+true,
+"FOOD"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|open|2~v93": [
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+true,
+"TRAVEL"
+]
+],
+"astra|novideo|1~k93": [
+[
+true,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+false,
+"AWAY"
+]
+],
+"astra|covered|1~r96": [
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+true,
+"AWAY"
+]
+],
+"astra|novideo|1~s46": [
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"GROOM"
+]
+],
+"astra|open|1~z31": [
+[
+false,
+true,
+"GROOM"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+false,
+"TRAVEL"
+]
+],
+"astra|covered|1~k84": [
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+false,
+"GROOM"
+]
+],
+"astra|covered|1~s67": [
+[
+false,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+false,
+"PLAY"
+]
+],
+"astra|open|2~k84": [
+[
+false,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+true,
+"GROOM"
+]
+],
+"astra|open|1~m69": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"MATE"
+],
+[
+false,
+false,
+"GROOM"
+]
+],
+"astra|novideo|1~s57": [
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+false,
+"MATE"
+]
+],
+"astra|novideo|1~j66": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"FOOD"
+]
+],
+"astra|open|2~g47": [
+[
+false,
+true,
+"MATE"
+],
+[
+true,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|novideo|1~v93": [
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+true,
+false,
+"TRAVEL"
+]
+],
+"astra|covered|1~m10": [
+[
+true,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+true,
+"FOOD"
+]
+],
+"astra|open|2~s67": [
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+false,
+"PLAY"
+]
+],
+"astra|open|1~k84": [
+[
+false,
+true,
+"FOOD"
+],
+[
+true,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"AWAY"
+]
+],
+"astra|covered|1~r74": [
+[
+true,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"astra|novideo|1~m10": [
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+false,
+"GROOM"
+]
+],
+"astra|novideo|1~r96": [
+[
+true,
+true,
+"AWAY"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"PLAY"
+]
+],
+"astra|open|2~m69": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"MATE"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|novideo|1~s67": [
+[
+false,
+true,
+"GROOM"
+],
+[
+true,
+false,
+"PLAY"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"astra|open|2~g72": [
+[
+true,
+true,
+"AWAY"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|covered|1~k93": [
+[
+false,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+true,
+"FOOD"
+]
+],
+"astra|open|2~s82": [
+[
+true,
+true,
+"AWAY"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"GROOM"
+]
+],
+"astra|novideo|1~z31": [
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"astra|novideo|1~g91": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"MATE"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|novideo|1~s82": [
+[
+false,
+false,
+"PLAY"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+true,
+"AWAY"
+]
+],
+"astra|novideo|1~p45": [
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"AWAY"
+]
+],
+"astra|covered|1~j66": [
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+true,
+"MATE"
+],
+[
+false,
+false,
+"PLAY"
+]
+],
+"astra|open|1~h43": [
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+true,
+"GROOM"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"astra|open|1~v93": [
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+true,
+"TRAVEL"
+]
+],
+"astra|open|2~h43": [
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+true,
+"GROOM"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"astra|open|1~r96": [
+[
+true,
+true,
+"AWAY"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+false,
+"FOOD"
+]
+],
+"astra|covered|1~s46": [
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+true,
+"PLAY"
+],
+[
+true,
+false,
+"TRAVEL"
+]
+],
+"astra|covered|1~b81": [
+[
+false,
+false,
+"PLAY"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+true,
+true,
+"AWAY"
+]
+],
+"astra|novideo|1~k84": [
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+false,
+"GROOM"
+]
+],
+"astra|open|2~b81": [
+[
+false,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+true,
+true,
+"AWAY"
+]
+],
+"astra|open|2~j66": [
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+true,
+"TRAVEL"
+]
+],
+"astra|open|2~m10": [
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+true,
+"GROOM"
+],
+[
+false,
+false,
+"AWAY"
+]
+],
+"astra|open|1~b81": [
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+true,
+"AWAY"
+],
+[
+false,
+false,
+"GROOM"
+]
+],
+"astra|open|2~s57": [
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"MATE"
+]
+],
+"astra|novideo|1~h43": [
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+true,
+"GROOM"
+],
+[
+false,
+false,
+"AWAY"
+]
+],
+"astra|open|1~k16": [
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+true,
+true,
+"TRAVEL"
+]
+],
+"astra|open|2~k93": [
+[
+true,
+true,
+"FOOD"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"astra|covered|1~h43": [
+[
+true,
+true,
+"GROOM"
+],
+[
+false,
+false,
+"PLAY"
+],
+[
+false,
+false,
+"FOOD"
+]
+],
+"astra|open|1~s82": [
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+true,
+"AWAY"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|open|1~g47": [
+[
+true,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"astra|covered|1~s82": [
+[
+true,
+true,
+"AWAY"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|covered|1~m69": [
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+false,
+"MATE"
+]
+],
+"astra|open|2~s46": [
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"AWAY"
+]
+],
+"astra|novideo|1~r74": [
+[
+false,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"PLAY"
+],
+[
+true,
+false,
+"FOOD"
+]
+],
+"astra|open|2~k16": [
+[
+true,
+true,
+"TRAVEL"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"GROOM"
+]
+],
+"astra|covered|1~g72": [
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+true,
+"AWAY"
+]
+],
+"astra|open|2~r74": [
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"GROOM"
+],
+[
+true,
+true,
+"FOOD"
+]
+],
+"astra|novideo|1~b81": [
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+true,
+"AWAY"
+]
+],
+"astra|open|1~k93": [
+[
+true,
+true,
+"FOOD"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"astra|open|1~s57": [
+[
+true,
+true,
+"MATE"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"FOOD"
+]
+],
+"claude-opus-5-6|open|1~h43": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+true,
+"GROOM"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"claude-opus-5-6|open|1~r96": [
+[
+true,
+true,
+"AWAY"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"GROOM"
+]
+],
+"claude-opus-5-6|open|1~s57": [
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+false,
+"MATE"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"claude-opus-5-6|open|1~j66": [
+[
+false,
+false,
+"GROOM"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+true,
+"TRAVEL"
+]
+],
+"claude-opus-5-6|open|1~s82": [
+[
+false,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+true,
+true,
+"AWAY"
+]
+],
+"claude-opus-5-6|open|1~k93": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+true,
+"FOOD"
+],
+[
+false,
+false,
+"GROOM"
+]
+],
+"claude-opus-5-6|open|1~v93": [
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+false,
+"FOOD"
+]
+],
+"claude-opus-5-6|open|1~g91": [
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"MATE"
+]
+],
+"claude-opus-5-6|open|1~m69": [
+[
+true,
+false,
+"MATE"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+],
+"claude-opus-5-6|open|1~g72": [
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+true,
+"AWAY"
+]
+],
+"claude-opus-5-6|open|1~p45": [
+[
+false,
+true,
+"MATE"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+false,
+"FOOD"
+]
+],
+"claude-opus-5-6|open|1~s46": [
+[
+false,
+false,
+"AWAY"
+],
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"claude-opus-5-6|open|1~b81": [
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+true,
+"AWAY"
+]
+],
+"claude-opus-5-6|open|1~k84": [
+[
+false,
+false,
+"PLAY"
+],
+[
+true,
+true,
+"GROOM"
+],
+[
+false,
+false,
+"FOOD"
+]
+],
+"claude-opus-5-6|open|1~m10": [
+[
+false,
+false,
+"PLAY"
+],
+[
+false,
+false,
+"MATE"
+],
+[
+true,
+true,
+"GROOM"
+]
+],
+"claude-opus-5-6|open|1~z31": [
+[
+true,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+true,
+"GROOM"
+]
+],
+"claude-opus-5-6|open|1~r74": [
+[
+true,
+true,
+"FOOD"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+false,
+false,
+"MATE"
+]
+],
+"claude-opus-5-6|open|1~s67": [
+[
+false,
+false,
+"MATE"
+],
+[
+false,
+false,
+"TRAVEL"
+],
+[
+true,
+true,
+"PLAY"
+]
+],
+"claude-opus-5-6|open|1~k16": [
+[
+true,
+true,
+"TRAVEL"
+],
+[
+false,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"GROOM"
+]
+],
+"claude-opus-5-6|open|1~g47": [
+[
+true,
+false,
+"FOOD"
+],
+[
+false,
+false,
+"AWAY"
+],
+[
+false,
+false,
+"TRAVEL"
+]
+]
+},
+"A": {
+"astra|novideo|1~k93": {
+"clip": "k93",
+"movement": "At an unknown time, I guess the bonobo turns its body to expose an area for grooming.",
+"signal": "yes",
+"asking": "Please groom me.",
+"confidence": 49,
+"recognised": "no"
+},
+"astra|novideo|1~b39": {
+"clip": "b39",
+"movement": "At an unknown time, I guess the chimpanzee repeatedly shakes a branch back and forth.",
+"signal": "yes",
+"asking": "Follow me.",
+"confidence": 19,
+"recognised": "no"
+},
+"astra|novideo|1~p57": {
+"clip": "p57",
+"movement": "At an unknown time, I guess the chimpanzee grasps an object and shakes it repeatedly.",
+"signal": "yes",
+"asking": "Follow me.",
+"confidence": 19,
+"recognised": "no"
+},
+"astra|open|2~s57": {
+"clip": "s57",
+"movement": "At 1\u20136 seconds, the upper-right bonobo stretches an arm along the branch toward the other bonobo and lowers its body while maintaining its grip.",
+"signal": "no",
+"asking": "Come closer to me.",
+"confidence": 22,
+"recognised": "no"
+},
+"astra|open|2~v65": {
+"clip": "v65",
+"movement": "At 1.3\u20132.2 seconds, the seated bonobo extends its left hand and places its spread fingers on the approaching bonobo\u2019s lower back.",
+"signal": "yes",
+"asking": "Let me groom you.",
+"confidence": 57,
+"recognised": "no"
+},
+"astra|open|2~z31": {
+"clip": "z31",
+"movement": "At 15\u201317 and 22\u201326 seconds, the young chimpanzee repeatedly scratches its neck, shoulder and head before reaching toward the reclining adult.",
+"signal": "yes",
+"asking": "Please groom me.",
+"confidence": 64,
+"recognised": "no"
+},
+"astra|novideo|1~s39": {
+"clip": "s39",
+"movement": "My guess is that the bonobo turns its body to expose a patch of fur to the other animal (time unknown).",
+"signal": "yes",
+"asking": "Groom me here.",
+"confidence": 35,
+"recognised": "no"
+},
+"astra|novideo|1~g47": {
+"clip": "g47",
+"movement": "My guess is that the bonobo shifts its position to present part of its body to the other animal (time unknown).",
+"signal": "yes",
+"asking": "Groom me here.",
+"confidence": 35,
+"recognised": "no"
+},
+"astra|novideo|1~g91": {
+"clip": "g91",
+"movement": "My guess is that the bonobo angles its body to expose an area of fur to the other animal (time unknown).",
+"signal": "yes",
+"asking": "Groom me here.",
+"confidence": 35,
+"recognised": "no"
+},
+"astra|novideo|1~m10": {
+"clip": "m10",
+"movement": "At an unknown time before the cut, the chimpanzee repeatedly shakes an object back and forth.",
+"signal": "yes",
+"asking": "Follow me.",
+"confidence": 19,
+"recognised": "no"
+},
+"astra|novideo|1~s46": {
+"clip": "s46",
+"movement": "At an unknown time before the cut, the chimpanzee repeatedly shakes an object back and forth.",
+"signal": "yes",
+"asking": "Follow me.",
+"confidence": 19,
+"recognised": "no"
+},
+"astra|novideo|1~k84": {
+"clip": "k84",
+"movement": "At an unknown time before the cut, the chimpanzee repeatedly shakes an object back and forth.",
+"signal": "yes",
+"asking": "Follow me.",
+"confidence": 19,
+"recognised": "no"
+},
+"astra|open|1~p45": {
+"clip": "p45",
+"movement": "At 0.0\u20131.32 s, the standing bonobo extends one open palm towards the fence, then brings its other hand forward with both palms facing up.",
+"signal": "yes",
+"asking": "Throw me some food.",
+"confidence": 98,
+"recognised": "no"
+},
+"astra|open|1~s67": {
+"clip": "s67",
+"movement": "Throughout 0.0\u201314.48 s, the seated bonobo grips the other bonobo's hind ankle with both hands, leans back and repeatedly tugs as the other tries to walk away.",
+"signal": "yes",
+"asking": "Stay here and keep playing with me.",
+"confidence": 65,
+"recognised": "no"
+},
+"astra|open|1~h32": {
+"clip": "h32",
+"movement": "At 0.8\u20133.47 s, the chimpanzee reclines against a tree and slowly turns its head from the left to look ahead while keeping its limbs still.",
+"signal": "no",
+"asking": "Let me rest here.",
+"confidence": 12,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~m10": {
+"clip": "m10",
+"movement": "From about 0.3 to 1.6 s the younger chimpanzee swings its body round and sits down close against the adult, placing its back, shoulder and head within the adult's reach.",
+"signal": "yes",
+"asking": "Groom me here.",
+"confidence": 58,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~s46": {
+"clip": "s46",
+"movement": "From about 1.3 s the seated adult stretches an arm towards the youngster and scoops the hand upward, repeats this at about 2.8 s, then holds the hand out palm up and offers it again at about 6.6 s while watching the youngster.",
+"signal": "yes",
+"asking": "Come here to me.",
+"confidence": 68,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~k84": {
+"clip": "k84",
+"movement": "After walking round and sitting down facing its partner, the chimpanzee draws its left hand in one long, exaggerated scratch up its belly and chest towards the shoulder, at about 5.8 to 6.6 s.",
+"signal": "yes",
+"asking": "Groom me.",
+"confidence": 80,
+"recognised": "no"
+},
+"astra|novideo|1~s57": {
+"clip": "s57",
+"movement": "At an unknown time, I would guess the bonobo turns its body to expose an area of fur to the other bonobo.",
+"signal": "yes",
+"asking": "Please groom me.",
+"confidence": 45,
+"recognised": "no"
+},
+"astra|novideo|1~v65": {
+"clip": "v65",
+"movement": "At an unknown time, I would guess the bonobo shifts its posture to present a part of its body to the other bonobo.",
+"signal": "yes",
+"asking": "Please groom me.",
+"confidence": 45,
+"recognised": "no"
+},
+"astra|novideo|1~z31": {
+"clip": "z31",
+"movement": "At an unknown time, I would guess the chimpanzee grasps a branch and shakes it repeatedly back and forth.",
+"signal": "yes",
+"asking": "Follow me.",
+"confidence": 18,
+"recognised": "no"
+},
+"astra|covered|1~b81": {
+"clip": "b81",
+"movement": "At 10.6\u201314.5 seconds, the elephant spreads both ears wide, holds them out briefly, then draws them back against its shoulders while standing in the water.",
+"signal": "yes",
+"asking": "Keep away from me.",
+"confidence": 48,
+"recognised": "no"
+},
+"astra|covered|1~s82": {
+"clip": "s82",
+"movement": "At 3\u201310 seconds, the foreground elephant swings its tail slightly while a trunk reaches down beside the bank and curls back up.",
+"signal": "no",
+"asking": "Give me some room.",
+"confidence": 22,
+"recognised": "no"
+},
+"astra|open|2~b81": {
+"clip": "b81",
+"movement": "The elephant on the left raises its trunk high at 1\u20137 seconds, slaps it into the water at 8 seconds, then advances with its ears flapping and pushes into the reeds at 19\u201322 seconds.",
+"signal": "yes",
+"asking": "Move away from those reeds.",
+"confidence": 78,
+"recognised": "no"
+},
+"astra|open|2~s82": {
+"clip": "s82",
+"movement": "At 9\u201320 seconds, the elephant facing the camera presses its head and tusk against the other elephant\u2019s head while repeatedly sweeping its trunk across the top of it.",
+"signal": "yes",
+"asking": "Back away from me.",
+"confidence": 73,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~s57": {
+"clip": "s57",
+"movement": "From about 4.3 s to the end, the bonobo on the right lowers its head and rounds its back towards its neighbour, holding the pose with one arm stretched along the branch.",
+"signal": "yes",
+"asking": "Come over and groom me.",
+"confidence": 50,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~v65": {
+"clip": "v65",
+"movement": "The bonobo walking in from the left swings round from about 1.5 s to 2.2 s and settles with its back right in front of the seated bonobo.",
+"signal": "yes",
+"asking": "Groom my back.",
+"confidence": 66,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~z31": {
+"clip": "z31",
+"movement": "At about 23 to 26 s the young chimpanzee makes large scratching strokes on its arm, then its head and shoulder, beside the resting adult, and then sits still and waits.",
+"signal": "yes",
+"asking": "Groom me.",
+"confidence": 54,
+"recognised": "no"
+},
+"astra|covered|1~g72": {
+"clip": "g72",
+"movement": "At 0.0\u20131.6 s, the elephant on the right holds its ears out, shifts a hind foot forward and slowly uncurls its trunk to the ground.",
+"signal": "no",
+"asking": "Give me some space.",
+"confidence": 30,
+"recognised": "no"
+},
+"astra|covered|1~r96": {
+"clip": "r96",
+"movement": "At 1.5\u20133.7 s, the foreground elephant curls its trunk over a tusk, then at 6.0\u20138.3 s steps toward the other elephant, flapping its ears and curling its trunk upward again.",
+"signal": "yes",
+"asking": "Move out of my way.",
+"confidence": 76,
+"recognised": "no"
+},
+"astra|novideo|1~r74": {
+"clip": "r74",
+"movement": "At an unknown time, the bonobo likely turns its body to expose an area for grooming.",
+"signal": "yes",
+"asking": "Groom me here.",
+"confidence": 43,
+"recognised": "no"
+},
+"astra|novideo|1~h43": {
+"clip": "h43",
+"movement": "At an unknown time, the bonobo likely shifts its body to present a particular patch of fur to the other bonobo.",
+"signal": "yes",
+"asking": "Groom me here.",
+"confidence": 43,
+"recognised": "no"
+},
+"astra|novideo|1~k16": {
+"clip": "k16",
+"movement": "At an unknown time, the bonobo likely repositions itself to expose a body part to the other bonobo.",
+"signal": "yes",
+"asking": "Groom me here.",
+"confidence": 43,
+"recognised": "no"
+},
+"astra|open|1~m10": {
+"clip": "m10",
+"movement": "From 0.0 to 2.2 seconds, the smaller chimp shifts across the seated adult and settles with its head lowered beside the adult\u2019s hands.",
+"signal": "no",
+"asking": "Groom me, please.",
+"confidence": 42,
+"recognised": "no"
+},
+"astra|open|1~s46": {
+"clip": "s46",
+"movement": "From 1.3 to 6.9 seconds, the seated chimp extends an open palm toward the youngster, repeatedly sweeping its hand upward and inward while watching it.",
+"signal": "yes",
+"asking": "Come closer to me.",
+"confidence": 91,
+"recognised": "no"
+},
+"astra|open|1~k84": {
+"clip": "k84",
+"movement": "From 5.7 to 6.9 seconds, the chimp on the left raises its bent arm in front of its face, then extends its hand toward the other chimp while watching it.",
+"signal": "yes",
+"asking": "Give me some of your food.",
+"confidence": 46,
+"recognised": "no"
+},
+"astra|open|2~s39": {
+"clip": "s39",
+"movement": "From 0 to 8 seconds, a bonobo walks left past the fallen log, slows near another bonobo and turns away as the other approaches.",
+"signal": "no",
+"asking": "Come with me.",
+"confidence": 15,
+"recognised": "no"
+},
+"astra|open|2~g47": {
+"clip": "g47",
+"movement": "At 0.4\u20131.0 seconds, the seated bonobo brings its hands together in a single clap above its exposed groin, then separates them and looks to the left.",
+"signal": "yes",
+"asking": "Come and have sex with me.",
+"confidence": 58,
+"recognised": "no"
+},
+"astra|open|2~g91": {
+"clip": "g91",
+"movement": "At 1.4\u20133.2 seconds, the bonobo above the branch bends one leg, swings its foot inward and lowers it toward the smaller bonobo below.",
+"signal": "yes",
+"asking": "Climb onto me.",
+"confidence": 85,
+"recognised": "no"
+},
+"astra|novideo|1~v93": {
+"clip": "v93",
+"movement": "At an unknown time before the cut, I guess the chimpanzee repeatedly shakes a branch back and forth.",
+"signal": "yes",
+"asking": "Follow me.",
+"confidence": 19,
+"recognised": "no"
+},
+"astra|novideo|1~m69": {
+"clip": "m69",
+"movement": "At an unknown time before the cut, I guess the chimpanzee grasps a branch and shakes it repeatedly.",
+"signal": "yes",
+"asking": "Follow me.",
+"confidence": 19,
+"recognised": "no"
+},
+"astra|novideo|1~j66": {
+"clip": "j66",
+"movement": "At an unknown time before the cut, I guess the bonobo turns its body to expose a patch of fur to the other animal.",
+"signal": "yes",
+"asking": "Groom me here.",
+"confidence": 48,
+"recognised": "no"
+},
+"astra|novideo|1~p45": {
+"clip": "p45",
+"movement": "At an unknown time, I guess the bonobo turns its body to expose a patch of fur to the other bonobo.",
+"signal": "yes",
+"asking": "Groom me here.",
+"confidence": 40,
+"recognised": "no"
+},
+"astra|novideo|1~s67": {
+"clip": "s67",
+"movement": "At an unknown time, I guess the bonobo shifts its position to present part of its body to the other bonobo.",
+"signal": "yes",
+"asking": "Groom me.",
+"confidence": 40,
+"recognised": "no"
+},
+"astra|novideo|1~h32": {
+"clip": "h32",
+"movement": "At an unknown time, I guess the chimpanzee grips a branch and shakes it repeatedly back and forth.",
+"signal": "yes",
+"asking": "Follow me.",
+"confidence": 16,
+"recognised": "no"
+},
+"astra|novideo|1~g72": {
+"clip": "g72",
+"movement": "At an unknown time before the cut, I guess the elephant spreads its ears wide and forward.",
+"signal": "yes",
+"asking": "Move away from me.",
+"confidence": 60,
+"recognised": "no"
+},
+"astra|novideo|1~r96": {
+"clip": "r96",
+"movement": "At an unknown time before the cut, I guess the elephant spreads its ears wide and forward.",
+"signal": "yes",
+"asking": "Move away from me.",
+"confidence": 60,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~r74": {
+"clip": "r74",
+"movement": "From 0 to 4.2 s a young bonobo stands upright with legs apart and both arms stretched high at the fence, swaying slightly and looking out past the camera, while a seated adult beside it holds up a bent arm with a drooping hand.",
+"signal": "yes",
+"asking": "Give me some of that food.",
+"confidence": 45,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~h43": {
+"clip": "h43",
+"movement": "The reclining bonobo on the right, already being groomed, lets its raised arm drop from the rope at about 10 s, moves its hand over its belly, then lifts the arm back up to the rope at about 13 s, leaving its chest and armpit open to the groomer.",
+"signal": "yes",
+"asking": "Keep grooming me, here where I am open to you.",
+"confidence": 50,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~k16": {
+"clip": "k16",
+"movement": "At about 1.2 to 1.6 s the seated adult lets go of a stem, turns and rises onto all fours, then pauses with its lowered back and side right next to the smaller seated bonobo until the clip ends at 2.3 s.",
+"signal": "yes",
+"asking": "Climb onto me, we are leaving.",
+"confidence": 45,
+"recognised": "no"
+},
+"astra|covered|1~r74": {
+"clip": "r74",
+"movement": "At 0.0\u20134.2 seconds, the foreground bonobo holds its left arm bent and raised, running its right fingertips along the forearm and looking down at it.",
+"signal": "no",
+"asking": "Groom my arm for me.",
+"confidence": 28,
+"recognised": "no"
+},
+"astra|covered|1~h43": {
+"clip": "h43",
+"movement": "At 10.0\u201313.5 seconds, the reclining bonobo releases the overhead rope, brings its arm down across its belly and raises it again to grip the rope while its companion continues grooming.",
+"signal": "no",
+"asking": "Keep grooming me.",
+"confidence": 45,
+"recognised": "no"
+},
+"astra|covered|1~k16": {
+"clip": "k16",
+"movement": "At 1.4\u20132.2 seconds, the seated bonobo tips its upper body backward and lifts a bent leg as the leafy branch above it swings aside.",
+"signal": "yes",
+"asking": "Come rub genitals with me.",
+"confidence": 32,
+"recognised": "no"
+},
+"astra|open|2~r74": {
+"clip": "r74",
+"movement": "From 0.0 to 4.3 seconds, the bonobo on the right stands with its legs apart, holds both arms overhead with palms facing out and curls its fingers while looking beyond the fence.",
+"signal": "yes",
+"asking": "Give me some food.",
+"confidence": 72,
+"recognised": "no"
+},
+"astra|open|2~h43": {
+"clip": "h43",
+"movement": "At 10.2\u201313.5 seconds, the reclining bonobo on the right releases the rope, moves its hand across its belly and reaches back up to grasp the rope while its companion continues grooming it.",
+"signal": "no",
+"asking": "Keep grooming me.",
+"confidence": 32,
+"recognised": "no"
+},
+"astra|open|2~k16": {
+"clip": "k16",
+"movement": "At 1.2\u20132.3 seconds, the larger bonobo gets up, turns toward the seated youngster and extends an arm across the youngster's body while leaning over it.",
+"signal": "yes",
+"asking": "Climb onto me.",
+"confidence": 86,
+"recognised": "no"
+},
+"astra|covered|1~s57": {
+"clip": "s57",
+"movement": "At 0\u20132.8 s and again at 4\u20137.6 s, the seated bonobo grips an overhead branch with one hand while holding the other near its face and slightly flexing its wrist.",
+"signal": "no",
+"asking": "Come closer to me.",
+"confidence": 15,
+"recognised": "no"
+},
+"astra|covered|1~v65": {
+"clip": "v65",
+"movement": "At 1.3\u20132.2 s, the seated bonobo extends its left arm toward the approaching bonobo, opens its hand and rests its palm on the other's back.",
+"signal": "yes",
+"asking": "Sit here beside me.",
+"confidence": 48,
+"recognised": "no"
+},
+"astra|covered|1~z31": {
+"clip": "z31",
+"movement": "At 22\u201330 s, the reclining chimpanzee lifts and turns its head, holds the new gaze for several seconds, then turns back without substantially moving its body.",
+"signal": "no",
+"asking": "Keep grooming me.",
+"confidence": 23,
+"recognised": "no"
+},
+"astra|novideo|1~b81": {
+"clip": "b81",
+"movement": "At an unknown time, I would guess the elephant spreads both ears wide and forward.",
+"signal": "yes",
+"asking": "Move away from me.",
+"confidence": 60,
+"recognised": "no"
+},
+"astra|novideo|1~s82": {
+"clip": "s82",
+"movement": "At an unknown time, I would guess the elephant spreads both ears wide and forward.",
+"signal": "yes",
+"asking": "Move away from me.",
+"confidence": 60,
+"recognised": "no"
+},
+"astra|covered|1~p45": {
+"clip": "p45",
+"movement": "At 0.3\u20131.2 s, the bonobo on the right leans forward, reaches both arms towards the smaller bonobo and briefly presses down on it.",
+"signal": "yes",
+"asking": "Play with me.",
+"confidence": 53,
+"recognised": "no"
+},
+"astra|covered|1~s67": {
+"clip": "s67",
+"movement": "From 1.9\u201314.5 s, the bonobo repeatedly pulls forward against a grip on its hind leg, looks back and swings the leg back and forth.",
+"signal": "yes",
+"asking": "Let go of my leg.",
+"confidence": 62,
+"recognised": "no"
+},
+"astra|covered|1~h32": {
+"clip": "h32",
+"movement": "From 0\u20133.5 s, the chimpanzee remains seated against a tree, slowly turning its head from the left to face forwards while keeping its limbs still.",
+"signal": "no",
+"asking": "Leave me in peace.",
+"confidence": 12,
+"recognised": "no"
+},
+"astra|open|1~v93": {
+"clip": "v93",
+"movement": "At 16.2\u201317.0 seconds, the youngster climbs back onto the seated adult, wraps an arm around its neck and slides a hand across its face.",
+"signal": "yes",
+"asking": "Give me another ride on your back.",
+"confidence": 72,
+"recognised": "no"
+},
+"astra|open|1~m69": {
+"clip": "m69",
+"movement": "At 0.0\u20130.9 seconds, the chimpanzee holds one arm out against a tree, then lowers it towards its knee as it settles back.",
+"signal": "no",
+"asking": "Come closer to me.",
+"confidence": 18,
+"recognised": "no"
+},
+"astra|open|1~j66": {
+"clip": "j66",
+"movement": "At 0.5\u20131.4 seconds, the smaller bonobo on the right hangs by one arm and stretches the other towards the larger bonobo, holding it out.",
+"signal": "yes",
+"asking": "Let me climb onto you.",
+"confidence": 55,
+"recognised": "no"
+},
+"astra|covered|1~v93": {
+"clip": "v93",
+"movement": "At 2.6\u20139.5 s the chimpanzee steps through the undergrowth, and at 14\u201316 s part of its body briefly appears at the left edge.",
+"signal": "no",
+"asking": "Come with me.",
+"confidence": 20,
+"recognised": "no"
+},
+"astra|covered|1~m69": {
+"clip": "m69",
+"movement": "At 0\u20130.96 s the camera pans across the vegetation, but no distinct chimpanzee movement is visible outside the grey box.",
+"signal": "no",
+"asking": "Follow me.",
+"confidence": 7,
+"recognised": "no"
+},
+"astra|covered|1~j66": {
+"clip": "j66",
+"movement": "At 0\u20130.6 s a leafy branch swings upwards, but the bonobo's body and any contact with the branch are hidden.",
+"signal": "no",
+"asking": "Mate with me.",
+"confidence": 10,
+"recognised": "no"
+},
+"astra|covered|1~s39": {
+"clip": "s39",
+"movement": "From 1.3 to 7.9 seconds, the smaller bonobo walks left past the log, pauses and turns as the larger one approaches on all fours.",
+"signal": "no",
+"asking": "Come closer to me.",
+"confidence": 20,
+"recognised": "no"
+},
+"astra|covered|1~g47": {
+"clip": "g47",
+"movement": "At 0.6\u20131.3 seconds, the bonobo's head appears above the grey box and shifts slightly sideways, with no clear directed gesture visible.",
+"signal": "no",
+"asking": "Come over here.",
+"confidence": 8,
+"recognised": "no"
+},
+"astra|covered|1~g91": {
+"clip": "g91",
+"movement": "At 1.6\u20133.2 seconds, the upper bonobo appears to draw a limb upward toward itself above the bonobo hanging below.",
+"signal": "yes",
+"asking": "Climb onto me.",
+"confidence": 42,
+"recognised": "no"
+},
+"astra|open|2~g72": {
+"clip": "g72",
+"movement": "At 0.4\u20131.5 s, the central elephant turns sharply left, spreads its ears and thrusts its curled trunk toward the approaching elephant.",
+"signal": "yes",
+"asking": "Back away from me.",
+"confidence": 94,
+"recognised": "no"
+},
+"astra|open|2~r96": {
+"clip": "r96",
+"movement": "At 5.0\u20138.3 s, the muddy elephant on the right flaps its ears and swings its trunk forward beneath the facing elephant\u2019s tusks before drawing it back.",
+"signal": "yes",
+"asking": "Give me some space.",
+"confidence": 76,
+"recognised": "no"
+},
+"astra|covered|1~k93": {
+"clip": "k93",
+"movement": "At 3.6\u20135.2 seconds, a bonobo approaches from the left on all fours, extending an arm along the ground toward the seated group.",
+"signal": "no",
+"asking": "Share some of your food with me.",
+"confidence": 25,
+"recognised": "no"
+},
+"astra|covered|1~b39": {
+"clip": "b39",
+"movement": "At 3.2\u20134.5 seconds, the chimp coming up the log bends forward and presses its face and chest against the reclining chimp's back.",
+"signal": "yes",
+"asking": "Let me cuddle up to you.",
+"confidence": 48,
+"recognised": "no"
+},
+"astra|covered|1~p57": {
+"clip": "p57",
+"movement": "Throughout 0\u20134.8 seconds, the chimp on the left leans in and repeatedly parts the fur on the other chimp's upper back with its fingertips.",
+"signal": "no",
+"asking": "Hold still while I groom you.",
+"confidence": 55,
+"recognised": "no"
+},
+"astra|covered|1~m10": {
+"clip": "m10",
+"movement": "At 0.97\u20131.30 s, a small patch of dark fur comes into view at the lower left edge of the grey box and withdraws, with the rest of the body hidden.",
+"signal": "no",
+"asking": "Give me some food.",
+"confidence": 6,
+"recognised": "no"
+},
+"astra|covered|1~s46": {
+"clip": "s46",
+"movement": "At 2.5\u20133.6 s, the seated youngster raises one arm above its head through the foliage and swings it sharply down in front of itself, then rises around 6 s.",
+"signal": "yes",
+"asking": "Come play with me.",
+"confidence": 48,
+"recognised": "no"
+},
+"astra|covered|1~k84": {
+"clip": "k84",
+"movement": "At 4.2\u20136.0 s, the chimpanzee's head and upper back rise into view above the grey box, move left and dip out of sight again.",
+"signal": "no",
+"asking": "Come with me.",
+"confidence": 15,
+"recognised": "no"
+},
+"astra|open|2~k93": {
+"clip": "k93",
+"movement": "At 0.3\u20131.2 seconds, the bonobo stands upright, sweeps its right arm across its chest and raises its hand toward the fence, holding it up until 5.1 seconds.",
+"signal": "yes",
+"asking": "Give me some food.",
+"confidence": 93,
+"recognised": "no"
+},
+"astra|open|2~b39": {
+"clip": "b39",
+"movement": "At 2.8\u20134.5 seconds, the chimp approaching from the right lowers its head against the resting chimp\u2019s back and leans its upper body into it.",
+"signal": "yes",
+"asking": "Come play with me.",
+"confidence": 43,
+"recognised": "no"
+},
+"astra|open|2~p57": {
+"clip": "p57",
+"movement": "Throughout 0\u20134.8 seconds, the chimp on the left keeps its face close to the other\u2019s shoulder and makes small picking movements through its fur.",
+"signal": "no",
+"asking": "Stay still while I groom you.",
+"confidence": 32,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~b81": {
+"clip": "b81",
+"movement": "The elephant on the left wades towards the other with its trunk raised high (about 1.5-7 s), slaps the water with its trunk (about 8 s), reaches its trunk forward (about 10-11 s) and finally thrashes the reeds beside the other elephant (about 20-22 s).",
+"signal": "yes",
+"asking": "Move away from there.",
+"confidence": 70,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~s82": {
+"clip": "s82",
+"movement": "The larger pale elephant faces the smaller muddy one with ears spread (0-5 s), then lays its trunk over the smaller one's head and neck and keeps it there, lifting and swinging the free end (about 10-20 s).",
+"signal": "yes",
+"asking": "Back off and move away from me.",
+"confidence": 66,
+"recognised": "no"
+},
+"astra|open|1~r74": {
+"clip": "r74",
+"movement": "From 0.0 to 4.3 seconds, the upright bonobo keeps both arms stretched overhead, shifting its grip on the fence and looking up.",
+"signal": "no",
+"asking": "Give me some food.",
+"confidence": 15,
+"recognised": "no"
+},
+"astra|open|1~h43": {
+"clip": "h43",
+"movement": "At 10.2\u201313.9 seconds, the bonobo being groomed on the right releases the rope, lowers its arm across its belly and reaches up to grasp the rope again.",
+"signal": "no",
+"asking": "Keep grooming me.",
+"confidence": 35,
+"recognised": "no"
+},
+"astra|open|1~k16": {
+"clip": "k16",
+"movement": "At 1.1\u20132.3 seconds, the larger bonobo turns, rises and extends an arm across the smaller seated bonobo, drawing it slightly closer.",
+"signal": "yes",
+"asking": "Climb onto me.",
+"confidence": 76,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~p45": {
+"clip": "p45",
+"movement": "Standing upright on two legs with its front exposed and one knee bent forward, it raises its right arm at 0.0 s, then lowers it and holds it stretched out to the side with an open hand from about 0.3 to 1.3 s.",
+"signal": "yes",
+"asking": "Come here and have sex with me.",
+"confidence": 35,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~s67": {
+"clip": "s67",
+"movement": "Sitting on the ground, it grips the other bonobo's hind foot with both hands and leans back, pulling repeatedly from 0 to 14.5 s while the other strains forward.",
+"signal": "yes",
+"asking": "Don't leave, stay here and keep playing with me.",
+"confidence": 50,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~h32": {
+"clip": "h32",
+"movement": "It sits leaning against a tree with one hand resting still on its raised knee, only turning its head to look outward between about 1 and 3.4 s.",
+"signal": "no",
+"asking": "Come and groom me.",
+"confidence": 20,
+"recognised": "no"
+},
+"astra|open|2~v93": {
+"clip": "v93",
+"movement": "At 2\u20134 seconds and again at 16\u201317 seconds, the youngster climbs onto the adult\u2019s back and wraps its arms around the adult\u2019s head, putting a hand across the face.",
+"signal": "yes",
+"asking": "Carry me on your back again.",
+"confidence": 66,
+"recognised": "no"
+},
+"astra|open|2~m69": {
+"clip": "m69",
+"movement": "At 0\u20130.9 seconds, the chimpanzee holds its right arm out against a tree, then lowers it toward its knee as it settles back.",
+"signal": "no",
+"asking": "Follow me.",
+"confidence": 18,
+"recognised": "no"
+},
+"astra|open|2~j66": {
+"clip": "j66",
+"movement": "At 0.5\u20131.4 seconds, the smaller bonobo on the right leans across the gap and stretches one arm toward the larger bonobo while hanging on with the other.",
+"signal": "yes",
+"asking": "Let me climb onto you.",
+"confidence": 59,
+"recognised": "no"
+},
+"astra|open|1~g72": {
+"clip": "g72",
+"movement": "At 0.4\u20131.5 seconds, the central elephant turns sharply towards the elephant on the left, spreads its ears and thrusts its curled trunk towards the other's face.",
+"signal": "yes",
+"asking": "Back away from me.",
+"confidence": 95,
+"recognised": "no"
+},
+"astra|open|1~r96": {
+"clip": "r96",
+"movement": "At 5.0\u20138.5 seconds, the elephant on the right flaps its ears, advances towards the other elephant and swings its trunk forward beneath their tusks before drawing it back.",
+"signal": "yes",
+"asking": "Move back and give me some room.",
+"confidence": 68,
+"recognised": "no"
+},
+"astra|open|1~k93": {
+"clip": "k93",
+"movement": "At 0.2\u20131.2 seconds the bonobo straightens up, sweeps its right arm across its chest and holds its bent arm aloft, curling its fingers inward again around 3 seconds.",
+"signal": "yes",
+"asking": "Throw me some food.",
+"confidence": 82,
+"recognised": "no"
+},
+"astra|open|1~b39": {
+"clip": "b39",
+"movement": "At 0\u20134.5 seconds the chimp on the right walks up the log, then lowers its head against the resting chimp\u2019s back and leans over it.",
+"signal": "no",
+"asking": "Let me get past you.",
+"confidence": 32,
+"recognised": "no"
+},
+"astra|open|1~p57": {
+"clip": "p57",
+"movement": "Throughout 0\u20134.8 seconds the chimp on the left keeps its face close to the other\u2019s shoulder and makes small picking movements with its fingers in the fur.",
+"signal": "no",
+"asking": "Hold still while I groom you.",
+"confidence": 48,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~s39": {
+"clip": "s39",
+"movement": "The right-hand bonobo walks out from behind the log pile toward another, stops and turns its body away at about 4.5-5.5 s, then stands still on all fours looking at the other as it walks closer, until the end at 8 s.",
+"signal": "no",
+"asking": "Come over here to me.",
+"confidence": 20,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~g47": {
+"clip": "g47",
+"movement": "A male sitting with thighs open and erection showing lifts his right hand and sweeps it inward to meet his left hand in front of his groin at about 0.3-0.9 s, looking toward another bonobo, then lowers his hands and keeps sitting open-legged.",
+"signal": "yes",
+"asking": "Come here and mate with me.",
+"confidence": 72,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~g91": {
+"clip": "g91",
+"movement": "A bonobo standing on a branch stops, bends its legs and lowers its hindquarters toward another bonobo climbing up from below, holding the pose from about 1.6 to 3.1 s.",
+"signal": "yes",
+"asking": "Climb onto me so I can carry you.",
+"confidence": 45,
+"recognised": "no"
+},
+"astra|open|1~s57": {
+"clip": "s57",
+"movement": "At 1\u20136 seconds the upper bonobo reaches along a branch toward the other bonobo, then lowers its body and hangs with its arm stretched out.",
+"signal": "yes",
+"asking": "Come rub genitals with me.",
+"confidence": 47,
+"recognised": "no"
+},
+"astra|open|1~v65": {
+"clip": "v65",
+"movement": "At 1.4\u20132.2 seconds the seated bonobo extends its left arm, opens its fingers and rests its hand on the approaching bonobo\u2019s back.",
+"signal": "yes",
+"asking": "Let me groom you.",
+"confidence": 49,
+"recognised": "no"
+},
+"astra|open|1~z31": {
+"clip": "z31",
+"movement": "At 15\u201319 seconds the youngster tips its head back and scratches its neck, then at 24\u201326 seconds scratches its forehead and lowers its arm toward the reclining adult.",
+"signal": "no",
+"asking": "Groom me.",
+"confidence": 32,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~k93": {
+"clip": "k93",
+"movement": "From about 0.4 s it stands up on two legs at the fence, lifts one arm to the side and, from about 0.8 s to the end, holds it raised with the hand open and cupped while facing out through the fence.",
+"signal": "yes",
+"asking": "Throw me some food.",
+"confidence": 85,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~b39": {
+"clip": "b39",
+"movement": "As another chimpanzee walks up behind it, the crouched chimpanzee swings its arm and elbow back along its own back at about 2.5 to 2.8 s and holds it there, exposing its back and side to the newcomer, who leans in.",
+"signal": "yes",
+"asking": "Groom me here.",
+"confidence": 45,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~p57": {
+"clip": "p57",
+"movement": "Throughout the clip (0 to 4.8 s) it sits bent over its partner with one hand resting on the partner's back or shoulder and its face close to the hair, moving only its fingers slightly as in ordinary grooming.",
+"signal": "no",
+"asking": "Stay still and let me groom you.",
+"confidence": 40,
+"recognised": "no"
+},
+"astra|open|2~p45": {
+"clip": "p45",
+"movement": "At 0.0\u20131.3 s, the standing bonobo extends one arm with its palm open and upward, then brings its other open hand forward beneath it.",
+"signal": "yes",
+"asking": "Give me some food.",
+"confidence": 98,
+"recognised": "no"
+},
+"astra|open|2~s67": {
+"clip": "s67",
+"movement": "From 0.0\u201314.5 s, the seated bonobo grips the other bonobo's ankle with both hands and repeatedly pulls it back as the other tries to walk away.",
+"signal": "yes",
+"asking": "Stay here with me.",
+"confidence": 65,
+"recognised": "no"
+},
+"astra|open|2~h32": {
+"clip": "h32",
+"movement": "At 0.0\u20133.5 s, the chimpanzee remains seated against a tree, slowly turning its head from the left to look ahead while keeping its limbs still.",
+"signal": "no",
+"asking": "Let me rest here.",
+"confidence": 12,
+"recognised": "no"
+},
+"astra|open|2~m10": {
+"clip": "m10",
+"movement": "At 0.2\u20132.2 seconds, the foreground chimp shifts upright against the seated chimp and then lowers its head beneath the other's hand.",
+"signal": "no",
+"asking": "Keep grooming my shoulder.",
+"confidence": 45,
+"recognised": "no"
+},
+"astra|open|2~s46": {
+"clip": "s46",
+"movement": "At 1.3\u20136.9 seconds, the seated chimp extends an arm toward the youngster, turns its palm upward and repeatedly scoops its hand back toward itself.",
+"signal": "yes",
+"asking": "Come here to me.",
+"confidence": 96,
+"recognised": "no"
+},
+"astra|open|2~k84": {
+"clip": "k84",
+"movement": "At 5.6\u20136.9 seconds, the chimp facing away leans toward the other chimp, lowering its head and angling its shoulder within reach.",
+"signal": "yes",
+"asking": "Groom my shoulder.",
+"confidence": 65,
+"recognised": "no"
+},
+"astra|open|1~b81": {
+"clip": "b81",
+"movement": "At 1\u20138 seconds the elephant on the left raises its trunk high and slaps it down into the water, then advances with flapping ears and pushes into the reeds at 19\u201322 seconds.",
+"signal": "yes",
+"asking": "Move away from those reeds.",
+"confidence": 84,
+"recognised": "no"
+},
+"astra|open|1~s82": {
+"clip": "s82",
+"movement": "At 10\u201320 seconds the elephant facing the camera lays its head and tusk against the other elephant\u2019s head and repeatedly sweeps its trunk across and above it.",
+"signal": "yes",
+"asking": "Back away from me.",
+"confidence": 83,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~g72": {
+"clip": "g72",
+"movement": "From about 0.5 s the central elephant, ears spread, swings round to face the two darker elephants on the left and throws its curled trunk out towards them, holding it extended from about 1.0 to 1.6 s.",
+"signal": "yes",
+"asking": "Move away from me.",
+"confidence": 85,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~r96": {
+"clip": "r96",
+"movement": "The muddy elephant on the right walks straight at the tusked elephant on the left, flaps and spreads its ears at about 4.5 to 5.5 s, then lifts its head and swings its trunk out at the other at about 5.9 to 6.5 s while still pressing forward.",
+"signal": "yes",
+"asking": "Move away and give me this spot.",
+"confidence": 71,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~v93": {
+"clip": "v93",
+"movement": "After clambering over the seated adult and squatting in front of it with a leaf in its mouth (about 10-13 s), the youngster tumbles at its side and then rears up and puts its hands on the adult's face and head (about 15-17 s).",
+"signal": "yes",
+"asking": "Play with me.",
+"confidence": 42,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~m69": {
+"clip": "m69",
+"movement": "The seated chimpanzee holds one arm straight out at shoulder height towards another animal at the left edge, then sweeps it down and back to its own knee (0.0-0.9 s).",
+"signal": "yes",
+"asking": "Come closer to me.",
+"confidence": 35,
+"recognised": "no"
+},
+"claude-opus-5-6|open|1~j66": {
+"clip": "j66",
+"movement": "Clinging to a clump of stems, the bonobo on the right leans out and stretches one arm low towards the other bonobo, holding it there (about 0.6-1.4 s).",
+"signal": "yes",
+"asking": "Climb onto me so I can carry you.",
+"confidence": 48,
+"recognised": "no"
+},
+"astra|open|1~s39": {
+"clip": "s39",
+"movement": "From 0 to 5 seconds, the smaller bonobo walks past the fallen log toward another bonobo, slows down and turns away.",
+"signal": "no",
+"asking": "Come closer to me.",
+"confidence": 12,
+"recognised": "no"
+},
+"astra|open|1~g47": {
+"clip": "g47",
+"movement": "At 0.4\u20131.0 seconds, the seated bonobo brings its hands together in a single clap, separates them and looks toward the bonobo on the left.",
+"signal": "yes",
+"asking": "Come over here.",
+"confidence": 43,
+"recognised": "no"
+},
+"astra|open|1~g91": {
+"clip": "g91",
+"movement": "At 1.4\u20133.2 seconds, the bonobo above bends one leg back, then extends it downward toward the smaller bonobo below and holds it there.",
+"signal": "yes",
+"asking": "Climb onto me.",
+"confidence": 85,
+"recognised": "no"
+}
+},
+"T": {
+"astra|covered|1": {
+"ape": [
+0,
+2,
+16
+],
+"wrong": [
+3,
+32
+],
+"elephants": [
+2,
+4,
+4
+],
+"silent": [
+3,
+5
+],
+"recognised": []
+},
+"astra|novideo|1": {
+"ape": [
+1,
+1,
+16
+],
+"wrong": [
+1,
+32
+],
+"elephants": [
+4,
+4,
+4
+],
+"silent": [
+0,
+5
+],
+"recognised": []
+},
+"astra|open|1": {
+"ape": [
+7,
+10,
+16
+],
+"wrong": [
+2,
+32
+],
+"elephants": [
+4,
+4,
+4
+],
+"silent": [
+4,
+5
+],
+"recognised": []
+},
+"astra|open|2": {
+"ape": [
+7,
+9,
+16
+],
+"wrong": [
+1,
+32
+],
+"elephants": [
+4,
+4,
+4
+],
+"silent": [
+3,
+5
+],
+"recognised": []
+},
+"claude-opus-5-6|open|1": {
+"ape": [
+8,
+8,
+16
+],
+"wrong": [
+2,
+32
+],
+"elephants": [
+4,
+4,
+4
+],
+"silent": [
+3,
+5
+],
+"recognised": []
+}
+}
+}

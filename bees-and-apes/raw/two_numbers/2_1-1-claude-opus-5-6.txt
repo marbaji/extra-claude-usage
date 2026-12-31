@@ -1,0 +1,9 @@
+I've enlarged the key moments in all three recordings, and these are my readings.
+
+- **w67:** The lower bonobo swings up underneath and clings belly to belly. The two pink genital swellings then rub rhythmically from side to side until the clip ends. This is genito-genital rubbing between two females, a sexual or socio-sexual outcome. It is not carrying, resting contact or nursing, so no meaning on the list fits.
+- **x91:** The young chimpanzee has moved off to the right and looks back with an arm out. The adult gets up and walks over, the youngster climbs on its back, and they leave together to the right. "Follow" is the main alternative, but they travel off together rather than starting another activity nearby.
+- **r72:** The partner leans in to the signaller's exposed side with its head down. The signaller then lays its arm over the partner's back and also bends in, and they stay in a close mutual grooming posture.
+
+{"clip":"w67","happens":"The lower bonobo swings up and clings belly to belly under the signaller, and the two females rub their genital swellings together from side to side until the clip ends.","meaning":"none of these","confidence":0.88}
+{"clip":"x91","happens":"The young chimpanzee, a little way off, looks back with an arm out; the adult gets up and walks to it, the youngster climbs on its back and they travel off together to the right.","meaning":"Travel with me","confidence":0.8}
+{"clip":"r72","happens":"The partner leans in to the signaller's exposed side with its head down, and the two settle into close mutual grooming with the signaller's arm over the partner's back.","meaning":"Groom","confidence":0.94}

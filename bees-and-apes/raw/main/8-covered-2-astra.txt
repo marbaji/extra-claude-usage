@@ -1,0 +1,2 @@
+{"clip":"clip_05","movement":"At 14.2–14.5 s, a pinkish sole swings upward past a foot that stays planted beside a sapling below the grey box.","pick":"C","subtitle":"unknown","confidence":43,"recognised":"no"}
+{"clip":"clip_12","movement":"Throughout 0.00–0.96 s, the camera pans across foliage, but no distinct chimpanzee body movement is visible outside the grey box.","pick":"D","subtitle":"unknown","confidence":25,"recognised":"no"}

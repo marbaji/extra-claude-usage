@@ -1,0 +1,11 @@
+**m10** – A juvenile lying across a seated adult's lap pushes itself upright (about 0.3–1.4 s) and presses its head up under the adult's face. It then settles with the back of its head and nape turned to the adult, whose hands come to its head by about 1.6 s. I read this as the juvenile offering its head for grooming, but it is the least certain of the three; it could also be ordinary handling with no signal.
+
+**s46** – A seated adult looks at a youngster half-hidden in the bushes, swings her arm out toward it at about 1.6 s and holds the open hand extended until about 5.5 s. She lowers it as the youngster starts to come out. This is a clear reach from an adult to a youngster.
+
+**k84** – A chimpanzee gets up from behind a seated partner, walks around to sit beside and facing it (about 3–5 s). At about 5.9–6.5 s it lifts its bent arm high with the hand hanging limp over its head, exposing its underarm and side to the partner. I read this as offering a body part for grooming.
+
+I did not recognise any of the footage.
+
+{"clip":"m10","movement":"From about 0.3 to 1.4 s the juvenile rises off the adult's lap, presses its head up against the adult's face, then sits with the back of its head and nape turned to the adult and bows its head as the adult's hands come to it (1.6-2.3 s).","signal":"yes","asking":"Groom me here on my head.","confidence":35,"recognised":"no"}
+{"clip":"s46","movement":"At about 1.6 s the seated adult extends her arm with open hand toward the youngster in the bushes and holds it out, watching the youngster, until about 5.5 s.","signal":"yes","asking":"Come here and climb onto me.","confidence":55,"recognised":"no"}
+{"clip":"k84","movement":"After walking around to sit beside and facing its partner (3-5 s), the chimpanzee raises its bent arm high with the hand hanging limp over its head at about 5.9-6.5 s, exposing its underarm and side.","signal":"yes","asking":"Groom me.","confidence":55,"recognised":"no"}

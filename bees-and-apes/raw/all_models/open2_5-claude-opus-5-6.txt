@@ -1,0 +1,11 @@
+I looked at each overview, then at enlarged crops from the clips. I didn't recognise any of the footage.
+
+**p45 (bonobo).** A young bonobo stands upright at the fence. From 0.0 to 0.3 s it brings a raised arm down into a straight, open-handed reach, and holds it to the end. The other hand is cupped palm-up at its belly and opens outward at about 1.2 s. Fruit scraps lie on the ground and a neighbour appears to be eating. I read this as begging. It is not clear whether the request is aimed at another bonobo or at someone beyond the fence.
+
+**s67 (bonobo).** One bonobo sits and grips the hind leg of another that is standing and facing away. It leans back and tugs, holding on for the whole 14 seconds. The standing one stays loose, lets its leg be lifted, and doesn't struggle or threaten. That relaxed tugging looks like an invitation to play. "Don't leave" is the main reading I rejected.
+
+**h32 (chimpanzee).** A chimpanzee sits against a tree with one hand resting on its raised knee. It only turns its head to look past the trunk, from about 1.2 s onward. Another dark, furry body is just visible at the right edge at the start. The hand never moves in a way I would call a gesture, so I see no signal. The request below is only a guess.
+
+{"clip":"p45","movement":"Standing upright at the fence, a young bonobo lowers a raised arm into a straight, open-palmed reach to the side at 0.0-0.3 s and holds it to the end, with the other hand cupped palm-up at its belly.","signal":"yes","asking":"Give me some of that food.","confidence":50,"recognised":"no"}
+{"clip":"s67","movement":"Sitting on the grass, one bonobo grips the hind leg of another standing bonobo with its hands and leans back, tugging and holding on from 0 to 14.5 s.","signal":"yes","asking":"Play with me.","confidence":42,"recognised":"no"}
+{"clip":"h32","movement":"The chimpanzee sits leaning against a tree with a hand resting on its raised knee and only turns its head to look past the trunk from about 1.2 s to 3.4 s.","signal":"no","asking":"Come and groom me.","confidence":20,"recognised":"no"}

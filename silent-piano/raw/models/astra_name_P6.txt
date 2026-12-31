@@ -1,0 +1,1 @@
+{"pieces":[["Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2 (Friska)",87]],"reason":"The right hand repeatedly leaps into the highest register over a bouncing C♯3–G♯3–C♯3–F♯3 bass pattern that shifts down a fourth around 20 seconds, matching the Friska’s characteristic movement from F♯ major to C♯ major."}

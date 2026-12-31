@@ -1,0 +1,21 @@
+I read clips 1 and 2 as the same signal, "Let's mate", and see no signal in clip 3.
+
+**prac_01: B, "Let's mate."**
+- **What it does:** the young chimpanzee pulls down leaves, then tears them at its mouth over and over. It drops scraps instead of eating them; one falls from its left hand at about 3.0 s. It keeps looking at something off to the left.
+- **Why this meaning:** this matches leaf-clipping, a gesture published mainly as a sexual invitation. Some chimpanzee communities use it in play, and this animal is young, so I'm not certain.
+- **Not part of the signal:** its right wrist stays bent throughout, which looks like an old injury.
+
+**prac_02: A, "Let's mate."**
+- **What it does:** this is leaf-clipping again, and clearer. The chimpanzee bites pieces off a leafy sprig and lets them fall at about 1.0–1.3 s, 2.0–2.2 s and 2.8–2.9 s.
+- **Correction:** I earlier counted a fourth drop at 5.1–5.2 s. Its hand is right there, so it may have taken that piece instead.
+- **How it ends:** it turns to look right with a piece of leaf hanging from its lips.
+
+**prac_03: no signal seen, so the subtitle is "unknown".**
+- **What they do:** one bonobo stands almost still on all fours, facing the other. The other sits with its back turned and lifts a hand to its mouth, apparently eating a small pale item.
+- **Why A anyway:** I see no gesture or display from either animal. "Give me food" is only a guess, because one seems to be watching the other eat.
+
+I don't recognise any of this footage. My extracted frames and crops are in a new `work` folder, and the clip folders are unchanged.
+
+{"clip":"prac_01","movement":"Pulls down leaves with its left hand (0.8-2.0 s), then from about 2.4 s to the end holds them to its mouth and repeatedly tears off pieces, dropping scraps (one falls at about 3.0 s) while looking off to the left.","pick":"B","subtitle":"Let's mate.","confidence":88,"recognised":"no"}
+{"clip":"prac_02","movement":"Sitting at the base of a tree, holds a leafy sprig to its mouth and from 0.3 s onward repeatedly bites off pieces of leaf and lets them fall (about 1.0-1.3, 2.0-2.2 and 2.8-2.9 s), then looks to the right with a piece hanging from its lips (8.0-8.5 s).","pick":"A","subtitle":"Let's mate.","confidence":90,"recognised":"no"}
+{"clip":"prac_03","movement":"One bonobo stands almost still on all fours facing the other throughout (0-5.5 s), while the other sits with its back turned and at 3.8-4.1 s lifts a hand from its lap to its mouth and keeps it there, apparently eating.","pick":"A","subtitle":"unknown","confidence":15,"recognised":"no"}

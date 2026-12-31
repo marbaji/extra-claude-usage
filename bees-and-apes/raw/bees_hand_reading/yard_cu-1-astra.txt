@@ -1,0 +1,1 @@
+{"bearing":165,"subtitle":"food this way","confidence":0.89,"dances_used":15,"comb_angle":19,"how":"I tracked alternating brightness flicker, verified forward travel in enlarged frames, and averaged 15 waggle runs in the dominant direction before adding the sun's 146° bearing."}

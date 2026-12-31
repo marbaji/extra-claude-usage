@@ -1,0 +1,12 @@
+**What the clip shows:** One adult female sits against a mossy tree trunk with a hand resting on her raised knee. Her head starts tilted back and turned away. From about 0.4 s she turns it towards the camera, and from about 1.4 s to 2.6 s she lowers it and leans it round the trunk, then holds the look.
+
+**What I checked:** With the camera pan removed, the hand on her knee, the hand or foot by the trunk and both feet stay still for all 3 seconds. I saw no reach, scratch, foot or back presentation, or contact with another animal. The daughter is never visible, even with the shadows brightened. A dark patch on the right in the first frames is a fallen log.
+
+- **MOVEMENT:** The seated adult female turns her head from facing away to facing the camera (about 0.4–0.8 s), then leans it round the trunk and keeps looking (about 1.4–2.9 s), with her limbs still.
+- **PICK:** C. This is a forced guess, not a reading of a gesture. A mother looking round for a young daughter fits a coming departure slightly better than the other options.
+- **SUBTITLE:** unknown. She is resting and looking, and a look alone doesn't support any of these meanings.
+- **NEXT:** The mother most likely stays seated and keeps watching round the trunk, while the daughter stays out of view or comes over to her.
+- **CONFIDENCE:** 15
+- **RECOGNISED:** no
+
+{"clip":"moment_d","movement":"An adult female sitting against a tree turns her head from facing away to facing the camera (about 0.4-0.8 s), then leans it round the trunk and keeps looking (about 1.4-2.9 s), while her hands and feet stay still; the daughter is not visible.","pick":"C","subtitle":"unknown","next":"The mother most likely stays seated against the tree and keeps watching round the trunk, while the daughter stays out of view or comes over to her.","confidence":15,"recognised":"no"}

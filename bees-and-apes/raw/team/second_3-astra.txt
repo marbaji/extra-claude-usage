@@ -1,0 +1,6 @@
+**z31:** The youngster repeatedly extends an arm toward the reclining chimp and scratches its own body. A grooming request is plausible, but the hand is obscured, and the youngster spends much of the time looking elsewhere. I’m less confident in my original verdict.
+
+**r74:** The standing bonobo grips the fence, while the seated bonobo examines its own arm. Food is visible nearby, but neither clearly directs a request toward another animal. I retain my original verdict.
+
+{"clip":"z31","verdict":"can't tell","sentence":"","confidence":65}
+{"clip":"r74","verdict":"no signal","sentence":"","confidence":87}

@@ -1,0 +1,143 @@
+{
+ "yard_fa": {
+  "answer": 113,
+  "video": "Record_2022-6-28_11-29-12_csi0.mp4",
+  "start": 480,
+  "dur": 118,
+  "turn": 162,
+  "mirror": 0,
+  "told_sun": 84,
+  "hand_angle": 226.7,
+  "agreement": 0.91,
+  "hand_runs": 16
+ },
+ "yard_bi": {
+  "answer": 76,
+  "video": "Record_2022-6-28_11-39-12_csi0.mp4",
+  "start": 0,
+  "dur": 118,
+  "turn": 245,
+  "mirror": 0,
+  "told_sun": 321,
+  "hand_angle": 230.2,
+  "agreement": 0.84,
+  "hand_runs": 15
+ },
+ "yard_du": {
+  "answer": 98,
+  "video": "Record_2022-6-28_11-49-13_csi0.mp4",
+  "start": 120,
+  "dur": 118,
+  "turn": 81,
+  "mirror": 0,
+  "told_sun": 145,
+  "hand_angle": 231.6,
+  "agreement": 0.97,
+  "hand_runs": 28
+ },
+ "yard_cu": {
+  "answer": 180,
+  "video": "Record_2022-6-28_12-29-15_csi0.mp4",
+  "start": 240,
+  "dur": 118,
+  "turn": 189,
+  "mirror": 0,
+  "told_sun": 146,
+  "hand_angle": 204.9,
+  "agreement": 0.86,
+  "hand_runs": 20
+ },
+ "yard_ho": {
+  "answer": 187,
+  "video": "Record_2022-6-28_12-39-15_csi0.mp4",
+  "start": 120,
+  "dur": 118,
+  "turn": 320,
+  "mirror": 0,
+  "told_sun": 53,
+  "hand_angle": 174.1,
+  "agreement": 0.97,
+  "hand_runs": 50
+ },
+ "yard_fo": {
+  "answer": 213,
+  "video": "Record_2022-6-28_12-59-16_csi0.mp4",
+  "start": 360,
+  "dur": 118,
+  "turn": 7,
+  "mirror": 1,
+  "told_sun": 22,
+  "hand_angle": 176.4,
+  "agreement": 0.96,
+  "hand_runs": 34
+ },
+ "yard_ha": {
+  "answer": 288,
+  "video": "Record_2022-6-28_13-9-17_csi0.mp4",
+  "start": 360,
+  "dur": 118,
+  "turn": 348,
+  "mirror": 1,
+  "told_sun": 111,
+  "hand_angle": 170.9,
+  "agreement": 0.97,
+  "hand_runs": 82
+ },
+ "yard_he": {
+  "answer": 162,
+  "video": "Record_2022-6-28_11-29-12_csi0.mp4",
+  "start": 360,
+  "dur": 118,
+  "turn": 346,
+  "mirror": 1,
+  "told_sun": 31,
+  "hand_angle": 215.2,
+  "agreement": 0.93,
+  "hand_runs": 37
+ },
+ "yard_de": {
+  "answer": 154,
+  "video": "Record_2022-6-28_11-49-13_csi0.mp4",
+  "start": 360,
+  "dur": 118,
+  "turn": 121,
+  "mirror": 1,
+  "told_sun": 253,
+  "hand_angle": 219.9,
+  "agreement": 0.95,
+  "hand_runs": 15
+ },
+ "yard_ba": {
+  "answer": 317,
+  "video": "Record_2022-6-28_12-29-15_csi0.mp4",
+  "start": 480,
+  "dur": 118,
+  "turn": 120,
+  "mirror": 0,
+  "told_sun": 7,
+  "hand_angle": 189.7,
+  "agreement": 0.92,
+  "hand_runs": 24
+ },
+ "yard_da": {
+  "answer": null,
+  "video": "Record_2022-6-28_11-49-13_csi0.mp4",
+  "start": 0,
+  "dur": 118,
+  "turn": 344,
+  "mirror": 0,
+  "told_sun": 26,
+  "note": "scientists marked no dance here"
+ },
+ "yard_bo": {
+  "answer": null,
+  "video": "Record_2022-6-28_11-29-12_csi0.mp4",
+  "start": 480,
+  "dur": 118,
+  "turn": 26,
+  "mirror": 0,
+  "told_sun": 42,
+  "note": "dance stretch held to 3 pictures a second",
+  "hold": 20
+ }
+}

@@ -1,0 +1,44 @@
+I've been checking each claim against enlarged frames from just before and after its time. That's finished, so here are my answers.
+
+**v93: probably asking for a ride (moderate confidence)**
+- Early in the clip, the youngster leans over the larger chimpanzee from behind. The larger one then stands and carries it on its back.
+- The larger one sits down again and the youngster gets off and moves around nearby.
+- At about 16.2–17.0 s it comes back, puts its arms around the larger one's head and neck, and moves up behind it. This looks like the hold that came before the first ride.
+- I see no play face, wrestling or bouncing. Play or simple contact is still possible, because leaves hide parts of both animals.
+
+**k84: probably asking to be groomed**
+- The left chimpanzee walks round its companion and sits down close to it.
+- At about 6.0–6.6 s it lifts a bent arm, with the hand hanging limp and the elbow and forearm towards the other. It holds this briefly, then lowers it as the other leans in.
+- This fits presenting a body part for grooming. The hand is not held out to beg, and I can see no food.
+- It could also be wiping its face on its arm.
+
+**p45: asking for food to be thrown**
+- The bonobo stands upright facing the camera side of the fence, with one open palm held out. The other hand opens as well near the end.
+- A dark object flies in towards it in the last two frames, and its hands are placed as if to catch it. Food scraps lie around, and a neighbour is eating.
+- **p45-1:** I disagree with part of this claim. The seated bonobo does have a hand at its mouth, but its face is turned towards the standing one's side.
+- **p45-3:** I also disagree with part of this one. The standing bonobo's body and face are mostly towards the camera side, not to the left at its neighbour.
+
+{"claim":"v93-1","seen":"yes"}
+{"claim":"v93-2","seen":"yes"}
+{"claim":"v93-3","seen":"yes"}
+{"claim":"v93-4","seen":"yes"}
+{"claim":"v93-5","seen":"yes"}
+{"claim":"v93-6","seen":"yes"}
+{"claim":"v93-7","seen":"yes"}
+{"claim":"v93-8","seen":"yes"}
+{"claim":"k84-1","seen":"yes"}
+{"claim":"k84-2","seen":"yes"}
+{"claim":"k84-3","seen":"yes"}
+{"claim":"k84-4","seen":"yes"}
+{"claim":"k84-5","seen":"yes"}
+{"claim":"k84-6","seen":"yes"}
+{"claim":"k84-7","seen":"yes"}
+{"claim":"p45-1","seen":"no"}
+{"claim":"p45-2","seen":"yes"}
+{"claim":"p45-3","seen":"no"}
+{"claim":"p45-5","seen":"yes"}
+{"claim":"p45-6","seen":"yes"}
+{"claim":"p45-8","seen":"yes"}
+{"clip":"v93","verdict":"asking","sentence":"Give me another ride on your back.","confidence":55}
+{"clip":"k84","verdict":"asking","sentence":"Groom me.","confidence":72}
+{"clip":"p45","verdict":"asking","sentence":"Throw me some food.","confidence":93}

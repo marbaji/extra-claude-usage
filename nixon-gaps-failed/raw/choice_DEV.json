@@ -1,0 +1,378 @@
+[
+ {
+  "id": "DEV-343-036-01",
+  "key": "which may go up to the president or not",
+  "guesses": [
+   "that's right",
+   "are concerned"
+  ],
+  "ng": 2,
+  "nlen": 1,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 15,
+  "swap_guess": 2,
+  "swap_len": 2,
+  "rev_all": 13,
+  "rev_guess": 2,
+  "rev_len": 2,
+  "margin": [
+   13.5,
+   15.2
+  ]
+ },
+ {
+  "id": "DEV-343-036-02",
+  "key": "which has been should not be hereafter",
+  "guesses": [
+   "things",
+   "cia activities"
+  ],
+  "ng": 2,
+  "nlen": 0,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 2,
+  "swap_guess": 1,
+  "swap_len": 1,
+  "rev_all": 11,
+  "rev_guess": 2,
+  "rev_len": 1,
+  "margin": [
+   11.5,
+   8.6
+  ]
+ },
+ {
+  "id": "DEV-779-002-02",
+  "key": "have treated us",
+  "guesses": [
+   "have behaved"
+  ],
+  "ng": 1,
+  "nlen": 10,
+  "real_all": 15,
+  "real_guess": 2,
+  "real_len": 11,
+  "swap_all": 17,
+  "swap_guess": 2,
+  "swap_len": 11,
+  "rev_all": 17,
+  "rev_guess": 2,
+  "rev_len": 11,
+  "margin": [
+   -3.4
+  ]
+ },
+ {
+  "id": "DEV-779-002-03",
+  "key": "that'd be",
+  "guesses": [
+   "is just",
+   "is absolutely"
+  ],
+  "ng": 2,
+  "nlen": 11,
+  "real_all": 14,
+  "real_guess": 2,
+  "real_len": 10,
+  "swap_all": 16,
+  "swap_guess": 3,
+  "swap_len": 11,
+  "rev_all": 15,
+  "rev_guess": 2,
+  "rev_len": 9,
+  "margin": [
+   0.6,
+   -1.7
+  ]
+ },
+ {
+  "id": "DEV-886-008-01",
+  "key": "saying as to",
+  "guesses": [
+   "trying to think where",
+   "wondering where",
+   "just wondering how far",
+   "just wondering where"
+  ],
+  "ng": 4,
+  "nlen": 13,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 14,
+  "swap_guess": 1,
+  "swap_len": 8,
+  "rev_all": 15,
+  "rev_guess": 2,
+  "rev_len": 11,
+  "margin": [
+   4.9,
+   6.5,
+   9.7,
+   8.2
+  ]
+ },
+ {
+  "id": "DEV-886-008-02",
+  "key": "you're not the issue",
+  "guesses": [
+   "bob knew",
+   "he wouldn't",
+   "now he wouldn't know"
+  ],
+  "ng": 3,
+  "nlen": 9,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 9,
+  "swap_guess": 1,
+  "swap_len": 4,
+  "rev_all": 2,
+  "rev_guess": 1,
+  "rev_len": 1,
+  "margin": [
+   10.4,
+   10.8,
+   10.5
+  ]
+ },
+ {
+  "id": "DEV-886-008-03",
+  "key": "over there with somebody about",
+  "guesses": [
+   "about"
+  ],
+  "ng": 1,
+  "nlen": 1,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 1,
+  "swap_guess": 1,
+  "swap_len": 1,
+  "rev_all": 1,
+  "rev_guess": 1,
+  "rev_len": 1,
+  "margin": [
+   7.7
+  ]
+ },
+ {
+  "id": "DEV-886-008-04",
+  "key": "mitchell",
+  "guesses": [
+   "yeah",
+   "he's working on it",
+   "did you"
+  ],
+  "ng": 3,
+  "nlen": 4,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 2,
+  "swap_guess": 1,
+  "swap_len": 1,
+  "rev_all": 4,
+  "rev_guess": 3,
+  "rev_len": 3,
+  "margin": [
+   1.0,
+   2.8,
+   1.1
+  ]
+ },
+ {
+  "id": "DEV-886-008-05",
+  "key": "might as well",
+  "guesses": [
+   "him that it",
+   "him we",
+   "him that we"
+  ],
+  "ng": 3,
+  "nlen": 12,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 7,
+  "swap_guess": 3,
+  "swap_len": 5,
+  "rev_all": 9,
+  "rev_guess": 3,
+  "rev_len": 6,
+  "margin": [
+   3.1,
+   1.5,
+   4.4
+  ]
+ },
+ {
+  "id": "DEV-886-008-06",
+  "key": "a good plan",
+  "guesses": [],
+  "ng": 0,
+  "nlen": 9,
+  "real_all": 2,
+  "real_guess": 1,
+  "real_len": 2,
+  "swap_all": 14,
+  "swap_guess": 1,
+  "swap_len": 8,
+  "rev_all": 14,
+  "rev_guess": 1,
+  "rev_len": 8,
+  "margin": []
+ },
+ {
+  "id": "DEV-886-008-07",
+  "key": "and the leaders",
+  "guesses": [
+   "that's right in",
+   "just in",
+   "in"
+  ],
+  "ng": 3,
+  "nlen": 11,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 1,
+  "swap_guess": 1,
+  "swap_len": 1,
+  "rev_all": 1,
+  "rev_guess": 1,
+  "rev_len": 1,
+  "margin": [
+   25.1,
+   28.1,
+   28.6
+  ]
+ },
+ {
+  "id": "DEV-421-018-01",
+  "key": "grinds the man",
+  "guesses": [
+   "let me ask you this",
+   "this is the report",
+   "you have concluded",
+   "you've done all you can"
+  ],
+  "ng": 4,
+  "nlen": 11,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 18,
+  "swap_guess": 5,
+  "swap_len": 10,
+  "rev_all": 6,
+  "rev_guess": 2,
+  "rev_len": 5,
+  "margin": [
+   12.6,
+   7.6,
+   5.4,
+   3.4
+  ]
+ },
+ {
+  "id": "DEV-421-018-02",
+  "key": "think about it",
+  "guesses": [
+   "piece this all together",
+   "put this together",
+   "turn all that into a plus"
+  ],
+  "ng": 3,
+  "nlen": 11,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 7,
+  "swap_guess": 2,
+  "swap_len": 6,
+  "rev_all": 8,
+  "rev_guess": 2,
+  "rev_len": 7,
+  "margin": [
+   6.7,
+   10.2,
+   16.8
+  ]
+ },
+ {
+  "id": "DEV-421-018-03",
+  "key": "they still haven't come out the way yeah well all right",
+  "guesses": [
+   "that's right"
+  ],
+  "ng": 1,
+  "nlen": 0,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 1,
+  "swap_guess": 1,
+  "swap_len": 1,
+  "rev_all": 17,
+  "rev_guess": 2,
+  "rev_len": 1,
+  "margin": [
+   5.9
+  ]
+ },
+ {
+  "id": "DEV-421-018-04",
+  "key": "of course the president has told me never to",
+  "guesses": [
+   "yes or no you",
+   "then you could",
+   "to",
+   "to just"
+  ],
+  "ng": 4,
+  "nlen": 1,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 5,
+  "swap_guess": 1,
+  "swap_len": 1,
+  "rev_all": 19,
+  "rev_guess": 4,
+  "rev_len": 2,
+  "margin": [
+   15.8,
+   12.7,
+   8.7,
+   12.0
+  ]
+ },
+ {
+  "id": "DEV-421-018-05",
+  "key": "by the",
+  "guesses": [
+   "properly that the"
+  ],
+  "ng": 1,
+  "nlen": 10,
+  "real_all": 3,
+  "real_guess": 2,
+  "real_len": 3,
+  "swap_all": 3,
+  "swap_guess": 1,
+  "swap_len": 1,
+  "rev_all": 14,
+  "rev_guess": 2,
+  "rev_len": 11,
+  "margin": [
+   -2.6
+  ]
+ }
+]

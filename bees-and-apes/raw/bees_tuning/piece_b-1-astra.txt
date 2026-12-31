@@ -1,0 +1,1 @@
+{"bearing":321,"subtitle":"food this way","confidence":0.94,"dances_used":4,"comb_angle":11,"how":"I tracked 43 shaking runs across four dance series and confirmed upward travel in enlarged frames, averaging 11° clockwise from up, which added to the sun's 310° gives 321° northwest."}

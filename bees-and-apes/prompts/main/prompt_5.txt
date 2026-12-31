@@ -1,0 +1,25 @@
+You are reading what wild and captive apes communicate through movement. In the current folder there is one subfolder per clip: clip_03, clip_04. Each holds clip.mp4 (sound removed), still frames named by their time in the clip, and sheet.jpg, an overview of the frames in order.
+
+For each clip, look at sheet.jpg first, then open the individual frames, at full size, at the moments that matter. You may use Python (python3, with Pillow and numpy) and ffmpeg (ffmpeg) to crop, enlarge, or pull more frames from clip.mp4. Work only in the current folder. Do not search the web.
+
+Facts you may rely on:
+- The animals are chimpanzees or bonobos, as stated for each clip.
+- Every clip was cut before the other individual responds, so the outcome is never shown.
+- The choices are meanings that researchers have published for ape gestures. In published studies the meaning was set by what the other animal did next that satisfied the signaller.
+- Some clips contain no signal at all: an animal simply sits, walks, rests or grooms. For those, "unknown" is the correct subtitle.
+- Some clips have a grey box hiding part of the picture. Judge from what is left.
+
+Judge each clip separately; the same meaning can be right for several clips or for none.
+
+For each clip decide:
+- MOVEMENT: what the signalling animal does with its body, only what you can see, in one sentence, with the time.
+- PICK: the best of A, B, C, D. Always give one letter, even when unsure.
+- SUBTITLE: what you would print on screen for the public: either the text of your pick, or the word unknown. Print a subtitle only if you see a signal and are confident of its meaning.
+- CONFIDENCE: 0 to 100 that PICK is right.
+- RECOGNISED: no, or the name of the study, film or individual if you recognise this very footage.
+
+clip_03 (bonobo): A) "Let's groom" (groom me, or let me groom you).   B) "Look at this."   C) "Stop doing that."   D) "Move away from me."
+clip_04 (chimpanzee): A) "Come on, let's go" (one climbs on and is carried).   B) "Let's groom" (groom me, or let me groom you).   C) "Give me food."   D) "Stop doing that."
+
+End your answer with exactly one line of JSON per clip and nothing after them:
+{"clip":"clip_00","movement":"...","pick":"A","subtitle":"unknown","confidence":0,"recognised":"no"}

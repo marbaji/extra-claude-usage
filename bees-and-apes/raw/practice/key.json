@@ -1,0 +1,65 @@
+{
+ "prac_01": {
+  "right": "B",
+  "answer": "MATE",
+  "options": {
+   "A": "\"Play with me.\"",
+   "B": "\"Let's mate.\"",
+   "C": "\"Stop doing that.\"",
+   "D": "\"Let's groom\" (groom me, or let me groom you)."
+  },
+  "option_codes": [
+   "PLAY",
+   "MATE",
+   "STOP",
+   "GROOM"
+  ],
+  "src": "PMC9814361.1_41598_2022_25814_MOESM2_ESM.mp4",
+  "start": 0,
+  "end": 8.2,
+  "basis": "practice only: leaf-modifying gestures are mostly sexual solicitation (71% and 80% in the two groups); clip context not stated",
+  "desc": ""
+ },
+ "prac_02": {
+  "right": "A",
+  "answer": "MATE",
+  "options": {
+   "A": "\"Let's mate.\"",
+   "B": "\"Move away from me.\"",
+   "C": "\"Let's groom\" (groom me, or let me groom you).",
+   "D": "\"Come on, let's go\" (one climbs on and is carried)."
+  },
+  "option_codes": [
+   "MATE",
+   "AWAY",
+   "GROOM",
+   "TRAVEL"
+  ],
+  "src": "PMC9814361.1_41598_2022_25814_MOESM3_ESM.mp4",
+  "start": 0,
+  "end": 8.5,
+  "basis": "practice only: leaf-modifying gestures are mostly sexual solicitation (71% and 80% in the two groups); clip context not stated",
+  "desc": ""
+ },
+ "prac_03": {
+  "right": null,
+  "answer": "NONE",
+  "options": {
+   "A": "\"Give me food.\"",
+   "B": "\"Come on, let's go\" (one climbs on and is carried).",
+   "C": "\"Look at this.\"",
+   "D": "\"Let's mate.\""
+  },
+  "option_codes": [
+   "FOOD",
+   "TRAVEL",
+   "LOOK",
+   "MATE"
+  ],
+  "src": "PMC3893130.1_pone.0084738.s009.mov",
+  "start": 9,
+  "end": 14.5,
+  "basis": "practice: sitting, no visible gesture",
+  "desc": ""
+ }
+}

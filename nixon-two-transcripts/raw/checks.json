@@ -1,0 +1,4422 @@
+{
+ "invented_readings_at_disputed_places": [
+  {
+   "id": "H015",
+   "reading_A": "judgment you",
+   "reading_B": "choice that we",
+   "scores": {
+    "A": -18.604352951049805,
+    "B": -19.147022247314453,
+    "sA": -25.579280853271484,
+    "sB": -22.348552703857422,
+    "free": -2.5383224487304688,
+    "free_text": "decision you"
+   },
+   "cohere": [
+    null,
+    "decision you"
+   ],
+   "parakeet": [
+    null,
+    "decision you"
+   ]
+  },
+  {
+   "id": "H016",
+   "reading_A": "reach",
+   "reading_B": "defend",
+   "scores": {
+    "A": -12.250937461853027,
+    "B": -16.51561737060547,
+    "sA": -14.03486442565918,
+    "sB": -16.392663955688477,
+    "free": -4.264657974243164,
+    "free_text": "make"
+   },
+   "cohere": [
+    null,
+    "make"
+   ],
+   "parakeet": [
+    null,
+    "make"
+   ]
+  },
+  {
+   "id": "H017",
+   "reading_A": "the president",
+   "reading_B": "your committee",
+   "scores": {
+    "A": -19.3731746673584,
+    "B": -24.309165954589844,
+    "sA": -28.400745391845703,
+    "sB": -34.684993743896484,
+    "free": -17.372325897216797,
+    "free_text": "made that point sam urban has"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    "anybody"
+   ]
+  },
+  {
+   "id": "H018",
+   "reading_A": "spreading almost",
+   "reading_B": "increasing in size",
+   "scores": {
+    "A": -24.45993423461914,
+    "B": -22.4630126953125,
+    "sA": -16.399211883544922,
+    "sB": -13.759897232055664,
+    "free": -0.7945404052734375,
+    "free_text": "compounding it grows"
+   },
+   "cohere": [
+    null,
+    "compounding it grows"
+   ],
+   "parakeet": [
+    null,
+    "compounding it grows"
+   ]
+  },
+  {
+   "id": "H020",
+   "reading_A": "demanding",
+   "reading_B": "trying to get",
+   "scores": {
+    "A": -15.372841835021973,
+    "B": -15.772297859191895,
+    "sA": -11.699603080749512,
+    "sB": -13.157864570617676,
+    "free": -0.281341552734375,
+    "free_text": "asking for"
+   },
+   "cohere": [
+    null,
+    "asking for"
+   ],
+   "parakeet": [
+    null,
+    "asking for"
+   ]
+  },
+  {
+   "id": "H022",
+   "reading_A": "remember",
+   "reading_B": "imagine",
+   "scores": {
+    "A": -12.387990951538086,
+    "B": -11.992999076843262,
+    "sA": -17.377689361572266,
+    "sB": -11.630541801452637,
+    "free": -1.6301965713500977,
+    "free_text": "he is necessarily"
+   },
+   "cohere": [
+    null,
+    "instantly"
+   ],
+   "parakeet": [
+    null,
+    "sensibly"
+   ]
+  },
+  {
+   "id": "H026",
+   "reading_A": "talk",
+   "reading_B": "confer",
+   "scores": {
+    "A": -9.358377456665039,
+    "B": -17.289030075073242,
+    "sA": -6.695178031921387,
+    "sB": -17.19107437133789,
+    "free": -0.8437623977661133,
+    "free_text": "meet"
+   },
+   "cohere": [
+    null,
+    "meet"
+   ],
+   "parakeet": [
+    null,
+    "meet"
+   ]
+  },
+  {
+   "id": "H027",
+   "reading_A": "take",
+   "reading_B": "relay",
+   "scores": {
+    "A": -7.394062042236328,
+    "B": -14.419219970703125,
+    "sA": -7.927996635437012,
+    "sB": -11.125482559204102,
+    "free": -0.20633506774902344,
+    "free_text": "get"
+   },
+   "cohere": [
+    null,
+    "he had"
+   ],
+   "parakeet": [
+    null,
+    "he had"
+   ]
+  },
+  {
+   "id": "H028",
+   "reading_A": "heard",
+   "reading_B": "were told",
+   "scores": {
+    "A": -27.31300926208496,
+    "B": -30.569337844848633,
+    "sA": -23.22315216064453,
+    "sB": -28.05078125,
+    "free": -15.94591236114502,
+    "free_text": "know"
+   },
+   "cohere": [
+    null,
+    "know"
+   ],
+   "parakeet": [
+    null,
+    "know"
+   ]
+  },
+  {
+   "id": "H039",
+   "reading_A": "this",
+   "reading_B": "for instance",
+   "scores": {
+    "A": -13.452666282653809,
+    "B": -19.08089828491211,
+    "sA": -7.757862091064453,
+    "sB": -17.574010848999023,
+    "free": -1.0236587524414062,
+    "free_text": "you know one"
+   },
+   "cohere": [
+    null,
+    "you know one"
+   ],
+   "parakeet": [
+    null,
+    "you know one"
+   ]
+  },
+  {
+   "id": "H041",
+   "reading_A": "payoff",
+   "reading_B": "share",
+   "scores": {
+    "A": -14.498710632324219,
+    "B": -9.238152503967285,
+    "sA": -13.646403312683105,
+    "sB": -8.599599838256836,
+    "free": -3.8907155990600586,
+    "free_text": "picture"
+   },
+   "cohere": [
+    null,
+    "afraid of it"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H042",
+   "reading_A": "charge",
+   "reading_B": "angle",
+   "scores": {
+    "A": -14.50339126586914,
+    "B": -12.676900863647461,
+    "sA": -20.21112632751465,
+    "sB": -19.35349464416504,
+    "free": -2.1596202850341797,
+    "free_text": "rule"
+   },
+   "cohere": [
+    null,
+    "role"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H043",
+   "reading_A": "fact",
+   "reading_B": "my view",
+   "scores": {
+    "A": -11.106478691101074,
+    "B": -16.184982299804688,
+    "sA": -6.58231258392334,
+    "sB": -11.133028030395508,
+    "free": -4.343515396118164,
+    "free_text": "a way"
+   },
+   "cohere": [
+    null,
+    "a way there have"
+   ],
+   "parakeet": [
+    null,
+    "a way there've"
+   ]
+  },
+  {
+   "id": "H044",
+   "reading_A": "remember",
+   "reading_B": "found it",
+   "scores": {
+    "A": -9.954814910888672,
+    "B": -14.249387741088867,
+    "sA": -10.08236312866211,
+    "sB": -17.62462615966797,
+    "free": -2.2314109802246094,
+    "free_text": "saw"
+   },
+   "cohere": [
+    null,
+    "saw"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H045",
+   "reading_A": "overlooked",
+   "reading_B": "left out",
+   "scores": {
+    "A": -14.6743803024292,
+    "B": -15.470444679260254,
+    "sA": -15.319503784179688,
+    "sB": -13.126598358154297,
+    "free": -1.9931640625,
+    "free_text": "missed"
+   },
+   "cohere": [
+    null,
+    "missed missed"
+   ],
+   "parakeet": [
+    null,
+    "missed missed"
+   ]
+  },
+  {
+   "id": "H046",
+   "reading_A": "strength",
+   "reading_B": "subject",
+   "scores": {
+    "A": -10.141379356384277,
+    "B": -6.948698997497559,
+    "sA": -15.34200668334961,
+    "sB": -9.20504379272461,
+    "free": -1.8233318328857422,
+    "free_text": "basis"
+   },
+   "cohere": [
+    null,
+    "question"
+   ],
+   "parakeet": [
+    null,
+    "question"
+   ]
+  },
+  {
+   "id": "H048",
+   "reading_A": "because there are",
+   "reading_B": "we face",
+   "scores": {
+    "A": -11.9542818069458,
+    "B": -16.325645446777344,
+    "sA": -17.43332290649414,
+    "sB": -16.13947296142578,
+    "free": -1.5667552947998047,
+    "free_text": "because we got"
+   },
+   "cohere": [
+    null,
+    "because we've got"
+   ],
+   "parakeet": [
+    null,
+    "cause we've got"
+   ]
+  },
+  {
+   "id": "H049",
+   "reading_A": "choices",
+   "reading_B": "days",
+   "scores": {
+    "A": -12.658791542053223,
+    "B": -11.091303825378418,
+    "sA": -12.310141563415527,
+    "sB": -11.510757446289062,
+    "free": -0.7889890670776367,
+    "free_text": "calls"
+   },
+   "cohere": [
+    null,
+    "calls"
+   ],
+   "parakeet": [
+    null,
+    "calls"
+   ]
+  },
+  {
+   "id": "H050",
+   "reading_A": "leaked",
+   "reading_B": "got",
+   "scores": {
+    "A": -24.834964752197266,
+    "B": -20.67510986328125,
+    "sA": -25.31707763671875,
+    "sB": -21.764354705810547,
+    "free": -13.215994834899902,
+    "free_text": "came"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H051",
+   "reading_A": "if",
+   "reading_B": "as",
+   "scores": {
+    "A": -4.529006004333496,
+    "B": -6.4623823165893555,
+    "sA": -6.029232025146484,
+    "sB": -9.334756851196289,
+    "free": -1.7500886917114258,
+    "free_text": "when"
+   },
+   "cohere": [
+    null,
+    "that when"
+   ],
+   "parakeet": [
+    null,
+    "when"
+   ]
+  },
+  {
+   "id": "H052",
+   "reading_A": "next comes",
+   "reading_B": "we still face",
+   "scores": {
+    "A": -37.40546417236328,
+    "B": -43.67229080200195,
+    "sA": -41.14044952392578,
+    "sB": -49.52621078491211,
+    "free": -18.56255340576172,
+    "free_text": "first you've got"
+   },
+   "cohere": [
+    null,
+    "first you've"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H053",
+   "reading_A": "believe",
+   "reading_B": "see why",
+   "scores": {
+    "A": -6.674046516418457,
+    "B": -18.980003356933594,
+    "sA": -19.185871124267578,
+    "sB": -22.903860092163086,
+    "free": -2.507155418395996,
+    "free_text": "think"
+   },
+   "cohere": [
+    null,
+    "think"
+   ],
+   "parakeet": [
+    null,
+    "think"
+   ]
+  },
+  {
+   "id": "H055",
+   "reading_A": "back",
+   "reading_B": "inside",
+   "scores": {
+    "A": -8.516571044921875,
+    "B": -11.407069206237793,
+    "sA": -9.251866340637207,
+    "sB": -13.555514335632324,
+    "free": -0.6288900375366211,
+    "free_text": "ahead"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    "two ago"
+   ]
+  },
+  {
+   "id": "H057",
+   "reading_A": "matter",
+   "reading_B": "trial",
+   "scores": {
+    "A": -11.05678939819336,
+    "B": -16.583900451660156,
+    "sA": -10.269204139709473,
+    "sB": -11.829323768615723,
+    "free": -1.694270133972168,
+    "free_text": "thing"
+   },
+   "cohere": [
+    null,
+    "thing"
+   ],
+   "parakeet": [
+    null,
+    "thing"
+   ]
+  },
+  {
+   "id": "H058",
+   "reading_A": "we messed",
+   "reading_B": "we set it",
+   "scores": {
+    "A": -17.219608306884766,
+    "B": -22.04111671447754,
+    "sA": -21.553199768066406,
+    "sB": -24.578100204467773,
+    "free": -4.518683433532715,
+    "free_text": "we're covered"
+   },
+   "cohere": [
+    null,
+    "we're covered"
+   ],
+   "parakeet": [
+    null,
+    "we've covered"
+   ]
+  },
+  {
+   "id": "H061",
+   "reading_A": "apart from",
+   "reading_B": "barring",
+   "scores": {
+    "A": -16.46170425415039,
+    "B": -17.84183120727539,
+    "sA": -27.11429214477539,
+    "sB": -25.476194381713867,
+    "free": -3.471017837524414,
+    "free_text": "if you"
+   },
+   "cohere": [
+    null,
+    "except he's"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H062",
+   "reading_A": "hearing",
+   "reading_B": "written record",
+   "scores": {
+    "A": -15.109030723571777,
+    "B": -22.405427932739258,
+    "sA": -16.91397476196289,
+    "sB": -21.819204330444336,
+    "free": -6.737347602844238,
+    "free_text": "plan"
+   },
+   "cohere": [
+    null,
+    "grant"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H063",
+   "reading_A": "does his part",
+   "reading_B": "speaks for himself",
+   "scores": {
+    "A": -17.913177490234375,
+    "B": -16.775440216064453,
+    "sA": -19.43077850341797,
+    "sB": -21.396291732788086,
+    "free": -7.693136215209961,
+    "free_text": "rounds out"
+   },
+   "cohere": [
+    null,
+    "make a public statement"
+   ],
+   "parakeet": [
+    null,
+    "made a vote sound"
+   ]
+  },
+  {
+   "id": "H067",
+   "reading_A": "back",
+   "reading_B": "call it",
+   "scores": {
+    "A": -13.999981880187988,
+    "B": -18.882869720458984,
+    "sA": -25.154117584228516,
+    "sB": -28.510326385498047,
+    "free": -7.059754371643066,
+    "free_text": "put"
+   },
+   "cohere": [
+    null,
+    "get them put"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H069",
+   "reading_A": "problem",
+   "reading_B": "threat",
+   "scores": {
+    "A": -14.079882621765137,
+    "B": -8.732781410217285,
+    "sA": -13.1591796875,
+    "sB": -16.36713981628418,
+    "free": -3.4367809295654297,
+    "free_text": "concern"
+   },
+   "cohere": [
+    null,
+    "make it"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H141",
+   "reading_A": "freely",
+   "reading_B": "quickly",
+   "scores": {
+    "A": -12.520986557006836,
+    "B": -10.091185569763184,
+    "sA": -18.042430877685547,
+    "sB": -19.16802978515625,
+    "free": -6.749720573425293,
+    "free_text": "much money"
+   },
+   "cohere": [
+    null,
+    "loosely"
+   ],
+   "parakeet": [
+    null,
+    "lose to be"
+   ]
+  },
+  {
+   "id": "H146",
+   "reading_A": "walked",
+   "reading_B": "rushed",
+   "scores": {
+    "A": -13.124066352844238,
+    "B": -15.532659530639648,
+    "sA": -14.824792861938477,
+    "sB": -16.810802459716797,
+    "free": -1.6504545211791992,
+    "free_text": "came"
+   },
+   "cohere": [
+    null,
+    "came"
+   ],
+   "parakeet": [
+    null,
+    "came"
+   ]
+  },
+  {
+   "id": "H147",
+   "reading_A": "scheme",
+   "reading_B": "program",
+   "scores": {
+    "A": -14.209105491638184,
+    "B": -13.817410469055176,
+    "sA": -18.260242462158203,
+    "sB": -19.842308044433594,
+    "free": -1.4941930770874023,
+    "free_text": "plan"
+   },
+   "cohere": [
+    null,
+    "plan"
+   ],
+   "parakeet": [
+    null,
+    "plan"
+   ]
+  },
+  {
+   "id": "H148",
+   "reading_A": "then",
+   "reading_B": "promptly",
+   "scores": {
+    "A": -10.097758293151855,
+    "B": -17.000307083129883,
+    "sA": -15.008926391601562,
+    "sB": -19.991390228271484,
+    "free": -3.196603775024414,
+    "free_text": "phillips"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    "told it"
+   ]
+  },
+  {
+   "id": "H149",
+   "reading_A": "went",
+   "reading_B": "dropped",
+   "scores": {
+    "A": -9.127767562866211,
+    "B": -17.718517303466797,
+    "sA": -10.317169189453125,
+    "sB": -18.48355484008789,
+    "free": -1.4726200103759766,
+    "free_text": "came"
+   },
+   "cohere": [
+    null,
+    "came"
+   ],
+   "parakeet": [
+    null,
+    "came"
+   ]
+  },
+  {
+   "id": "H150",
+   "reading_A": "willing",
+   "reading_B": "likely",
+   "scores": {
+    "A": -14.605070114135742,
+    "B": -14.586169242858887,
+    "sA": -10.413375854492188,
+    "sB": -10.5328950881958,
+    "free": -0.6142187118530273,
+    "free_text": "preparing"
+   },
+   "cohere": [
+    null,
+    "preparing"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H152",
+   "reading_A": "we went into",
+   "reading_B": "they brought up",
+   "scores": {
+    "A": -17.686920166015625,
+    "B": -17.105731964111328,
+    "sA": -16.050262451171875,
+    "sB": -17.098037719726562,
+    "free": -3.2435836791992188,
+    "free_text": "other"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H154",
+   "reading_A": "several",
+   "reading_B": "a dozen",
+   "scores": {
+    "A": -12.169622421264648,
+    "B": -20.781885147094727,
+    "sA": -13.342611312866211,
+    "sB": -18.35606575012207,
+    "free": -9.896270751953125,
+    "free_text": "i think the"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H157",
+   "reading_A": "you see",
+   "reading_B": "by now",
+   "scores": {
+    "A": -14.832674980163574,
+    "B": -21.774070739746094,
+    "sA": -23.002225875854492,
+    "sB": -27.324554443359375,
+    "free": -11.782556533813477,
+    "free_text": "i"
+   },
+   "cohere": [
+    null,
+    "than you"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H158",
+   "reading_A": "attempt at a",
+   "reading_B": "plan for a",
+   "scores": {
+    "A": -25.974401473999023,
+    "B": -23.215669631958008,
+    "sA": -23.73357391357422,
+    "sB": -22.114601135253906,
+    "free": -5.4725494384765625,
+    "free_text": "vane effort to"
+   },
+   "cohere": [
+    null,
+    "vain effort to"
+   ],
+   "parakeet": [
+    null,
+    "main effort to"
+   ]
+  },
+  {
+   "id": "H160",
+   "reading_A": "have involved",
+   "reading_B": "did educate",
+   "scores": {
+    "A": -21.21481704711914,
+    "B": -34.23240661621094,
+    "sA": -34.144805908203125,
+    "sB": -42.46971893310547,
+    "free": -13.295571327209473,
+    "free_text": "know i've heard"
+   },
+   "cohere": [
+    null,
+    "mean i i immerse"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H161",
+   "reading_A": "hard",
+   "reading_B": "basic",
+   "scores": {
+    "A": -18.54062843322754,
+    "B": -19.92379379272461,
+    "sA": -19.406078338623047,
+    "sB": -20.060773849487305,
+    "free": -6.7306365966796875,
+    "free_text": "cold"
+   },
+   "cohere": [
+    null,
+    "cold"
+   ],
+   "parakeet": [
+    null,
+    "code"
+   ]
+  },
+  {
+   "id": "H163",
+   "reading_A": "various",
+   "reading_B": "countless",
+   "scores": {
+    "A": -20.872886657714844,
+    "B": -23.226661682128906,
+    "sA": -29.231552124023438,
+    "sB": -29.480070114135742,
+    "free": -9.746490478515625,
+    "free_text": "many"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H164",
+   "reading_A": "the",
+   "reading_B": "the direct",
+   "scores": {
+    "A": -6.016545295715332,
+    "B": -12.567593574523926,
+    "sA": -8.471359252929688,
+    "sB": -18.096881866455078,
+    "free": -1.1437015533447266,
+    "free_text": "a very"
+   },
+   "cohere": [
+    "A",
+    "the very"
+   ],
+   "parakeet": [
+    null,
+    "a very"
+   ]
+  },
+  {
+   "id": "H165",
+   "reading_A": "assume",
+   "reading_B": "can see",
+   "scores": {
+    "A": -13.252556800842285,
+    "B": -13.050168991088867,
+    "sA": -7.732684135437012,
+    "sB": -9.073850631713867,
+    "free": -5.3772735595703125,
+    "free_text": "take it"
+   },
+   "cohere": [
+    null,
+    "take it"
+   ],
+   "parakeet": [
+    null,
+    "take it"
+   ]
+  },
+  {
+   "id": "H168",
+   "reading_A": "pack",
+   "reading_B": "load",
+   "scores": {
+    "A": -16.209762573242188,
+    "B": -14.07073974609375,
+    "sA": -12.6060791015625,
+    "sB": -12.116168022155762,
+    "free": -2.9239511489868164,
+    "free_text": "turn"
+   },
+   "cohere": [
+    null,
+    "throw"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H174",
+   "reading_A": "question of",
+   "reading_B": "business of",
+   "scores": {
+    "A": -12.338841438293457,
+    "B": -15.581064224243164,
+    "sA": -11.325815200805664,
+    "sB": -13.673062324523926,
+    "free": -2.406888008117676,
+    "free_text": "heading of"
+   },
+   "cohere": [
+    null,
+    "heading of"
+   ],
+   "parakeet": [
+    null,
+    "thing of"
+   ]
+  },
+  {
+   "id": "H175",
+   "reading_A": "alleged",
+   "reading_B": "said",
+   "scores": {
+    "A": -13.747404098510742,
+    "B": -5.846203804016113,
+    "sA": -16.815275192260742,
+    "sB": -8.807297706604004,
+    "free": -2.4307212829589844,
+    "free_text": "turned"
+   },
+   "cohere": [
+    null,
+    "charged"
+   ],
+   "parakeet": [
+    null,
+    "termed"
+   ]
+  },
+  {
+   "id": "H300",
+   "reading_A": "actually",
+   "reading_B": "already",
+   "scores": {
+    "A": -10.485654830932617,
+    "B": -12.37606143951416,
+    "sA": -9.067883491516113,
+    "sB": -9.629650115966797,
+    "free": -5.19644832611084,
+    "free_text": "a day"
+   },
+   "cohere": [
+    null,
+    "indeed"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H304",
+   "reading_A": "arrests",
+   "reading_B": "incident",
+   "scores": {
+    "A": -22.921630859375,
+    "B": -17.913677215576172,
+    "sA": -26.79403305053711,
+    "sB": -20.840587615966797,
+    "free": -13.290061950683594,
+    "free_text": "first uh"
+   },
+   "cohere": [
+    null,
+    "uh"
+   ],
+   "parakeet": [
+    null,
+    "birth and uh"
+   ]
+  },
+  {
+   "id": "H306",
+   "reading_A": "wise",
+   "reading_B": "vital",
+   "scores": {
+    "A": -16.983322143554688,
+    "B": -16.496177673339844,
+    "sA": -26.47357749938965,
+    "sB": -24.57695198059082,
+    "free": -6.5839080810546875,
+    "free_text": "imperative"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    "hurt"
+   ]
+  },
+  {
+   "id": "H307",
+   "reading_A": "craft",
+   "reading_B": "present",
+   "scores": {
+    "A": -30.932296752929688,
+    "B": -25.560291290283203,
+    "sA": -31.986251831054688,
+    "sB": -29.818164825439453,
+    "free": -8.90950870513916,
+    "free_text": "do"
+   },
+   "cohere": [
+    null,
+    "build"
+   ],
+   "parakeet": [
+    null,
+    "build"
+   ]
+  },
+  {
+   "id": "H308",
+   "reading_A": "an errand",
+   "reading_B": "a messenger",
+   "scores": {
+    "A": -25.742820739746094,
+    "B": -22.57928466796875,
+    "sA": -27.295637130737305,
+    "sB": -33.52372741699219,
+    "free": -11.23121166229248,
+    "free_text": "he's not an extra"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H310",
+   "reading_A": "before",
+   "reading_B": "instead of",
+   "scores": {
+    "A": -9.794418334960938,
+    "B": -10.075458526611328,
+    "sA": -9.976526260375977,
+    "sB": -9.66231918334961,
+    "free": -0.22099685668945312,
+    "free_text": "without"
+   },
+   "cohere": [
+    null,
+    "without"
+   ],
+   "parakeet": [
+    null,
+    "without"
+   ]
+  },
+  {
+   "id": "H320",
+   "reading_A": "call",
+   "reading_B": "attend",
+   "scores": {
+    "A": -22.417922973632812,
+    "B": -17.228315353393555,
+    "sA": -18.45720672607422,
+    "sB": -19.930519104003906,
+    "free": -11.293498992919922,
+    "free_text": "said"
+   },
+   "cohere": [
+    null,
+    "sit in"
+   ],
+   "parakeet": [
+    null,
+    "sit in"
+   ]
+  },
+  {
+   "id": "H323",
+   "reading_A": "asking for",
+   "reading_B": "looking over",
+   "scores": {
+    "A": -19.270788192749023,
+    "B": -24.20136833190918,
+    "sA": -15.403474807739258,
+    "sB": -16.14350128173828,
+    "free": -3.0831031799316406,
+    "free_text": "uh taking"
+   },
+   "cohere": [
+    null,
+    "in uh uh taking"
+   ],
+   "parakeet": [
+    null,
+    "in uh uh taking"
+   ]
+  },
+  {
+   "id": "H325",
+   "reading_A": "work",
+   "reading_B": "adding",
+   "scores": {
+    "A": -14.058225631713867,
+    "B": -15.759511947631836,
+    "sA": -28.916675567626953,
+    "sB": -29.29673957824707,
+    "free": -3.837599754333496,
+    "free_text": "put it"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H327",
+   "reading_A": "to take the stand",
+   "reading_B": "to help us out",
+   "scores": {
+    "A": -34.87097930908203,
+    "B": -28.985321044921875,
+    "sA": -22.617183685302734,
+    "sB": -21.35518455505371,
+    "free": -8.060495376586914,
+    "free_text": "to cover the record"
+   },
+   "cohere": [
+    null,
+    "to cover the record"
+   ],
+   "parakeet": [
+    null,
+    "to cover the record"
+   ]
+  },
+  {
+   "id": "H328",
+   "reading_A": "felt",
+   "reading_B": "agreed",
+   "scores": {
+    "A": -13.929298400878906,
+    "B": -15.344290733337402,
+    "sA": -11.162787437438965,
+    "sB": -14.152180671691895,
+    "free": -2.667816162109375,
+    "free_text": "said"
+   },
+   "cohere": [
+    null,
+    "says"
+   ],
+   "parakeet": [
+    null,
+    "says"
+   ]
+  },
+  {
+   "id": "H329",
+   "reading_A": "your rights",
+   "reading_B": "that protection",
+   "scores": {
+    "A": -16.54296112060547,
+    "B": -16.06543731689453,
+    "sA": -11.745091438293457,
+    "sB": -18.981664657592773,
+    "free": -4.412057876586914,
+    "free_text": "let me say"
+   },
+   "cohere": [
+    null,
+    "let me say that"
+   ],
+   "parakeet": [
+    null,
+    "let me say"
+   ]
+  },
+  {
+   "id": "H331",
+   "reading_A": "week",
+   "reading_B": "friday",
+   "scores": {
+    "A": -16.378917694091797,
+    "B": -23.488937377929688,
+    "sA": -12.12354564666748,
+    "sB": -21.46339988708496,
+    "free": -8.427166938781738,
+    "free_text": "time"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H334",
+   "reading_A": "replied",
+   "reading_B": "adds",
+   "scores": {
+    "A": -13.408447265625,
+    "B": -14.570777893066406,
+    "sA": -11.7809419631958,
+    "sB": -13.620342254638672,
+    "free": -1.9521465301513672,
+    "free_text": "said"
+   },
+   "cohere": [
+    null,
+    "says"
+   ],
+   "parakeet": [
+    null,
+    "says"
+   ]
+  },
+  {
+   "id": "H335",
+   "reading_A": "there",
+   "reading_B": "himself",
+   "scores": {
+    "A": -10.15996265411377,
+    "B": -13.079001426696777,
+    "sA": -15.036012649536133,
+    "sB": -19.068235397338867,
+    "free": -1.470458984375,
+    "free_text": "close"
+   },
+   "cohere": [
+    null,
+    "posed"
+   ],
+   "parakeet": [
+    null,
+    "posed"
+   ]
+  },
+  {
+   "id": "H336",
+   "reading_A": "stand",
+   "reading_B": "speak",
+   "scores": {
+    "A": -16.507524490356445,
+    "B": -20.556217193603516,
+    "sA": -20.407814025878906,
+    "sB": -20.076263427734375,
+    "free": -9.87225341796875,
+    "free_text": "sit"
+   },
+   "cohere": [
+    null,
+    "sit"
+   ],
+   "parakeet": [
+    null,
+    "sit"
+   ]
+  },
+  {
+   "id": "H337",
+   "reading_A": "a transcript would",
+   "reading_B": "your notes could",
+   "scores": {
+    "A": -25.25602149963379,
+    "B": -26.618671417236328,
+    "sA": -29.097915649414062,
+    "sB": -29.72294044494629,
+    "free": -12.2088041305542,
+    "free_text": "peter is"
+   },
+   "cohere": [
+    null,
+    "peter's going to"
+   ],
+   "parakeet": [
+    null,
+    "peter's going to"
+   ]
+  },
+  {
+   "id": "H338",
+   "reading_A": "believe",
+   "reading_B": "suppose",
+   "scores": {
+    "A": -5.920828819274902,
+    "B": -10.333466529846191,
+    "sA": -13.844060897827148,
+    "sB": -14.788997650146484,
+    "free": -1.818161964416504,
+    "free_text": "think"
+   },
+   "cohere": [
+    null,
+    "think"
+   ],
+   "parakeet": [
+    null,
+    "think"
+   ]
+  },
+  {
+   "id": "H339",
+   "reading_A": "got together",
+   "reading_B": "spoke again",
+   "scores": {
+    "A": -18.789386749267578,
+    "B": -20.65838050842285,
+    "sA": -17.849834442138672,
+    "sB": -20.96279525756836,
+    "free": -1.9596481323242188,
+    "free_text": "had a talk"
+   },
+   "cohere": [
+    null,
+    "had a talk"
+   ],
+   "parakeet": [
+    null,
+    "able to talk"
+   ]
+  },
+  {
+   "id": "H340",
+   "reading_A": "the files",
+   "reading_B": "those reports",
+   "scores": {
+    "A": -21.605283737182617,
+    "B": -24.13265609741211,
+    "sA": -27.507102966308594,
+    "sB": -26.835643768310547,
+    "free": -8.63607120513916,
+    "free_text": "the events"
+   },
+   "cohere": [
+    null,
+    "these things"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H343",
+   "reading_A": "more",
+   "reading_B": "accurate",
+   "scores": {
+    "A": -9.604183197021484,
+    "B": -15.632749557495117,
+    "sA": -8.200349807739258,
+    "sB": -14.591776847839355,
+    "free": -1.922231674194336,
+    "free_text": "further"
+   },
+   "cohere": [
+    null,
+    "further"
+   ],
+   "parakeet": [
+    null,
+    "further"
+   ]
+  },
+  {
+   "id": "H344",
+   "reading_A": "stressed",
+   "reading_B": "mentions",
+   "scores": {
+    "A": -25.062240600585938,
+    "B": -23.0811767578125,
+    "sA": -24.382930755615234,
+    "sB": -24.311391830444336,
+    "free": -10.8671293258667,
+    "free_text": "will get"
+   },
+   "cohere": [
+    null,
+    "get"
+   ],
+   "parakeet": [
+    null,
+    "will get"
+   ]
+  },
+  {
+   "id": "H345",
+   "reading_A": "problem",
+   "reading_B": "side",
+   "scores": {
+    "A": -18.38939666748047,
+    "B": -13.864653587341309,
+    "sA": -32.4617919921875,
+    "sB": -33.42111587524414,
+    "free": -6.331606864929199,
+    "free_text": "language"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "H346",
+   "reading_A": "harping",
+   "reading_B": "dwelling",
+   "scores": {
+    "A": -14.904768943786621,
+    "B": -15.408516883850098,
+    "sA": -14.268843650817871,
+    "sB": -14.958649635314941,
+    "free": -2.957627296447754,
+    "free_text": "pissing"
+   },
+   "cohere": [
+    null,
+    "pissing"
+   ],
+   "parakeet": [
+    null,
+    "pissing"
+   ]
+  },
+  {
+   "id": "H348",
+   "reading_A": "staff and",
+   "reading_B": "scene i",
+   "scores": {
+    "A": -23.646656036376953,
+    "B": -19.352840423583984,
+    "sA": -25.528888702392578,
+    "sB": -11.144377708435059,
+    "free": -2.923175811767578,
+    "free_text": "phone"
+   },
+   "cohere": [
+    null,
+    "phone"
+   ],
+   "parakeet": [
+    null,
+    "phone"
+   ]
+  },
+  {
+   "id": "H349",
+   "reading_A": "looking",
+   "reading_B": "probing",
+   "scores": {
+    "A": -17.150283813476562,
+    "B": -26.265335083007812,
+    "sA": -18.890256881713867,
+    "sB": -26.90721893310547,
+    "free": -10.362945556640625,
+    "free_text": "digging"
+   },
+   "cohere": [
+    null,
+    "digging"
+   ],
+   "parakeet": [
+    null,
+    "digging"
+   ]
+  },
+  {
+   "id": "H350",
+   "reading_A": "after",
+   "reading_B": "given that",
+   "scores": {
+    "A": -18.533329010009766,
+    "B": -19.113082885742188,
+    "sA": -19.108692169189453,
+    "sB": -21.311511993408203,
+    "free": -10.406598091125488,
+    "free_text": "john"
+   },
+   "cohere": [
+    null,
+    "then they're telling"
+   ],
+   "parakeet": [
+    null,
+    "and telling"
+   ]
+  }
+ ],
+ "voice_says_white_house": [
+  {
+   "id": "WT310",
+   "reading_A": "now not",
+   "reading_B": "without",
+   "scores": {
+    "A": -20.403785705566406,
+    "B": -0.022029876708984375,
+    "sA": -15.919068336486816,
+    "sB": -12.164833068847656,
+    "free": -0.022029876708984375,
+    "free_text": "without"
+   },
+   "cohere": [
+    "B",
+    "without"
+   ],
+   "parakeet": [
+    "B",
+    "without"
+   ]
+  },
+  {
+   "id": "WT300",
+   "reading_A": "indeed",
+   "reading_B": "in being",
+   "scores": {
+    "A": -5.353672981262207,
+    "B": -7.300048828125,
+    "sA": -16.027498245239258,
+    "sB": -26.436315536499023,
+    "free": -5.077714920043945,
+    "free_text": "a being"
+   },
+   "cohere": [
+    null,
+    "being"
+   ],
+   "parakeet": [
+    null,
+    "be in"
+   ]
+  },
+  {
+   "id": "WT307",
+   "reading_A": "build",
+   "reading_B": "prove",
+   "scores": {
+    "A": -16.269943237304688,
+    "B": -3.762388229370117,
+    "sA": -23.764694213867188,
+    "sB": -20.959686279296875,
+    "free": -3.762388229370117,
+    "free_text": "prove"
+   },
+   "cohere": [
+    "B",
+    "prove"
+   ],
+   "parakeet": [
+    "B",
+    "prove"
+   ]
+  },
+  {
+   "id": "WT146",
+   "reading_A": "come",
+   "reading_B": "came",
+   "scores": {
+    "A": -9.82630729675293,
+    "B": -0.029344558715820312,
+    "sA": -11.417478561401367,
+    "sB": -10.011302947998047,
+    "free": -0.029344558715820312,
+    "free_text": "came"
+   },
+   "cohere": [
+    "B",
+    "came"
+   ],
+   "parakeet": [
+    "B",
+    "came"
+   ]
+  },
+  {
+   "id": "WT147",
+   "reading_A": "plan",
+   "reading_B": "thing",
+   "scores": {
+    "A": -15.380135536193848,
+    "B": -2.6031579971313477,
+    "sA": -11.65628719329834,
+    "sB": -4.520485877990723,
+    "free": -2.6031579971313477,
+    "free_text": "thing"
+   },
+   "cohere": [
+    "B",
+    "thing"
+   ],
+   "parakeet": [
+    "B",
+    "thing"
+   ]
+  },
+  {
+   "id": "WT149",
+   "reading_A": "come",
+   "reading_B": "came",
+   "scores": {
+    "A": -6.10028076171875,
+    "B": -0.6381587982177734,
+    "sA": -8.932038307189941,
+    "sB": -8.343145370483398,
+    "free": -0.6381587982177734,
+    "free_text": "came"
+   },
+   "cohere": [
+    "B",
+    "came"
+   ],
+   "parakeet": [
+    "B",
+    "came"
+   ]
+  },
+  {
+   "id": "WT150",
+   "reading_A": "preparing",
+   "reading_B": "prepared",
+   "scores": {
+    "A": -6.14044189453125,
+    "B": -0.15655899047851562,
+    "sA": -10.539802551269531,
+    "sB": -11.475564956665039,
+    "free": -0.15655899047851562,
+    "free_text": "prepared"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    "B",
+    "prepared"
+   ]
+  },
+  {
+   "id": "WT157",
+   "reading_A": "i think",
+   "reading_B": "all right and",
+   "scores": {
+    "A": -23.380264282226562,
+    "B": -8.134222984313965,
+    "sA": -18.401580810546875,
+    "sB": -26.939159393310547,
+    "free": -8.134222984313965,
+    "free_text": "all right and"
+   },
+   "cohere": [
+    null,
+    "alright and"
+   ],
+   "parakeet": [
+    null,
+    "alright as"
+   ]
+  },
+  {
+   "id": "WT158",
+   "reading_A": "main effort to",
+   "reading_B": "may have its",
+   "scores": {
+    "A": -28.973220825195312,
+    "B": -6.252978324890137,
+    "sA": -34.34015655517578,
+    "sB": -32.589988708496094,
+    "free": -6.252978324890137,
+    "free_text": "may have its"
+   },
+   "cohere": [
+    "B",
+    "may have its"
+   ],
+   "parakeet": [
+    "B",
+    "may have its"
+   ]
+  },
+  {
+   "id": "WT161",
+   "reading_A": "cold",
+   "reading_B": "total",
+   "scores": {
+    "A": -20.86513900756836,
+    "B": -9.148001670837402,
+    "sA": -21.131546020507812,
+    "sB": -20.75385284423828,
+    "free": -9.148001670837402,
+    "free_text": "total"
+   },
+   "cohere": [
+    "B",
+    "total"
+   ],
+   "parakeet": [
+    "B",
+    "total"
+   ]
+  },
+  {
+   "id": "WT164",
+   "reading_A": "very",
+   "reading_B": "sort of",
+   "scores": {
+    "A": -15.675802230834961,
+    "B": -0.7605314254760742,
+    "sA": -12.096607208251953,
+    "sB": -11.952548027038574,
+    "free": -0.7605314254760742,
+    "free_text": "sort of"
+   },
+   "cohere": [
+    "B",
+    "sort of"
+   ],
+   "parakeet": [
+    null,
+    "of"
+   ]
+  },
+  {
+   "id": "WT165",
+   "reading_A": "take it",
+   "reading_B": "think that",
+   "scores": {
+    "A": -20.978281021118164,
+    "B": -0.3136558532714844,
+    "sA": -15.593104362487793,
+    "sB": -9.839356422424316,
+    "free": -0.3136558532714844,
+    "free_text": "think that"
+   },
+   "cohere": [
+    "B",
+    "think that"
+   ],
+   "parakeet": [
+    "B",
+    "think that"
+   ]
+  },
+  {
+   "id": "WT168",
+   "reading_A": "throw",
+   "reading_B": "tell",
+   "scores": {
+    "A": -12.501157760620117,
+    "B": -0.5546073913574219,
+    "sA": -8.469374656677246,
+    "sB": -5.926606178283691,
+    "free": -0.5546073913574219,
+    "free_text": "tell"
+   },
+   "cohere": [
+    "B",
+    "tell"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "WT174",
+   "reading_A": "heading of",
+   "reading_B": "thing and",
+   "scores": {
+    "A": -17.318756103515625,
+    "B": -0.5140647888183594,
+    "sA": -27.108306884765625,
+    "sB": -11.271450996398926,
+    "free": -0.5140647888183594,
+    "free_text": "thing and"
+   },
+   "cohere": [
+    null,
+    "thing of"
+   ],
+   "parakeet": [
+    null,
+    "in and"
+   ]
+  },
+  {
+   "id": "WT015",
+   "reading_A": "decision you",
+   "reading_B": "position that",
+   "scores": {
+    "A": -20.418838500976562,
+    "B": -0.47847747802734375,
+    "sA": -16.779346466064453,
+    "sB": -12.202635765075684,
+    "free": -0.47847747802734375,
+    "free_text": "position that"
+   },
+   "cohere": [
+    "B",
+    "position that"
+   ],
+   "parakeet": [
+    "B",
+    "position that"
+   ]
+  },
+  {
+   "id": "WT016",
+   "reading_A": "make",
+   "reading_B": "be made",
+   "scores": {
+    "A": -21.0967960357666,
+    "B": -16.734703063964844,
+    "sA": -17.433528900146484,
+    "sB": -26.492523193359375,
+    "free": -16.734703063964844,
+    "free_text": "be made"
+   },
+   "cohere": [
+    "B",
+    "be made"
+   ],
+   "parakeet": [
+    "B",
+    "be made"
+   ]
+  },
+  {
+   "id": "WT017",
+   "reading_A": "anybody",
+   "reading_B": "everybody",
+   "scores": {
+    "A": -12.76323127746582,
+    "B": -6.357807159423828,
+    "sA": -17.54065704345703,
+    "sB": -18.333763122558594,
+    "free": -6.357807159423828,
+    "free_text": "everybody"
+   },
+   "cohere": [
+    "B",
+    "everybody"
+   ],
+   "parakeet": [
+    "B",
+    "everybody"
+   ]
+  },
+  {
+   "id": "WT018",
+   "reading_A": "compounding it grows",
+   "reading_B": "compounded growing",
+   "scores": {
+    "A": -14.3444242477417,
+    "B": -0.247894287109375,
+    "sA": -29.33611297607422,
+    "sB": -25.92792510986328,
+    "free": -0.247894287109375,
+    "free_text": "compounded growing"
+   },
+   "cohere": [
+    "B",
+    "compounded growing"
+   ],
+   "parakeet": [
+    null,
+    "compound is growing"
+   ]
+  },
+  {
+   "id": "WT020",
+   "reading_A": "asking for",
+   "reading_B": "putting",
+   "scores": {
+    "A": -14.763699531555176,
+    "B": -1.860433578491211,
+    "sA": -8.34123420715332,
+    "sB": -8.397269248962402,
+    "free": -1.860433578491211,
+    "free_text": "putting"
+   },
+   "cohere": [
+    "B",
+    "putting"
+   ],
+   "parakeet": [
+    "B",
+    "putting"
+   ]
+  },
+  {
+   "id": "WT026",
+   "reading_A": "meet",
+   "reading_B": "leave it",
+   "scores": {
+    "A": -7.91030216217041,
+    "B": -0.7689599990844727,
+    "sA": -3.8300275802612305,
+    "sB": -12.970528602600098,
+    "free": -0.7689599990844727,
+    "free_text": "leave it"
+   },
+   "cohere": [
+    "B",
+    "leave it"
+   ],
+   "parakeet": [
+    "B",
+    "leave it"
+   ]
+  },
+  {
+   "id": "WT027",
+   "reading_A": "get",
+   "reading_B": "give",
+   "scores": {
+    "A": -6.598207473754883,
+    "B": -0.11421585083007812,
+    "sA": -4.056838035583496,
+    "sB": -6.760920524597168,
+    "free": -0.11421585083007812,
+    "free_text": "give"
+   },
+   "cohere": [
+    "B",
+    "give"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "WT028",
+   "reading_A": "know",
+   "reading_B": "knew",
+   "scores": {
+    "A": -14.152734756469727,
+    "B": -10.488628387451172,
+    "sA": -21.743240356445312,
+    "sB": -19.78380584716797,
+    "free": -10.488628387451172,
+    "free_text": "knew"
+   },
+   "cohere": [
+    "B",
+    "knew"
+   ],
+   "parakeet": [
+    "B",
+    "knew"
+   ]
+  },
+  {
+   "id": "WT042",
+   "reading_A": "role",
+   "reading_B": "though",
+   "scores": {
+    "A": -18.644119262695312,
+    "B": -1.7146120071411133,
+    "sA": -16.55924415588379,
+    "sB": -11.049320220947266,
+    "free": -1.7146120071411133,
+    "free_text": "though"
+   },
+   "cohere": [
+    "B",
+    "though"
+   ],
+   "parakeet": [
+    "B",
+    "though"
+   ]
+  },
+  {
+   "id": "WT043",
+   "reading_A": "a way",
+   "reading_B": "the wake",
+   "scores": {
+    "A": -2.2745962142944336,
+    "B": -1.628300666809082,
+    "sA": -9.19225025177002,
+    "sB": -20.205015182495117,
+    "free": -1.628300666809082,
+    "free_text": "the wake"
+   },
+   "cohere": [
+    "B",
+    "the wake"
+   ],
+   "parakeet": [
+    null,
+    "await"
+   ]
+  },
+  {
+   "id": "WT045",
+   "reading_A": "missed missed",
+   "reading_B": "mentioned",
+   "scores": {
+    "A": -24.871349334716797,
+    "B": -0.2629823684692383,
+    "sA": -24.157800674438477,
+    "sB": -6.873605728149414,
+    "free": -0.2629823684692383,
+    "free_text": "mentioned"
+   },
+   "cohere": [
+    "B",
+    "mentioned"
+   ],
+   "parakeet": [
+    "B",
+    "mentioned"
+   ]
+  },
+  {
+   "id": "WT046",
+   "reading_A": "question",
+   "reading_B": "basis",
+   "scores": {
+    "A": -14.456942558288574,
+    "B": -0.11701583862304688,
+    "sA": -7.798489570617676,
+    "sB": -6.311099052429199,
+    "free": -0.11701583862304688,
+    "free_text": "basis"
+   },
+   "cohere": [
+    "B",
+    "basis"
+   ],
+   "parakeet": [
+    "B",
+    "basis"
+   ]
+  },
+  {
+   "id": "WT048",
+   "reading_A": "cause we've got",
+   "reading_B": "of course we have",
+   "scores": {
+    "A": -14.774497032165527,
+    "B": -0.44515419006347656,
+    "sA": -13.449649810791016,
+    "sB": -16.62912368774414,
+    "free": -0.44515419006347656,
+    "free_text": "of course we have"
+   },
+   "cohere": [
+    "B",
+    "of course we have"
+   ],
+   "parakeet": [
+    "B",
+    "of course we have"
+   ]
+  },
+  {
+   "id": "WT049",
+   "reading_A": "calls",
+   "reading_B": "problems",
+   "scores": {
+    "A": -14.745063781738281,
+    "B": -0.053078651428222656,
+    "sA": -10.180428504943848,
+    "sB": -7.5436811447143555,
+    "free": -0.053078651428222656,
+    "free_text": "problems"
+   },
+   "cohere": [
+    "B",
+    "problems"
+   ],
+   "parakeet": [
+    "B",
+    "problems"
+   ]
+  },
+  {
+   "id": "WT051",
+   "reading_A": "once",
+   "reading_B": "when",
+   "scores": {
+    "A": -11.626611709594727,
+    "B": -0.16905879974365234,
+    "sA": -11.905352592468262,
+    "sB": -10.050379753112793,
+    "free": -0.16905879974365234,
+    "free_text": "when"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "WT052",
+   "reading_A": "first you've got",
+   "reading_B": "here we have",
+   "scores": {
+    "A": -31.495891571044922,
+    "B": -7.148367881774902,
+    "sA": -33.16456604003906,
+    "sB": -28.308652877807617,
+    "free": -7.148367881774902,
+    "free_text": "here we have"
+   },
+   "cohere": [
+    "B",
+    "here we have"
+   ],
+   "parakeet": [
+    "B",
+    "here we have"
+   ]
+  },
+  {
+   "id": "WT053",
+   "reading_A": "think",
+   "reading_B": "feel that",
+   "scores": {
+    "A": -19.7269229888916,
+    "B": -10.096453666687012,
+    "sA": -18.307598114013672,
+    "sB": -25.505081176757812,
+    "free": -10.096453666687012,
+    "free_text": "feel that"
+   },
+   "cohere": [
+    "B",
+    "feel that"
+   ],
+   "parakeet": [
+    "B",
+    "feel that"
+   ]
+  },
+  {
+   "id": "WT057",
+   "reading_A": "thing",
+   "reading_B": "case",
+   "scores": {
+    "A": -9.500997543334961,
+    "B": -0.8460206985473633,
+    "sA": -5.457026481628418,
+    "sB": -9.179450988769531,
+    "free": -0.8460206985473633,
+    "free_text": "case"
+   },
+   "cohere": [
+    "B",
+    "case"
+   ],
+   "parakeet": [
+    "B",
+    "case"
+   ]
+  },
+  {
+   "id": "WT067",
+   "reading_A": "put",
+   "reading_B": "hold",
+   "scores": {
+    "A": -14.570178985595703,
+    "B": -0.22315311431884766,
+    "sA": -10.723640441894531,
+    "sB": -11.4802827835083,
+    "free": -0.22315311431884766,
+    "free_text": "hold"
+   },
+   "cohere": [
+    "B",
+    "hold"
+   ],
+   "parakeet": [
+    "B",
+    "hold"
+   ]
+  },
+  {
+   "id": "WT069",
+   "reading_A": "concern",
+   "reading_B": "issue",
+   "scores": {
+    "A": -16.93903350830078,
+    "B": -0.36214351654052734,
+    "sA": -20.546253204345703,
+    "sB": -10.194158554077148,
+    "free": -0.36214351654052734,
+    "free_text": "issue"
+   },
+   "cohere": [
+    "B",
+    "issue"
+   ],
+   "parakeet": [
+    "B",
+    "issue"
+   ]
+  },
+  {
+   "id": "WT343",
+   "reading_A": "further",
+   "reading_B": "better",
+   "scores": {
+    "A": -15.136221885681152,
+    "B": -6.549539566040039,
+    "sA": -16.11301040649414,
+    "sB": -15.341700553894043,
+    "free": -6.549539566040039,
+    "free_text": "better"
+   },
+   "cohere": [
+    "B",
+    "better"
+   ],
+   "parakeet": [
+    "B",
+    "better"
+   ]
+  },
+  {
+   "id": "WT344",
+   "reading_A": "get",
+   "reading_B": "hits",
+   "scores": {
+    "A": -14.75449275970459,
+    "B": -7.486230850219727,
+    "sA": -13.880233764648438,
+    "sB": -14.81482982635498,
+    "free": -7.319163799285889,
+    "free_text": "fits"
+   },
+   "cohere": [
+    null,
+    "pitched"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "WT346",
+   "reading_A": "pissing",
+   "reading_B": "dumping",
+   "scores": {
+    "A": -16.059444427490234,
+    "B": -2.223271369934082,
+    "sA": -14.934892654418945,
+    "sB": -19.868667602539062,
+    "free": -1.9124670028686523,
+    "free_text": "jumping"
+   },
+   "cohere": [
+    "B",
+    "dumping"
+   ],
+   "parakeet": [
+    null,
+    "voting"
+   ]
+  },
+  {
+   "id": "WT349",
+   "reading_A": "digging",
+   "reading_B": "getting",
+   "scores": {
+    "A": -22.575023651123047,
+    "B": -10.637158393859863,
+    "sA": -23.281484603881836,
+    "sB": -21.105926513671875,
+    "free": -10.637158393859863,
+    "free_text": "getting"
+   },
+   "cohere": [
+    "B",
+    "getting"
+   ],
+   "parakeet": [
+    "B",
+    "getting"
+   ]
+  },
+  {
+   "id": "WT325",
+   "reading_A": "put it",
+   "reading_B": "putting",
+   "scores": {
+    "A": -9.416223526000977,
+    "B": -2.239238739013672,
+    "sA": -13.02877140045166,
+    "sB": -14.742481231689453,
+    "free": -1.0507497787475586,
+    "free_text": "coding"
+   },
+   "cohere": [
+    "B",
+    "putting"
+   ],
+   "parakeet": [
+    "B",
+    "putting"
+   ]
+  },
+  {
+   "id": "WT327",
+   "reading_A": "cover the record",
+   "reading_B": "with head erect",
+   "scores": {
+    "A": -27.47933006286621,
+    "B": -3.8560562133789062,
+    "sA": -28.786754608154297,
+    "sB": -33.935951232910156,
+    "free": -3.8560562133789062,
+    "free_text": "with head erect"
+   },
+   "cohere": [
+    "B",
+    "with head erect"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "WT328",
+   "reading_A": "says",
+   "reading_B": "said",
+   "scores": {
+    "A": -9.777605056762695,
+    "B": -4.182001113891602,
+    "sA": -12.550166130065918,
+    "sB": -8.175500869750977,
+    "free": -4.182001113891602,
+    "free_text": "said"
+   },
+   "cohere": [
+    "B",
+    "said"
+   ],
+   "parakeet": [
+    "B",
+    "said"
+   ]
+  },
+  {
+   "id": "WT329",
+   "reading_A": "let me say",
+   "reading_B": "the privilege",
+   "scores": {
+    "A": -28.486846923828125,
+    "B": -3.209512710571289,
+    "sA": -15.481786727905273,
+    "sB": -17.0745849609375,
+    "free": -1.1011638641357422,
+    "free_text": "your privilege"
+   },
+   "cohere": [
+    "B",
+    "the privilege"
+   ],
+   "parakeet": [
+    "B",
+    "the privilege"
+   ]
+  },
+  {
+   "id": "WT334",
+   "reading_A": "says",
+   "reading_B": "said",
+   "scores": {
+    "A": -4.479316711425781,
+    "B": -1.1833248138427734,
+    "sA": -3.71396541595459,
+    "sB": -1.591933250427246,
+    "free": -1.1833248138427734,
+    "free_text": "said"
+   },
+   "cohere": [
+    "B",
+    "said"
+   ],
+   "parakeet": [
+    "B",
+    "said"
+   ]
+  },
+  {
+   "id": "WT336",
+   "reading_A": "sit",
+   "reading_B": "say",
+   "scores": {
+    "A": -8.356057167053223,
+    "B": -0.4680185317993164,
+    "sA": -11.654943466186523,
+    "sB": -10.392026901245117,
+    "free": -0.4680185317993164,
+    "free_text": "say"
+   },
+   "cohere": [
+    "B",
+    "say"
+   ],
+   "parakeet": [
+    "B",
+    "say"
+   ]
+  },
+  {
+   "id": "WT338",
+   "reading_A": "judge that",
+   "reading_B": "think",
+   "scores": {
+    "A": -21.110187530517578,
+    "B": -1.1974287033081055,
+    "sA": -23.432601928710938,
+    "sB": -8.280044555664062,
+    "free": -1.1974287033081055,
+    "free_text": "think"
+   },
+   "cohere": [
+    "B",
+    "think"
+   ],
+   "parakeet": [
+    "B",
+    "think"
+   ]
+  },
+  {
+   "id": "WT339",
+   "reading_A": "had a talk",
+   "reading_B": "have talked",
+   "scores": {
+    "A": -6.766365051269531,
+    "B": -1.7966556549072266,
+    "sA": -12.96318531036377,
+    "sB": -13.576308250427246,
+    "free": -1.7966556549072266,
+    "free_text": "have talked"
+   },
+   "cohere": [
+    null,
+    "just talked"
+   ],
+   "parakeet": [
+    null,
+    "doesn't pop the"
+   ]
+  },
+  {
+   "id": "WT340",
+   "reading_A": "these things",
+   "reading_B": "the events",
+   "scores": {
+    "A": -16.98369598388672,
+    "B": -1.9008684158325195,
+    "sA": -13.72936725616455,
+    "sB": -17.91907501220703,
+    "free": -1.9008684158325195,
+    "free_text": "the events"
+   },
+   "cohere": [
+    "B",
+    "the events"
+   ],
+   "parakeet": [
+    "B",
+    "the events"
+   ]
+  },
+  {
+   "id": "WT320",
+   "reading_A": "sit in",
+   "reading_B": "set",
+   "scores": {
+    "A": -17.045692443847656,
+    "B": -3.513392448425293,
+    "sA": -14.256173133850098,
+    "sB": -13.299952507019043,
+    "free": -3.513392448425293,
+    "free_text": "set"
+   },
+   "cohere": [
+    "B",
+    "set"
+   ],
+   "parakeet": [
+    null,
+    "had"
+   ]
+  }
+ ],
+ "voice_says_investigators": [
+  {
+   "id": "OT310",
+   "reading_A": "now not",
+   "reading_B": "without",
+   "scores": {
+    "A": -0.131591796875,
+    "B": -11.327677726745605,
+    "sA": -15.272076606750488,
+    "sB": -10.916084289550781,
+    "free": -0.131591796875,
+    "free_text": "now not"
+   },
+   "cohere": [
+    "A",
+    "now not"
+   ],
+   "parakeet": [
+    "A",
+    "now not"
+   ]
+  },
+  {
+   "id": "OT300",
+   "reading_A": "indeed",
+   "reading_B": "in being",
+   "scores": {
+    "A": -1.245680809020996,
+    "B": -17.31458282470703,
+    "sA": -14.44240951538086,
+    "sB": -23.925893783569336,
+    "free": -1.245680809020996,
+    "free_text": "indeed"
+   },
+   "cohere": [
+    "A",
+    "indeed"
+   ],
+   "parakeet": [
+    "A",
+    "indeed"
+   ]
+  },
+  {
+   "id": "OT307",
+   "reading_A": "build",
+   "reading_B": "prove",
+   "scores": {
+    "A": -4.926941871643066,
+    "B": -16.351280212402344,
+    "sA": -21.560781478881836,
+    "sB": -19.423137664794922,
+    "free": -4.926941871643066,
+    "free_text": "build"
+   },
+   "cohere": [
+    "A",
+    "build"
+   ],
+   "parakeet": [
+    null,
+    "built"
+   ]
+  },
+  {
+   "id": "OT146",
+   "reading_A": "come",
+   "reading_B": "came",
+   "scores": {
+    "A": -0.28526973724365234,
+    "B": -7.189471244812012,
+    "sA": -13.322343826293945,
+    "sB": -15.068923950195312,
+    "free": -0.28526973724365234,
+    "free_text": "come"
+   },
+   "cohere": [
+    "A",
+    "come"
+   ],
+   "parakeet": [
+    "A",
+    "come"
+   ]
+  },
+  {
+   "id": "OT147",
+   "reading_A": "plan",
+   "reading_B": "thing",
+   "scores": {
+    "A": -4.928021430969238,
+    "B": -9.729287147521973,
+    "sA": -13.338471412658691,
+    "sB": -5.979578018188477,
+    "free": -4.928021430969238,
+    "free_text": "plan"
+   },
+   "cohere": [
+    "A",
+    "plan"
+   ],
+   "parakeet": [
+    null,
+    "planned"
+   ]
+  },
+  {
+   "id": "OT149",
+   "reading_A": "come",
+   "reading_B": "came",
+   "scores": {
+    "A": -0.6896810531616211,
+    "B": -5.716805458068848,
+    "sA": -10.87922477722168,
+    "sB": -11.158949851989746,
+    "free": -0.6896810531616211,
+    "free_text": "come"
+   },
+   "cohere": [
+    "A",
+    "come"
+   ],
+   "parakeet": [
+    "A",
+    "come"
+   ]
+  },
+  {
+   "id": "OT150",
+   "reading_A": "preparing",
+   "reading_B": "prepared",
+   "scores": {
+    "A": -0.08573341369628906,
+    "B": -6.574213027954102,
+    "sA": -11.031365394592285,
+    "sB": -11.69304084777832,
+    "free": -0.08573341369628906,
+    "free_text": "preparing"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    "A",
+    "preparing"
+   ]
+  },
+  {
+   "id": "OT157",
+   "reading_A": "i think",
+   "reading_B": "all right and",
+   "scores": {
+    "A": -3.110835075378418,
+    "B": -22.020191192626953,
+    "sA": -15.64085865020752,
+    "sB": -27.538330078125,
+    "free": -3.110835075378418,
+    "free_text": "i think"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "OT158",
+   "reading_A": "main effort to",
+   "reading_B": "may have its",
+   "scores": {
+    "A": -8.080339431762695,
+    "B": -26.113128662109375,
+    "sA": -34.831844329833984,
+    "sB": -29.390336990356445,
+    "free": -8.080339431762695,
+    "free_text": "main effort to"
+   },
+   "cohere": [
+    "A",
+    "main effort to"
+   ],
+   "parakeet": [
+    null,
+    "made efforts to"
+   ]
+  },
+  {
+   "id": "OT161",
+   "reading_A": "cold",
+   "reading_B": "total",
+   "scores": {
+    "A": -1.6964893341064453,
+    "B": -12.209783554077148,
+    "sA": -17.362369537353516,
+    "sB": -14.53216552734375,
+    "free": -1.6964893341064453,
+    "free_text": "cold"
+   },
+   "cohere": [
+    "A",
+    "cold"
+   ],
+   "parakeet": [
+    "A",
+    "cold"
+   ]
+  },
+  {
+   "id": "OT164",
+   "reading_A": "very",
+   "reading_B": "sort of",
+   "scores": {
+    "A": -1.6467323303222656,
+    "B": -17.10337257385254,
+    "sA": -16.128849029541016,
+    "sB": -16.349897384643555,
+    "free": -1.6467323303222656,
+    "free_text": "very"
+   },
+   "cohere": [
+    "A",
+    "very"
+   ],
+   "parakeet": [
+    "A",
+    "very"
+   ]
+  },
+  {
+   "id": "OT165",
+   "reading_A": "take it",
+   "reading_B": "think that",
+   "scores": {
+    "A": -0.8189420700073242,
+    "B": -3.6292600631713867,
+    "sA": -15.175322532653809,
+    "sB": -10.74592399597168,
+    "free": -0.8189420700073242,
+    "free_text": "take it"
+   },
+   "cohere": [
+    "A",
+    "take it"
+   ],
+   "parakeet": [
+    "A",
+    "take it"
+   ]
+  },
+  {
+   "id": "OT168",
+   "reading_A": "throw",
+   "reading_B": "tell",
+   "scores": {
+    "A": -0.16328907012939453,
+    "B": -7.7695112228393555,
+    "sA": -8.02832317352295,
+    "sB": -5.190329551696777,
+    "free": -0.16328907012939453,
+    "free_text": "throw"
+   },
+   "cohere": [
+    "A",
+    "throw"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "OT174",
+   "reading_A": "heading of",
+   "reading_B": "thing and",
+   "scores": {
+    "A": -0.8603067398071289,
+    "B": -10.83631706237793,
+    "sA": -20.441267013549805,
+    "sB": -7.694635391235352,
+    "free": -0.8603067398071289,
+    "free_text": "heading of"
+   },
+   "cohere": [
+    "A",
+    "heading of"
+   ],
+   "parakeet": [
+    "A",
+    "heading of"
+   ]
+  },
+  {
+   "id": "OT015",
+   "reading_A": "decision you",
+   "reading_B": "position that",
+   "scores": {
+    "A": -4.1015119552612305,
+    "B": -18.593904495239258,
+    "sA": -17.835708618164062,
+    "sB": -13.189582824707031,
+    "free": -4.1015119552612305,
+    "free_text": "decision you"
+   },
+   "cohere": [
+    "A",
+    "decision you"
+   ],
+   "parakeet": [
+    "A",
+    "decision you"
+   ]
+  },
+  {
+   "id": "OT016",
+   "reading_A": "make",
+   "reading_B": "be made",
+   "scores": {
+    "A": -14.30453109741211,
+    "B": -28.538469314575195,
+    "sA": -17.203144073486328,
+    "sB": -26.777965545654297,
+    "free": -14.30453109741211,
+    "free_text": "make"
+   },
+   "cohere": [
+    "A",
+    "make"
+   ],
+   "parakeet": [
+    "A",
+    "make"
+   ]
+  },
+  {
+   "id": "OT017",
+   "reading_A": "anybody",
+   "reading_B": "everybody",
+   "scores": {
+    "A": -4.167601585388184,
+    "B": -12.575019836425781,
+    "sA": -15.681791305541992,
+    "sB": -16.545440673828125,
+    "free": -4.167601585388184,
+    "free_text": "anybody"
+   },
+   "cohere": [
+    "A",
+    "anybody"
+   ],
+   "parakeet": [
+    "A",
+    "anybody"
+   ]
+  },
+  {
+   "id": "OT018",
+   "reading_A": "compounding it grows",
+   "reading_B": "compounded growing",
+   "scores": {
+    "A": -2.590066909790039,
+    "B": -15.688770294189453,
+    "sA": -31.469575881958008,
+    "sB": -29.487285614013672,
+    "free": -2.590066909790039,
+    "free_text": "compounding it grows"
+   },
+   "cohere": [
+    "A",
+    "compounding it grows"
+   ],
+   "parakeet": [
+    null,
+    "compounds and it's flow"
+   ]
+  },
+  {
+   "id": "OT020",
+   "reading_A": "asking for",
+   "reading_B": "putting",
+   "scores": {
+    "A": -0.8395709991455078,
+    "B": -21.045265197753906,
+    "sA": -9.792970657348633,
+    "sB": -10.532577514648438,
+    "free": -0.8395709991455078,
+    "free_text": "asking for"
+   },
+   "cohere": [
+    "A",
+    "asking for"
+   ],
+   "parakeet": [
+    null,
+    "acting for"
+   ]
+  },
+  {
+   "id": "OT026",
+   "reading_A": "meet",
+   "reading_B": "leave it",
+   "scores": {
+    "A": -0.23772335052490234,
+    "B": -18.75642967224121,
+    "sA": -3.470911979675293,
+    "sB": -13.08290958404541,
+    "free": -0.23772335052490234,
+    "free_text": "meet"
+   },
+   "cohere": [
+    "A",
+    "meet"
+   ],
+   "parakeet": [
+    "A",
+    "meet"
+   ]
+  },
+  {
+   "id": "OT027",
+   "reading_A": "get",
+   "reading_B": "give",
+   "scores": {
+    "A": -0.0949392318725586,
+    "B": -8.866477012634277,
+    "sA": -4.890171051025391,
+    "sB": -6.960151672363281,
+    "free": -0.0949392318725586,
+    "free_text": "get"
+   },
+   "cohere": [
+    "A",
+    "get"
+   ],
+   "parakeet": [
+    "A",
+    "get"
+   ]
+  },
+  {
+   "id": "OT028",
+   "reading_A": "know",
+   "reading_B": "knew",
+   "scores": {
+    "A": -12.065444946289062,
+    "B": -20.80644989013672,
+    "sA": -21.312732696533203,
+    "sB": -20.878009796142578,
+    "free": -12.065444946289062,
+    "free_text": "know"
+   },
+   "cohere": [
+    "A",
+    "know"
+   ],
+   "parakeet": [
+    "A",
+    "know"
+   ]
+  },
+  {
+   "id": "OT042",
+   "reading_A": "role",
+   "reading_B": "though",
+   "scores": {
+    "A": -1.7809257507324219,
+    "B": -7.740464210510254,
+    "sA": -15.973331451416016,
+    "sB": -10.991250991821289,
+    "free": -1.7809257507324219,
+    "free_text": "role"
+   },
+   "cohere": [
+    "A",
+    "role"
+   ],
+   "parakeet": [
+    "A",
+    "role"
+   ]
+  },
+  {
+   "id": "OT043",
+   "reading_A": "a way",
+   "reading_B": "the wake",
+   "scores": {
+    "A": -2.4731369018554688,
+    "B": -14.709808349609375,
+    "sA": -7.511395454406738,
+    "sB": -18.380578994750977,
+    "free": -2.4731369018554688,
+    "free_text": "a way"
+   },
+   "cohere": [
+    "A",
+    "a way"
+   ],
+   "parakeet": [
+    null,
+    "the way"
+   ]
+  },
+  {
+   "id": "OT045",
+   "reading_A": "missed missed",
+   "reading_B": "mentioned",
+   "scores": {
+    "A": -6.975920677185059,
+    "B": -8.941176414489746,
+    "sA": -25.496570587158203,
+    "sB": -9.324258804321289,
+    "free": -2.373006820678711,
+    "free_text": "miss miss"
+   },
+   "cohere": [
+    null,
+    "miss"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "OT046",
+   "reading_A": "question",
+   "reading_B": "basis",
+   "scores": {
+    "A": -0.26119518280029297,
+    "B": -14.719993591308594,
+    "sA": -8.002193450927734,
+    "sB": -6.830747604370117,
+    "free": -0.26119518280029297,
+    "free_text": "question"
+   },
+   "cohere": [
+    "A",
+    "question"
+   ],
+   "parakeet": [
+    "A",
+    "question"
+   ]
+  },
+  {
+   "id": "OT048",
+   "reading_A": "cause we've got",
+   "reading_B": "of course we have",
+   "scores": {
+    "A": -1.2281951904296875,
+    "B": -13.052267074584961,
+    "sA": -18.42850112915039,
+    "sB": -18.624135971069336,
+    "free": -1.2281951904296875,
+    "free_text": "cause we've got"
+   },
+   "cohere": [
+    null,
+    "we've got"
+   ],
+   "parakeet": [
+    null,
+    "got"
+   ]
+  },
+  {
+   "id": "OT049",
+   "reading_A": "calls",
+   "reading_B": "problems",
+   "scores": {
+    "A": -0.18218231201171875,
+    "B": -9.370844841003418,
+    "sA": -10.17986011505127,
+    "sB": -8.689007759094238,
+    "free": -0.18218231201171875,
+    "free_text": "calls"
+   },
+   "cohere": [
+    "A",
+    "calls"
+   ],
+   "parakeet": [
+    null,
+    "all"
+   ]
+  },
+  {
+   "id": "OT051",
+   "reading_A": "once",
+   "reading_B": "when",
+   "scores": {
+    "A": -0.138397216796875,
+    "B": -5.460588455200195,
+    "sA": -9.617949485778809,
+    "sB": -6.850630760192871,
+    "free": -0.138397216796875,
+    "free_text": "once"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "OT052",
+   "reading_A": "first you've got",
+   "reading_B": "here we have",
+   "scores": {
+    "A": -6.539999008178711,
+    "B": -24.62804412841797,
+    "sA": -31.934799194335938,
+    "sB": -25.789762496948242,
+    "free": -6.539999008178711,
+    "free_text": "first you've got"
+   },
+   "cohere": [
+    "A",
+    "first you've got"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "OT053",
+   "reading_A": "think",
+   "reading_B": "feel that",
+   "scores": {
+    "A": -8.61128044128418,
+    "B": -27.625213623046875,
+    "sA": -13.586590766906738,
+    "sB": -22.393821716308594,
+    "free": -8.61128044128418,
+    "free_text": "think"
+   },
+   "cohere": [
+    "A",
+    "think"
+   ],
+   "parakeet": [
+    "A",
+    "think"
+   ]
+  },
+  {
+   "id": "OT057",
+   "reading_A": "thing",
+   "reading_B": "case",
+   "scores": {
+    "A": -0.6300086975097656,
+    "B": -14.986702919006348,
+    "sA": -5.533603668212891,
+    "sB": -9.0812406539917,
+    "free": -0.6300086975097656,
+    "free_text": "thing"
+   },
+   "cohere": [
+    "A",
+    "thing"
+   ],
+   "parakeet": [
+    null,
+    "and"
+   ]
+  },
+  {
+   "id": "OT067",
+   "reading_A": "put",
+   "reading_B": "hold",
+   "scores": {
+    "A": -0.19522666931152344,
+    "B": -10.833513259887695,
+    "sA": -9.328540802001953,
+    "sB": -10.19041633605957,
+    "free": -0.19522666931152344,
+    "free_text": "put"
+   },
+   "cohere": [
+    "A",
+    "put"
+   ],
+   "parakeet": [
+    "A",
+    "put"
+   ]
+  },
+  {
+   "id": "OT069",
+   "reading_A": "concern",
+   "reading_B": "issue",
+   "scores": {
+    "A": -0.767913818359375,
+    "B": -14.456913948059082,
+    "sA": -15.60826587677002,
+    "sB": -8.14905834197998,
+    "free": -0.767913818359375,
+    "free_text": "concern"
+   },
+   "cohere": [
+    "A",
+    "concern"
+   ],
+   "parakeet": [
+    "A",
+    "concern"
+   ]
+  },
+  {
+   "id": "OT343",
+   "reading_A": "further",
+   "reading_B": "better",
+   "scores": {
+    "A": -7.777881622314453,
+    "B": -17.850448608398438,
+    "sA": -16.349172592163086,
+    "sB": -16.251338958740234,
+    "free": -7.777881622314453,
+    "free_text": "further"
+   },
+   "cohere": [
+    "A",
+    "further"
+   ],
+   "parakeet": [
+    "A",
+    "further"
+   ]
+  },
+  {
+   "id": "OT344",
+   "reading_A": "get",
+   "reading_B": "hits",
+   "scores": {
+    "A": -6.179807662963867,
+    "B": -16.91916847229004,
+    "sA": -17.361351013183594,
+    "sB": -17.007003784179688,
+    "free": -6.131991386413574,
+    "free_text": "said"
+   },
+   "cohere": [
+    null,
+    "gets"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "OT346",
+   "reading_A": "pissing",
+   "reading_B": "dumping",
+   "scores": {
+    "A": -3.0724477767944336,
+    "B": -15.010053634643555,
+    "sA": -19.950347900390625,
+    "sB": -23.42177963256836,
+    "free": -3.0724477767944336,
+    "free_text": "pissing"
+   },
+   "cohere": [
+    "A",
+    "pissing"
+   ],
+   "parakeet": [
+    null,
+    "sitting"
+   ]
+  },
+  {
+   "id": "OT349",
+   "reading_A": "digging",
+   "reading_B": "getting",
+   "scores": {
+    "A": -16.23689842224121,
+    "B": -12.367923736572266,
+    "sA": -25.396446228027344,
+    "sB": -24.30569839477539,
+    "free": -12.367923736572266,
+    "free_text": "getting"
+   },
+   "cohere": [
+    "A",
+    "digging"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "OT325",
+   "reading_A": "put it",
+   "reading_B": "putting",
+   "scores": {
+    "A": -0.7098016738891602,
+    "B": -5.5925140380859375,
+    "sA": -14.18071174621582,
+    "sB": -14.444480895996094,
+    "free": -0.7098016738891602,
+    "free_text": "put it"
+   },
+   "cohere": [
+    "A",
+    "put it"
+   ],
+   "parakeet": [
+    "A",
+    "put it"
+   ]
+  },
+  {
+   "id": "OT327",
+   "reading_A": "cover the record",
+   "reading_B": "with head erect",
+   "scores": {
+    "A": -1.027496337890625,
+    "B": -30.91759490966797,
+    "sA": -25.795989990234375,
+    "sB": -31.2285099029541,
+    "free": -1.027496337890625,
+    "free_text": "cover the record"
+   },
+   "cohere": [
+    "A",
+    "cover the record"
+   ],
+   "parakeet": [
+    "A",
+    "cover the record"
+   ]
+  },
+  {
+   "id": "OT328",
+   "reading_A": "says",
+   "reading_B": "said",
+   "scores": {
+    "A": -6.887700080871582,
+    "B": -5.19828987121582,
+    "sA": -11.642991065979004,
+    "sB": -7.879432678222656,
+    "free": -5.19828987121582,
+    "free_text": "said"
+   },
+   "cohere": [
+    "B",
+    "said"
+   ],
+   "parakeet": [
+    "B",
+    "said"
+   ]
+  },
+  {
+   "id": "OT329",
+   "reading_A": "let me say",
+   "reading_B": "the privilege",
+   "scores": {
+    "A": -0.8491106033325195,
+    "B": -22.045265197753906,
+    "sA": -23.90825843811035,
+    "sB": -23.885330200195312,
+    "free": -0.8491106033325195,
+    "free_text": "let me say"
+   },
+   "cohere": [
+    "A",
+    "let me say"
+   ],
+   "parakeet": [
+    "A",
+    "let me say"
+   ]
+  },
+  {
+   "id": "OT334",
+   "reading_A": "says",
+   "reading_B": "said",
+   "scores": {
+    "A": -2.5417919158935547,
+    "B": -1.0980606079101562,
+    "sA": -3.5616207122802734,
+    "sB": -1.547846794128418,
+    "free": -1.0980606079101562,
+    "free_text": "said"
+   },
+   "cohere": [
+    "B",
+    "said"
+   ],
+   "parakeet": [
+    "B",
+    "said"
+   ]
+  },
+  {
+   "id": "OT336",
+   "reading_A": "sit",
+   "reading_B": "say",
+   "scores": {
+    "A": -4.303178787231445,
+    "B": -8.732694625854492,
+    "sA": -9.260497093200684,
+    "sB": -9.331738471984863,
+    "free": -4.609256744384766,
+    "free_text": "get"
+   },
+   "cohere": [
+    "A",
+    "sit"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "OT338",
+   "reading_A": "judge that",
+   "reading_B": "think",
+   "scores": {
+    "A": -4.368167877197266,
+    "B": -9.053149223327637,
+    "sA": -22.344219207763672,
+    "sB": -7.161725997924805,
+    "free": -4.368167877197266,
+    "free_text": "judge that"
+   },
+   "cohere": [
+    "A",
+    "judge that"
+   ],
+   "parakeet": [
+    "A",
+    "judge that"
+   ]
+  },
+  {
+   "id": "OT339",
+   "reading_A": "had a talk",
+   "reading_B": "have talked",
+   "scores": {
+    "A": -0.16206836700439453,
+    "B": -12.926226615905762,
+    "sA": -14.029960632324219,
+    "sB": -13.604793548583984,
+    "free": -0.16206836700439453,
+    "free_text": "had a talk"
+   },
+   "cohere": [
+    "A",
+    "had a talk"
+   ],
+   "parakeet": [
+    "A",
+    "had a talk"
+   ]
+  },
+  {
+   "id": "OT340",
+   "reading_A": "these things",
+   "reading_B": "the events",
+   "scores": {
+    "A": -2.8640365600585938,
+    "B": -16.79168701171875,
+    "sA": -13.119316101074219,
+    "sB": -15.95650577545166,
+    "free": -2.8640365600585938,
+    "free_text": "these things"
+   },
+   "cohere": [
+    "A",
+    "these things"
+   ],
+   "parakeet": [
+    "A",
+    "these things"
+   ]
+  },
+  {
+   "id": "OT320",
+   "reading_A": "sit in",
+   "reading_B": "set",
+   "scores": {
+    "A": -3.92911434173584,
+    "B": -13.725858688354492,
+    "sA": -17.658321380615234,
+    "sB": -13.227344512939453,
+    "free": -3.92911434173584,
+    "free_text": "sit in"
+   },
+   "cohere": [
+    "A",
+    "sit in"
+   ],
+   "parakeet": [
+    null,
+    "was hit in"
+   ]
+  }
+ ],
+ "settled_by_miller_21_march": [
+  {
+   "id": "M00",
+   "reading_A": "as",
+   "reading_B": "if",
+   "scores": {
+    "A": -2.123509407043457,
+    "B": -7.445465087890625,
+    "sA": -10.825636863708496,
+    "sB": -8.788684844970703,
+    "free": -2.123509407043457,
+    "free_text": "as"
+   },
+   "cohere": [
+    "A",
+    "as"
+   ],
+   "parakeet": [
+    "A",
+    "as"
+   ]
+  },
+  {
+   "id": "M01",
+   "reading_A": "right",
+   "reading_B": "yes",
+   "scores": {
+    "A": -27.118024826049805,
+    "B": -25.799938201904297,
+    "sA": -19.764163970947266,
+    "sB": -22.152503967285156,
+    "free": -24.065223693847656,
+    "free_text": "jack had worked for john"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "M02",
+   "reading_A": "liddy",
+   "reading_B": "he",
+   "scores": {
+    "A": -1.1834287643432617,
+    "B": -3.39373779296875,
+    "sA": -18.132122039794922,
+    "sB": -9.877270698547363,
+    "free": -1.1834287643432617,
+    "free_text": "liddy"
+   },
+   "cohere": [
+    "A",
+    "liddy"
+   ],
+   "parakeet": [
+    "A",
+    "liddy"
+   ]
+  },
+  {
+   "id": "M03",
+   "reading_A": "as i'm",
+   "reading_B": "if i am",
+   "scores": {
+    "A": -2.757284164428711,
+    "B": -9.081676483154297,
+    "sA": -18.617813110351562,
+    "sB": -13.081584930419922,
+    "free": -2.241140365600586,
+    "free_text": "this i'm"
+   },
+   "cohere": [
+    "A",
+    "as i'm"
+   ],
+   "parakeet": [
+    "A",
+    "as i'm"
+   ]
+  }
+ ],
+ "unsettled": [
+  {
+   "id": "U006",
+   "reading_A": "well what",
+   "reading_B": "all that",
+   "scores": {
+    "A": -1.0339021682739258,
+    "B": -8.38134479522705,
+    "sA": -16.10848045349121,
+    "sB": -12.527182579040527,
+    "free": -1.0339021682739258,
+    "free_text": "well what"
+   },
+   "cohere": [
+    "A",
+    "well what"
+   ],
+   "parakeet": [
+    null,
+    "well but"
+   ]
+  },
+  {
+   "id": "U007",
+   "reading_A": "weeks",
+   "reading_B": "years",
+   "scores": {
+    "A": -10.611230850219727,
+    "B": -7.708940505981445,
+    "sA": -11.835994720458984,
+    "sB": -11.417613983154297,
+    "free": -7.708940505981445,
+    "free_text": "years"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U009",
+   "reading_A": "all",
+   "reading_B": "ill",
+   "scores": {
+    "A": -13.176115989685059,
+    "B": -21.691375732421875,
+    "sA": -27.330585479736328,
+    "sB": -32.41825866699219,
+    "free": -13.176115989685059,
+    "free_text": "all"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    "A",
+    "all"
+   ]
+  },
+  {
+   "id": "U033",
+   "reading_A": "that occurred",
+   "reading_B": "they heard",
+   "scores": {
+    "A": -4.114415168762207,
+    "B": -16.55973243713379,
+    "sA": -17.37569808959961,
+    "sB": -25.367124557495117,
+    "free": -4.114415168762207,
+    "free_text": "that occurred"
+   },
+   "cohere": [
+    "A",
+    "that occurred"
+   ],
+   "parakeet": [
+    "A",
+    "that occurred"
+   ]
+  },
+  {
+   "id": "U061",
+   "reading_A": "case that is looking",
+   "reading_B": "case'll do something",
+   "scores": {
+    "A": -21.71506118774414,
+    "B": -18.276161193847656,
+    "sA": -36.71337127685547,
+    "sB": -36.13551712036133,
+    "free": -11.612722396850586,
+    "free_text": "case but there's nothing"
+   },
+   "cohere": [
+    null,
+    "case to do something"
+   ],
+   "parakeet": [
+    null,
+    "case to do something"
+   ]
+  },
+  {
+   "id": "U062",
+   "reading_A": "now",
+   "reading_B": "huh",
+   "scores": {
+    "A": -9.089441299438477,
+    "B": -16.519054412841797,
+    "sA": -15.068415641784668,
+    "sB": -21.067461013793945,
+    "free": -9.089441299438477,
+    "free_text": "now"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    "up"
+   ]
+  },
+  {
+   "id": "U064",
+   "reading_A": "true",
+   "reading_B": "right",
+   "scores": {
+    "A": -2.628787040710449,
+    "B": -7.797266006469727,
+    "sA": -10.854229927062988,
+    "sB": -8.712369918823242,
+    "free": -2.628787040710449,
+    "free_text": "true"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U066",
+   "reading_A": "maybe",
+   "reading_B": "think",
+   "scores": {
+    "A": -27.621841430664062,
+    "B": -25.31048583984375,
+    "sA": -47.14157485961914,
+    "sB": -36.919525146484375,
+    "free": -25.31048583984375,
+    "free_text": "think"
+   },
+   "cohere": [
+    null,
+    "may be earlier"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U067",
+   "reading_A": "he'll",
+   "reading_B": "we'll",
+   "scores": {
+    "A": -8.929325103759766,
+    "B": -2.307737350463867,
+    "sA": -10.414661407470703,
+    "sB": -6.07600212097168,
+    "free": -1.2148218154907227,
+    "free_text": "we don't"
+   },
+   "cohere": [
+    "B",
+    "we'll"
+   ],
+   "parakeet": [
+    "B",
+    "we'll"
+   ]
+  },
+  {
+   "id": "U075",
+   "reading_A": "was sir",
+   "reading_B": "would",
+   "scores": {
+    "A": -9.035341262817383,
+    "B": -2.273383140563965,
+    "sA": -19.93174171447754,
+    "sB": -10.147073745727539,
+    "free": -2.273383140563965,
+    "free_text": "would"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U089",
+   "reading_A": "we're at",
+   "reading_B": "where are",
+   "scores": {
+    "A": -7.743692398071289,
+    "B": -4.626086235046387,
+    "sA": -15.427227973937988,
+    "sB": -13.079551696777344,
+    "free": -6.775938034057617,
+    "free_text": "we're"
+   },
+   "cohere": [
+    "B",
+    "where are"
+   ],
+   "parakeet": [
+    "B",
+    "where are"
+   ]
+  },
+  {
+   "id": "U090",
+   "reading_A": "hell",
+   "reading_B": "well",
+   "scores": {
+    "A": -17.892099380493164,
+    "B": -0.8524141311645508,
+    "sA": -22.773969650268555,
+    "sB": -11.92850399017334,
+    "free": -0.8524141311645508,
+    "free_text": "well"
+   },
+   "cohere": [
+    "B",
+    "well"
+   ],
+   "parakeet": [
+    "B",
+    "well"
+   ]
+  },
+  {
+   "id": "U094",
+   "reading_A": "trio",
+   "reading_B": "two",
+   "scores": {
+    "A": -18.52656364440918,
+    "B": -0.23123931884765625,
+    "sA": -12.327300071716309,
+    "sB": -5.2875823974609375,
+    "free": -0.23123931884765625,
+    "free_text": "two"
+   },
+   "cohere": [
+    "B",
+    "two"
+   ],
+   "parakeet": [
+    "B",
+    "two"
+   ]
+  },
+  {
+   "id": "U099",
+   "reading_A": "polls",
+   "reading_B": "polled",
+   "scores": {
+    "A": -29.83313751220703,
+    "B": -33.343448638916016,
+    "sA": -41.947509765625,
+    "sB": -44.352996826171875,
+    "free": -29.83313751220703,
+    "free_text": "polls"
+   },
+   "cohere": [
+    "A",
+    "polls"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U105",
+   "reading_A": "toward",
+   "reading_B": "about",
+   "scores": {
+    "A": -12.009360313415527,
+    "B": -7.555293083190918,
+    "sA": -22.98583984375,
+    "sB": -17.108102798461914,
+    "free": -7.555293083190918,
+    "free_text": "about"
+   },
+   "cohere": [
+    "B",
+    "about"
+   ],
+   "parakeet": [
+    "B",
+    "about"
+   ]
+  },
+  {
+   "id": "U108",
+   "reading_A": "one",
+   "reading_B": "thing",
+   "scores": {
+    "A": -15.27784252166748,
+    "B": -19.630199432373047,
+    "sA": -20.565135955810547,
+    "sB": -16.359912872314453,
+    "free": -15.27784252166748,
+    "free_text": "one"
+   },
+   "cohere": [
+    "A",
+    "one"
+   ],
+   "parakeet": [
+    "A",
+    "one"
+   ]
+  },
+  {
+   "id": "U137",
+   "reading_A": "take",
+   "reading_B": "make",
+   "scores": {
+    "A": -11.38000202178955,
+    "B": -1.8886165618896484,
+    "sA": -7.612614631652832,
+    "sB": -9.830545425415039,
+    "free": -1.8886165618896484,
+    "free_text": "make"
+   },
+   "cohere": [
+    "B",
+    "make"
+   ],
+   "parakeet": [
+    "B",
+    "make"
+   ]
+  },
+  {
+   "id": "U141",
+   "reading_A": "to whom",
+   "reading_B": "you know",
+   "scores": {
+    "A": -17.228025436401367,
+    "B": -14.786232948303223,
+    "sA": -24.181407928466797,
+    "sB": -19.57924461364746,
+    "free": -8.496521949768066,
+    "free_text": "to um to give immunity to um to give immunity"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U142",
+   "reading_A": "uh",
+   "reading_B": "rather",
+   "scores": {
+    "A": -17.601463317871094,
+    "B": -14.259458541870117,
+    "sA": -24.948211669921875,
+    "sB": -22.263195037841797,
+    "free": -9.286286354064941,
+    "free_text": "a very"
+   },
+   "cohere": [
+    "B",
+    "rather"
+   ],
+   "parakeet": [
+    "B",
+    "rather"
+   ]
+  },
+  {
+   "id": "U144",
+   "reading_A": "trends",
+   "reading_B": "things",
+   "scores": {
+    "A": -16.810237884521484,
+    "B": -6.083758354187012,
+    "sA": -24.11181640625,
+    "sB": -17.96843719482422,
+    "free": -6.083758354187012,
+    "free_text": "things"
+   },
+   "cohere": [
+    "B",
+    "things"
+   ],
+   "parakeet": [
+    "B",
+    "things"
+   ]
+  },
+  {
+   "id": "U145",
+   "reading_A": "thing",
+   "reading_B": "taken",
+   "scores": {
+    "A": -17.960006713867188,
+    "B": -20.360424041748047,
+    "sA": -24.00136947631836,
+    "sB": -32.978023529052734,
+    "free": -13.601213455200195,
+    "free_text": "deck"
+   },
+   "cohere": [
+    "A",
+    "thing"
+   ],
+   "parakeet": [
+    "A",
+    "thing"
+   ]
+  },
+  {
+   "id": "U148",
+   "reading_A": "the point is",
+   "reading_B": "we want it",
+   "scores": {
+    "A": -14.816933631896973,
+    "B": -24.224205017089844,
+    "sA": -27.820823669433594,
+    "sB": -28.862966537475586,
+    "free": -8.89398193359375,
+    "free_text": "the one"
+   },
+   "cohere": [
+    null,
+    "the line"
+   ],
+   "parakeet": [
+    null,
+    "the lines"
+   ]
+  },
+  {
+   "id": "U151",
+   "reading_A": "you",
+   "reading_B": "cause if",
+   "scores": {
+    "A": -8.257902145385742,
+    "B": -19.965373992919922,
+    "sA": -8.552706718444824,
+    "sB": -21.809356689453125,
+    "free": -6.888432502746582,
+    "free_text": "the"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U152",
+   "reading_A": "i see it as",
+   "reading_B": "the idea is",
+   "scores": {
+    "A": -18.232547760009766,
+    "B": -24.944395065307617,
+    "sA": -30.471664428710938,
+    "sB": -29.951095581054688,
+    "free": -13.070454597473145,
+    "free_text": "yes"
+   },
+   "cohere": [
+    null,
+    "is"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U153",
+   "reading_A": "and",
+   "reading_B": "i mean",
+   "scores": {
+    "A": -7.730975151062012,
+    "B": -16.675500869750977,
+    "sA": -25.810131072998047,
+    "sB": -28.157848358154297,
+    "free": -7.730975151062012,
+    "free_text": "and"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U154",
+   "reading_A": "maybe we'll",
+   "reading_B": "we will",
+   "scores": {
+    "A": -15.731319427490234,
+    "B": -8.752408981323242,
+    "sA": -39.914466857910156,
+    "sB": -35.128562927246094,
+    "free": -8.752408981323242,
+    "free_text": "we will"
+   },
+   "cohere": [
+    "B",
+    "okay we will"
+   ],
+   "parakeet": [
+    null,
+    "we'll"
+   ]
+  },
+  {
+   "id": "U155",
+   "reading_A": "basically",
+   "reading_B": "technically",
+   "scores": {
+    "A": -25.24574089050293,
+    "B": -26.00760269165039,
+    "sA": -32.044891357421875,
+    "sB": -34.41531753540039,
+    "free": -20.000930786132812,
+    "free_text": "actually"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U158",
+   "reading_A": "saw",
+   "reading_B": "say",
+   "scores": {
+    "A": -0.7056417465209961,
+    "B": -11.83023738861084,
+    "sA": -13.210052490234375,
+    "sB": -19.712284088134766,
+    "free": -0.7056417465209961,
+    "free_text": "saw"
+   },
+   "cohere": [
+    "A",
+    "saw"
+   ],
+   "parakeet": [
+    "A",
+    "saw"
+   ]
+  },
+  {
+   "id": "U174",
+   "reading_A": "and that",
+   "reading_B": "the net",
+   "scores": {
+    "A": -10.595907211303711,
+    "B": -11.205462455749512,
+    "sA": -17.998207092285156,
+    "sB": -25.86118507385254,
+    "free": -8.58022403717041,
+    "free_text": "the"
+   },
+   "cohere": [
+    "B",
+    "the net"
+   ],
+   "parakeet": [
+    null,
+    "the method"
+   ]
+  },
+  {
+   "id": "U175",
+   "reading_A": "to go",
+   "reading_B": "going",
+   "scores": {
+    "A": -11.142672538757324,
+    "B": -8.546076774597168,
+    "sA": -24.303857803344727,
+    "sB": -27.255626678466797,
+    "free": -8.546076774597168,
+    "free_text": "going"
+   },
+   "cohere": [
+    "B",
+    "going"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U176",
+   "reading_A": "em",
+   "reading_B": "whom",
+   "scores": {
+    "A": -10.425318717956543,
+    "B": -10.412592887878418,
+    "sA": -22.996135711669922,
+    "sB": -26.036874771118164,
+    "free": -6.191649436950684,
+    "free_text": "them"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U177",
+   "reading_A": "bum",
+   "reading_B": "well",
+   "scores": {
+    "A": -23.608911514282227,
+    "B": -14.044962882995605,
+    "sA": -27.978782653808594,
+    "sB": -22.104476928710938,
+    "free": -12.690868377685547,
+    "free_text": "oh"
+   },
+   "cohere": [
+    null,
+    ""
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U178",
+   "reading_A": "to",
+   "reading_B": "through",
+   "scores": {
+    "A": -6.904561996459961,
+    "B": -3.2626218795776367,
+    "sA": -8.210189819335938,
+    "sB": -12.099388122558594,
+    "free": -3.2626218795776367,
+    "free_text": "through"
+   },
+   "cohere": [
+    "B",
+    "through"
+   ],
+   "parakeet": [
+    "B",
+    "through"
+   ]
+  },
+  {
+   "id": "U179",
+   "reading_A": "ah they'll",
+   "reading_B": "it does",
+   "scores": {
+    "A": -18.213605880737305,
+    "B": -12.1875581741333,
+    "sA": -33.22397994995117,
+    "sB": -22.422893524169922,
+    "free": -5.920649528503418,
+    "free_text": "uh don't"
+   },
+   "cohere": [
+    null,
+    "uh they'll"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  },
+  {
+   "id": "U181",
+   "reading_A": "thing",
+   "reading_B": "the",
+   "scores": {
+    "A": -13.396164894104004,
+    "B": -10.826595306396484,
+    "sA": -24.928714752197266,
+    "sB": -22.910903930664062,
+    "free": -13.641674995422363,
+    "free_text": "and"
+   },
+   "cohere": [
+    "B",
+    "the"
+   ],
+   "parakeet": [
+    null,
+    ""
+   ]
+  }
+ ]
+}

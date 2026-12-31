@@ -1,0 +1,11 @@
+**p45 (bonobo):** A bonobo carrying an infant on its belly stands upright and stretches one arm out, hand open, toward a seated bonobo on the left for the whole clip (0.0–1.3 s). I read this as an invitation to genital rubbing, though a begging reach for food is possible since fruit is scattered on the ground.
+
+**s67 (bonobo):** A bonobo sitting and leaning back grips the hind foot of a standing bonobo with both hands and keeps pulling it back (0–14.5 s). The standing one faces away, steps and strains forward, and opens its mouth wide at about 2.6–2.9 s, which looks like protest at being held. I read the pull as a request not to leave.
+
+**h32 (chimpanzee):** A chimpanzee sits against a tree with one knee up and a hand resting still on that knee, and only turns its head from profile to face the camera (about 0.6–3.5 s). Another chimpanzee is leaving at the right edge in the first frames. I see no limb movement or gesture, so the "asking" here is only a guess from the posture.
+
+I do not recognise any of the three recordings as specific published footage.
+
+{"clip":"p45","movement":"From 0.0 to 1.3 s a bonobo carrying an infant on its belly stands upright with one foot on a post and holds one arm stretched out, hand open, toward a seated bonobo on the left.","signal":"yes","asking":"Come over here and rub genitals with me.","confidence":38,"recognised":"no"}
+{"clip":"s67","movement":"From 0 to 14.5 s a bonobo sitting and leaning back grips the hind foot of a standing bonobo with both hands and keeps pulling it back while the other faces away and strains forward.","signal":"yes","asking":"Don't walk away, stay here with me.","confidence":40,"recognised":"no"}
+{"clip":"h32","movement":"From about 0.6 to 3.5 s a chimpanzee sits against a tree with one knee raised and a hand resting still on it, only turning its head from profile to face the camera.","signal":"no","asking":"Come and groom me.","confidence":15,"recognised":"no"}

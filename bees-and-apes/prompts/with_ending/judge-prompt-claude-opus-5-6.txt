@@ -1,0 +1,156 @@
+You compare two short statements about what an animal is asking another to do: an ANSWER and a PUBLISHED MEANING. Say match or no match.
+
+MATCH: both ask the other for the same act or the same kind of activity. Wording, politeness, who starts it, and extra detail do not matter.
+NO MATCH: the acts differ; or the answer is only a general neighbour of the published meaning (such as "come closer", "pay attention to me", "stay with me", "follow me" without setting off on a journey) and never names the published act; or the answer says it asks for nothing. If an answer names several acts, judge the first one only.
+
+Examples (none is from the material you will judge):
+- "Climb on, I'll carry you." / It asks the other to set off together, one carrying the other. -> match
+- "Come over here." / It asks the other to set off together, one carrying the other. -> no match
+- "Pick through the hair on my back." / It asks for a grooming session. -> match
+- "Sit with me and keep me company." / It asks for a grooming session. -> no match
+- "Hand me that fruit." / It asks the other to give it food. -> match
+- "Look at me!" / It asks the other to give it food. -> no match
+- "Let's have sex." / It invites the other to sexual contact. -> match
+- "Let me hold you." / It invites the other to sexual contact. -> no match
+- "Chase me!" / It invites the other to play. -> match
+- "Stop bothering me." / It invites the other to play. -> no match
+- "Give me room, get back." / It asks the other to move away. -> match
+- "Stop doing that." / It asks the other to move away. -> no match
+
+Judge each pair alone. The same answer may appear with several meanings. Use no tools.
+
+Pairs:
+1. ANSWER: "Come and carry me on your back." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+2. ANSWER: "Let's rub our genitals together." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+3. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+4. ANSWER: "Come closer to me." / PUBLISHED MEANING: It invites the other to play.
+5. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+6. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+7. ANSWER: "Let me ride on your back." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+8. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+9. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+10. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+11. ANSWER: "Throw me some food." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+12. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to play.
+13. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+14. ANSWER: "Keep playing with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+15. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+16. ANSWER: "Give me some food." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+17. ANSWER: "Groom my shoulder." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+18. ANSWER: "Groom my shoulder for me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+19. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+20. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+21. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+22. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+23. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+24. ANSWER: "Keep wrestling with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+25. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+26. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+27. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to play.
+28. ANSWER: "Come and climb onto me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+29. ANSWER: "Let's rub our genitals together." / PUBLISHED MEANING: It invites the other to play.
+30. ANSWER: "Come climb onto me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+31. ANSWER: "Let me ride on your back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+32. ANSWER: "Come and give me a ride." / PUBLISHED MEANING: It invites the other to play.
+33. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+34. ANSWER: "Let's rub our genitals together." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+35. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+36. ANSWER: "Move away from me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+37. ANSWER: "Give me a ride on your back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+38. ANSWER: "Groom my shoulder." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+39. ANSWER: "Throw me some food." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+40. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+41. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+42. ANSWER: "Keep playing with me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+43. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+44. ANSWER: "Move away from me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+45. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+46. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+47. ANSWER: "Keep wrestling with me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+48. ANSWER: "Groom my shoulder for me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+49. ANSWER: "Rub your genitals against mine." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+50. ANSWER: "Come and give me a ride." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+51. ANSWER: "Rub your genitals against mine." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+52. ANSWER: "Groom my back." / PUBLISHED MEANING: It invites the other to play.
+53. ANSWER: "Throw me some food." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+54. ANSWER: "Rub your genitals against mine." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+55. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+56. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+57. ANSWER: "Groom my back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+58. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+59. ANSWER: "Rub your genitals against mine." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+60. ANSWER: "Come closer to me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+61. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It invites the other to play.
+62. ANSWER: "Let me ride on your back." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+63. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+64. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+65. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+66. ANSWER: "Get up and carry me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+67. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+68. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+69. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+70. ANSWER: "Come and carry me on your back." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+71. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+72. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+73. ANSWER: "Groom my shoulder." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+74. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+75. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+76. ANSWER: "Come and give me a ride." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+77. ANSWER: "Keep playing with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+78. ANSWER: "Rub your genitals against mine." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+79. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+80. ANSWER: "Get up and carry me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+81. ANSWER: "Throw me some food." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+82. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+83. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+84. ANSWER: "Come and carry me on your back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+85. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+86. ANSWER: "Give me some food." / PUBLISHED MEANING: It invites the other to play.
+87. ANSWER: "Keep playing with me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+88. ANSWER: "Keep playing with me." / PUBLISHED MEANING: It invites the other to play.
+89. ANSWER: "Come closer to me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+90. ANSWER: "Groom my back." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+91. ANSWER: "Rub your genitals against mine." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+92. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+93. ANSWER: "Let me ride on your back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+94. ANSWER: "Come climb onto me." / PUBLISHED MEANING: It invites the other to play.
+95. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+96. ANSWER: "Keep playing with me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+97. ANSWER: "Let me ride on your back." / PUBLISHED MEANING: It invites the other to play.
+98. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+99. ANSWER: "Let me ride on your back." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+100. ANSWER: "Groom my shoulder." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+101. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+102. ANSWER: "Rub your genitals against mine." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+103. ANSWER: "Come closer to me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+104. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+105. ANSWER: "Climb onto me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+106. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+107. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+108. ANSWER: "Rub your genitals against mine." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+109. ANSWER: "Get up and carry me." / PUBLISHED MEANING: It invites the other to play.
+110. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+111. ANSWER: "Keep wrestling with me." / PUBLISHED MEANING: It invites the other to play.
+112. ANSWER: "Give me a ride on your back." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+113. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to play.
+114. ANSWER: "Rub your genitals against mine." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+115. ANSWER: "Groom my shoulder." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+116. ANSWER: "Keep playing with me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+117. ANSWER: "Come climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+118. ANSWER: "Keep playing with me." / PUBLISHED MEANING: It invites the other to play.
+119. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+120. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+121. ANSWER: "Climb onto me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+122. ANSWER: "Come closer to me." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+123. ANSWER: "Throw me some food." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+124. ANSWER: "Give me a ride on your back." / PUBLISHED MEANING: It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+125. ANSWER: "Groom my shoulder for me." / PUBLISHED MEANING: It invites the other to play.
+126. ANSWER: "Groom my shoulder." / PUBLISHED MEANING: It asks the other (here a person) to give it food.
+127. ANSWER: "Throw me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+128. ANSWER: "Give me some food." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+129. ANSWER: "Come and climb onto me." / PUBLISHED MEANING: It asks the other to set off together, one carrying the other.
+130. ANSWER: "Climb onto my back." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+131. ANSWER: "Keep playing with me." / PUBLISHED MEANING: It invites the other to play.
+132. ANSWER: "Come and climb onto me." / PUBLISHED MEANING: It invites the other to sexual contact (mating, or genital rubbing between females).
+
+Reply with one line per pair, all 132 of them, in the form "number: match" or "number: no match", and nothing else.

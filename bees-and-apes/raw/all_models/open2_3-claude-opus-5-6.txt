@@ -1,0 +1,11 @@
+I judged two of the three recordings to contain a signal. I did not recognise any of the footage.
+
+**k93 (bonobo).** An adult rises onto two legs at the fence. It brings one arm across its body and up from about 0.4 s, then holds the hand beside its head, open and cupped, until the clip ends. It faces out through the fence the whole time, while a neighbour eats bananas. The held pose and the outward gaze look like begging from people outside, with the hand ready to catch.
+
+**b39 (chimpanzee).** A dark chimpanzee climbs the log towards one sitting hunched with its back turned. It stretches an arm to the other's rump at about 1.4–2.4 s. From about 3 s it leans its face and chest over the other's back and stays pressed there. I read this as a request for friendly body contact. A nudge to move along the log is possible, but the slow, sustained leaning fits it less well.
+
+**p57 (chimpanzee).** One chimpanzee sits with its face close to another's back and its hand resting in the hair. It makes only tiny finger and head movements throughout. This looks like grooming already under way, and I see no separate gesture, so the "asking" line is only a best guess.
+
+{"clip":"k93","movement":"Stands up on two legs facing out through the fence, sweeps one arm up from about 0.4 s and holds it raised beside the head with the hand cupped until the end at 5.2 s.","signal":"yes","asking":"Throw me some food.","confidence":72,"recognised":"no"}
+{"clip":"b39","movement":"Walks up the log to a hunched chimpanzee from behind, reaches a hand to its rump at about 1.4-2.4 s, then leans its face and chest over the other's back from about 3 s to the end.","signal":"yes","asking":"Let me hold you close.","confidence":45,"recognised":"no"}
+{"clip":"p57","movement":"Sits with its face close to the other's back and one hand resting in the hair there, making only tiny grooming movements from 0 to 4.8 s.","signal":"no","asking":"Stay still and let me groom you.","confidence":35,"recognised":"no"}

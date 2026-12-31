@@ -1,0 +1,16 @@
+Most of the dancers point to food at a compass bearing of about 109°, roughly 235 m from the hive. The dance floor is on the left and upper left of the comb. I found about 180 bee-sized flickers at about 14 Hz there, and 120 of them were clear enough to time.
+
+**Direction**
+- Of the 120 timed runs, 117 drift forward toward the upper right. This settles which of the two opposite directions the dancers face.
+- The average travel direction is about 53° clockwise from up, with a standard error of about 3°.
+- The axis perpendicular to the side-to-side shaking gives an independent estimate of about 47°.
+- A cruder check, the shape of the averaged bee image, gave 31°. I gave it little weight because uneven lighting and neighbouring bees distort it.
+- I used 49° for the comb angle. Adding the sun's bearing of 60° gives about 109°, which is east-southeast.
+
+**Distance**
+- I timed each run from where the shaking strength rose past half its peak to where it fell back below half. This avoids most of the stretching that smoothing causes.
+- I compared these start and stop times with enlarged traces of 10 runs. They matched the visible shaking to within about one or two frames.
+- The average was 0.54 s and the median 0.52 s. I used 0.535 s, which gives 957 × (0.535 − 0.29) ≈ 235 m.
+- The quoted range of 200–270 m allows for timing errors of about two frames.
+
+{"bearing": 109, "distance_m": 235, "distance_low": 200, "distance_high": 270, "mean_shaking_s": 0.535, "runs_used": 120, "comb_angle": 49, "pin": "food here", "confidence": 0.85, "how": "Detected 14 Hz bee-sized flicker, timed 120 runs at half-amplitude edges checked on enlarged traces of 10 runs, and took direction from forward drift combined with the axis perpendicular to the shaking."}

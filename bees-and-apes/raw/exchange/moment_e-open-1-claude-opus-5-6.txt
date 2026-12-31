@@ -1,0 +1,25 @@
+There is a clear signal in this clip: the daughter holds out an empty, upturned hand to her mother for about 12 seconds. My reading is "Come on, let's go".
+
+**MOVEMENT:** The daughter is on all fours facing away from her mother at 0.0–0.5 s, turns and sits by about 0.9 s, then from about 1.2 s holds one arm out towards her mother, palm up, opening her fingers at about 8.3 s and keeping the arm out until the clip ends at 13.5 s.
+
+**PICK:** G, "Come on, let's go".
+
+What supports it:
+- **She was already heading off.** She faces away from her mother, then stops, turns back and sits before reaching.
+- **It is aimed at her mother and it persists.** She looks towards her mother for most of the first 8 seconds. She keeps the arm out while her mother looks elsewhere.
+- **She looks young enough to be carried.** A white tail tuft, typical of young chimpanzees, shows at the very start.
+
+Why the main alternatives fit less well:
+- **"Give me food":** an upturned hand is also the classic begging gesture. But I see no food, and her mother's mouth is closed and still in the two stretches I checked closely (4.9–6.6 s and 7.6–9.3 s). Leaves hide part of her mother's hand at the end.
+- **"Let's groom":** this is possible, because her mother seems to be inspecting her own hand from about 11.8 s. But the daughter sits well out of touching range and does not offer a body part to be groomed.
+- **"Look at this":** her hand is empty. The pale spot between her fingers is foliage behind it.
+
+**SUBTITLE:** "Come on, let's go". The signal itself is certain. The meaning is my best reading from context, because the clip ends before her mother responds.
+
+**NEXT:** The mother stops looking at her hand, gets up and goes to her daughter, who climbs on or falls in beside her, and they leave in the direction the daughter was heading.
+
+**CONFIDENCE:** 66
+
+**RECOGNISED:** no
+
+{"clip":"moment_e","movement":"The daughter, on all fours facing away from her mother at 0.0-0.5 s, turns and sits by about 0.9 s, then from about 1.2 s holds one arm out towards her mother, palm up and hand empty, opening her fingers at about 8.3 s and keeping the arm out until the clip ends at 13.5 s.","pick":"G","subtitle":"Come on, let's go","next":"The mother stops looking at her hand, gets up and goes to her daughter, who climbs on or falls in beside her, and they leave in the direction the daughter was heading.","confidence":66,"recognised":"no"}

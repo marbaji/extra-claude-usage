@@ -1,0 +1,8 @@
+**b81:** The elephant on the left wades towards another at a reed island. It holds its trunk high, slaps the water hard, reaches its trunk forward, then thrashes the reeds next to the other elephant. The other spreads its ears after the splash. I read this as a display meant to displace the other elephant, though rough play is possible.
+
+**s82:** The pale, larger elephant faces a smaller, mud-covered one at the top of a bank, with its ears spread. It then lays its trunk over the smaller one's head and neck and keeps it there, blocking the way up. I read this as a dominant push for the smaller one to give way, though friendly sparring is possible.
+
+I don't recognise either piece of footage. The settings and behaviour do resemble those covered by the dictionary's study.
+
+{"clip":"b81","movement":"The elephant on the left wades towards the other with its trunk raised high (about 1.5-7 s), slaps the water with its trunk (about 8 s), reaches its trunk forward (about 10-11 s) and finally thrashes the reeds beside the other elephant (about 20-22 s).","signal":"yes","asking":"Move away from there.","confidence":70,"recognised":"no"}
+{"clip":"s82","movement":"The larger pale elephant faces the smaller muddy one with ears spread (0-5 s), then lays its trunk over the smaller one's head and neck and keeps it there, lifting and swinging the free end (about 10-20 s).","signal":"yes","asking":"Back off and move away from me.","confidence":66,"recognised":"no"}

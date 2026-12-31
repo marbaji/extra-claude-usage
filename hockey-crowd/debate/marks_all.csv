@@ -1,0 +1,65 @@
+clip,second,first_m,astra_m,opus_m,astra_basis,opus_basis,key_m
+118,0.0,,-11.0,-10.5,from players,from players,-10.75
+118,0.5,,-14.8,-15.2,from players,from players,-15.0
+118,1.0,-19.0,-17.5,-17.5,puck seen,from players,-17.5
+118,1.5,,-17.5,-17.5,from players,from players,-17.5
+118,2.0,-19.0,-18.0,-18.0,from players,from players,-18.0
+118,2.5,,-15.2,-15.2,puck seen,puck seen,-15.25
+118,3.0,-19.8,-14.5,-14.5,puck seen,puck seen,-14.5
+118,3.5,,-14.0,-14.0,from players,from players,-14.0
+118,4.0,-25.8,-13.5,-13.5,puck seen,puck seen,-13.5
+118,4.5,,-12.8,-13.0,puck seen,puck seen,-12.88
+118,5.0,-25.8,-13.5,-13.5,from players,from players,-13.5
+118,5.5,,-15.5,-15.8,from players,from players,-15.62
+118,6.0,-20.0,-15.0,-15.0,puck seen,puck seen,-15.0
+118,6.5,,-14.0,-13.5,from players,from players,-13.75
+118,7.0,-22.5,-16.0,,puck seen,,left out
+118,7.5,,-18.2,,puck seen,,left out
+118,8.0,-26.5,-26.5,,from players,,-26.5
+118,8.5,,-27.2,,from players,,left out
+118,9.0,-27.0,-27.8,,from players,,-27.38
+118,10.0,-28.8,,,,,left out
+321,0.0,-2.8,0.2,0.2,puck seen,puck seen,0.25
+321,0.5,,-1.0,-1.0,puck seen,puck seen,-1.0
+321,1.0,-4.8,-5.0,-5.0,from players,from players,-5.0
+321,1.5,,-8.2,-8.5,from players,from players,-8.38
+321,2.0,-9.8,-11.5,-11.2,from players,from players,-11.25
+321,2.5,,-13.8,-13.5,from players,from players,-13.62
+321,3.0,-16.8,-16.2,-15.8,from players,from players,-16.25
+321,3.5,,-27.0,-27.2,from players,from players,-27.12
+321,4.0,-22.0,-26.2,-26.2,from players,from players,-26.25
+321,4.5,,,-26.2,,from players,left out
+321,5.0,-27.2,,-27.5,,from players,-27.38
+046,0.0,19.2,12.5,12.8,from players,from players,12.75
+046,0.5,,12.2,12.0,from players,from players,12.12
+046,1.0,,13.0,13.0,from players,from players,13.0
+046,1.5,,13.5,13.2,from players,from players,13.38
+046,2.0,21.5,14.5,14.5,from players,from players,14.5
+046,2.5,,19.8,19.8,puck seen,puck seen,19.75
+046,3.0,22.2,21.8,21.8,from players,from players,21.75
+046,3.5,,22.2,,from players,,left out
+046,4.0,24.8,25.0,,from players,,24.88
+046,4.5,,24.5,24.5,from players,from players,24.5
+046,5.0,25.2,23.0,23.0,puck seen,puck seen,23.0
+046,5.5,,21.8,21.5,puck seen,puck seen,21.62
+046,6.0,21.0,21.0,21.0,from players,from players,21.0
+046,6.5,,19.2,19.2,from players,from players,19.25
+046,7.0,17.5,14.2,13.5,from players,from players,14.25
+046,7.5,,3.0,2.0,from players,from players,2.5
+046,8.0,12.5,-7.2,-6.0,from players,puck seen,-6.0
+046,8.5,,-15.5,-15.2,puck seen,puck seen,-15.38
+046,9.0,,-21.8,-21.8,puck seen,puck seen,-21.75
+046,9.5,,,-24.8,,from players,left out
+046,10.0,-28.5,,,,,left out
+046,11.0,-27.8,,,,,left out
+046,12.0,,-17.8,-17.2,puck seen,from players,-17.5
+046,12.5,,-7.8,-7.5,puck seen,puck seen,-7.62
+046,13.0,-20.5,2.2,2.2,puck seen,puck seen,2.25
+046,13.5,,6.5,6.8,from players,from players,6.62
+046,14.0,,10.8,10.8,from players,from players,10.75
+046,14.5,,13.8,14.2,from players,from players,14.0
+046,15.0,16.2,16.0,16.0,from players,from players,16.0
+046,15.5,,18.0,18.0,from players,from players,18.0
+046,16.0,20.8,19.8,19.2,puck seen,puck seen,19.75
+046,16.5,,21.2,21.2,from players,from players,21.25
+046,17.0,27.0,27.0,26.2,from players,from players,27.0

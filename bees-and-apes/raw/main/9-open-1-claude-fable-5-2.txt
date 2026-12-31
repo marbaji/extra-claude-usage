@@ -1,0 +1,6 @@
+**clip_08 (bonobo):** The adult sits with its back to the camera and a small juvenile sits just behind its left side. At about 1.2–1.6 s the adult rises onto all fours, and from 1.6 s to the end it stands still right beside the juvenile with its rump and back offered toward it. I read this as a carrier presenting its back for the youngster to climb on. The same posture could be a sexual present (A), so this is a moderate-confidence call.
+
+**clip_21 (bonobo):** A seated bonobo grips the ankle of a walking bonobo with both hands and leans back. It holds on for the full 14 s while being dragged across the grass, and the walker glances back but keeps pulling it along. The loose, leaning-back body and the sustained dragging look like a play solicitation rather than an attempt to stop the other (A).
+
+{"clip":"clip_08","movement":"At about 1.2-1.6 s the seated adult rises onto all fours and then stands still until the end (2.2 s) right beside the small juvenile sitting behind it, with its rump and back turned toward the juvenile.","pick":"D","subtitle":"Come on, let's go","confidence":50,"recognised":"no"}
+{"clip":"clip_21","movement":"From 0 s to 14 s a seated bonobo grips the ankle of a walking bonobo with both hands, leans back and keeps hold while being dragged across the grass.","pick":"C","subtitle":"Play with me.","confidence":60,"recognised":"no"}

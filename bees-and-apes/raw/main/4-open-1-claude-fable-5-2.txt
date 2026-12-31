@@ -1,0 +1,8 @@
+**clip_17 (bonobo)** — A bonobo walks in from the left, turns at the log and backs its rump and lower back toward a seated animal, who lifts a hand to its back (about 1.2–2.0 s). This looks like a body present to ask for grooming. Nothing suggests carrying, stopping an action or showing an object.
+
+**clip_18 (chimpanzee)** — The chimpanzee lying beside a seated one gets up, walks round it, sits down facing it at arm's length, and lifts a bent arm with the hand hanging in front of its own face (about 5.9–6.6 s). This arm raise at close quarters reads as a grooming invitation. There is no play face, no climbing on, and nothing being stopped.
+
+I did not recognise either piece of footage.
+
+{"clip":"clip_17","movement":"At about 1.2-2.0 s a bonobo walks up to a seated groupmate at the log, turns and backs its rump and lower back toward it, and the seated animal lifts a hand to its back.","pick":"D","subtitle":"Let's groom (groom me, or let me groom you).","confidence":62,"recognised":"no"}
+{"clip":"clip_18","movement":"From about 3.0 s a chimpanzee gets up from beside a seated one, walks round it, sits down facing it and at about 5.9-6.6 s lifts a bent arm with the hand hanging in front of its own face.","pick":"B","subtitle":"Let's groom (groom me, or let me groom you).","confidence":65,"recognised":"no"}

@@ -1,0 +1,1 @@
+{"clip":"clip_13","movement":"From 0.00 to 1.40 s, leaves shift above the grey box, but no distinct movement of the bonobo's body is visible.","pick":"A","subtitle":"unknown","confidence":25,"recognised":"no"}

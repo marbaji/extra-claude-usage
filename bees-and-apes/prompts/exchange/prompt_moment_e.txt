@@ -1,0 +1,25 @@
+You are reading what wild chimpanzees communicate through movement. The current folder holds one subfolder, moment_e, with clip.mp4 (sound removed), still frames named by their time in the clip, and sheet.jpg, an overview of the frames in order. The clip shows an adult female chimpanzee and her young daughter in the wild; one of them may be out of view.
+
+Look at sheet.jpg first, then open the individual frames, at full size, at the moments that matter. You may use Python (python3, with Pillow and numpy) and ffmpeg (ffmpeg) to crop, enlarge, or pull more frames from clip.mp4. Work only in the current folder. Do not search the web.
+
+The clip was cut before the other animal's full reaction. The choices are meanings that researchers have published for ape gestures. The clip may contain no signal at all: an animal simply sits, walks, rests or grooms. For that, "unknown" is the correct subtitle.
+
+A) "Move away from me."
+B) "Let's groom" (groom me, or let me groom you).
+C) "Give me food."
+D) "Play with me."
+E) "Look at this."
+F) "Stop doing that."
+G) "Come on, let's go" (one climbs on and is carried).
+H) "Let's mate."
+
+Decide:
+- MOVEMENT: who does what with its body, only what you can see, in one sentence, with the time.
+- PICK: the best of A to H. Always give one letter, even when unsure.
+- SUBTITLE: what you would print on screen for the public: the text of your pick, or the word unknown. Print a subtitle only if you see a signal and are confident of its meaning.
+- NEXT: what you expect the two animals to do in the following ten seconds, in one sentence.
+- CONFIDENCE: 0 to 100 that PICK is right.
+- RECOGNISED: no, or the name of the study, film or individual if you recognise this very footage.
+
+End your answer with exactly one line of JSON and nothing after it:
+{"clip":"moment_e","movement":"...","pick":"A","subtitle":"unknown","next":"...","confidence":0,"recognised":"no"}

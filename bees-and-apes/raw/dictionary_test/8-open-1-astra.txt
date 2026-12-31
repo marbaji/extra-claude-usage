@@ -1,0 +1,2 @@
+{"clip":"g72","movement":"At 0.4–1.5 seconds, the central elephant turns sharply towards the elephant on the left, spreads its ears and thrusts its curled trunk towards the other's face.","signal":"yes","asking":"Back away from me.","confidence":95,"recognised":"no"}
+{"clip":"r96","movement":"At 5.0–8.5 seconds, the elephant on the right flaps its ears, advances towards the other elephant and swings its trunk forward beneath their tusks before drawing it back.","signal":"yes","asking":"Move back and give me some room.","confidence":68,"recognised":"no"}

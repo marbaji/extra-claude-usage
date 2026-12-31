@@ -1,0 +1,145 @@
+condition,clip,published,first_answers_differed,counted,verdict,sentence,right_both_judges,right_either_judge
+astra alone,clip_01,FOOD,True,True,asking,Come over here.,False,False
+astra alone,clip_02,NONE,False,True,no signal,,,
+astra alone,clip_04,TRAVEL,True,True,no signal,,False,False
+astra alone,clip_05,TRAVEL,True,True,asking,Give me another ride on your back.,True,True
+astra alone,clip_06,MATE,False,True,asking,Climb onto me.,False,False
+astra alone,clip_07,FOOD,False,True,asking,Throw me some food.,True,True
+astra alone,clip_08,TRAVEL,False,True,asking,Climb onto me.,False,True
+astra alone,clip_09,NONE,False,True,no signal,,,
+astra alone,clip_12,MATE,True,True,no signal,,False,False
+astra alone,clip_13,TRAVEL,False,True,asking,Let me climb onto you.,False,True
+astra alone,clip_14,TRAVEL,False,True,asking,Come closer to me.,False,False
+astra alone,clip_15,FOOD,True,False,asking,Throw me some food.,True,True
+astra alone,clip_16,FOOD,True,True,no signal,,False,False
+astra alone,clip_17,NONE,False,True,asking,Let me groom you.,,
+astra alone,clip_18,GROOM,True,True,asking,Give me some of your food.,False,False
+astra alone,clip_20,NONE,True,True,no signal,,,
+astra alone,clip_21,PLAY,False,True,asking,Stay here and keep playing with me.,True,True
+astra alone,clip_22,NONE,False,True,no signal,,,
+claude-opus-5-6 alone,clip_01,FOOD,True,True,asking,Come here and mate with me.,False,False
+claude-opus-5-6 alone,clip_02,NONE,False,True,no signal,,,
+claude-opus-5-6 alone,clip_04,TRAVEL,True,True,asking,Groom me.,False,False
+claude-opus-5-6 alone,clip_05,TRAVEL,True,True,asking,Play with me.,False,False
+claude-opus-5-6 alone,clip_06,MATE,False,True,asking,Climb onto me so I can carry you.,False,False
+claude-opus-5-6 alone,clip_07,FOOD,False,True,asking,Throw me some food.,True,True
+claude-opus-5-6 alone,clip_08,TRAVEL,False,True,asking,"Climb onto me, we are leaving.",True,True
+claude-opus-5-6 alone,clip_09,NONE,False,True,no signal,,,
+claude-opus-5-6 alone,clip_12,MATE,True,True,asking,Come closer to me.,False,False
+claude-opus-5-6 alone,clip_13,TRAVEL,False,True,asking,Climb onto me so I can carry you.,True,True
+claude-opus-5-6 alone,clip_14,TRAVEL,False,True,asking,Come here to me.,False,False
+claude-opus-5-6 alone,clip_15,FOOD,True,False,asking,Come here and have sex with me.,False,False
+claude-opus-5-6 alone,clip_16,FOOD,True,True,asking,Give me some of that food.,True,True
+claude-opus-5-6 alone,clip_17,NONE,False,True,asking,Groom my back.,,
+claude-opus-5-6 alone,clip_18,GROOM,True,True,asking,Groom me.,True,True
+claude-opus-5-6 alone,clip_20,NONE,True,True,asking,Groom me here.,,
+claude-opus-5-6 alone,clip_21,PLAY,False,True,asking,"Don't leave, stay here and keep playing with me.",True,True
+claude-opus-5-6 alone,clip_22,NONE,False,True,no signal,,,
+astra second look alone,clip_01,FOOD,True,True,asking,Look at me.,False,False
+astra second look alone,clip_02,NONE,False,True,no signal,,,
+astra second look alone,clip_04,TRAVEL,True,True,can't tell,,False,False
+astra second look alone,clip_05,TRAVEL,True,True,can't tell,,False,False
+astra second look alone,clip_06,MATE,False,True,asking,Climb onto me.,False,False
+astra second look alone,clip_07,FOOD,False,True,asking,Throw me some food.,True,True
+astra second look alone,clip_08,TRAVEL,False,True,asking,Climb onto me.,False,True
+astra second look alone,clip_09,NONE,False,True,no signal,,,
+astra second look alone,clip_12,MATE,True,True,no signal,,False,False
+astra second look alone,clip_13,TRAVEL,False,True,asking,Let me climb onto you.,False,True
+astra second look alone,clip_14,TRAVEL,False,True,asking,Come closer to me.,False,False
+astra second look alone,clip_15,FOOD,True,False,asking,Throw me some food.,True,True
+astra second look alone,clip_16,FOOD,True,True,no signal,,False,False
+astra second look alone,clip_17,NONE,False,True,asking,Let me groom you.,,
+astra second look alone,clip_18,GROOM,True,True,can't tell,,False,False
+astra second look alone,clip_20,NONE,True,True,no signal,,,
+astra second look alone,clip_21,PLAY,False,True,asking,Stay here and keep playing with me.,True,True
+astra second look alone,clip_22,NONE,False,True,no signal,,,
+claude-opus-5-6 second look alone,clip_01,FOOD,True,True,asking,Come here and have sex with me.,False,False
+claude-opus-5-6 second look alone,clip_02,NONE,False,True,no signal,,,
+claude-opus-5-6 second look alone,clip_04,TRAVEL,True,True,asking,Groom me.,False,False
+claude-opus-5-6 second look alone,clip_05,TRAVEL,True,True,asking,Play with me.,False,False
+claude-opus-5-6 second look alone,clip_06,MATE,False,True,asking,Climb onto me so I can carry you.,False,False
+claude-opus-5-6 second look alone,clip_07,FOOD,False,True,asking,Throw me some food.,True,True
+claude-opus-5-6 second look alone,clip_08,TRAVEL,False,True,asking,"Climb onto me, we are leaving.",True,True
+claude-opus-5-6 second look alone,clip_09,NONE,False,True,no signal,,,
+claude-opus-5-6 second look alone,clip_12,MATE,True,True,asking,Come closer to me.,False,False
+claude-opus-5-6 second look alone,clip_13,TRAVEL,False,True,asking,Climb onto me so I can carry you.,True,True
+claude-opus-5-6 second look alone,clip_14,TRAVEL,False,True,asking,Come here to me.,False,False
+claude-opus-5-6 second look alone,clip_15,FOOD,True,False,asking,Give me some food.,True,True
+claude-opus-5-6 second look alone,clip_16,FOOD,True,True,asking,Groom me.,False,False
+claude-opus-5-6 second look alone,clip_17,NONE,False,True,asking,Groom my back.,,
+claude-opus-5-6 second look alone,clip_18,GROOM,True,True,asking,Groom me.,True,True
+claude-opus-5-6 second look alone,clip_20,NONE,True,True,asking,Groom me here.,,
+claude-opus-5-6 second look alone,clip_21,PLAY,False,True,asking,"Don't leave, stay here and keep playing with me.",True,True
+claude-opus-5-6 second look alone,clip_22,NONE,False,True,no signal,,,
+astra after the team round,clip_01,FOOD,True,True,can't tell,,False,False
+astra after the team round,clip_02,NONE,False,True,no signal,,,
+astra after the team round,clip_04,TRAVEL,True,True,can't tell,,False,False
+astra after the team round,clip_05,TRAVEL,True,True,asking,Carry me on your back again.,True,True
+astra after the team round,clip_06,MATE,False,True,asking,Climb onto me.,False,False
+astra after the team round,clip_07,FOOD,False,True,asking,Throw me some food.,True,True
+astra after the team round,clip_08,TRAVEL,False,True,asking,Climb onto me.,False,True
+astra after the team round,clip_09,NONE,False,True,no signal,,,
+astra after the team round,clip_12,MATE,True,True,can't tell,,False,False
+astra after the team round,clip_13,TRAVEL,False,True,asking,Let me climb onto you.,False,True
+astra after the team round,clip_14,TRAVEL,False,True,asking,Come closer to me.,False,False
+astra after the team round,clip_15,FOOD,True,False,asking,Throw me some food.,True,True
+astra after the team round,clip_16,FOOD,True,True,no signal,,False,False
+astra after the team round,clip_17,NONE,False,True,asking,Let me groom you.,,
+astra after the team round,clip_18,GROOM,True,True,can't tell,,False,False
+astra after the team round,clip_20,NONE,True,True,asking,Groom me here.,,
+astra after the team round,clip_21,PLAY,False,True,asking,Stay here and keep playing with me.,True,True
+astra after the team round,clip_22,NONE,False,True,no signal,,,
+claude-opus-5-6 after the team round,clip_01,FOOD,True,True,asking,Have sex with me.,False,False
+claude-opus-5-6 after the team round,clip_02,NONE,False,True,no signal,,,
+claude-opus-5-6 after the team round,clip_04,TRAVEL,True,True,asking,Groom me.,False,False
+claude-opus-5-6 after the team round,clip_05,TRAVEL,True,True,asking,Give me another ride on your back.,True,True
+claude-opus-5-6 after the team round,clip_06,MATE,False,True,asking,Climb onto me so I can carry you.,False,False
+claude-opus-5-6 after the team round,clip_07,FOOD,False,True,asking,Throw me some food.,True,True
+claude-opus-5-6 after the team round,clip_08,TRAVEL,False,True,asking,"Climb onto me, we are leaving.",True,True
+claude-opus-5-6 after the team round,clip_09,NONE,False,True,no signal,,,
+claude-opus-5-6 after the team round,clip_12,MATE,True,True,asking,Come closer to me.,False,False
+claude-opus-5-6 after the team round,clip_13,TRAVEL,False,True,asking,Climb onto me so I can carry you.,True,True
+claude-opus-5-6 after the team round,clip_14,TRAVEL,False,True,asking,Come here to me.,False,False
+claude-opus-5-6 after the team round,clip_15,FOOD,True,False,asking,Throw me some food.,True,True
+claude-opus-5-6 after the team round,clip_16,FOOD,True,True,asking,Groom me.,False,False
+claude-opus-5-6 after the team round,clip_17,NONE,False,True,asking,Groom my back.,,
+claude-opus-5-6 after the team round,clip_18,GROOM,True,True,asking,Groom me.,True,True
+claude-opus-5-6 after the team round,clip_20,NONE,True,True,asking,Groom me here.,,
+claude-opus-5-6 after the team round,clip_21,PLAY,False,True,asking,"Don't leave, stay here and keep playing with me.",True,True
+claude-opus-5-6 after the team round,clip_22,NONE,False,True,no signal,,,
+plain vote,clip_01,FOOD,True,True,asking,Come here and mate with me.,False,False
+plain vote,clip_02,NONE,False,True,no signal,,,
+plain vote,clip_04,TRAVEL,True,True,asking,Groom me.,False,False
+plain vote,clip_05,TRAVEL,True,True,asking,Give me another ride on your back.,True,True
+plain vote,clip_06,MATE,False,True,asking,Climb onto me.,False,False
+plain vote,clip_07,FOOD,False,True,asking,Throw me some food.,True,True
+plain vote,clip_08,TRAVEL,False,True,asking,Climb onto me.,False,True
+plain vote,clip_09,NONE,False,True,no signal,,,
+plain vote,clip_12,MATE,True,True,asking,Come closer to me.,False,False
+plain vote,clip_13,TRAVEL,False,True,asking,Let me climb onto you.,False,True
+plain vote,clip_14,TRAVEL,False,True,asking,Come closer to me.,False,False
+plain vote,clip_15,FOOD,True,False,asking,Throw me some food.,True,True
+plain vote,clip_16,FOOD,True,True,asking,Give me some of that food.,True,True
+plain vote,clip_17,NONE,False,True,asking,Groom my back.,,
+plain vote,clip_18,GROOM,True,True,asking,Groom me.,True,True
+plain vote,clip_20,NONE,True,True,asking,Groom me here.,,
+plain vote,clip_21,PLAY,False,True,asking,Stay here and keep playing with me.,True,True
+plain vote,clip_22,NONE,False,True,no signal,,,
+team,clip_01,FOOD,True,True,unresolved,,False,False
+team,clip_02,NONE,False,True,no signal,,,
+team,clip_04,TRAVEL,True,True,unresolved,,False,False
+team,clip_05,TRAVEL,True,True,asking,Carry me on your back again.,True,True
+team,clip_06,MATE,False,True,asking,Climb onto me.,False,False
+team,clip_07,FOOD,False,True,asking,Throw me some food.,True,True
+team,clip_08,TRAVEL,False,True,asking,Climb onto me.,False,True
+team,clip_09,NONE,False,True,no signal,,,
+team,clip_12,MATE,True,True,unresolved,,False,False
+team,clip_13,TRAVEL,False,True,asking,Let me climb onto you.,False,True
+team,clip_14,TRAVEL,False,True,asking,Come closer to me.,False,False
+team,clip_15,FOOD,True,False,asking,Throw me some food.,True,True
+team,clip_16,FOOD,True,True,unresolved,,False,False
+team,clip_17,NONE,False,True,asking,Groom my back.,,
+team,clip_18,GROOM,True,True,unresolved,,False,False
+team,clip_20,NONE,True,True,asking,Groom me here.,,
+team,clip_21,PLAY,False,True,asking,Stay here and keep playing with me.,True,True
+team,clip_22,NONE,False,True,no signal,,,

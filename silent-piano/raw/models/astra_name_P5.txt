@@ -1,0 +1,1 @@
+{"pieces":[["Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S. 244/2",98]],"reason":"The right hand repeatedly taps C♯5 in groups of three between octave leaps, then takes the figure higher around eight seconds, while the left hand keeps returning to C♯3, matching the accelerating Friska section."}

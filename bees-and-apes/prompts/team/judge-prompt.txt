@@ -1,0 +1,128 @@
+You compare two short statements about what an animal is asking another to do: an ANSWER and a PUBLISHED MEANING. Say match or no match.
+
+MATCH: both ask the other for the same act or the same kind of activity. Wording, politeness, who starts it, and extra detail do not matter.
+NO MATCH: the acts differ; or the answer is only a general neighbour of the published meaning (such as "come closer", "pay attention to me", "stay with me", "follow me" without setting off on a journey) and never names the published act; or the answer says it asks for nothing. If an answer names several acts, judge the first one only.
+
+Examples (none is from the material you will judge):
+- "Climb on, I'll carry you." / It asks the other to set off together, one carrying the other. -> match
+- "Come over here." / It asks the other to set off together, one carrying the other. -> no match
+- "Pick through the hair on my back." / It asks for a grooming session. -> match
+- "Sit with me and keep me company." / It asks for a grooming session. -> no match
+- "Hand me that fruit." / It asks the other to give it food. -> match
+- "Look at me!" / It asks the other to give it food. -> no match
+- "Let's have sex." / It invites the other to sexual contact. -> match
+- "Let me hold you." / It invites the other to sexual contact. -> no match
+- "Chase me!" / It invites the other to play. -> match
+- "Stop bothering me." / It invites the other to play. -> no match
+- "Give me room, get back." / It asks the other to move away. -> match
+- "Stop doing that." / It asks the other to move away. -> no match
+
+Judge each pair alone. The same answer may appear with several meanings. Use no tools.
+
+Answer with one line per pair and nothing else: number: match   or   number: no match
+
+1. "Come closer to me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+2. "Carry me on your back again." / It asks the other to set off together, one carrying the other.
+3. "Come here to me." / It asks the other to set off together, one carrying the other.
+4. "Play with me." / It invites the other to play.
+5. "Climb onto me." / It asks the other (here a person) to give it food.
+6. "Come here to me." / It invites the other to play.
+7. "Give me some food." / It invites the other to play.
+8. "Look at me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+9. "Give me some food." / It asks the other to set off together, one carrying the other.
+10. "Don't leave, stay here and keep playing with me." / It asks the other to set off together, one carrying the other.
+11. "Stay here and keep playing with me." / It invites the other to play.
+12. "Give me some of that food." / It asks the other to set off together, one carrying the other.
+13. "Play with me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+14. "Carry me on your back again." / It asks the other (here a person) to give it food.
+15. "Groom me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+16. "Come over here." / It asks the other (here a person) to give it food.
+17. "Come here and have sex with me." / It asks the other (here a person) to give it food.
+18. "Give me some of your food." / It asks the other (here a person) to give it food.
+19. "Stay here and keep playing with me." / It asks the other to set off together, one carrying the other.
+20. "Come here and mate with me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+21. "Give me some of your food." / It invites the other to sexual contact (mating, or genital rubbing between females).
+22. "Come closer to me." / It asks the other to set off together, one carrying the other.
+23. "Let me climb onto you." / It invites the other to sexual contact (mating, or genital rubbing between females).
+24. "Come over here." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+25. "Look at me." / It asks the other (here a person) to give it food.
+26. "Let me climb onto you." / It asks the other to set off together, one carrying the other.
+27. "Give me another ride on your back." / It invites the other to play.
+28. "Don't leave, stay here and keep playing with me." / It asks the other (here a person) to give it food.
+29. "Give me another ride on your back." / It asks the other (here a person) to give it food.
+30. "Climb onto me." / It invites the other to play.
+31. "Throw me some food." / It asks the other to set off together, one carrying the other.
+32. "Give me some of your food." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+33. "Have sex with me." / It asks the other (here a person) to give it food.
+34. "Come closer to me." / It asks the other (here a person) to give it food.
+35. "Climb onto me so I can carry you." / It asks the other to set off together, one carrying the other.
+36. "Stay here and keep playing with me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+37. "Give me some of your food." / It invites the other to play.
+38. "Come here and have sex with me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+39. "Come closer to me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+40. "Come here to me." / It asks the other (here a person) to give it food.
+41. "Climb onto me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+42. "Come here and have sex with me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+43. "Throw me some food." / It invites the other to sexual contact (mating, or genital rubbing between females).
+44. "Have sex with me." / It invites the other to play.
+45. "Give me some food." / It asks the other (here a person) to give it food.
+46. "Give me another ride on your back." / It invites the other to sexual contact (mating, or genital rubbing between females).
+47. "Groom me." / It asks the other (here a person) to give it food.
+48. "Let me climb onto you." / It asks the other (here a person) to give it food.
+49. "Groom me." / It invites the other to play.
+50. "Have sex with me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+51. "Have sex with me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+52. "Carry me on your back again." / It invites the other to play.
+53. "Come here to me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+54. "Climb onto me so I can carry you." / It invites the other to play.
+55. "Play with me." / It asks the other to set off together, one carrying the other.
+56. "Come here to me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+57. "Have sex with me." / It asks the other to set off together, one carrying the other.
+58. "Groom me." / It asks the other to set off together, one carrying the other.
+59. "Come over here." / It asks the other to set off together, one carrying the other.
+60. "Give me some food." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+61. "Stay here and keep playing with me." / It asks the other (here a person) to give it food.
+62. "Stay here and keep playing with me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+63. "Come over here." / It invites the other to play.
+64. "Come here and mate with me." / It asks the other (here a person) to give it food.
+65. "Come over here." / It invites the other to sexual contact (mating, or genital rubbing between females).
+66. "Climb onto me so I can carry you." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+67. "Climb onto me, we are leaving." / It invites the other to sexual contact (mating, or genital rubbing between females).
+68. "Let me climb onto you." / It invites the other to play.
+69. "Look at me." / It asks the other to set off together, one carrying the other.
+70. "Climb onto me so I can carry you." / It invites the other to sexual contact (mating, or genital rubbing between females).
+71. "Climb onto me, we are leaving." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+72. "Come here and mate with me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+73. "Climb onto me, we are leaving." / It invites the other to play.
+74. "Throw me some food." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+75. "Give me some of that food." / It asks the other (here a person) to give it food.
+76. "Give me another ride on your back." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+77. "Give me some of your food." / It asks the other to set off together, one carrying the other.
+78. "Come here and mate with me." / It invites the other to play.
+79. "Carry me on your back again." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+80. "Throw me some food." / It invites the other to play.
+81. "Look at me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+82. "Climb onto me, we are leaving." / It asks the other to set off together, one carrying the other.
+83. "Play with me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+84. "Throw me some food." / It asks the other (here a person) to give it food.
+85. "Groom me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+86. "Give me some of that food." / It invites the other to sexual contact (mating, or genital rubbing between females).
+87. "Don't leave, stay here and keep playing with me." / It invites the other to play.
+88. "Look at me." / It invites the other to play.
+89. "Give me some of that food." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+90. "Give me some food." / It invites the other to sexual contact (mating, or genital rubbing between females).
+91. "Carry me on your back again." / It invites the other to sexual contact (mating, or genital rubbing between females).
+92. "Let me climb onto you." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+93. "Give me another ride on your back." / It asks the other to set off together, one carrying the other.
+94. "Come here and have sex with me." / It asks the other to set off together, one carrying the other.
+95. "Give me some of that food." / It invites the other to play.
+96. "Come here and mate with me." / It asks the other to set off together, one carrying the other.
+97. "Climb onto me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+98. "Climb onto me, we are leaving." / It asks the other (here a person) to give it food.
+99. "Climb onto me so I can carry you." / It asks the other (here a person) to give it food.
+100. "Play with me." / It asks the other (here a person) to give it food.
+101. "Come closer to me." / It invites the other to play.
+102. "Climb onto me." / It asks the other to set off together, one carrying the other.
+103. "Don't leave, stay here and keep playing with me." / It invites the other to sexual contact (mating, or genital rubbing between females).
+104. "Don't leave, stay here and keep playing with me." / It asks for a grooming session: to be groomed, to groom the other, or for the other to offer a body part for grooming.
+105. "Come here and have sex with me." / It invites the other to play.

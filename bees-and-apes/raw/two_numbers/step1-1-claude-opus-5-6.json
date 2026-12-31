@@ -1,0 +1,241 @@
+{
+ "clip_12": {
+  "clip": "m69",
+  "movement": "The single visible chimpanzee, sitting and facing the camera, holds one arm out to the side at shoulder height and sweeps it down and back in towards its own body from about 0.3 to 0.9 s.",
+  "signal": "yes",
+  "gesture": "Beckon",
+  "meaning": "Move closer",
+  "confidence": 50,
+  "recognised": "no",
+  "form": "Beckon",
+  "list": [
+   "Move closer",
+   "Position"
+  ]
+ },
+ "clip_08": {
+  "clip": "k16",
+  "movement": "The larger bonobo in the centre stops feeding, stands up at about 1.3 s, turns to the smaller one on the left, seems to touch its body briefly with a hand at about 1.6 s and stays standing beside it.",
+  "signal": "yes",
+  "gesture": "Touch other",
+  "meaning": "Climb on - me",
+  "confidence": 42,
+  "recognised": "no",
+  "form": "Touch other",
+  "list": [
+   "Acquire object/food",
+   "Climb on - me",
+   "Climb on - you",
+   "Initiate grooming",
+   "Move away",
+   "Move closer",
+   "Position",
+   "Sexual attention - GG rub",
+   "Sexual attention - copulation",
+   "Stop behaviour",
+   "Travel with me",
+   "Travel with you"
+  ]
+ },
+ "clip_17": {
+  "clip": "v65",
+  "movement": "The bonobo that walks in from the left stops beside the seated one and, from about 1.5 to 2.1 s, turns and lowers itself so that its back is directly in front of the seated one's face and hands.",
+  "signal": "yes",
+  "gesture": "Present (grooming)",
+  "meaning": "Initiate grooming",
+  "confidence": 82,
+  "recognised": "no",
+  "form": "Present (grooming)",
+  "list": [
+   "Follow me",
+   "Initiate grooming"
+  ]
+ },
+ "clip_13": {
+  "clip": "j66",
+  "movement": "The one on the right, clinging to the vines, leans out and from about 0.7 s extends its arm toward the one on the left, holding it out without contact until the end.",
+  "signal": "yes",
+  "gesture": "Reach",
+  "meaning": "Climb on - me",
+  "confidence": 42,
+  "recognised": "no",
+  "form": "Reach",
+  "list": [
+   "Acquire object/food",
+   "Climb on - me",
+   "Climb on - you",
+   "Contact",
+   "Initiate grooming",
+   "Travel with me"
+  ]
+ },
+ "clip_16": {
+  "clip": "r74",
+  "movement": "The one on the right stands upright at the fence with both arms raised to the top of the fence from 0 to 4.3 s, swaying slightly and looking out past the camera, not at another bonobo.",
+  "signal": "no",
+  "gesture": "Arm raise",
+  "meaning": "Sexual attention - GG rub",
+  "confidence": 12,
+  "recognised": "no",
+  "form": "Arm raise",
+  "list": [
+   "Climb on - me",
+   "Climb on - you",
+   "Contact",
+   "Initiate grooming",
+   "Nursing",
+   "Sexual attention - GG rub",
+   "Sexual attention - copulation",
+   "Stop behaviour",
+   "Travel with me"
+  ]
+ },
+ "clip_18": {
+  "clip": "k84",
+  "movement": "The one that ends up on the left gets up, passes behind its partner, sits down facing them and at about 5.9-6.6 s lifts its bent arm in front of its face, exposing its forearm and side to the partner.",
+  "signal": "yes",
+  "gesture": "Present (grooming)",
+  "meaning": "Groom",
+  "confidence": 85,
+  "recognised": "no",
+  "form": "Present (grooming)",
+  "list": [
+   "Groom"
+  ]
+ },
+ "clip_14": {
+  "clip": "s46",
+  "movement": "From about 1.3 s the large adult on the right extends its arm towards the youngster in the leaves on the left, curls its fingers back briefly, then holds the hand out palm up until about 5 s.",
+  "signal": "yes",
+  "gesture": "Reach",
+  "meaning": "Move closer",
+  "confidence": 50,
+  "recognised": "no",
+  "form": "Reach",
+  "list": [
+   "Acquire object/food",
+   "Climb on - me",
+   "Contact",
+   "Groom",
+   "Initiate copulation",
+   "Move away",
+   "Move closer",
+   "Stop behaviour"
+  ]
+ },
+ "clip_06": {
+  "clip": "g91",
+  "movement": "From about 1.7 to 3.1 s the upper bonobo standing on the branch pauses, lowers its rump and bends one hind leg towards another bonobo just below and behind it.",
+  "signal": "yes",
+  "gesture": "Present (climb on)",
+  "meaning": "Climb on - me",
+  "confidence": 42,
+  "recognised": "no",
+  "form": "Present (climb on)",
+  "list": [
+   "Climb on - me",
+   "Contact",
+   "Nursing"
+  ]
+ },
+ "clip_15": {
+  "clip": "p45",
+  "movement": "From 0 to 1.3 s the bonobo standing upright in the centre stretches its right arm out with the palm open while facing the fence, then also holds out its other hand palm up.",
+  "signal": "yes",
+  "gesture": "Reach",
+  "meaning": "Acquire object/food",
+  "confidence": 52,
+  "recognised": "no",
+  "form": "Reach",
+  "list": [
+   "Acquire object/food",
+   "Climb on - me",
+   "Climb on - you",
+   "Contact",
+   "Initiate grooming",
+   "Travel with me"
+  ]
+ },
+ "clip_04": {
+  "clip": "z31",
+  "movement": "From about 22.4 to 26 s the young chimpanzee on the left scratches its own shoulder, then its head and side, with long exaggerated strokes while pouting beside the reclining adult, which raises its head to look.",
+  "signal": "yes",
+  "gesture": "Big Loud Scratch",
+  "meaning": "Travel with me",
+  "confidence": 52,
+  "recognised": "no",
+  "form": "Big Loud Scratch",
+  "list": [
+   "Climb on - me",
+   "Follow",
+   "Groom",
+   "Travel with me"
+  ]
+ },
+ "clip_05": {
+  "clip": "v93",
+  "movement": "At about 16.2 to 17 s the young chimpanzee comes back from the left, rises beside the seated adult and wraps its arms around the adult's head and neck.",
+  "signal": "yes",
+  "gesture": "Embrace",
+  "meaning": "Contact",
+  "confidence": 33,
+  "recognised": "no",
+  "form": "Embrace",
+  "list": [
+   "Contact",
+   "Follow",
+   "Groom",
+   "Travel with me"
+  ]
+ },
+ "clip_20": {
+  "clip": "b39",
+  "movement": "The chimpanzee on the right walks up the log to the hunched, seated one in the middle and from about 3.4 s to the end leans over its back and appears to put its arms around it from behind.",
+  "signal": "yes",
+  "gesture": "Embrace",
+  "meaning": "Contact",
+  "confidence": 77,
+  "recognised": "no",
+  "form": "Embrace",
+  "list": [
+   "Contact",
+   "Follow",
+   "Groom",
+   "Travel with me"
+  ]
+ },
+ "clip_22": {
+  "clip": "s39",
+  "movement": "The smaller one on the right walks from the log towards the larger one on the left, slows and turns its back and side to it at about 4.5-5 s, then stands still while the other keeps approaching; no clear gesture is visible.",
+  "signal": "no",
+  "gesture": "Present (grooming)",
+  "meaning": "Initiate grooming",
+  "confidence": 15,
+  "recognised": "no",
+  "form": "Present (grooming)",
+  "list": [
+   "Follow me",
+   "Initiate grooming"
+  ]
+ },
+ "clip_21": {
+  "clip": "s67",
+  "movement": "The one on the left, sitting, holds the hind leg of the standing one on the right with both hands and leans back, pulling it repeatedly towards itself throughout the clip (0-14.5 s).",
+  "signal": "yes",
+  "gesture": "Grab-pull",
+  "meaning": "Move closer",
+  "confidence": 35,
+  "recognised": "no",
+  "form": "Grab-pull",
+  "list": [
+   "Climb on - me",
+   "Follow me",
+   "Initiate grooming",
+   "Move closer",
+   "Position",
+   "Sexual attention - GG rub",
+   "Sexual attention - copulation",
+   "Travel with me"
+  ]
+ }
+}

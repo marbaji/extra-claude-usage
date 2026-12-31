@@ -1,0 +1,2 @@
+{"clip":"clip_03","movement":"At 10–14 s the left bonobo releases the overhead rope, lowers its hand toward its belly and reaches up to grip the rope again while the other bonobo continues picking through its fur.","pick":"A","subtitle":"unknown","confidence":35,"recognised":"no"}
+{"clip":"clip_04","movement":"The chimpanzee remains reclined, turns its face toward the camera at about 22.7 s and turns away again at 29.7 s.","pick":"B","subtitle":"unknown","confidence":20,"recognised":"no"}

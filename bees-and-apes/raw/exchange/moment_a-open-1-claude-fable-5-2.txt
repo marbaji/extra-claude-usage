@@ -1,0 +1,17 @@
+I've finished going through the frames; the background job that "failed" is one I stopped myself after it had already produced the enlargements I needed (its motion-measurement step never ran, so the hand reading below is from the enlarged frames alone).
+
+**What the clip shows**
+- **0.0–1.0 s:** the mother sits by the tree with one arm stretched out to the left, over the daughter. The daughter walks in under that arm, lowers her head and reaches to the ground at the mother's feet.
+- **1.2–4.0 s:** the daughter sits by the tree holding a small red fruit in her right hand and lifts it to her mouth at about 3.8 s. The mother first looks away to the left, then turns at about 3.0 s and watches her. A dark hand visible at the left stays still throughout; I read it as the mother's own hand resting on her knee.
+- **4.1–5.5 s:** the daughter turns her head away, swivels her whole body round and settles directly in front of the mother, back against her and facing outward, fruit at her mouth. The mother glances aside, then looks towards the camera.
+
+I saw no clear hand or arm gesture from either animal. The only candidate for a signal is the daughter placing her back in front of the mother, which could be an invitation to groom or could just be her sitting down to eat.
+
+- **MOVEMENT:** At about 4.1–5.5 s the daughter, fruit in mouth, turns round from her spot by the tree and sits down directly in front of the seated mother with her back against her, while the mother only watches.
+- **PICK:** E
+- **SUBTITLE:** unknown
+- **NEXT:** The daughter stays seated against the mother and keeps eating while the mother stays put, possibly starting to groom her back.
+- **CONFIDENCE:** 30
+- **RECOGNISED:** no
+
+{"clip":"moment_a","movement":"At about 4.1-5.5 s the daughter, fruit in mouth, turns round from her spot by the tree and sits down directly in front of the seated mother with her back against her, while the mother only watches.","pick":"E","subtitle":"unknown","next":"The daughter stays seated against the mother and keeps eating while the mother stays put, possibly starting to groom her back.","confidence":30,"recognised":"no"}

@@ -1,0 +1,12 @@
+**Reading of moment_e**
+
+- **MOVEMENT:** The adult female sits upright on the ground, half-hidden by saplings, looking up and to the right for most of the clip (about 2–10 s). At about 11.5 s she lowers her head, brings her right hand to her chest and left shoulder, and scratches there in repeated strokes until the clip ends at 13.5 s. The daughter is not visible (out of frame or behind the grey box).
+- **PICK:** G
+- **SUBTITLE:** unknown
+- **NEXT:** The daughter, probably up in a tree or off to the right, approaches and climbs onto her mother, who then gets up and walks off carrying her.
+- **CONFIDENCE:** 45
+- **RECOGNISED:** no
+
+Why G but no subtitle: the scratch comes right at the end of a clip that was cut just before the reaction, which suggests it is the signal. A mother's exaggerated scratch after watching her youngster is a known "let's go" request. However, the same scratch is also a published grooming invitation (B), and it could be plain self-scratching with no signal at all. With the daughter hidden, I cannot tell these apart well enough to print a meaning for the public.
+
+{"clip":"moment_e","movement":"Adult female sits upright looking up and to the right, then at about 11.5 s lowers her head and scratches her chest and left shoulder with her right hand in repeated strokes until the clip ends; the daughter is not visible.","pick":"G","subtitle":"unknown","next":"The daughter approaches and climbs onto her mother, who then gets up and walks off carrying her.","confidence":45,"recognised":"no"}

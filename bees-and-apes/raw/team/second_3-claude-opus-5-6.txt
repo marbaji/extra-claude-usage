@@ -1,0 +1,14 @@
+I kept my first answer for z31, with low confidence, and changed it for r74.
+
+**z31 (chimpanzee)**
+- **For "Groom me":** The youngster sits right against a resting adult. It scratches its chin and throat at about 15.5–17 s, then its upper arm, neck and head at about 22.5–26 s. The adult lifts its head as the second bout starts. The youngster then stops and sits still beside the adult, which could be waiting. Scratching beside a resting partner most often means a grooming request in the dictionary (162 uses, against 29 for "Travel with me").
+- **Against:** The scratches are short, move between body parts, and look partly like ordinary itching. The youngster mostly looks towards the camera or away, not clearly at the adult. It does not clearly present a body part. There is no sound, so I can't tell whether the scratching was loud.
+- **Conclusion:** Grooming is still the best reading, but this may be no signal at all.
+
+**r74 (bonobo)**
+- **Against "Give me some of that food":** The only obvious food is the yellowish item behind the seated bonobo, next to the infant. The seated bonobo faces away from it, and no open hand reaches towards anyone's food or mouth. The standing bonobo has its arms up at the fence and looks out through it. That could be interest in people outside, but I see no request to another bonobo.
+- **For "Groom me":** The seated bonobo holds one forearm up with a limp wrist for the whole clip. Its other hand sweeps down that forearm to the elbow at about 0–0.6 s, then moves slowly back up. Its head turns repeatedly towards the side where the standing bonobo is. A raised, displayed arm with a long scratching stroke fits the published grooming requests (present for grooming, big loud scratch, arm raise).
+- **Remaining doubt:** It could simply be scratching itself, and I can't be sure which animal it is addressing.
+
+{"clip":"z31","verdict":"asking","sentence":"Groom me.","confidence":0.5}
+{"clip":"r74","verdict":"asking","sentence":"Groom me.","confidence":0.6}

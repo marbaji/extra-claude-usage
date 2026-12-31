@@ -1,0 +1,11 @@
+**s39:** Two bonobos walk towards each other across the grass. The larger one on the left has a pale swelling. The smaller one comes from the log on the right, slows at about 4.5–5 s, and turns so its back and side face the other. It then stands still while the larger one keeps walking in. The animals are very small in the picture, and I see no clear gesture such as a raised arm, a reach or an exaggerated posture. This looks like an ordinary approach. If the turn is a signal, presenting the body for grooming is my best guess, but only a weak one.
+
+**s67:** The bonobo sitting on the left holds the right one's hind leg with both hands for the whole clip. It leans back and pulls repeatedly, while the right one stands on its other limbs, facing away and straining forward. This fits "Grab-pull" clearly. The meaning is less certain:
+- **Move closer:** I chose this because the puller stays seated and draws the other towards itself.
+- **Follow me:** this is the most common published meaning, but the puller shows no sign of leaving.
+- **Play:** the relaxed, repeated tugging could also be play, which the PART 1 list does not offer.
+
+I do not recognise either recording.
+
+{"clip":"s39","movement":"The smaller one on the right walks from the log towards the larger one on the left, slows and turns its back and side to it at about 4.5-5 s, then stands still while the other keeps approaching; no clear gesture is visible.","signal":"no","gesture":"Present (grooming)","meaning":"Initiate grooming","confidence":15,"recognised":"no"}
+{"clip":"s67","movement":"The one on the left, sitting, holds the hind leg of the standing one on the right with both hands and leans back, pulling it repeatedly towards itself throughout the clip (0-14.5 s).","signal":"yes","gesture":"Grab-pull","meaning":"Move closer","confidence":35,"recognised":"no"}

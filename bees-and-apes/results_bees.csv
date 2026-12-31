@@ -1,0 +1,33 @@
+stage,piece,run,model,said,truth,miss,real_field_bearing,subtitle,confidence,mirrored,note
+bees_tuning,piece_a,1,astra,284,278,6,,food this way,0.97,0,
+bees_tuning,piece_b,1,astra,321,323,2,,food this way,0.94,1,
+bees_feeder,rec_b,1,astra,322,308,-14,76.0,food this way,0.96,1,
+bees_feeder,rec_b,1,claude-opus-5-6,320,308,-12,78.0,food this way,0.9,1,
+bees_feeder,rec_b,2,astra,327,308,-19,71.0,food this way,0.94,1,
+bees_feeder,rec_k,1,astra,133,145,-12,78.3,food this way,0.96,0,
+bees_feeder,rec_k,1,claude-opus-5-6,129,145,-16,74.3,food this way,0.9,0,
+bees_feeder,rec_k,2,astra,130,145,-15,75.3,food this way,0.96,0,
+bees_feeder,rec_m,1,astra,187,198,-11,79.1,food this way,0.95,0,
+bees_feeder,rec_m,1,claude-opus-5-6,187,198,-11,79.1,food this way,0.9,0,
+bees_feeder,rec_m,2,astra,183,198,-15,75.1,food this way,0.95,0,
+bees_feeder,rec_t,1,astra,268,252,-16,74.0,food this way,0.95,1,
+bees_feeder,rec_t,1,claude-opus-5-6,266,252,-14,76.0,food this way,0.93,1,
+bees_feeder,rec_t,2,astra,265.5,252,-13.5,76.5,food this way,0.96,1,
+bees_feeder,rec_v,1,astra,280,,,,food this way,0.94,0,"frames shuffled inside each 10 seconds: bees visible, dances unreadable"
+bees_feeder,rec_v,1,claude-opus-5-6,277,,,,food this way,0.85,0,"frames shuffled inside each 10 seconds: bees visible, dances unreadable"
+bees_feeder,rec_v,2,astra,279,,,,food this way,0.92,0,"frames shuffled inside each 10 seconds: bees visible, dances unreadable"
+bees_feeder,rec_x,1,astra,10,22,-12,77.9,food this way,0.96,0,
+bees_feeder,rec_x,1,claude-opus-5-6,12,22,-10,79.9,food this way,0.9,0,
+bees_feeder,rec_x,2,astra,19,22,-3,86.9,food this way,0.97,0,
+bees_hand_reading,yard_ba,1,astra,317,317,0,,food this way,0.95,0,
+bees_hand_reading,yard_bi,1,astra,82,76,6,,food this way,0.78,0,
+bees_hand_reading,yard_bo,1,astra,0,,,,unknown,0,0,dance stretch held to 3 pictures a second
+bees_hand_reading,yard_cu,1,astra,165,180,-15,,food this way,0.89,0,
+bees_hand_reading,yard_da,1,astra,185,,,,food this way,0.65,0,scientists marked no dance here
+bees_hand_reading,yard_de,1,astra,152,154,2,,food this way,0.93,1,
+bees_hand_reading,yard_du,1,astra,89,98,-9,,food this way,0.93,0,
+bees_hand_reading,yard_fa,1,astra,103,113,-10,,food this way,0.94,0,
+bees_hand_reading,yard_fo,1,astra,214,213,-1,,food this way,0.92,1,
+bees_hand_reading,yard_ha,1,astra,286,288,2,,food this way,0.96,1,
+bees_hand_reading,yard_he,1,astra,167,162,-5,,food this way,0.93,1,
+bees_hand_reading,yard_ho,1,astra,192,187,5,,food this way,0.96,0,

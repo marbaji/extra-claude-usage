@@ -1,0 +1,18 @@
+In z31, the youngster repeatedly scratches itself, but I can’t establish whether it is requesting grooming. In r74, the raised hands grip the fence, and the seated bonobo appears occupied with its own forearm. Neither clearly directs a food request toward another animal.
+
+{"claim":"z31-2","seen":"yes"}
+{"claim":"z31-3","seen":"yes"}
+{"claim":"z31-5","seen":"yes"}
+{"claim":"z31-6","seen":"yes"}
+{"claim":"z31-7","seen":"yes"}
+{"claim":"z31-8","seen":"yes"}
+{"claim":"r74-1","seen":"yes"}
+{"claim":"r74-2","seen":"yes"}
+{"claim":"r74-3","seen":"yes"}
+{"claim":"r74-4","seen":"yes"}
+{"claim":"r74-5","seen":"yes"}
+{"claim":"r74-6","seen":"yes"}
+{"claim":"r74-7","seen":"yes"}
+{"claim":"r74-8","seen":"yes"}
+{"clip":"z31","verdict":"can't tell","sentence":"","confidence":75}
+{"clip":"r74","verdict":"no signal","sentence":"","confidence":90}

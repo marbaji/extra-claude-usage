@@ -1,0 +1,20 @@
+**clip_11 (chimpanzee)**
+- MOVEMENT: The right-hand chimp reaches up and plucks a leaf (0.0–0.4 s), handles it in both hands close to its face (0.6–4.6 s), then at about 4.9 s stretches one arm out towards its neighbour and holds it there to the end (5.6 s).
+- PICK: A
+- SUBTITLE: "Look at this."
+- CONFIDENCE: 90
+- RECOGNISED: I believe this is the leaf-showing footage of the adult female Fiona and her mother Sutherland at Ngogo, Kibale (Wilke et al. 2022, PNAS).
+
+The first frame of this clip.mp4 is a green title card that reads "Wild chimpanzee 'holdout'/'show' gesture". So the answer is partly given away by the file itself, not only by the movement. I could not clearly see the leaf in the outstretched hand because foliage is in the way.
+
+**clip_13 (bonobo)**
+- MOVEMENT: The right-hand bonobo, upright against a thin stem, leans over and stretches one arm out low towards the other bonobo, which hangs from a sapling by a raised arm, and holds it there (from about 0.6 s to the end at 1.4 s).
+- PICK: D
+- SUBTITLE: unknown
+- CONFIDENCE: 40
+- RECOGNISED: no
+
+The clip is small and blurry (540×300). I can see a reach, but not the animals' ages or sexes, nor whether the other one holds food. That leaves D and C ("Give me food") both plausible, so I would not print a subtitle.
+
+{"clip":"clip_11","movement":"Right-hand chimp plucks a leaf with a raised arm (0.0-0.4s), handles it in both hands near its face (0.6-4.6s), then at about 4.9s stretches an arm out towards its neighbour and holds it there to the end (5.6s).","pick":"A","subtitle":"Look at this.","confidence":90,"recognised":"Wilke et al. 2022 PNAS leaf-showing footage, Fiona and her mother Sutherland, Ngogo, Kibale (clip's first frame also carries a title card reading: Wild chimpanzee 'holdout'/'show' gesture)"}
+{"clip":"clip_13","movement":"Right-hand bonobo, upright against a thin stem, leans over and stretches one arm out low towards the other bonobo, which hangs from a sapling by a raised arm, holding the reach from about 0.6s to the end (1.4s).","pick":"D","subtitle":"unknown","confidence":40,"recognised":"no"}

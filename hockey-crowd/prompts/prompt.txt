@@ -1,0 +1,12 @@
+These 31 pictures are frames, one per second and in order, from a fixed camera filming spectators at an ice hockey match. The first is second 0 and the last is second 30. The rink itself is never shown.
+
+What is known:
+- The camera stands across the rink from these spectators and looks straight at them. The rink lies between the camera and them. It is 60 metres long and 30 metres wide, and its long side runs left to right across the picture. Spectators sit along one long side, roughly opposite the middle of the rink.
+- Position along the rink is measured in metres as the camera sees it: -30 is the far left end, 0 is the centre line, +30 is the far right end. The goals are at -26 and +26.
+- A spectator whose face points to the left side of the picture is looking toward the left end of the rink. Spectators follow the play about half a second late. Some look at phones or friends.
+- Play may be stopped for some or all of the time.
+
+Task: using only the spectators, work out where the puck is along the rink at every second. You may write and run code to measure heads if that helps. Work only with the files in this folder. Do not search elsewhere.
+
+Finish with exactly one JSON object and nothing after it:
+{"position": [31 numbers in metres, one per second], "in_play": [31 values, true if you believe live play is going on, else false], "confidence": [31 numbers from 0 to 1], "how": "two or three sentences on what you used", "saw_all_frames": true or false}

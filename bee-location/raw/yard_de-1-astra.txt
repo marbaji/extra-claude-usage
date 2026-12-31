@@ -1,0 +1,7 @@
+The food is approximately **3.3 km northeast of the hive, at compass bearing 038°**.
+
+I measured 15 repeated shaking runs, averaging 4.132 seconds. Forward movement and sideways oscillation independently indicated a comb angle of approximately 263°. The strongest oscillations were around 12 Hz, slightly slower than expected.
+
+Using your calibration, the distance is \(860(4.132-0.29)\approx3,304\) metres. Individual run timings are saved in `waggle_runs.csv`.
+
+{"bearing":38,"distance_m":3304,"distance_low":2900,"distance_high":3700,"mean_shaking_s":4.132,"runs_used":15,"comb_angle":263,"pin":"food here","confidence":0.85,"how":"I tracked repeated oscillating bees, verified shaking boundaries on enlarged frames, resolved direction from forward travel and lateral motion, and applied the supplied calibration."}

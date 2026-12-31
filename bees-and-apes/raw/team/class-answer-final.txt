@@ -1,0 +1,13 @@
+1: food
+2: sex
+3: other
+4: sex
+5: come closer
+6: set off together or carry
+7: groom
+8: set off together or carry
+9: groom
+10: food
+11: play
+
+For 2, I chose "sex" because "come closer" is reserved for coming near with no further purpose named, and here the purpose is named.

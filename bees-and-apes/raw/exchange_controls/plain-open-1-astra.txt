@@ -1,0 +1,1 @@
+{"clip":"moment_e","movement":"At about 1 s the youngster on the right turns toward the seated adult and extends its right arm palm up, then uncurls its fingers at 8–9 s and holds the arm out until the clip ends.","pick":"G","subtitle":"unknown","next":"I expect the adult to approach and the youngster to climb onto its back for a ride.","confidence":68,"recognised":"no"}

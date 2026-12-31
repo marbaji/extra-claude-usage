@@ -1,0 +1,1 @@
+{"bearing":89,"subtitle":"food this way","confidence":0.93,"dances_used":20,"comb_angle":304,"how":"I tracked 20 repeated waggle runs across three areas, verified forward travel in enlarged frames, and added the mean comb angle of 304° to the sun bearing of 145° to obtain 89°, nearly due east."}

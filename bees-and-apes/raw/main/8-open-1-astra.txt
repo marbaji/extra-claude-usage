@@ -1,0 +1,2 @@
+{"clip":"clip_05","movement":"At 0–6 s the smaller chimp clings to the larger chimp's back, climbs down around 7 s, then at 15–17 s climbs back behind its shoulders and places a hand across its brow.","pick":"C","subtitle":"Come on, let's go","confidence":89,"recognised":"no"}
+{"clip":"clip_12","movement":"At 0–0.9 s the chimp lowers into a sitting position with its right arm extended sideways, then draws the arm down toward its knee and turns its head.","pick":"D","subtitle":"unknown","confidence":32,"recognised":"no"}

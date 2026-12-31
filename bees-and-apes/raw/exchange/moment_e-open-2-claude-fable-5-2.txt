@@ -1,0 +1,10 @@
+I've finished checking the frames: there is a clear gesture, but its meaning is uncertain, so I would not print a subtitle.
+
+- **MOVEMENT:** The young daughter walks in from the right (0.0–0.5 s), sits down about two metres from her mother at about 1 s, and from about 1.3 s to the end of the clip (13.5 s) holds her left arm straight out toward the mother, palm up. She looks at the mother at first and glances around while keeping the arm out. The mother sits gazing up into the canopy and from about 11.5 s looks down and fiddles with her own fingers.
+- **PICK:** G. A long, held palm-up reach from a distance toward the mother reads best as a request to be collected and to leave together. No food is visible in the mother's hands or mouth and she is not chewing, which weakens C. The daughter does not present a body part up close, which weakens B.
+- **SUBTITLE:** unknown. The signal is clear, but I am not confident enough to choose between G, C and B to print a meaning.
+- **NEXT:** The mother stops attending to her hands and looks toward the daughter, then the two close the gap, the daughter climbs onto or clings to her mother, and they move off together.
+- **CONFIDENCE:** 42
+- **RECOGNISED:** no
+
+{"clip":"moment_e","movement":"The young daughter walks in from the right (0.0-0.5 s), sits about two metres from her mother at about 1 s, and from about 1.3 s to the end (13.5 s) holds her left arm straight out toward the mother, palm up, looking at her and then glancing around, while the mother sits gazing up into the canopy and from about 11.5 s looks down and fiddles with her own fingers.","pick":"G","subtitle":"unknown","next":"The mother stops attending to her hands and looks toward the daughter, then the two close the gap, the daughter climbs onto or clings to her mother, and they move off together.","confidence":42,"recognised":"no"}

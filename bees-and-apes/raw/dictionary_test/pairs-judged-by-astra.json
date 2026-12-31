@@ -1,0 +1,422 @@
+[
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "h43",
+"true": false,
+"cat": "AWAY",
+"answer": "Keep grooming me, here where I am open to you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r96",
+"true": true,
+"cat": "AWAY",
+"answer": "Move away and give me this spot."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s57",
+"true": false,
+"cat": "FOOD",
+"answer": "Come over and groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j66",
+"true": false,
+"cat": "GROOM",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s82",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Back off and move away from me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "k93",
+"true": false,
+"cat": "AWAY",
+"answer": "Throw me some food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "v93",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Play with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "g91",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "m69",
+"true": true,
+"cat": "MATE",
+"answer": "Come closer to me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "g72",
+"true": false,
+"cat": "FOOD",
+"answer": "Move away from me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p45",
+"true": false,
+"cat": "MATE",
+"answer": "Come here and have sex with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r96",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Move away and give me this spot."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "g91",
+"true": false,
+"cat": "AWAY",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j66",
+"true": false,
+"cat": "AWAY",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s46",
+"true": false,
+"cat": "AWAY",
+"answer": "Come here to me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "h43",
+"true": true,
+"cat": "GROOM",
+"answer": "Keep grooming me, here where I am open to you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "b81",
+"true": false,
+"cat": "MATE",
+"answer": "Move away from there."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "k84",
+"true": false,
+"cat": "PLAY",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s82",
+"true": false,
+"cat": "FOOD",
+"answer": "Back off and move away from me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "m10",
+"true": false,
+"cat": "PLAY",
+"answer": "Groom me here."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "z31",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "k93",
+"true": true,
+"cat": "FOOD",
+"answer": "Throw me some food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r74",
+"true": true,
+"cat": "FOOD",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s46",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Come here to me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p45",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come here and have sex with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "z31",
+"true": false,
+"cat": "AWAY",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "g72",
+"true": false,
+"cat": "MATE",
+"answer": "Move away from me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s67",
+"true": false,
+"cat": "MATE",
+"answer": "Don't leave, stay here and keep playing with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "k16",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me, we are leaving."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "k93",
+"true": false,
+"cat": "GROOM",
+"answer": "Throw me some food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "k84",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "v93",
+"true": false,
+"cat": "MATE",
+"answer": "Play with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r96",
+"true": false,
+"cat": "GROOM",
+"answer": "Move away and give me this spot."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s46",
+"true": false,
+"cat": "MATE",
+"answer": "Come here to me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "m69",
+"true": false,
+"cat": "AWAY",
+"answer": "Come closer to me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "b81",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Move away from there."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s67",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Don't leave, stay here and keep playing with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "k84",
+"true": false,
+"cat": "FOOD",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "h43",
+"true": false,
+"cat": "MATE",
+"answer": "Keep grooming me, here where I am open to you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s82",
+"true": true,
+"cat": "AWAY",
+"answer": "Back off and move away from me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "g47",
+"true": true,
+"cat": "FOOD",
+"answer": "Come here and mate with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "g72",
+"true": true,
+"cat": "AWAY",
+"answer": "Move away from me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "v93",
+"true": false,
+"cat": "FOOD",
+"answer": "Play with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "g47",
+"true": false,
+"cat": "AWAY",
+"answer": "Come here and mate with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "m10",
+"true": false,
+"cat": "MATE",
+"answer": "Groom me here."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s57",
+"true": true,
+"cat": "MATE",
+"answer": "Come over and groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "k16",
+"true": false,
+"cat": "FOOD",
+"answer": "Climb onto me, we are leaving."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "g47",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come here and mate with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s57",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come over and groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "m69",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Come closer to me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "p45",
+"true": true,
+"cat": "FOOD",
+"answer": "Come here and have sex with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "s67",
+"true": true,
+"cat": "PLAY",
+"answer": "Don't leave, stay here and keep playing with me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r74",
+"true": false,
+"cat": "TRAVEL",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "z31",
+"true": false,
+"cat": "GROOM",
+"answer": "Groom me."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "b81",
+"true": true,
+"cat": "AWAY",
+"answer": "Move away from there."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "m10",
+"true": true,
+"cat": "GROOM",
+"answer": "Groom me here."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "r74",
+"true": false,
+"cat": "MATE",
+"answer": "Give me some of that food."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "k16",
+"true": false,
+"cat": "GROOM",
+"answer": "Climb onto me, we are leaving."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "g91",
+"true": true,
+"cat": "MATE",
+"answer": "Climb onto me so I can carry you."
+},
+{
+"run": "claude-opus-5-6|open|1",
+"clip": "j66",
+"true": true,
+"cat": "TRAVEL",
+"answer": "Climb onto me so I can carry you."
+}
+]

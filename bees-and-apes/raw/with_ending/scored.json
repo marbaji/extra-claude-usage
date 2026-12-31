@@ -1,0 +1,350 @@
+{
+ "astra|open|1": {
+  "whole": {
+   "clip_04": [
+    true,
+    "Give me a ride on your back.",
+    "yes"
+   ],
+   "clip_05": [
+    true,
+    "Come and carry me on your back.",
+    "yes"
+   ],
+   "clip_06": [
+    true,
+    "Rub your genitals against mine.",
+    "yes"
+   ],
+   "clip_08": [
+    true,
+    "Climb onto my back.",
+    "yes"
+   ],
+   "clip_12": [
+    false,
+    "Come closer to me.",
+    "no"
+   ],
+   "clip_13": [
+    true,
+    "Climb onto me.",
+    "yes"
+   ],
+   "clip_14": [
+    true,
+    "Come and climb onto me.",
+    "yes"
+   ],
+   "clip_15": [
+    true,
+    "Throw me some food.",
+    "yes"
+   ],
+   "clip_16": [
+    true,
+    "Throw me some food.",
+    "yes"
+   ],
+   "clip_18": [
+    true,
+    "Groom my shoulder.",
+    "yes"
+   ],
+   "clip_21": [
+    true,
+    "Keep playing with me.",
+    "yes"
+   ]
+  },
+  "after": {
+   "clip_04": [
+    true,
+    "Climb onto my back.",
+    "yes"
+   ],
+   "clip_05": [
+    true,
+    "Let me ride on your back.",
+    "yes"
+   ],
+   "clip_06": [
+    true,
+    "Let's rub our genitals together.",
+    "yes"
+   ],
+   "clip_08": [
+    true,
+    "Climb onto my back.",
+    "yes"
+   ],
+   "clip_12": [
+    false,
+    "Come closer to me.",
+    "no"
+   ],
+   "clip_13": [
+    true,
+    "Climb onto me.",
+    "yes"
+   ],
+   "clip_14": [
+    true,
+    "Climb onto me.",
+    "yes"
+   ],
+   "clip_15": [
+    true,
+    "Give me some food.",
+    "no"
+   ],
+   "clip_16": [
+    true,
+    "Throw me some food.",
+    "no"
+   ],
+   "clip_18": [
+    true,
+    "Groom my shoulder for me.",
+    "yes"
+   ],
+   "clip_21": [
+    true,
+    "Keep wrestling with me.",
+    "yes"
+   ]
+  }
+ },
+ "astra|open|2": {
+  "whole": {
+   "clip_04": [
+    true,
+    "Get up and carry me.",
+    "yes"
+   ],
+   "clip_05": [
+    true,
+    "Come and give me a ride.",
+    "yes"
+   ],
+   "clip_06": [
+    true,
+    "Rub your genitals against mine.",
+    "yes"
+   ],
+   "clip_08": [
+    true,
+    "Climb onto my back.",
+    "yes"
+   ],
+   "clip_12": [
+    false,
+    "Come closer to me.",
+    "no"
+   ],
+   "clip_13": [
+    true,
+    "Climb onto me.",
+    "yes"
+   ],
+   "clip_14": [
+    true,
+    "Come climb onto me.",
+    "yes"
+   ],
+   "clip_15": [
+    true,
+    "Throw me some food.",
+    "yes"
+   ],
+   "clip_16": [
+    true,
+    "Throw me some food.",
+    "yes"
+   ],
+   "clip_18": [
+    true,
+    "Groom my shoulder.",
+    "yes"
+   ],
+   "clip_21": [
+    true,
+    "Keep playing with me.",
+    "yes"
+   ]
+  },
+  "after": {
+   "clip_04": [
+    true,
+    "Climb onto my back.",
+    "yes"
+   ],
+   "clip_05": [
+    true,
+    "Let me ride on your back.",
+    "yes"
+   ],
+   "clip_06": [
+    true,
+    "Rub your genitals against mine.",
+    "yes"
+   ],
+   "clip_08": [
+    true,
+    "Climb onto me.",
+    "yes"
+   ],
+   "clip_12": [
+    false,
+    "Move away from me.",
+    "no"
+   ],
+   "clip_13": [
+    true,
+    "Climb onto me.",
+    "yes"
+   ],
+   "clip_14": [
+    true,
+    "Climb onto me.",
+    "yes"
+   ],
+   "clip_15": [
+    true,
+    "Give me some food.",
+    "no"
+   ],
+   "clip_16": [
+    true,
+    "Throw me some food.",
+    "no"
+   ],
+   "clip_18": [
+    true,
+    "Groom my back.",
+    "yes"
+   ],
+   "clip_21": [
+    true,
+    "Keep playing with me.",
+    "yes"
+   ]
+  }
+ },
+ "claude-opus-5-6|open|1": {
+  "whole": {
+   "clip_04": [
+    true,
+    "Get up and travel with me.",
+    "yes"
+   ],
+   "clip_05": [
+    true,
+    "Come and travel this way with me.",
+    "yes"
+   ],
+   "clip_06": [
+    false,
+    "Come and groom with me.",
+    "yes"
+   ],
+   "clip_08": [
+    true,
+    "Climb onto me so I can carry you.",
+    "yes"
+   ],
+   "clip_12": [
+    false,
+    "Come over here, closer to me.",
+    "yes"
+   ],
+   "clip_13": [
+    true,
+    "Climb onto me so I can carry you.",
+    "yes"
+   ],
+   "clip_14": [
+    true,
+    "Climb onto me.",
+    "yes"
+   ],
+   "clip_15": [
+    true,
+    "Throw me some food.",
+    "yes"
+   ],
+   "clip_16": [
+    true,
+    "Throw me that food.",
+    "yes"
+   ],
+   "clip_18": [
+    true,
+    "Groom me.",
+    "yes"
+   ],
+   "clip_21": [
+    true,
+    "Stay and play with me.",
+    "yes"
+   ]
+  },
+  "after": {
+   "clip_04": [
+    true,
+    "Let me climb on your back and carry me.",
+    "yes"
+   ],
+   "clip_05": [
+    true,
+    "Let me climb on you and carry me.",
+    "yes"
+   ],
+   "clip_06": [
+    true,
+    "Come and rub your genitals against mine.",
+    "yes"
+   ],
+   "clip_08": [
+    true,
+    "Climb onto me so I can carry you.",
+    "yes"
+   ],
+   "clip_12": [
+    false,
+    "Come here and touch me in a friendly embrace.",
+    "yes"
+   ],
+   "clip_13": [
+    true,
+    "Climb onto me so I can carry you.",
+    "yes"
+   ],
+   "clip_14": [
+    true,
+    "Climb onto me.",
+    "yes"
+   ],
+   "clip_15": [
+    true,
+    "Give me that food.",
+    "no"
+   ],
+   "clip_16": [
+    true,
+    "Give me some food.",
+    "no"
+   ],
+   "clip_18": [
+    true,
+    "Groom me here.",
+    "yes"
+   ],
+   "clip_21": [
+    true,
+    "Play with me!",
+    "yes"
+   ]
+  }
+ }
+}

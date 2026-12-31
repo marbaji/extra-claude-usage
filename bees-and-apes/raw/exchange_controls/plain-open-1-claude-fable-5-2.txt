@@ -1,0 +1,18 @@
+**What I see**
+
+- **0.0–1.2 s:** A young chimpanzee walks in from the right and sits down about three metres from a seated adult on the left.
+- **1.3–13.5 s:** The youngster stretches its left arm out straight toward the adult, hand open and palm up, and holds it there for the rest of the clip (about 12 s). It glances between the adult and its surroundings while holding the pose.
+- **Adult:** It sits, looks up and around, and does not approach. From about 11.8 s it lowers its head and brings a hand, fingers spread, up in front of its mouth. I cannot make out a food item in the hand.
+
+**Reading**
+
+A held, open, palm-up arm extended toward another animal is a clear signal, not just sitting or resting. This is the classic begging reach, and the adult's hand-to-mouth movement at the end fits it handling something edible. The main alternatives are a reach asking to be picked up and carried (G) or to be groomed (B); the youngster sitting down and waiting at a distance makes G less likely.
+
+- **MOVEMENT:** From 1.3 s to the end, the young chimpanzee on the right, having just sat down, holds its left arm fully extended toward the seated adult with the open hand palm up.
+- **PICK:** C
+- **SUBTITLE:** "Give me food."
+- **NEXT:** The youngster keeps the hand out or shuffles closer to the adult's hands and mouth, while the adult stays seated and either carries on with what it has or lets the youngster take a scrap.
+- **CONFIDENCE:** 55
+- **RECOGNISED:** no
+
+{"clip":"moment_e","movement":"From 1.3 s to the end of the clip, the young chimpanzee on the right, having just walked in and sat down, holds its left arm fully extended toward the seated adult on the left with the open hand palm up.","pick":"C","subtitle":"Give me food.","next":"The youngster keeps the hand out or shuffles closer to the adult's hands and mouth, while the adult stays seated and either carries on with what it has or lets the youngster take a scrap.","confidence":55,"recognised":"no"}

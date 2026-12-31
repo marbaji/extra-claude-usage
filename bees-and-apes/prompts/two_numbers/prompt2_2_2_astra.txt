@@ -1,0 +1,68 @@
+You are working out what an ape's gesture meant from what happened next. A gesture's meaning is the change in the other animal's behaviour that satisfied the signaller.
+
+In the current folder there is one subfolder per recording: j32, r72, w18. Each holds clip.mp4 (sound removed), still frames named by their time in the clip, and sheet.jpg, an overview of the frames in order. Look at sheet.jpg first, then open the frames that matter at full size. You may use Python (python3, with Pillow and numpy) and ffmpeg (ffmpeg) to crop, enlarge, or pull more frames. Work only in the current folder. Do not search the web.
+
+Each recording starts just AFTER a gesture. The gesture was described and named by someone who did not see this part, and may be wrong. For each recording, watch what happens and pick the ONE published meaning from its list that fits what happens, copied exactly, or: none of these. You may not use a meaning that is not on that recording's list.
+
+j32 (bonobo)
+The gesture, seen just before this recording starts: At 0.0–4.3 s, the bonobo on the right stands upright with its legs apart and both arms overhead, adjusting its grip on the fence.
+Published name of the gesture: Bipedal stance
+Meanings published for it: Climb on - you; Contact; Sexual attention - GG rub; Sexual attention - copulation
+
+r72 (chimpanzee)
+The gesture, seen just before this recording starts: At 5.6–7.0 s, the seated chimpanzee with its back to the camera turns and lowers its head and shoulder towards the chimpanzee on the left.
+Published name of the gesture: Present (grooming)
+Meanings published for it: Groom
+
+w18 (chimpanzee)
+The gesture, seen just before this recording starts: At 15.5–16.8 s and again at 22.3–25.7 s, the youngster on the left repeatedly scratches its own neck, chest and head beside the reclining adult.
+Published name of the gesture: Big Loud Scratch
+Meanings published for it: Climb on - me; Follow; Groom; Travel with me
+
+For reference, the scientists' definitions of goals (names may differ slightly; only the lists above may be used as answers):
+PART 4. GOALS, FULL DEFINITIONS [3]
+- Give me (signaller) object/food: Object/food is exchanged from the recipient to the signaller but it is unclear who takes the active role in the exchange
+- Give me (signaller) object/food: passive sharing: The signaller permits the receipient to access the food, but does not take any overt action to share it. For example they allow the recipient to approach and pick up food in their hands or mouth, but also food that is near them but within reach. Includes 'tolerated pilfering'.
+- Give me (signaller) object/food: active sharing: The signaller makes an active action to share food with the recipient, for example putting the food in their hands, passing the food to them, extending it towards them so that they can more easily take it, moving in order to drop it where the recipient can access it.
+- Give me (signaller) object/food: nurse: Recipient allows signaller to nurse after the signaller gesture toward recipient
+- Take object/food: Object/food is exchanged from the signaller to the recipient but it is unclear who takes the active role in the exchange
+- Take object/food: nurse from me (signaller): Recipient nurses from signaller, after the signaller gesture toward recipient
+- Affiliation direction/ body contact unclear: Affiliation but whether or not body contact occurs is unclear (initiation of affiliation behaviour can be by signaller or recipient)
+- Affiliate with contact: Affiliation with body contact (initiation of affiliation behaviour can be by signaller or recipient). Note that body contact that includes touching of genitals should be coded as socio-sexual.
+- Affiliate without contact: Affiliation without body contact (initiation of affiliation behaviour can be by signaller or recipient)
+- Affiliation: rest in contact: Signaller and recipient rest while making physical contact after a gesture(s)
+- Attend to me (signaller): Attend to me: Signaller requests that the recipient change their behaviour in order to visually monitor the behaviour of the signaller. Note that this is rarely ever an end goal for non-human apes, but could be used if there was a gesture with a theoretical 'attention getter' only function
+- Direct (your) attention: Normally used during social interactions (e.g. grooming, nursing) the recipient changes the location of this behaviur by focusing their attention on a different body part (e.g. grooms new body part, nurse from the other breast). The recipient must be actively engaged in the social behaviour before the signaller gestures and the recipient reacts by directing the same behaviour somewhere else.
+- Move (yourself) into a different position: Signaller is usually actively engaged in a social behaviour with the recipient (e.g. sgn grooms rcp/ sgn nurses from rcp). The signaller gestures for the recipient to change their position so that the signaller can continue their behaviour in a different location (i.e. groom the recipient at a different spot, nurse from the other nipple).
+- Climb on me (signaller): Recipient moves (climbs) onto the signaller, usually infant climbs onto mother or another individual
+- Climb on you (recipient): Recipient allows signaller to climb onto them, usually infant is the signaller and they climb onto mother or other individual
+- Follow me (signaller): Signaller requests that the recipient follow them in order to perform another activity in another location, for example move over here to groom, have sex, etc. Note that 1) the signaller must gesture before moving to the new area where the behaviour happens. 2) the signaller must be satisfied (ie. no more response waiting) by the 'following', if they continue to wait until - for example - grooming starts then the outcome that satisfies them would be grooming (not following). Note that this is not about 'travelling together' over longer distances, and also that 'Follow me' as a goal will often not be coded because the final behaviour is often something else (so it gets 'lost', but can be checked for later in combinations).
+- Grooming: Recipient and signaller start grooming together but unclear if the goal was to groom or be groomed. Note that if grooming is ongoing and a gestural request occurs consider whether or not this is a new grooming request, or a request to Direct (grooming) Attention to a new location.
+- Groom me (signaller): Recipient starts grooming the signaller
+- Groom you (recipient): Recipient allows signaller to start grooming them
+- Sexual attention: Behaviour linked to reproductive sexual activities (copulation, inspection, etc.). Note that this can be challenging to differentiate from affiliative and socio-sexual behaviour across some species (eg gorillas). In chimpanzees and bonobos sexual attention = penetration when female is in swelling, inspection (sniffing, tasting, poking) of female genitals at any stage by a male individual who is older than an infant. Gorillas: sexual attention = silverback plus mature female. In this generic goal the direction of subsequent behaviour is unclear. If there is a clear request to direct the behaviour to the signaller, or to the recipient considered the directional goals.
+- Sexual attention to me (signaller): Sexual attention to me (signaller)
+- Sexual attention to you (recipient): Sexual attention to you (recipient)
+- Move away: Receipient typically stops current behaviour and increases physical distance between themselves and signalller. Move away will typically be used when the signaller is stationary. Move away must include more than leaning away and more than 2-steps back (otherwise see: Stop that). For Bhv_Chg then code it as when it is clear that they started to move away (i.e. they have moved past 2 steps away). Note that Stop that is the broader category if in doubt. [Mtn Gorillas - as a highly tactile species moving a shorter distance away carries more weight than in Pan, so allowed to take less than 2-steps away if they clearly disengage with signaller].
+- Move closer: Physical distance between signaller and recipient decreases, normally because recipient moves closer.
+- Play - start: Play-start: Signaller is resting, engage in a non-play activity, or playing with a different individual and gestures to recipient to initiate play. Signaller may have been playing a short while before with the recipient but they must have changed their activity to another one (feeding, clearly resting without waiting etc.), if not consider Play-continue.
+- Play - continue: Signaller has been playing with recipient, but play was interupted by a third party, or there was a short break in which they continue to monitor each other. Signaller gestures in order to resume the play.
+- Play - change: Signaller gestures to recipient and the play-type changes, typically from contact (eg wrestle) to non-contact (eg. chase) or vice-versa.
+- Play - change: contact to chase
+- Play - change: chase to contact
+- Travel together (generic): Signaller gestures to another individual in the party, and response waits or checks back to recipient. Both travel in the same direction and within sight.
+- Travel with me (signaller): Signaller gestures to another individual in the party, and response waits or checks back to recipient until the recipient travels in the same direction as them and within sight of them. If signaller is already travelling, need evidence that they wait for recipient to also travel with them. If recipient is already travelling, need evidence that they changed their travel to move with the signaller (e.g. direction). Note - if there's no evidence that the signaller waits for the recipient or monitors them then this could not be coded as the goal. The goal would be unknown.
+- Travel with you (recipient): Rare. Signaller gestures to another individual in the party, and response waits or checks back to recipient until the recipient pauses to allow recipient to travel in the same direction as them and within sight of them. Note - if there's no evidence that the signaller waits for the recipient or monitors them then this could not be coded as the goal. The goal would be unknown.
+- Stay as you (recipient) are: Essentially there is no change in the recipient's behaviour but the signaller behaves as if they are satisfied with this outcome. This is a difficult one because it's a 'goal' with no visible change in behaviour. So rather than be dependent on the recipient, look to what the signaller does - do they seem satisfied (no persistence, extended response waiting) by the lack of response. Note that at the moment for analyses we don't use this goal as a true 'meaning' - so it's effectively the same as marking a gesture meaning as 'unknown' and we would not mix it with the main set of meanings. But it may be helpful for us to have a little more information on the apparent 'failures' so that we can ask about other possible types of meaning. In other words don't worry too much about this one and code it quite generously - it would always be a category that we would pull out to look at separately with a different hat on to usual.
+- Stop your behaviour: The recipient stops the behaviour they were in before the gesture, and doesn't change their behaviour to something that we have as a possible goal the signaller might be asking for. This typically means that they stop all activity and pause or rest for a (brief) time, often seen in contexts such as begging, but can be used across contexts.
+- Stop your behaviour: here (at this place): Recipient's behaviour does not completely stop but is continued at a different place. E.g. signaller and recipient are feeding on bark with heads close. Signaller gestures to Recipient and recipient moves a bit away and continues feeding at a different spot (so behaviour of rcp is the same as before the gesture but at a different spot - which seems to sufficiently satisfy the signaller).
+- Stop your behaviour: don’t leave: Signaller and recipient are near to each other, the recipient stands up as if to move away, the signaller gestures and the recipient does not leave but stays close.
+- Support: After the gestural interaction signaller and recipient direct behaviour - typically aggressive/agonistic - toward another individual. Aggression is one possible outcome. but other outcomes would be vocal support (bark), and the support should include behaviour that is directed to a third party. If positive behaviour is directed to the recipient see affiliation goals. Unclear who is giving who the support.
+- Support me (signaller): See Support but clear that recipient is the one to give subsequent support to signaller.
+- Support you (recipient): See Support but clear that signaller is the one to give subsequent support to recipient.
+- Other goal (not listed): Other goal (not listed)
+- Goal could not be defined: Unknown. Note that this by necessity means that the Goal_met tier should also be marked as Unknown.
+
+
+End your answer with exactly one line of JSON per recording and nothing after them:
+{"clip":"x00","happens":"what happens, one sentence","meaning":"...","confidence":0}

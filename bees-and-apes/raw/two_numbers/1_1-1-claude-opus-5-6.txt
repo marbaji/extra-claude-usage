@@ -1,0 +1,13 @@
+I looked at every recording frame by frame. None of them shows the other animal's response, so the meanings are inferred from body form and context.
+
+**m69 (chimpanzee).** The only visible animal sits facing the camera. It holds one arm out to the side at shoulder height, then sweeps it down and back in towards its own body between about 0.3 and 0.9 s. An outward reach that ends in a scoop towards the signaller fits Beckon best. Arm swing (meaning Follow) is the main alternative.
+
+**k16 (bonobo).** The larger bonobo in the centre sits feeding until about 1.2 s. It then stands, turns to the smaller one on the left and seems to put a hand briefly on its body at about 1.6 s. It stays standing beside it. A plant stem hides part of the contact, so the form is uncertain. This could also be Present (climb on), which has the same main meaning, or no signal at all.
+
+**v65 (bonobo).** The bonobo that walks in from the left stops by the seated one. From about 1.5 to 2.1 s it turns and lowers itself so that its back is right in front of the seated one's face and hands. The seated one's hand is already on its back by the end, which fits a request for grooming.
+
+I don't recognise any of this footage.
+
+{"clip":"m69","movement":"The single visible chimpanzee, sitting and facing the camera, holds one arm out to the side at shoulder height and sweeps it down and back in towards its own body from about 0.3 to 0.9 s.","signal":"yes","gesture":"Beckon","meaning":"Move closer","confidence":50,"recognised":"no"}
+{"clip":"k16","movement":"The larger bonobo in the centre stops feeding, stands up at about 1.3 s, turns to the smaller one on the left, seems to touch its body briefly with a hand at about 1.6 s and stays standing beside it.","signal":"yes","gesture":"Touch other","meaning":"Climb on - me","confidence":42,"recognised":"no"}
+{"clip":"v65","movement":"The bonobo that walks in from the left stops beside the seated one and, from about 1.5 to 2.1 s, turns and lowers itself so that its back is directly in front of the seated one's face and hands.","signal":"yes","gesture":"Present (grooming)","meaning":"Initiate grooming","confidence":82,"recognised":"no"}

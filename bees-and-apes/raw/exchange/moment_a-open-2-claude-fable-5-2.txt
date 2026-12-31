@@ -1,0 +1,14 @@
+I've finished going through the frames; here is my reading.
+
+- **MOVEMENT:** At about 4.2–5.4 s the pale-faced daughter, who has been sitting in front of her mother handling a small object she picked up at the tree base, rises, pivots a full turn and settles close against the mother's front with her back to her, while the mother only watches.
+- **PICK:** E
+- **SUBTITLE:** unknown
+- **NEXT:** The daughter stays sitting against her mother, and the mother most likely starts grooming her back or shoulder (or they simply keep resting there).
+- **CONFIDENCE:** 30
+- **RECOGNISED:** no
+
+Why I would not print a subtitle: there is no clear gesture. E is my best guess because the daughter ends up back-to-mother at close range, which is the usual way of offering a body part for grooming. At 0.0–0.3 s the mother's arm is also stretched towards the daughter's back, which fits grooming already under way, but that moment is blurred and partly hidden by a leaf.
+
+The daughter never holds the object out to the mother, so it does not read as "Look at this" or a food request. The key moments are partly blocked by an out-of-focus leaf in the foreground, and the mother's hands are hidden behind the daughter at the end.
+
+{"clip":"moment_a","movement":"At about 4.2-5.4 s the pale-faced daughter, who had been sitting in front of her mother handling a small object picked up at the tree base, rises, pivots a full turn and settles close against the mother's front with her back to her, while the mother only watches.","pick":"E","subtitle":"unknown","next":"The daughter stays sitting against her mother, and the mother most likely starts grooming her back or shoulder, or they simply keep resting there.","confidence":30,"recognised":"no"}

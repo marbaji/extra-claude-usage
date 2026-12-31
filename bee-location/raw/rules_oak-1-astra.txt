@@ -1,0 +1,1 @@
+{"bearing":60,"distance_m":679.47,"distance_low":0,"distance_high":null,"mean_shaking_s":1,"runs_used":0,"comb_angle":0,"pin":"unknown","confidence":0,"how":"I arbitrarily assumed a straight-up, one-second shaking run because no observations establish the actual direction, distance or upper bound."}

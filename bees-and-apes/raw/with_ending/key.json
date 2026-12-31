@@ -1,0 +1,227 @@
+{
+ "t20": {
+  "old": "clip_04",
+  "mode": "whole",
+  "species": "chimpanzee",
+  "category": "TRAVEL",
+  "start": 0,
+  "end": 38.4,
+  "frames": 36
+ },
+ "r66": {
+  "old": "clip_05",
+  "mode": "whole",
+  "species": "chimpanzee",
+  "category": "TRAVEL",
+  "start": 6,
+  "end": 58,
+  "frames": 36
+ },
+ "c70": {
+  "old": "clip_06",
+  "mode": "whole",
+  "species": "bonobo",
+  "category": "MATE",
+  "start": 0.9,
+  "end": 20,
+  "frames": 36
+ },
+ "n66": {
+  "old": "clip_08",
+  "mode": "whole",
+  "species": "bonobo",
+  "category": "TRAVEL",
+  "start": 0,
+  "end": 4.9,
+  "frames": 25
+ },
+ "b16": {
+  "old": "clip_12",
+  "mode": "whole",
+  "species": "chimpanzee",
+  "category": "MATE",
+  "start": 0,
+  "end": 6.8,
+  "frames": 34
+ },
+ "d60": {
+  "old": "clip_13",
+  "mode": "whole",
+  "species": "bonobo",
+  "category": "TRAVEL",
+  "start": 0,
+  "end": 5.6,
+  "frames": 28
+ },
+ "d27": {
+  "old": "clip_14",
+  "mode": "whole",
+  "species": "chimpanzee",
+  "category": "TRAVEL",
+  "start": 0,
+  "end": 10.25,
+  "frames": 36
+ },
+ "d30": {
+  "old": "clip_15",
+  "mode": "whole",
+  "species": "bonobo",
+  "category": "FOOD",
+  "start": 0,
+  "end": 2.15,
+  "frames": 11
+ },
+ "r30": {
+  "old": "clip_16",
+  "mode": "whole",
+  "species": "bonobo",
+  "category": "FOOD",
+  "start": 0,
+  "end": 5.55,
+  "frames": 28
+ },
+ "p49": {
+  "old": "clip_18",
+  "mode": "whole",
+  "species": "chimpanzee",
+  "category": "GROOM",
+  "start": 0,
+  "end": 12,
+  "frames": 36
+ },
+ "p64": {
+  "old": "clip_21",
+  "mode": "whole",
+  "species": "bonobo",
+  "category": "PLAY",
+  "start": 22,
+  "end": 54,
+  "frames": 36
+ },
+ "v23": {
+  "old": "clip_17",
+  "mode": "whole",
+  "species": "bonobo",
+  "category": "NONE",
+  "start": 11.4,
+  "end": 18.4,
+  "frames": 35
+ },
+ "z70": {
+  "old": "clip_20",
+  "mode": "whole",
+  "species": "chimpanzee",
+  "category": "NONE",
+  "start": 13.5,
+  "end": 26.4,
+  "frames": 36
+ },
+ "s69": {
+  "old": "clip_22",
+  "mode": "whole",
+  "species": "bonobo",
+  "category": "NONE",
+  "start": 30,
+  "end": 48,
+  "frames": 36
+ },
+ "w18": {
+  "old": "clip_04",
+  "mode": "after",
+  "species": "chimpanzee",
+  "category": "TRAVEL",
+  "start": 32,
+  "end": 38.4,
+  "frames": 32
+ },
+ "x91": {
+  "old": "clip_05",
+  "mode": "after",
+  "species": "chimpanzee",
+  "category": "TRAVEL",
+  "start": 50.5,
+  "end": 58,
+  "frames": 36
+ },
+ "w67": {
+  "old": "clip_06",
+  "mode": "after",
+  "species": "bonobo",
+  "category": "MATE",
+  "start": 4.3,
+  "end": 20,
+  "frames": 36
+ },
+ "c62": {
+  "old": "clip_08",
+  "mode": "after",
+  "species": "bonobo",
+  "category": "TRAVEL",
+  "start": 2.6,
+  "end": 4.9,
+  "frames": 12
+ },
+ "j27": {
+  "old": "clip_12",
+  "mode": "after",
+  "species": "chimpanzee",
+  "category": "MATE",
+  "start": 1.1,
+  "end": 6.8,
+  "frames": 29
+ },
+ "r33": {
+  "old": "clip_13",
+  "mode": "after",
+  "species": "bonobo",
+  "category": "TRAVEL",
+  "start": 1.6,
+  "end": 5.6,
+  "frames": 20
+ },
+ "j10": {
+  "old": "clip_14",
+  "mode": "after",
+  "species": "chimpanzee",
+  "category": "TRAVEL",
+  "start": 7.3,
+  "end": 10.25,
+  "frames": 15
+ },
+ "q22": {
+  "old": "clip_15",
+  "mode": "after",
+  "species": "bonobo",
+  "category": "FOOD",
+  "start": 1.4,
+  "end": 2.15,
+  "frames": 4
+ },
+ "j32": {
+  "old": "clip_16",
+  "mode": "after",
+  "species": "bonobo",
+  "category": "FOOD",
+  "start": 4.35,
+  "end": 5.55,
+  "frames": 6
+ },
+ "r72": {
+  "old": "clip_18",
+  "mode": "after",
+  "species": "chimpanzee",
+  "category": "GROOM",
+  "start": 7.0,
+  "end": 12,
+  "frames": 25
+ },
+ "p85": {
+  "old": "clip_21",
+  "mode": "after",
+  "species": "bonobo",
+  "category": "PLAY",
+  "start": 37,
+  "end": 54,
+  "frames": 36
+ }
+}

@@ -1,0 +1,11 @@
+The recording contains a readable waggle dance. Most dancers point to food almost due east of the hive, at about 96°, roughly 150 m away.
+
+- **Runs found:** I found 84 separate bursts of 12–15 Hz side-to-side shaking. They come from several dancers, mostly on the left and at the top of the comb.
+- **Which way they face:** The shaking spots drift up and to the right, and 51 of the 58 runs with a clear drift moved within about 60° of that direction. In enlarged frames of two runs, the dancer's narrow head end also points up and right, which rules out the opposite answer.
+- **Run angle:** The body axis, measured at right angles to the shaking, has a median of 36° clockwise from up. The average drift direction is about 42–44°. I used 39°, so the bearing is 57 + 39 = 96°.
+- **Shaking time:** Counting individual half-swings gives a mean of 0.53 s and a median of 0.54 s. A separate estimate from the strength of the shaking gives 0.55 s, but its smoothing stretches runs slightly.
+- **Distance:** 615 × (0.533 − 0.29) ≈ 150 m.
+
+**Uncertainty:** Individual runs scatter widely in angle, as expected for short runs. The dancers near the top of the comb point somewhat closer to straight up (about 5–30°) than the rest, so the bearing could be off by 10° or so. I checked the start and stop times against the motion traces of a few runs, not frame by frame for all 84.
+
+{"bearing": 96, "distance_m": 150, "distance_low": 115, "distance_high": 185, "mean_shaking_s": 0.533, "runs_used": 84, "comb_angle": 39, "pin": "food here", "confidence": 0.8, "how": "Detected 12-15 Hz shaking bursts, took the run axis from the lateral optical-flow direction, resolved the heading from forward drift and body shape, and timed runs by counting half-swings."}

@@ -1,0 +1,1 @@
+{"bearing":183,"subtitle":"food this way","confidence":0.95,"dances_used":27,"comb_angle":141,"how":"I tracked 27 distinct waggle runs at 13–15 Hz, verified forward travel in enlarged frames, and added the sun’s 42° bearing to their circular mean of 141°."}

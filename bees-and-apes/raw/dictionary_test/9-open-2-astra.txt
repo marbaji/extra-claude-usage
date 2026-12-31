@@ -1,0 +1,2 @@
+{"clip":"b81","movement":"The elephant on the left raises its trunk high at 1–7 seconds, slaps it into the water at 8 seconds, then advances with its ears flapping and pushes into the reeds at 19–22 seconds.","signal":"yes","asking":"Move away from those reeds.","confidence":78,"recognised":"no"}
+{"clip":"s82","movement":"At 9–20 seconds, the elephant facing the camera presses its head and tusk against the other elephant’s head while repeatedly sweeping its trunk across the top of it.","signal":"yes","asking":"Back away from me.","confidence":73,"recognised":"no"}

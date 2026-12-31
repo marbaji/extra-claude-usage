@@ -1,0 +1,2 @@
+{"clip":"clip_01","movement":"At 0.6 s, the seated bonobo claps its right hand into its upturned left palm once, then separates and lowers both hands.","pick":"A","subtitle":"unknown","confidence":68,"recognised":"no"}
+{"clip":"clip_14","movement":"From 1.3 to 6.9 s, the larger chimpanzee looks back toward the smaller one, extends an arm palm up, curls its fingers inward, then lowers and extends the arm again.","pick":"B","subtitle":"Come on, let's go","confidence":94,"recognised":"no"}

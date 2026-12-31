@@ -1,0 +1,11 @@
+I read s46 and p45 as clear hand gestures. g91 is much less certain because the animal is backlit and partly hidden by leaves.
+
+- **s46 (chimpanzee):** The large adult on the right watches the youngster in the leaves on the left. At about 1.3 s it puts out an arm, curls the fingers back once or twice, then holds the hand out palm up until about 5 s. The finger curl looks a little like Beckon, but the long palm-up hold fits Reach better. The youngster is a few steps away and nothing suggests food, so "Move closer" is the likeliest meaning. "Climb on - me" is the main alternative.
+- **g91 (bonobo):** The upper animal stops on a branch. From about 1.7 s it lowers its rump and bends one hind leg, while another bonobo is just below and behind it. A yellow ring added to the footage marks the hindquarters during this movement. I read this as offering the leg and rump to be climbed on, but it could also be a sexual or grooming presentation.
+- **p45 (bonobo):** The bonobo standing upright in the centre faces the fence and stretches its right arm out, palm open. By about 1.2 s it is also holding out the other hand palm up. Pieces of fruit lie on the ground and it is looking out through the fence, so this looks like begging for food, possibly from people. Arm-up with the meaning "Contact" is the main alternative.
+
+I don't recognise any of the three recordings.
+
+{"clip":"s46","movement":"From about 1.3 s the large adult on the right extends its arm towards the youngster in the leaves on the left, curls its fingers back briefly, then holds the hand out palm up until about 5 s.","signal":"yes","gesture":"Reach","meaning":"Move closer","confidence":50,"recognised":"no"}
+{"clip":"g91","movement":"From about 1.7 to 3.1 s the upper bonobo standing on the branch pauses, lowers its rump and bends one hind leg towards another bonobo just below and behind it.","signal":"yes","gesture":"Present (climb on)","meaning":"Climb on - me","confidence":42,"recognised":"no"}
+{"clip":"p45","movement":"From 0 to 1.3 s the bonobo standing upright in the centre stretches its right arm out with the palm open while facing the fence, then also holds out its other hand palm up.","signal":"yes","gesture":"Reach","meaning":"Acquire object/food","confidence":52,"recognised":"no"}

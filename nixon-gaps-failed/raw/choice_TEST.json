@@ -1,0 +1,780 @@
+[
+ {
+  "id": "TEST-741-002-01",
+  "key": "gemstone yeah",
+  "guesses": [
+   "involvement of mitchell",
+   "campaign intelligence",
+   "democrats",
+   "intelligence"
+  ],
+  "ng": 4,
+  "nlen": 26,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 36,
+  "swap_guess": 5,
+  "swap_len": 27,
+  "rev_all": 36,
+  "rev_guess": 5,
+  "rev_len": 27,
+  "margin": [
+   4.5,
+   7.7,
+   3.8,
+   6.3
+  ]
+ },
+ {
+  "id": "TEST-343-036-01",
+  "key": "maybe dahlberg's",
+  "guesses": [
+   "who",
+   "maybe the texans"
+  ],
+  "ng": 2,
+  "nlen": 24,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 6,
+  "swap_guess": 1,
+  "swap_len": 5,
+  "rev_all": 9,
+  "rev_guess": 1,
+  "rev_len": 6,
+  "margin": [
+   19.5,
+   17.3
+  ]
+ },
+ {
+  "id": "TEST-779-002-01",
+  "key": "latents at all",
+  "guesses": [
+   "no fingerprints at all",
+   "no fingerprints"
+  ],
+  "ng": 2,
+  "nlen": 24,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 16,
+  "swap_guess": 1,
+  "swap_len": 12,
+  "rev_all": 6,
+  "rev_guess": 1,
+  "rev_len": 5,
+  "margin": [
+   9.2,
+   8.9
+  ]
+ },
+ {
+  "id": "TEST-779-002-02",
+  "key": "right but",
+  "guesses": [
+   "but by and large",
+   "but basically"
+  ],
+  "ng": 2,
+  "nlen": 23,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 22,
+  "swap_guess": 3,
+  "swap_len": 17,
+  "rev_all": 26,
+  "rev_guess": 3,
+  "rev_len": 20,
+  "margin": [
+   8.0,
+   8.4
+  ]
+ },
+ {
+  "id": "TEST-779-002-03",
+  "key": "oh he has never admitted",
+  "guesses": [
+   "has he ever explained",
+   "he hasn't explained",
+   "he hasn't admitted",
+   "has he admitted"
+  ],
+  "ng": 4,
+  "nlen": 9,
+  "real_all": 36,
+  "real_guess": 5,
+  "real_len": 10,
+  "swap_all": 28,
+  "swap_guess": 5,
+  "swap_len": 8,
+  "rev_all": 32,
+  "rev_guess": 5,
+  "rev_len": 8,
+  "margin": [
+   -5.5,
+   -4.7,
+   -4.1,
+   -5.9
+  ]
+ },
+ {
+  "id": "TEST-779-002-04",
+  "key": "i know",
+  "guesses": [
+   "we ought to just",
+   "why don't they",
+   "where you ought to",
+   "that we ought to"
+  ],
+  "ng": 4,
+  "nlen": 23,
+  "real_all": 24,
+  "real_guess": 4,
+  "real_len": 15,
+  "swap_all": 31,
+  "swap_guess": 5,
+  "swap_len": 21,
+  "rev_all": 34,
+  "rev_guess": 4,
+  "rev_len": 23,
+  "margin": [
+   -0.8,
+   -3.6,
+   0.1,
+   -0.4
+  ]
+ },
+ {
+  "id": "TEST-779-002-05",
+  "key": "go",
+  "guesses": [
+   "handle it",
+   "know about it",
+   "know about"
+  ],
+  "ng": 3,
+  "nlen": 19,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 9,
+  "swap_guess": 1,
+  "swap_len": 7,
+  "rev_all": 15,
+  "rev_guess": 2,
+  "rev_len": 9,
+  "margin": [
+   5.6,
+   2.4,
+   2.9
+  ]
+ },
+ {
+  "id": "TEST-779-002-06",
+  "key": "do you think he can",
+  "guesses": [
+   "he could",
+   "he can",
+   "could connally",
+   "can he"
+  ],
+  "ng": 4,
+  "nlen": 8,
+  "real_all": 30,
+  "real_guess": 5,
+  "real_len": 8,
+  "swap_all": 23,
+  "swap_guess": 3,
+  "swap_len": 5,
+  "rev_all": 33,
+  "rev_guess": 4,
+  "rev_len": 8,
+  "margin": [
+   -4.0,
+   -3.7,
+   -3.4,
+   -3.0
+  ]
+ },
+ {
+  "id": "TEST-779-002-07",
+  "key": "anything with",
+  "guesses": [
+   "it with",
+   "it it's connally with",
+   "it he can handle"
+  ],
+  "ng": 3,
+  "nlen": 23,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 28,
+  "swap_guess": 3,
+  "swap_len": 21,
+  "rev_all": 14,
+  "rev_guess": 2,
+  "rev_len": 11,
+  "margin": [
+   5.4,
+   7.7,
+   3.5
+  ]
+ },
+ {
+  "id": "TEST-779-002-08",
+  "key": "lead",
+  "guesses": [
+   "tough on this",
+   "tough"
+  ],
+  "ng": 2,
+  "nlen": 18,
+  "real_all": 5,
+  "real_guess": 1,
+  "real_len": 2,
+  "swap_all": 13,
+  "swap_guess": 1,
+  "swap_len": 10,
+  "rev_all": 11,
+  "rev_guess": 2,
+  "rev_len": 5,
+  "margin": [
+   8.7,
+   4.7
+  ]
+ },
+ {
+  "id": "TEST-779-002-09",
+  "key": "it has or hasn't",
+  "guesses": [
+   "touched you",
+   "hurt you",
+   "has it",
+   "hurt you at all"
+  ],
+  "ng": 4,
+  "nlen": 14,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 32,
+  "swap_guess": 5,
+  "swap_len": 13,
+  "rev_all": 15,
+  "rev_guess": 4,
+  "rev_len": 6,
+  "margin": [
+   16.9,
+   13.4,
+   5.3,
+   15.4
+  ]
+ },
+ {
+  "id": "TEST-779-002-10",
+  "key": "heard or",
+  "guesses": [
+   "filed and",
+   "assigned and",
+   "a related case and will"
+  ],
+  "ng": 3,
+  "nlen": 24,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 33,
+  "swap_guess": 4,
+  "swap_len": 23,
+  "rev_all": 1,
+  "rev_guess": 1,
+  "rev_len": 1,
+  "margin": [
+   6.8,
+   7.5,
+   9.8
+  ]
+ },
+ {
+  "id": "TEST-886-008-01",
+  "key": "thing",
+  "guesses": [
+   "report",
+   "material"
+  ],
+  "ng": 2,
+  "nlen": 19,
+  "real_all": 3,
+  "real_guess": 1,
+  "real_len": 3,
+  "swap_all": 18,
+  "swap_guess": 3,
+  "swap_len": 9,
+  "rev_all": 33,
+  "rev_guess": 3,
+  "rev_len": 20,
+  "margin": [
+   5.9,
+   3.3
+  ]
+ },
+ {
+  "id": "TEST-886-008-02",
+  "key": "other persons",
+  "guesses": [
+   "did mitchell go along",
+   "white house level",
+   "white house"
+  ],
+  "ng": 3,
+  "nlen": 24,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 4,
+  "swap_guess": 1,
+  "swap_len": 4,
+  "rev_all": 14,
+  "rev_guess": 2,
+  "rev_len": 10,
+  "margin": [
+   7.8,
+   7.4,
+   6.0
+  ]
+ },
+ {
+  "id": "TEST-886-008-03",
+  "key": "i suppose you're",
+  "guesses": [
+   "no nothing illegal",
+   "right",
+   "no"
+  ],
+  "ng": 3,
+  "nlen": 23,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 6,
+  "swap_guess": 1,
+  "swap_len": 5,
+  "rev_all": 5,
+  "rev_guess": 3,
+  "rev_len": 4,
+  "margin": [
+   9.4,
+   9.5,
+   9.7
+  ]
+ },
+ {
+  "id": "TEST-886-008-04",
+  "key": "entered dnc",
+  "guesses": [
+   "said anything",
+   "talked to him",
+   "testified"
+  ],
+  "ng": 3,
+  "nlen": 25,
+  "real_all": 14,
+  "real_guess": 2,
+  "real_len": 12,
+  "swap_all": 27,
+  "swap_guess": 4,
+  "swap_len": 20,
+  "rev_all": 27,
+  "rev_guess": 3,
+  "rev_len": 20,
+  "margin": [
+   0.6,
+   2.9,
+   -0.1
+  ]
+ },
+ {
+  "id": "TEST-886-008-05",
+  "key": "he came",
+  "guesses": [
+   "he came in to see him",
+   "he came to see him",
+   "he went to see him"
+  ],
+  "ng": 3,
+  "nlen": 22,
+  "real_all": 10,
+  "real_guess": 1,
+  "real_len": 8,
+  "swap_all": 15,
+  "swap_guess": 2,
+  "swap_len": 10,
+  "rev_all": 7,
+  "rev_guess": 1,
+  "rev_len": 5,
+  "margin": [
+   4.7,
+   3.6,
+   3.4
+  ]
+ },
+ {
+  "id": "TEST-886-008-06",
+  "key": "is mind you",
+  "guesses": [
+   "that's different",
+   "that's right",
+   "against somebody else"
+  ],
+  "ng": 3,
+  "nlen": 25,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 17,
+  "swap_guess": 3,
+  "swap_len": 13,
+  "rev_all": 9,
+  "rev_guess": 2,
+  "rev_len": 7,
+  "margin": [
+   16.8,
+   13.4,
+   21.6
+  ]
+ },
+ {
+  "id": "TEST-886-008-07",
+  "key": "him up",
+  "guesses": [],
+  "ng": 0,
+  "nlen": 22,
+  "real_all": 2,
+  "real_guess": 1,
+  "real_len": 2,
+  "swap_all": 23,
+  "swap_guess": 1,
+  "swap_len": 17,
+  "rev_all": 25,
+  "rev_guess": 1,
+  "rev_len": 18,
+  "margin": []
+ },
+ {
+  "id": "TEST-421-018-01",
+  "key": "to be some problem",
+  "guesses": [
+   "to be clemency",
+   "to be a pardon"
+  ],
+  "ng": 2,
+  "nlen": 15,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 27,
+  "swap_guess": 3,
+  "swap_len": 13,
+  "rev_all": 21,
+  "rev_guess": 1,
+  "rev_len": 8,
+  "margin": [
+   5.1,
+   8.1
+  ]
+ },
+ {
+  "id": "TEST-421-018-02",
+  "key": "they will undoubtably call her",
+  "guesses": [
+   "will all be called",
+   "will be called",
+   "they'll all be called"
+  ],
+  "ng": 3,
+  "nlen": 10,
+  "real_all": 8,
+  "real_guess": 4,
+  "real_len": 5,
+  "swap_all": 35,
+  "swap_guess": 4,
+  "swap_len": 11,
+  "rev_all": 33,
+  "rev_guess": 4,
+  "rev_len": 10,
+  "margin": [
+   -0.0,
+   -0.4,
+   -3.0
+  ]
+ },
+ {
+  "id": "TEST-421-018-03",
+  "key": "we've got to",
+  "guesses": [
+   "make it very difficult to",
+   "it's going to be hard to",
+   "it would be very difficult to",
+   "it would be impossible to"
+  ],
+  "ng": 4,
+  "nlen": 22,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 15,
+  "swap_guess": 1,
+  "swap_len": 12,
+  "rev_all": 4,
+  "rev_guess": 1,
+  "rev_len": 2,
+  "margin": [
+   8.1,
+   9.3,
+   8.1,
+   7.9
+  ]
+ },
+ {
+  "id": "TEST-421-018-04",
+  "key": "known enough of these things",
+  "guesses": [
+   "seen"
+  ],
+  "ng": 1,
+  "nlen": 8,
+  "real_all": 4,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 31,
+  "swap_guess": 2,
+  "swap_len": 9,
+  "rev_all": 29,
+  "rev_guess": 2,
+  "rev_len": 8,
+  "margin": [
+   0.9
+  ]
+ },
+ {
+  "id": "TEST-421-018-05",
+  "key": "that dean",
+  "guesses": [
+   "from the fbi",
+   "that's right"
+  ],
+  "ng": 2,
+  "nlen": 24,
+  "real_all": 3,
+  "real_guess": 1,
+  "real_len": 2,
+  "swap_all": 2,
+  "swap_guess": 1,
+  "swap_len": 2,
+  "rev_all": 27,
+  "rev_guess": 2,
+  "rev_len": 20,
+  "margin": [
+   3.4,
+   0.8
+  ]
+ },
+ {
+  "id": "TEST-421-018-06",
+  "key": "can't just",
+  "guesses": [
+   "cut him loose and",
+   "really",
+   "have to"
+  ],
+  "ng": 3,
+  "nlen": 24,
+  "real_all": 4,
+  "real_guess": 2,
+  "real_len": 4,
+  "swap_all": 4,
+  "swap_guess": 1,
+  "swap_len": 4,
+  "rev_all": 32,
+  "rev_guess": 4,
+  "rev_len": 24,
+  "margin": [
+   6.5,
+   7.1,
+   -2.2
+  ]
+ },
+ {
+  "id": "TEST-421-018-07",
+  "key": "as a logical one",
+  "guesses": [
+   "sour",
+   "wrong",
+   "slightly awry"
+  ],
+  "ng": 3,
+  "nlen": 13,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 20,
+  "swap_guess": 2,
+  "swap_len": 8,
+  "rev_all": 11,
+  "rev_guess": 1,
+  "rev_len": 6,
+  "margin": [
+   8.7,
+   8.9,
+   1.3
+  ]
+ },
+ {
+  "id": "TEST-421-018-08",
+  "key": "i mean",
+  "guesses": [
+   "that's right that's why",
+   "that's right"
+  ],
+  "ng": 2,
+  "nlen": 23,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 4,
+  "swap_guess": 1,
+  "swap_len": 3,
+  "rev_all": 7,
+  "rev_guess": 1,
+  "rev_len": 6,
+  "margin": [
+   1.6,
+   3.4
+  ]
+ },
+ {
+  "id": "TEST-421-018-09",
+  "key": "i don't think it's good",
+  "guesses": [
+   "for now",
+   "to satisfy them",
+   "i do",
+   "to say"
+  ],
+  "ng": 4,
+  "nlen": 8,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 10,
+  "swap_guess": 2,
+  "swap_len": 5,
+  "rev_all": 36,
+  "rev_guess": 5,
+  "rev_len": 9,
+  "margin": [
+   13.2,
+   15.0,
+   13.2,
+   14.4
+  ]
+ },
+ {
+  "id": "TEST-422-033-01",
+  "key": "involvement",
+  "guesses": [],
+  "ng": 0,
+  "nlen": 17,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 28,
+  "swap_guess": 1,
+  "swap_len": 15,
+  "rev_all": 7,
+  "rev_guess": 1,
+  "rev_len": 3,
+  "margin": []
+ },
+ {
+  "id": "TEST-422-033-02",
+  "key": "let's do it in",
+  "guesses": [
+   "by having them go into",
+   "take them into",
+   "in"
+  ],
+  "ng": 3,
+  "nlen": 15,
+  "real_all": 7,
+  "real_guess": 1,
+  "real_len": 4,
+  "swap_all": 16,
+  "swap_guess": 2,
+  "swap_len": 7,
+  "rev_all": 3,
+  "rev_guess": 1,
+  "rev_len": 1,
+  "margin": [
+   2.6,
+   4.4,
+   4.7
+  ]
+ },
+ {
+  "id": "TEST-422-033-03",
+  "key": "him to testify",
+  "guesses": [
+   "me to speculate",
+   "me to comment",
+   "panic"
+  ],
+  "ng": 3,
+  "nlen": 24,
+  "real_all": 1,
+  "real_guess": 1,
+  "real_len": 1,
+  "swap_all": 4,
+  "swap_guess": 1,
+  "swap_len": 3,
+  "rev_all": 10,
+  "rev_guess": 1,
+  "rev_len": 8,
+  "margin": [
+   2.1,
+   4.0,
+   8.0
+  ]
+ },
+ {
+  "id": "TEST-423-003-01",
+  "key": "no sir",
+  "guesses": [
+   "before the fact",
+   "and",
+   "in advance"
+  ],
+  "ng": 3,
+  "nlen": 25,
+  "real_all": 4,
+  "real_guess": 1,
+  "real_len": 3,
+  "swap_all": 31,
+  "swap_guess": 3,
+  "swap_len": 23,
+  "rev_all": 8,
+  "rev_guess": 2,
+  "rev_len": 7,
+  "margin": [
+   3.3,
+   2.6,
+   1.4
+  ]
+ }
+]

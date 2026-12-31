@@ -1,0 +1,1 @@
+{"bearing":19,"subtitle":"food this way","confidence":0.97,"dances_used":6,"comb_angle":3,"how":"I tracked 30 runs with 13–15 Hz flicker across six dance sequences, verified upward travel in enlarged frames, and added the mean comb angle of 3° to the sun’s bearing of 16°."}

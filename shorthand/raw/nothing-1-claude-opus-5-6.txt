@@ -1,0 +1,25 @@
+**These 12 pictures are mirrored top to bottom.** As supplied, no line can be read as this shorthand. Turned back over, they are real shorthand, apparently in the same hand as the solved lines, and the readings below come from the corrected pictures. If you meant this set as a test with nothing readable in it, count every line as `_`.
+
+- **Evidence for the flip:** Stroke slant matches the solved lines much better once mirrored (correlation 0.96, against 0.74 as supplied). Slant alone can't tell a top-to-bottom mirror from a left-to-right one, but the letter shapes can. Only the top-to-bottom correction gives this writer's "be", "let", "them", "your" and "possible".
+- **What reads well:** Two passages run across line breaks: "demand proof of … prevent the / possibility of such a … as this" and "such as it is called sharp / practice, let the …". "As I have / said" also runs across a break.
+- **What is weak:**
+  - Lines 5, 9 and 12 are the least certain.
+  - A dot can mean the, a, of or and, so I chose by grammar and left `_` where grammar did not decide.
+  - "Mother" could be "matter" in line 11, and "case" could be "circumstance" in line 2.
+  - In line 5 I left out a faint smudge after "by" that may be a dot.
+- **Subject:** It seems to be advice or argument about rules, principles and someone's age. I could not identify the source.
+
+My enlarged crops and scripts are in a `work` subfolder, which you can delete.
+
+LINE 01: demand! proof! of! age? _ and? prevent! the!
+LINE 02: possibility! of! such! a! case? as! this!
+LINE 03: let! them! have? from? that! rules? for! the?
+LINE 04: further? but! let! them! be! the! good? _ that? it?
+LINE 05: to! pass? by? or? our? doctor? third? principle?
+LINE 06: these? principles? are? as! I! have!
+LINE 07: said! the? age? of? the? his? mother? and? the?
+LINE 08: progress? of? their? heart? in? both? by? _ the?
+LINE 09: all? over? the? world! and? leave? your! dear? _ _ any! age?
+LINE 10: some? question? being? such! as! it! is! called? sharp!
+LINE 11: practice! let! the! mother? be! dissuaded? by?
+LINE 12: its? more? and? do? let? on? which?

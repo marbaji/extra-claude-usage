@@ -1,0 +1,1 @@
+{"bearing":294,"distance_m":2524,"distance_low":2200,"distance_high":2950,"mean_shaking_s":3.932,"runs_used":12,"comb_angle":21.7,"pin":"food here","confidence":0.82,"how":"I timed 12 complete shaking runs in the dominant group, checked enlarged frames, resolved direction from forward travel and sideways oscillation, and applied the supplied sun bearing and distance formula."}

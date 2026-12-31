@@ -1,0 +1,33 @@
+**z31 (chimpanzee).** The smaller chimp scratches itself again and again right beside the resting adult.
+- It scratches or rubs its chin at about 15.7–16.6 s, then works at its front with its back to the adult.
+- From about 22.5 to 26 s it makes large scratching movements over its shoulder and head. The adult's face comes up during this bout.
+- It then stops, lowers its head, leans in with its shoulder and back towards the adult, and stays there until the clip ends.
+
+Big scratching followed by offering the back and waiting fits a grooming request. Against that, it never clearly looks at the adult, and some of the scratching could just be an itch. "Travel with me" is the main other reading.
+
+On z31-7, the hand is at the side of the head at 24.8 s and reaches the top a moment later.
+
+**r74 (bonobo).** The standing bonobo does not look like it is begging. Its fingers hook over the fence wires, it looks out and then away, and it never reaches towards the food or towards another bonobo.
+
+The seated bonobo in front looks more like the signaller:
+- In the first half second or so, its hand draws down its own raised forearm, like a scratch.
+- It then holds that arm up with the wrist bent for the rest of the clip. Its head turns several times, partly towards the standing bonobo.
+
+In the dictionary, "arm raise" and "big loud scratch" in bonobos both most often mean a request to start grooming. This is my own reading, and neither first answer proposed it. The arm could also just be paused during self-grooming, so my confidence is modest.
+
+{"claim":"z31-2","seen":"yes"}
+{"claim":"z31-3","seen":"yes"}
+{"claim":"z31-5","seen":"yes"}
+{"claim":"z31-6","seen":"yes"}
+{"claim":"z31-7","seen":"yes"}
+{"claim":"z31-8","seen":"yes"}
+{"claim":"r74-1","seen":"yes"}
+{"claim":"r74-2","seen":"yes"}
+{"claim":"r74-3","seen":"yes"}
+{"claim":"r74-4","seen":"yes"}
+{"claim":"r74-5","seen":"yes"}
+{"claim":"r74-6","seen":"yes"}
+{"claim":"r74-7","seen":"yes"}
+{"claim":"r74-8","seen":"yes"}
+{"clip":"z31","verdict":"asking","sentence":"Groom me.","confidence":62}
+{"clip":"r74","verdict":"asking","sentence":"Groom me.","confidence":50}

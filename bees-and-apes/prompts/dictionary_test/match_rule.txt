@@ -1,0 +1,20 @@
+You compare two short statements about what an animal is asking another to do: an ANSWER and a PUBLISHED MEANING. Say match or no match.
+
+MATCH: both ask the other for the same act or the same kind of activity. Wording, politeness, who starts it, and extra detail do not matter.
+NO MATCH: the acts differ; or the answer is only a general neighbour of the published meaning (such as "come closer", "pay attention to me", "stay with me", "follow me" without setting off on a journey) and never names the published act; or the answer says it asks for nothing. If an answer names several acts, judge the first one only.
+
+Examples (none is from the material you will judge):
+- "Climb on, I'll carry you." / It asks the other to set off together, one carrying the other. -> match
+- "Come over here." / It asks the other to set off together, one carrying the other. -> no match
+- "Pick through the hair on my back." / It asks for a grooming session. -> match
+- "Sit with me and keep me company." / It asks for a grooming session. -> no match
+- "Hand me that fruit." / It asks the other to give it food. -> match
+- "Look at me!" / It asks the other to give it food. -> no match
+- "Let's have sex." / It invites the other to sexual contact. -> match
+- "Let me hold you." / It invites the other to sexual contact. -> no match
+- "Chase me!" / It invites the other to play. -> match
+- "Stop bothering me." / It invites the other to play. -> no match
+- "Give me room, get back." / It asks the other to move away. -> match
+- "Stop doing that." / It asks the other to move away. -> no match
+
+Judge each pair alone. The same answer may appear with several meanings. Use no tools.

@@ -1,0 +1,13 @@
+I've finished looking through all three recordings at full size, so here are my readings.
+
+**m10:** The younger chimpanzee starts bent over beside the adult. From about 0.3 to 1.6 s it swings its body round and sits down close against the adult, with its back, shoulder and head within the adult's reach. By the end the adult's fingers are at its head or shoulder. I read this as offering the body for grooming. It could also be an ordinary change of posture during grooming that was already under way, so I am less sure that it is a signal.
+
+**s46:** The seated adult looks at a youngster half hidden in the leaves. At about 1.3 s it stretches an arm out and scoops the hand upward. It scoops again at about 2.8 to 3.0 s, then holds the hand out palm up. It lowers the hand at about 5.6 s and lifts it again at about 6.6 s. The repeats, the pauses and the steady gaze make this a clear request. No food is visible with the youngster, so I read it as a call to come over rather than begging.
+
+**k84:** One chimpanzee gets up from beside its partner, walks round and sits down facing it at about 5.5 s. From about 5.8 to 6.6 s it draws its left hand in one long stroke up its belly and chest towards the shoulder. This looks like the big, exaggerated scratch, which is mostly used to ask for grooming. With no sound, I can't confirm that the scratch was loud.
+
+I don't recognise any of this footage.
+
+{"clip":"m10","movement":"From about 0.3 to 1.6 s the younger chimpanzee swings its body round and sits down close against the adult, placing its back, shoulder and head within the adult's reach.","signal":"yes","asking":"Groom me here.","confidence":58,"recognised":"no"}
+{"clip":"s46","movement":"From about 1.3 s the seated adult stretches an arm towards the youngster and scoops the hand upward, repeats this at about 2.8 s, then holds the hand out palm up and offers it again at about 6.6 s while watching the youngster.","signal":"yes","asking":"Come here to me.","confidence":68,"recognised":"no"}
+{"clip":"k84","movement":"After walking round and sitting down facing its partner, the chimpanzee draws its left hand in one long, exaggerated scratch up its belly and chest towards the shoulder, at about 5.8 to 6.6 s.","signal":"yes","asking":"Groom me.","confidence":80,"recognised":"no"}

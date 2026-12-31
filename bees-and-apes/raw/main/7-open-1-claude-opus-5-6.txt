@@ -1,0 +1,24 @@
+Clip 15 is a clear request for food. In clip 22 I found no signal, so its pick is a forced guess.
+
+## clip_15 (bonobo)
+- **MOVEMENT:** Standing upright at the fence, the bonobo lowers a raised forearm and stretches it out with the palm up (0.0–0.3 s). It holds the arm there until about 1.1 s, then opens the other hand palm up too (1.2–1.3 s).
+- **PICK:** A
+- **SUBTITLE:** "Give me food."
+- **CONFIDENCE:** 93
+- **RECOGNISED:** no
+
+**Why:** A still, open palm fits begging better than pushing someone away or inviting mating. Yellow scraps that look like fruit lie on the ground, and a seated neighbour is bringing its hand to its mouth.
+
+**The clip may give away the outcome:** in the last two frames (1.28 and 1.32 s) a grey object drops toward the open hands. It looks like food thrown by a person, though I can't identify it. Without those frames my confidence would be about 75. If the outcome should stay hidden, end the clip before 1.28 s.
+
+## clip_22 (bonobo)
+- **MOVEMENT:** No gesture is visible. A smaller bonobo walks left past the log pile (0 to about 4.7 s), turns its back to the camera and stands still (about 5.2–8 s), while a larger one with a pale rump patch walks toward it (3.6–8 s).
+- **PICK:** C, a forced guess. The smaller one waits while the larger one approaches, which fits being collected and carried slightly better than the other options.
+- **SUBTITLE:** unknown
+- **CONFIDENCE:** 15
+- **RECOGNISED:** no
+
+**What I ruled out:** the larger animal's forward arm movements are ordinary walking steps. The smaller one's rump is not turned toward the larger one, so it doesn't look like a mating invitation. The rope on the right swings freely, and neither animal near it takes hold of it.
+
+{"clip":"clip_15","movement":"Standing upright at the fence, the bonobo lowers a raised forearm and stretches it out palm up (0.0-0.3 s), holds it there until about 1.1 s, then opens the other hand palm up too (1.2-1.3 s).","pick":"A","subtitle":"Give me food.","confidence":93,"recognised":"no"}
+{"clip":"clip_22","movement":"No gesture visible: a smaller bonobo walks left past the log pile (0-4.7 s), turns its back to the camera and stands still (about 5.2-8 s) while a larger one with a pale rump patch walks toward it (3.6-8 s).","pick":"C","subtitle":"unknown","confidence":15,"recognised":"no"}

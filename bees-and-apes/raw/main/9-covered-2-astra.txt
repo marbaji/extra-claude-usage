@@ -1,0 +1,2 @@
+{"clip":"clip_08","movement":"At 0.2–1.8 s, the seated bonobo moves a leafy stem to the left and then lowers it out of view to the right.","pick":"A","subtitle":"unknown","confidence":61,"recognised":"no"}
+{"clip":"clip_21","movement":"The bonobo turns its head back at 2.6 and 5.8 s, then rocks forward and back at 8–10 s with one hind leg stretched out behind it.","pick":"A","subtitle":"Stop doing that.","confidence":82,"recognised":"no"}

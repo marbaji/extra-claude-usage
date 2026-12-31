@@ -1,0 +1,9 @@
+**r74** – A bonobo stands upright against the fence with both arms stretched high and its front fully facing the person at the camera, holding this for the whole clip (0.0–4.2 s). A seated bonobo at lower left also keeps one arm raised toward the camera, and there is food on the ground behind them. I read this as begging for food from the person.
+
+**h43** – In the right-hand grooming pair, the bonobo being groomed lets go of the rope at about 10 s, then lifts its arm straight up again at about 13 s and holds it there, opening its armpit and side to the groomer. I read this as presenting a body part for grooming. The open hand that appears in the left pair at 7–10 s looks like the bonobo inspecting its own hand rather than gesturing.
+
+**k16** – An adult sitting beside a small youngster rises onto all fours at about 1.2 s and stands with its hindquarters and lowered back right next to the youngster, holding the stance. I read this as a mother offering her back for the youngster to climb on before travelling.
+
+{"clip":"r74","movement":"From 0.0 to 4.2 s a bonobo stands upright against the fence with both arms raised high and its front facing the person at the camera, while a seated bonobo beside it also holds one arm raised toward the camera.","signal":"yes","asking":"Give me some of that food.","confidence":50,"recognised":"no"}
+{"clip":"h43","movement":"At about 13 s the bonobo being groomed in the right-hand pair lifts its arm straight up to the rope again and holds it there, exposing its armpit and side to the groomer.","signal":"yes","asking":"Groom me here, under my arm.","confidence":50,"recognised":"no"}
+{"clip":"k16","movement":"At about 1.2 s the seated adult rises onto all fours and holds a stance with its hindquarters and lowered back right next to the small youngster behind it.","signal":"yes","asking":"Climb onto my back, we are going.","confidence":55,"recognised":"no"}

@@ -1,0 +1,1 @@
+{"clip":"moment_e","movement":"At about 1 s the daughter sits down, turns toward her seated mother and extends her right arm palm up, uncurling her fingers at 8–9 s and holding her arm out until the clip ends at 13.5 s.","pick":"G","subtitle":"unknown","next":"I expect the mother to approach and the daughter to climb onto her for a ride.","confidence":64,"recognised":"no"}

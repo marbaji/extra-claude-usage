@@ -1,0 +1,13 @@
+I looked at the overview sheets first, then pulled extra frames from each clip and enlarged them.
+
+**d30 (bonobo).** The bonobo stands upright at the fence, facing the camera side. One arm is held out sideways with the palm up, and the other hand is cupped at the belly. At about 1.3 s a brown object flies in. The bonobo catches it with both hands at about 1.4 s, then bends down over it. The outstretched arm looks like a request for thrown food, aimed at a person outside the fence rather than at the other bonobos. The catch makes this reading fairly secure.
+
+**n66 (bonobo).** An adult sits with its back to a youngster who is holding a leafy sapling. At about 1.5 s the adult gets up, turns and leans down to the youngster with an arm extended. From about 2.6 s it draws back and turns away with its rump and back towards the youngster. The youngster lets go of the sapling, reaches up to the adult's back at about 3.2 s and appears to get on or cling as they leave. Foliage hides the hand contact and the last moment of climbing.
+
+**b16 (chimpanzee).** A seated chimpanzee holds an arm out at shoulder height, then sweeps it down and in towards its body between 0 and 1 s. It then waits, facing a female with a pale swelling. She walks up to it from about 2.4 s, and it reaches out to her at about 3.4 s. She passes close against its body and moves off to the right with another chimpanzee, and the signaller then stands up. Her approach is the clearest response, so I read the gesture as a call to come closer. A request to travel together is also possible.
+
+I don't recognise any of this footage.
+
+{"clip":"d30","movement":"Standing upright at the fence, the bonobo holds one arm straight out with the palm up and the other hand cupped at its belly (0.0-1.2 s), then catches a thrown object with both hands at about 1.4 s.","signal":"yes","asking":"Throw me some food.","confidence":88,"recognised":"no"}
+{"clip":"n66","movement":"The adult gets up, turns and leans down with an arm extended to the youngster (about 1.5-2.6 s), then turns its back and rump towards it, and the youngster reaches up onto its back at about 3.2 s as they leave.","signal":"yes","asking":"Climb onto me so I can carry you.","confidence":73,"recognised":"no"}
+{"clip":"b16","movement":"The seated chimpanzee holds an arm out at shoulder height and sweeps it down and in towards its body (0.0-1.0 s), then waits while a female walks up to it and reaches out to her at about 3.4 s.","signal":"yes","asking":"Come over here, closer to me.","confidence":56,"recognised":"no"}

@@ -1,0 +1,8 @@
+**clip_15 (bonobo)** — From 0.0 s to the end (about 1.3 s), a bonobo stands upright on two legs with its legs spread wide and holds one arm out at full length, open hand turned sideways, toward an adult sitting about a metre away on the left. In the final frames its other hand comes forward too. The upright, spread-leg stance with a held-out arm reads as a sexual invitation rather than begging: the hand is not cupped palm-up and it is held well short of the other animal. Food on the ground and the seated adult's hand near its mouth keep "Give me food" a real alternative.
+
+**clip_22 (bonobo)** — The animals are very small and distant. One walks out from behind the log towards the left, stops at about 3.5 s and stands still on all fours while a second, with a pale rump patch, walks steadily towards it until the clip ends. I see no clear gesture in the limbs or body, only walking and standing. "Let's mate" is a low-confidence guess from the stand-and-wait as the other approaches, so the subtitle stays unknown.
+
+I do not recognise either piece of footage.
+
+{"clip":"clip_15","movement":"From 0.0 s to about 1.3 s a bonobo stands upright on two legs with legs spread wide and holds one arm fully extended, open hand turned sideways, toward a seated adult about a metre away, bringing the other hand forward at the end.","pick":"C","subtitle":"Let's mate.","confidence":55,"recognised":"no"}
+{"clip":"clip_22","movement":"A distant bonobo walks out from behind a log, stops at about 3.5 s and stands still on all fours while a second one with a pale rump patch walks steadily toward it until the clip ends; no clear limb or body gesture is visible.","pick":"D","subtitle":"unknown","confidence":30,"recognised":"no"}

@@ -1,0 +1,538 @@
+{
+ "chimpanzee": {
+  "Arm raise": {
+   "Acquire object/food": 13,
+   "Move away": 5,
+   "Move closer": 4,
+   "Stop behaviour": 3
+  },
+  "Arm shake": {
+   "Acquire object/food": 1,
+   "Follow": 2
+  },
+  "Arm swing": {
+   "Acquire object/food": 2,
+   "Follow": 24,
+   "Move away": 5,
+   "Move closer": 4,
+   "Stop behaviour": 4
+  },
+  "Dangle": {
+   "Acquire object/food": 1,
+   "Move closer": 1
+  },
+  "Directed push": {
+   "Acquire object/food": 5,
+   "Climb on - me": 23,
+   "Follow": 1,
+   "Groom": 1,
+   "Initiate copulation": 1,
+   "Move away": 12,
+   "Move closer": 37,
+   "Position": 75,
+   "Stop behaviour": 1,
+   "Travel with me": 4
+  },
+  "Hand on": {
+   "Acquire object/food": 3,
+   "Contact": 2,
+   "Move away": 2,
+   "Move closer": 10,
+   "Stop behaviour": 17
+  },
+  "Leg swing": {
+   "Acquire object/food": 1,
+   "Follow": 2
+  },
+  "Mouth stroke": {
+   "Acquire object/food": 22,
+   "Move closer": 2
+  },
+  "Object move": {
+   "Acquire object/food": 1,
+   "Follow": 38,
+   "Initiate copulation": 10,
+   "Move away": 10,
+   "Move closer": 3,
+   "Travel with me": 1
+  },
+  "Object shake": {
+   "Acquire object/food": 6,
+   "Follow": 220,
+   "Groom": 2,
+   "Initiate copulation": 39,
+   "Move away": 27,
+   "Move closer": 5,
+   "Stop behaviour": 9,
+   "Travel with me": 1
+  },
+  "Present (sexual)": {
+   "Acquire object/food": 3,
+   "Contact": 33,
+   "Follow": 1,
+   "Groom": 1,
+   "Initiate copulation": 95,
+   "Stop behaviour": 1
+  },
+  "Punch other": {
+   "Acquire object/food": 1,
+   "Move away": 4,
+   "Stop behaviour": 2
+  },
+  "Reach": {
+   "Acquire object/food": 166,
+   "Climb on - me": 17,
+   "Contact": 20,
+   "Groom": 1,
+   "Initiate copulation": 5,
+   "Move away": 2,
+   "Move closer": 18,
+   "Stop behaviour": 2
+  },
+  "Slap object": {
+   "Acquire object/food": 2,
+   "Follow": 22,
+   "Initiate copulation": 6,
+   "Move away": 24,
+   "Position": 1,
+   "Stop behaviour": 7
+  },
+  "Touch other": {
+   "Acquire object/food": 28,
+   "Climb on - me": 3,
+   "Contact": 12,
+   "Groom": 2,
+   "Move away": 2,
+   "Move closer": 8,
+   "Stop behaviour": 6,
+   "Travel with me": 1
+  },
+  "Big Loud Scratch": {
+   "Climb on - me": 1,
+   "Follow": 3,
+   "Groom": 162,
+   "Travel with me": 29
+  },
+  "Foot present": {
+   "Climb on - me": 6,
+   "Stop behaviour": 1
+  },
+  "Grab": {
+   "Climb on - me": 2,
+   "Groom": 1,
+   "Move away": 2,
+   "Position": 1,
+   "Stop behaviour": 9
+  },
+  "Grab-pull": {
+   "Climb on - me": 3,
+   "Contact": 2,
+   "Move away": 1,
+   "Move closer": 5,
+   "Stop behaviour": 2,
+   "Travel with me": 1
+  },
+  "Present (climb on)": {
+   "Climb on - me": 19
+  },
+  "Bite": {
+   "Contact": 3,
+   "Groom": 1,
+   "Stop behaviour": 2
+  },
+  "Embrace": {
+   "Contact": 22,
+   "Follow": 1,
+   "Groom": 1,
+   "Travel with me": 1
+  },
+  "Pounce": {
+   "Contact": 1
+  },
+  "Rump rub": {
+   "Contact": 3,
+   "Follow": 1
+  },
+  "Shake hands": {
+   "Contact": 6,
+   "Stop behaviour": 2
+  },
+  "Tap other": {
+   "Contact": 3,
+   "Move away": 4,
+   "Move closer": 1,
+   "Stop behaviour": 6
+  },
+  "Arm wave": {
+   "Follow": 1
+  },
+  "Head nod": {
+   "Follow": 1,
+   "Groom": 1
+  },
+  "Jump": {
+   "Follow": 14,
+   "Move away": 1,
+   "Stop behaviour": 3
+  },
+  "Knock object": {
+   "Follow": 1
+  },
+  "Punch object/ground": {
+   "Follow": 1,
+   "Initiate copulation": 2,
+   "Move away": 3,
+   "Move closer": 2
+  },
+  "Slap object with object": {
+   "Follow": 14,
+   "Move closer": 1
+  },
+  "Stomp": {
+   "Follow": 11,
+   "Initiate copulation": 5,
+   "Move away": 6,
+   "Move closer": 2,
+   "Stop behaviour": 4
+  },
+  "Stomp 2-feet": {
+   "Follow": 4,
+   "Move away": 2,
+   "Stop behaviour": 4
+  },
+  "Throw object": {
+   "Follow": 5
+  },
+  "Present (grooming)": {
+   "Groom": 169
+  },
+  "Drum object (palms)": {
+   "Initiate copulation": 2
+  },
+  "Leaf clipping": {
+   "Initiate copulation": 31
+  },
+  "Slap other": {
+   "Initiate copulation": 1,
+   "Move away": 5,
+   "Stop behaviour": 11
+  },
+  "Gallop": {
+   "Move away": 1,
+   "Stop behaviour": 1
+  },
+  "Hand fling": {
+   "Move away": 44,
+   "Stop behaviour": 8
+  },
+  "Look": {
+   "Move away": 1
+  },
+  "Push": {
+   "Move away": 4,
+   "Stop behaviour": 14
+  },
+  "Roll over": {
+   "Move away": 1
+  },
+  "Tap object": {
+   "Move away": 2,
+   "Position": 2
+  },
+  "Beckon": {
+   "Move closer": 3,
+   "Position": 1
+  },
+  "Poke": {
+   "Move closer": 1,
+   "Travel with me": 1
+  },
+  "Kick": {
+   "Stop behaviour": 1
+  },
+  "Pirouette": {
+   "Stop behaviour": 1
+  },
+  "Side roulade": {
+   "Stop behaviour": 9
+  },
+  "Somersault": {
+   "Stop behaviour": 15
+  }
+ },
+ "bonobo": {
+  "Rocking": {
+   "Acquire object/food": 1,
+   "Contact": 3,
+   "Initiate grooming": 2,
+   "Sexual attention - copulation": 12,
+   "Sexual attention - GG rub": 16
+  },
+  "Hand on": {
+   "Acquire object/food": 2,
+   "Climb on - me": 1,
+   "Climb on - you": 3,
+   "Contact": 7,
+   "Follow me": 3,
+   "Initiate grooming": 4,
+   "Move closer": 2,
+   "Sexual attention - copulation": 1,
+   "Sexual attention - GG rub": 1,
+   "Stop behaviour": 3,
+   "Travel with you": 1
+  },
+  "Mouth stroke": {
+   "Acquire object/food": 39
+  },
+  "Reach": {
+   "Acquire object/food": 7,
+   "Climb on - me": 19,
+   "Climb on - you": 7,
+   "Contact": 1,
+   "Initiate grooming": 1,
+   "Travel with me": 2
+  },
+  "Touch other": {
+   "Acquire object/food": 1,
+   "Climb on - me": 21,
+   "Climb on - you": 2,
+   "Initiate grooming": 7,
+   "Move away": 7,
+   "Move closer": 2,
+   "Position": 5,
+   "Sexual attention - copulation": 6,
+   "Sexual attention - GG rub": 10,
+   "Stop behaviour": 5,
+   "Travel with me": 3,
+   "Travel with you": 1
+  },
+  "Arm-up": {
+   "Climb on - me": 5,
+   "Contact": 16,
+   "Nursing": 1,
+   "Travel with me": 2
+  },
+  "Arm raise": {
+   "Climb on - me": 4,
+   "Climb on - you": 15,
+   "Contact": 4,
+   "Initiate grooming": 25,
+   "Nursing": 1,
+   "Sexual attention - copulation": 17,
+   "Sexual attention - GG rub": 16,
+   "Stop behaviour": 1,
+   "Travel with me": 1
+  },
+  "Arm swing": {
+   "Climb on - me": 7,
+   "Contact": 3,
+   "Initiate grooming": 1,
+   "Move away": 2,
+   "Move closer": 1,
+   "Position": 1,
+   "Sexual attention - copulation": 12,
+   "Sexual attention - GG rub": 10
+  },
+  "Beckon": {
+   "Climb on - me": 6,
+   "Follow me": 2,
+   "Initiate grooming": 2,
+   "Move closer": 2
+  },
+  "Big Loud Scratch": {
+   "Climb on - me": 2,
+   "Initiate grooming": 67
+  },
+  "Bite": {
+   "Climb on - me": 1,
+   "Contact": 2
+  },
+  "Directed push": {
+   "Climb on - me": 46,
+   "Contact": 2,
+   "Initiate grooming": 1,
+   "Move away": 2,
+   "Nursing": 1,
+   "Position": 1,
+   "Sexual attention - GG rub": 2,
+   "Stop behaviour": 1,
+   "Travel with me": 2
+  },
+  "Foot present": {
+   "Climb on - me": 1,
+   "Follow me": 1,
+   "Initiate grooming": 1,
+   "Sexual attention - GG rub": 1
+  },
+  "Grab": {
+   "Climb on - me": 10,
+   "Contact": 3,
+   "Initiate grooming": 5,
+   "Move away": 2,
+   "Move closer": 1,
+   "Nursing": 1,
+   "Position": 8,
+   "Sexual attention - copulation": 1,
+   "Stop behaviour": 5
+  },
+  "Grab-pull": {
+   "Climb on - me": 8,
+   "Follow me": 57,
+   "Initiate grooming": 4,
+   "Move closer": 6,
+   "Position": 33,
+   "Sexual attention - copulation": 1,
+   "Sexual attention - GG rub": 1,
+   "Travel with me": 1
+  },
+  "Present (climb on)": {
+   "Climb on - me": 43,
+   "Contact": 1,
+   "Nursing": 1
+  },
+  "Tap other": {
+   "Climb on - me": 2
+  },
+  "Bipedal rocking": {
+   "Climb on - you": 1,
+   "Contact": 3,
+   "Move away": 1,
+   "Sexual attention - copulation": 2,
+   "Sexual attention - GG rub": 7
+  },
+  "Bipedal stance": {
+   "Climb on - you": 3,
+   "Contact": 3,
+   "Sexual attention - copulation": 10,
+   "Sexual attention - GG rub": 16
+  },
+  "Stroking": {
+   "Climb on - you": 1,
+   "Initiate grooming": 1,
+   "Move closer": 1,
+   "Nursing": 1,
+   "Sexual attention - GG rub": 5
+  },
+  "Arm wave": {
+   "Contact": 1,
+   "Sexual attention - copulation": 1,
+   "Sexual attention - GG rub": 1
+  },
+  "Embrace": {
+   "Contact": 12,
+   "Initiate grooming": 1,
+   "Nursing": 1,
+   "Sexual attention - GG rub": 1,
+   "Stop behaviour": 2
+  },
+  "Hand fling": {
+   "Contact": 1,
+   "Initiate grooming": 1,
+   "Move away": 8,
+   "Sexual attention - GG rub": 1,
+   "Stop behaviour": 1,
+   "Travel with me": 1
+  },
+  "Head butt": {
+   "Contact": 1
+  },
+  "Leg swing": {
+   "Contact": 1,
+   "Sexual attention - copulation": 5,
+   "Sexual attention - GG rub": 3
+  },
+  "Object move": {
+   "Contact": 2,
+   "Sexual attention - copulation": 2,
+   "Sexual attention - GG rub": 1
+  },
+  "Object shake": {
+   "Contact": 1,
+   "Initiate grooming": 4,
+   "Move away": 1,
+   "Sexual attention - copulation": 6,
+   "Sexual attention - GG rub": 8
+  },
+  "Present (genitals backward)": {
+   "Contact": 11,
+   "Sexual attention - copulation": 15,
+   "Sexual attention - GG rub": 2
+  },
+  "Roll over": {
+   "Contact": 3,
+   "Initiate grooming": 1
+  },
+  "Rump rub": {
+   "Contact": 1
+  },
+  "Stomp": {
+   "Contact": 1,
+   "Initiate grooming": 1
+  },
+  "Tandem walk": {
+   "Contact": 2,
+   "Initiate grooming": 4,
+   "Travel with you": 2
+  },
+  "Present (grooming)": {
+   "Follow me": 1,
+   "Initiate grooming": 1063
+  },
+  "Head rock": {
+   "Initiate grooming": 1,
+   "Sexual attention - copulation": 1,
+   "Sexual attention - GG rub": 3
+  },
+  "Present (genitals forward)": {
+   "Initiate grooming": 1,
+   "Sexual attention - copulation": 168,
+   "Sexual attention - GG rub": 298
+  },
+  "Push": {
+   "Initiate grooming": 1,
+   "Move away": 7,
+   "Stop behaviour": 2
+  },
+  "Stomp 2-feet": {
+   "Initiate grooming": 1
+  },
+  "Kick": {
+   "Move away": 2,
+   "Sexual attention - GG rub": 1
+  },
+  "Punch other": {
+   "Move away": 4,
+   "Stop behaviour": 3
+  },
+  "Slap other": {
+   "Move away": 1,
+   "Stop behaviour": 4
+  },
+  "Hand shake": {
+   "Move closer": 1
+  },
+  "Tap object": {
+   "Nursing": 1
+  },
+  "Hip thrust": {
+   "Sexual attention - copulation": 5
+  },
+  "Leg flap": {
+   "Sexual attention - copulation": 8,
+   "Sexual attention - GG rub": 1
+  },
+  "Dangle": {
+   "Sexual attention - copulation": 4,
+   "Sexual attention - GG rub": 15
+  },
+  "Poke": {
+   "Sexual attention - copulation": 2
+  },
+  "Throw object": {
+   "Sexual attention - copulation": 1
+  },
+  "Stomp 2-feet other": {
+   "Stop behaviour": 1
+  }
+ }
+}

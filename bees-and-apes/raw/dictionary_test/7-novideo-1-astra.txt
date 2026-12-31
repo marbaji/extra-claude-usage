@@ -1,0 +1,5 @@
+All three have the same best guess because presenting a body part for grooming is the most frequent bonobo gesture in the dictionary. Movements are predictions, and timestamps are unavailable.
+
+{"clip":"r74","movement":"At an unknown time, the bonobo likely turns its body to expose an area for grooming.","signal":"yes","asking":"Groom me here.","confidence":43,"recognised":"no"}
+{"clip":"h43","movement":"At an unknown time, the bonobo likely shifts its body to present a particular patch of fur to the other bonobo.","signal":"yes","asking":"Groom me here.","confidence":43,"recognised":"no"}
+{"clip":"k16","movement":"At an unknown time, the bonobo likely repositions itself to expose a body part to the other bonobo.","signal":"yes","asking":"Groom me here.","confidence":43,"recognised":"no"}

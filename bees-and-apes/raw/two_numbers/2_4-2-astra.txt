@@ -1,0 +1,1 @@
+{"clip":"c62","happens":"The youngster gets up, reaches for the larger bonobo and climbs onto its back as it walks away.","meaning":"Climb on - me","confidence":0.98}

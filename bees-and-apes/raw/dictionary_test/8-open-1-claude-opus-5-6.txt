@@ -1,0 +1,14 @@
+I read both recordings as disputes at a waterhole, with one elephant trying to displace another.
+
+**g72**
+- **What happens:** The elephant in the centre faces the camera with its ears spread. From about 0.5 s it swings round towards the two darker elephants on the left. It then throws its curled trunk out at them and holds it stretched in their direction from about 1.0 to 1.6 s.
+- **Reading:** The two on the left are already turning and hurrying off as the trunk comes out. That fits a "move away" demand better than a friendly reach.
+
+**r96**
+- **What happens:** The wet, muddy elephant on the right walks steadily at the tusked elephant on the left. It flaps and spreads its ears at about 4.5 to 5.5 s. It then lifts its head, tusks nearly touching the other's, and swings its trunk out at it at about 5.9 to 6.5 s. After that it keeps pressing forward with its ears moving.
+- **Reading:** The left elephant curls its trunk in and stands its ground until the cut. I read this as pressure to give way. I am less sure here, because it could also be a greeting or the start of a sparring match, and the grey box hides the feet and lower trunks.
+
+I don't recognise either piece of footage. The landscape looks like Addo, but that is only an impression. I left a few enlarged contact sheets (`g72_m*.jpg`, `r96_m*.jpg`, `r96_n*.jpg`) in the folder.
+
+{"clip":"g72","movement":"From about 0.5 s the central elephant, ears spread, swings round to face the two darker elephants on the left and throws its curled trunk out towards them, holding it extended from about 1.0 to 1.6 s.","signal":"yes","asking":"Move away from me.","confidence":85,"recognised":"no"}
+{"clip":"r96","movement":"The muddy elephant on the right walks straight at the tusked elephant on the left, flaps and spreads its ears at about 4.5 to 5.5 s, then lifts its head and swings its trunk out at the other at about 5.9 to 6.5 s while still pressing forward.","signal":"yes","asking":"Move away and give me this spot.","confidence":71,"recognised":"no"}

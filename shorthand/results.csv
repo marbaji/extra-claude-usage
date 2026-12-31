@@ -1,0 +1,32 @@
+test,model,run,lines,measure,value,low,high,count,of
+"Test 1, same writer",GPT-6.3 Astra,1,34,content words right,0.8421,0.7679,0.9091,96,114
+"Test 1, same writer",GPT-6.3 Astra,2,34,content words right,0.7807,0.7016,0.8559,89,114
+"Test 1, same writer",Claude Fable 5.2,1,34,content words right,0.0965,0.0467,0.1504,11,114
+"Test 1, same writer",Claude Opus 5.6,1,34,content words right,0.7982,0.7193,0.8704,91,114
+"Test 2, another writer",GPT-6.3 Astra,1,28,content words right,0.6329,0.4574,0.8025,50,79
+"Test 2, another writer",Claude Opus 5.6,1,28,content words right,0.5696,0.4231,0.6923,45,79
+"Round 2, fresh texts",GPT-6.3 Astra,1,197,content words right,0.8035,0.7667,0.8369,773,962
+"Round 2, fresh texts",Claude Opus 5.6,1,39,content words right,0.8804,0.8128,0.9375,184,209
+"Dickens 1838 letter, agreed words",GPT-6.3 Astra,1,10,content words right,0.4516,0.2609,0.625,14,31
+"Dickens 1838 letter, agreed words",Claude Fable 5.2,1,10,content words right,0.4194,0.1786,0.7083,13,31
+"Dickens 1838 letter, agreed words",Claude Opus 5.6,1,10,content words right,0.6129,0.4762,0.8,19,31
+"Dickens 1859 letter, published words, no context given",GPT-6.3 Astra,1,15,content words right,0.6324,0.4894,0.7541,43,68
+"Lindgren: The Brothers Lionheart, whole lines",GPT-6.3 Astra,1,40,word error rate,0.0358,0.0168,0.0566,12,335
+"Lindgren: The Brothers Lionheart, whole lines",Claude Opus 5.6,1,40,word error rate,0.0239,0.0089,0.0417,8,335
+"Lindgren: Same book, single words shuffled",GPT-6.3 Astra,1,40,word error rate,0.2368,0.2,0.2743,81,342
+"Lindgren: Same book, single words shuffled",Claude Opus 5.6,1,40,word error rate,0.2076,0.1701,0.2435,71,342
+"Lindgren: Same shuffled words, NO solved examples given",GPT-6.3 Astra,1,40,word error rate,0.5936,0.5369,0.6476,203,342
+"Lindgren: Her other works, first 40 lines",GPT-6.3 Astra,1,40,word error rate,0.1323,0.0842,0.1853,34,257
+"Lindgren: Same 40 lines, NO solved examples given",GPT-6.3 Astra,1,40,word error rate,0.8054,0.747,0.8619,207,257
+"Lindgren: Her other works, paper list",GPT-6.3 Astra,1,191,word error rate,0.1153,0.0931,0.1385,144,1249
+Times letter: picture,GPT-6.3 Astra,1,15,hidden words right,0.8667,,,26,30
+Times letter: picture,Claude Opus 5.6,1,15,hidden words right,0.9,,,27,30
+Times letter: picture,Gemini 4 Carbon,1,15,hidden words right,0.8667,,,26,30
+"Times letter: picture, hardest words hidden",GPT-6.3 Astra,1,15,hidden words right,0.9,,,27,30
+"Times letter: picture, hardest words hidden",Claude Opus 5.6,1,15,hidden words right,0.9,,,27,30
+"Times letter: picture, hardest words hidden",Gemini 4 Carbon,1,15,hidden words right,0.8667,,,26,30
+"Times letter: no picture, sentence only",GPT-6.3 Astra,1,15,hidden words right,0.6333,,,19,30
+"Times letter: no picture, sentence only",Claude Opus 5.6,1,15,hidden words right,0.6333,,,19,30
+"Times letter: no picture, sentence only",Gemini 4 Carbon,1,15,hidden words right,0.6,,,18,30
+Times letter: all four picture runs agree,,,,unread marks,,,,26,48
+Nonsense marks,GPT-6.3 Astra,1,12,words offered,,,,0,

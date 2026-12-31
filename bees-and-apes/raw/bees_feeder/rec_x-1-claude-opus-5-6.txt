@@ -1,0 +1,10 @@
+The food lies at a compass bearing of about 12°, close to north and almost directly toward the sun.
+
+- **Detection:** I searched the whole recording for bee-sized spots flickering at about 12.5–15.5 cycles a second. That gave 238 candidates, and I kept the 72 that were large enough and moved at least 15 pixels.
+- **Agreement:** 71 of those 72 runs drift within about 75° of straight up, and none drift downward. The mean direction is 353° and the median is 356°, both clockwise from up. Stricter and looser cut-offs mostly gave between 350° and 360°. Keeping only the 35 longest drifts gave about 342°.
+- **Which way they face:** I looked at enlarged frames for seven strong runs. In most of them, an upright bee moves steadily up the comb while shaking, then turns aside at the end. That rules out the opposite answer of about 192°. I judged facing from the direction of travel, because heads are hard to make out at this resolution.
+- **Bearing:** a comb angle of 356° plus the sun's bearing of 16° gives 12°.
+
+All the runs used are in the left half of the picture. The 72 are individual shaking runs, and many are repeats by the same dancers, so the number of separate bees is smaller; I did not count it.
+
+{"bearing": 12, "subtitle": "food this way", "confidence": 0.9, "dances_used": 72, "comb_angle": 356, "how": "Detected bee-sized 12.5-15.5 Hz flicker spots, took the median drift direction of 72 waggle runs (nearly all upward, checked on enlarged frames for seven), and added the sun bearing of 16 degrees."}

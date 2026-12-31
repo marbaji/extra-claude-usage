@@ -1,0 +1,2 @@
+{"clip":"clip_01","movement":"At 0.6–1.3 s the top of the bonobo's head briefly appears above the grey box and remains nearly still relative to the grass.","pick":"A","subtitle":"unknown","confidence":28,"recognised":"no"}
+{"clip":"clip_14","movement":"At 1.5–2.7 s a hand emerges from behind the grey box, sweeps upward toward the crouching chimp and lowers again, and at 2.8–3.3 s the crouching chimp raises and lowers an arm among the leaves.","pick":"B","subtitle":"unknown","confidence":68,"recognised":"no"}

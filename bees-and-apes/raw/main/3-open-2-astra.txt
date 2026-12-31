@@ -1,0 +1,2 @@
+{"clip":"clip_07","movement":"At 0.2–1.2 s the foreground bonobo straightens, sweeps its right hand across its chest and raises it beside its head, then holds the arm up with its wrist bent until 5.2 s.","pick":"C","subtitle":"Give me food.","confidence":94,"recognised":"no"}
+{"clip":"clip_20","movement":"From 0.0 to 3.6 s the chimpanzee on the right walks up the trunk on all fours, then leans forward and lowers its face against the crouching chimpanzee's back through 4.5 s.","pick":"C","subtitle":"unknown","confidence":32,"recognised":"no"}

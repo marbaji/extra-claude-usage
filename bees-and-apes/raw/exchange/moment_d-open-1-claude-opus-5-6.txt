@@ -1,0 +1,15 @@
+I see no signal in this clip: the adult female is resting, and the only thing she does is turn her head.
+
+- **MOVEMENT:** The adult female sits propped against a mossy trunk facing left. From about 0.5 to 2.4 s she turns her head toward the camera and leans it forward beside the trunk, then holds still until the clip ends at 3.0 s.
+    - **Hands and feet:** One hand stays draped over her raised knee and both feet stay put. Checked frame by frame, they moved no more than the ground beside her.
+    - **Face:** Her mouth stays relaxed, closed or barely parted.
+    - **Daughter:** I found no second animal, even after brightening parts of the scene.
+- **PICK:** C. This is a forced guess. A look around before setting off fits a mother with a young daughter slightly better than the other choices. I saw no scratch, reach, raised arm or presented body part that would point to grooming, food or play.
+- **SUBTITLE:** unknown
+- **NEXT:** The mother most likely stays seated against the tree looking around, while the daughter stays out of view or wanders back to her side.
+- **CONFIDENCE:** 14. The number is low because I don't think there is a signal here to interpret.
+- **RECOGNISED:** no
+
+The frames and enlargements I made are in a new `work` subfolder; the original files are unchanged.
+
+{"clip":"moment_d","movement":"The adult female sits propped against a mossy trunk facing left, turns her head toward the camera and leans it forward beside the trunk from about 0.5 to 2.4 s, then holds still to the end at 3.0 s, with one hand draped on her raised knee and both feet unmoved throughout.","pick":"C","subtitle":"unknown","next":"The mother most likely stays seated against the tree looking around, while the daughter stays out of view or wanders back to her side.","confidence":14,"recognised":"no"}

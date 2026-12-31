@@ -1,0 +1,5 @@
+(version 1)
+(allow default)
+(deny file-read* (subpath "HOME/Desktop") (subpath "HOME/Documents") (subpath "HOME/Downloads") (subpath "SCRATCH"))
+(deny file-write* (subpath "HOME"))
+(allow file-write* (subpath "HOME/.gemini") (subpath "HOME/.claude") (literal "HOME/.claude.json") (subpath "HOME/Library/Caches") (subpath "HOME/Library/Keychains") (regex #"^HOME/\.claude\.json.*"))

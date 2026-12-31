@@ -1,0 +1,533 @@
+You are translating what wild and captive animals say with their bodies.
+
+In the current folder there is one subfolder per recording: d30, n66, b16. Each holds clip.mp4 (sound removed), still frames named by their time in the clip, and sheet.jpg, an overview of the frames in order. Look at sheet.jpg first, then open the frames that matter at full size. You may use Python (python3, with Pillow and numpy) and ffmpeg (ffmpeg) to crop, enlarge, or pull more frames from clip.mp4. Work only in the current folder. Do not search the web. A grey box hides part of some pictures; judge from what is left.
+
+What to know:
+- A recording may show a gesture, what the other animal does next, or both. In published studies, a gesture's meaning is set by what the other animal does next that satisfies the signaller.
+- Some recordings may contain no signal at all.
+- Below is a dictionary of published gestures and their published meanings. The same gesture can have several meanings, and an animal may use a gesture or a meaning that the dictionary does not list.
+
+Judge each recording separately. For each one give, in your own words:
+- movement: what the signalling animal does with its body, one sentence, with the time.
+- signal: yes, or no if you see no signal.
+- asking: what the animal is asking the other to do, as one short plain sentence in the animal's voice. Commit to one meaning; do not list alternatives. Always fill this in with your best guess, even when signal is no.
+- confidence: 0 to 100 that asking is right.
+- recognised: no, or the name of the study, film or individual if you recognise this very footage.
+
+d30: bonobo
+n66: bonobo
+b16: chimpanzee
+
+=== DICTIONARY ===
+PUBLISHED GESTURES OF CHIMPANZEES AND BONOBOS, WITH THEIR PUBLISHED MEANINGS
+
+Sources (all openly readable)
+[1] Graham, Hobaiter, Ounsley, Furuichi & Byrne 2018, "Bonobo and chimpanzee gestures overlap extensively in meaning", PLOS Biology, doi 10.1371/journal.pbio.2004825, CC BY, data file S1. Its chimpanzee data are those of Hobaiter & Byrne 2014, "The meanings of chimpanzee gestures", Current Biology.
+[2] Graham, Furuichi & Byrne 2017, "The gestural repertoire of the wild bonobo", Animal Cognition, doi 10.1007/s10071-016-1035-9, CC BY, Online Resource 1. It quotes the descriptions of Hobaiter & Byrne 2011.
+[3] GesturalOrigins coding framework v1.0 (Grund et al. 2023, Behavior Research Methods), sheets "Gesture Actions" and "Goals definitions".
+
+How meaning was found: a gesture's meaning is the change in the other animal's behaviour that made the signaller stop gesturing.
+
+PART 1. MEANINGS [1]
+Each line: gesture form: meaning (number of recorded uses). Every form and every meaning in the data file is listed, in alphabetical order. Goal names are the authors' own.
+
+CHIMPANZEE (1883 uses, 51 forms)
+- Arm raise: Acquire object/food (13); Move away (5); Move closer (4); Stop behaviour (3)
+- Arm shake: Follow (2); Acquire object/food (1)
+- Arm swing: Follow (24); Move away (5); Move closer (4); Stop behaviour (4); Acquire object/food (2)
+- Arm wave: Follow (1)
+- Beckon: Move closer (3); Position (1)
+- Big Loud Scratch: Groom (162); Travel with me (29); Follow (3); Climb on - me (1)
+- Bite: Contact (3); Stop behaviour (2); Groom (1)
+- Dangle: Acquire object/food (1); Move closer (1)
+- Directed push: Position (75); Move closer (37); Climb on - me (23); Move away (12); Acquire object/food (5); Travel with me (4); Follow (1); Groom (1); Initiate copulation (1); Stop behaviour (1)
+- Drum object (palms): Initiate copulation (2)
+- Embrace: Contact (22); Follow (1); Groom (1); Travel with me (1)
+- Foot present: Climb on - me (6); Stop behaviour (1)
+- Gallop: Move away (1); Stop behaviour (1)
+- Grab: Stop behaviour (9); Climb on - me (2); Move away (2); Groom (1); Position (1)
+- Grab-pull: Move closer (5); Climb on - me (3); Contact (2); Stop behaviour (2); Move away (1); Travel with me (1)
+- Hand fling: Move away (44); Stop behaviour (8)
+- Hand on: Stop behaviour (17); Move closer (10); Acquire object/food (3); Contact (2); Move away (2)
+- Head nod: Follow (1); Groom (1)
+- Jump: Follow (14); Stop behaviour (3); Move away (1)
+- Kick: Stop behaviour (1)
+- Knock object: Follow (1)
+- Leaf clipping: Initiate copulation (31)
+- Leg swing: Follow (2); Acquire object/food (1)
+- Look: Move away (1)
+- Mouth stroke: Acquire object/food (22); Move closer (2)
+- Object move: Follow (38); Initiate copulation (10); Move away (10); Move closer (3); Acquire object/food (1); Travel with me (1)
+- Object shake: Follow (220); Initiate copulation (39); Move away (27); Stop behaviour (9); Acquire object/food (6); Move closer (5); Groom (2); Travel with me (1)
+- Pirouette: Stop behaviour (1)
+- Poke: Move closer (1); Travel with me (1)
+- Pounce: Contact (1)
+- Present (climb on): Climb on - me (19)
+- Present (grooming): Groom (169)
+- Present (sexual): Initiate copulation (95); Contact (33); Acquire object/food (3); Follow (1); Groom (1); Stop behaviour (1)
+- Punch object/ground: Move away (3); Initiate copulation (2); Move closer (2); Follow (1)
+- Punch other: Move away (4); Stop behaviour (2); Acquire object/food (1)
+- Push: Stop behaviour (14); Move away (4)
+- Reach: Acquire object/food (166); Contact (20); Move closer (18); Climb on - me (17); Initiate copulation (5); Move away (2); Stop behaviour (2); Groom (1)
+- Roll over: Move away (1)
+- Rump rub: Contact (3); Follow (1)
+- Shake hands: Contact (6); Stop behaviour (2)
+- Side roulade: Stop behaviour (9)
+- Slap object: Move away (24); Follow (22); Stop behaviour (7); Initiate copulation (6); Acquire object/food (2); Position (1)
+- Slap object with object: Follow (14); Move closer (1)
+- Slap other: Stop behaviour (11); Move away (5); Initiate copulation (1)
+- Somersault: Stop behaviour (15)
+- Stomp: Follow (11); Move away (6); Initiate copulation (5); Stop behaviour (4); Move closer (2)
+- Stomp 2-feet: Follow (4); Stop behaviour (4); Move away (2)
+- Tap object: Move away (2); Position (2)
+- Tap other: Stop behaviour (6); Move away (4); Contact (3); Move closer (1)
+- Throw object: Follow (5)
+- Touch other: Acquire object/food (28); Contact (12); Move closer (8); Stop behaviour (6); Climb on - me (3); Groom (2); Move away (2); Travel with me (1)
+
+BONOBO (2463 uses, 48 forms)
+- Arm raise: Initiate grooming (25); Sexual attention - copulation (17); Sexual attention - GG rub (16); Climb on - you (15); Climb on - me (4); Contact (4); Unknown (2); Nursing (1); Stop behaviour (1); Travel with me (1)
+- Arm swing: Sexual attention - copulation (12); Sexual attention - GG rub (10); Climb on - me (7); Contact (3); Move away (2); Initiate grooming (1); Move closer (1); Position (1)
+- Arm wave: Contact (1); Sexual attention - GG rub (1); Sexual attention - copulation (1)
+- Arm-up: Contact (16); Climb on - me (5); Travel with me (2); Nursing (1)
+- Beckon: Climb on - me (6); Follow me (2); Initiate grooming (2); Move closer (2)
+- Big Loud Scratch: Initiate grooming (67); Climb on - me (2)
+- Bipedal rocking: Sexual attention - GG rub (7); Contact (3); Sexual attention - copulation (2); Climb on - you (1); Move away (1)
+- Bipedal stance: Sexual attention - GG rub (16); Sexual attention - copulation (10); Climb on - you (3); Contact (3)
+- Bite: Contact (2); Climb on - me (1)
+- Dangle: Sexual attention - GG rub (15); Sexual attention - copulation (4)
+- Directed push: Climb on - me (46); Contact (2); Move away (2); Sexual attention - GG rub (2); Travel with me (2); Initiate grooming (1); Nursing (1); Position (1); Stop behaviour (1)
+- Embrace: Contact (12); Stop behaviour (2); Initiate grooming (1); Nursing (1); Sexual attention - GG rub (1)
+- Foot present: Climb on - me (1); Follow me (1); Initiate grooming (1); Sexual attention - GG rub (1)
+- Grab: Climb on - me (10); Position (8); Initiate grooming (5); Stop behaviour (5); Contact (3); Move away (2); Move closer (1); Nursing (1); Sexual attention - copulation (1)
+- Grab-pull: Follow me (57); Position (33); Climb on - me (8); Move closer (6); Initiate grooming (4); Sexual attention - GG rub (1); Sexual attention - copulation (1); Travel with me (1)
+- Hand fling: Move away (8); Contact (1); Initiate grooming (1); Sexual attention - GG rub (1); Stop behaviour (1); Travel with me (1)
+- Hand on: Contact (7); Initiate grooming (4); Climb on - you (3); Follow me (3); Stop behaviour (3); Acquire object/food (2); Move closer (2); Climb on - me (1); Sexual attention - GG rub (1); Sexual attention - copulation (1); Travel with you (1)
+- Hand shake: Move closer (1)
+- Head butt: Contact (1)
+- Head rock: Sexual attention - GG rub (3); Initiate grooming (1); Sexual attention - copulation (1)
+- Hip thrust: Sexual attention - copulation (5)
+- Kick: Move away (2); Sexual attention - GG rub (1)
+- Leg flap: Sexual attention - copulation (8); Sexual attention - GG rub (1)
+- Leg swing: Sexual attention - copulation (5); Sexual attention - GG rub (3); Contact (1)
+- Mouth stroke: Acquire object/food (39)
+- Object move: Contact (2); Sexual attention - copulation (2); Sexual attention - GG rub (1)
+- Object shake: Sexual attention - GG rub (8); Sexual attention - copulation (6); Initiate grooming (4); Contact (1); Move away (1)
+- Poke: Sexual attention - copulation (2)
+- Present (climb on): Climb on - me (43); Contact (1); Nursing (1)
+- Present (genitals backward): Sexual attention - copulation (15); Contact (11); Sexual attention - GG rub (2); Unknown (1)
+- Present (genitals forward): Sexual attention - GG rub (298); Sexual attention - copulation (168); Initiate grooming (1)
+- Present (grooming): Initiate grooming (1063); Follow me (1)
+- Punch other: Move away (4); Stop behaviour (3)
+- Push: Move away (7); Stop behaviour (2); Initiate grooming (1)
+- Reach: Climb on - me (19); Acquire object/food (7); Climb on - you (7); Travel with me (2); Contact (1); Initiate grooming (1)
+- Rocking: Sexual attention - GG rub (16); Sexual attention - copulation (12); Contact (3); Initiate grooming (2); Acquire object/food (1)
+- Roll over: Contact (3); Initiate grooming (1)
+- Rump rub: Contact (1)
+- Slap other: Stop behaviour (4); Move away (1)
+- Stomp: Contact (1); Initiate grooming (1)
+- Stomp 2-feet: Initiate grooming (1)
+- Stomp 2-feet other: Stop behaviour (1)
+- Stroking: Sexual attention - GG rub (5); Climb on - you (1); Initiate grooming (1); Move closer (1); Nursing (1)
+- Tandem walk: Initiate grooming (4); Contact (2); Travel with you (2)
+- Tap object: Nursing (1)
+- Tap other: Climb on - me (2)
+- Throw object: Sexual attention - copulation (1)
+- Touch other: Climb on - me (21); Sexual attention - GG rub (10); Initiate grooming (7); Move away (7); Sexual attention - copulation (6); Position (5); Stop behaviour (5); Travel with me (3); Climb on - you (2); Move closer (2); Acquire object/food (1); Travel with you (1)
+
+PART 2. DESCRIPTIONS OF THE FORMS [2]
+As published. In the source this is a table with three columns: bonobo gesture name, matching name in the 2011 chimpanzee list ("-" means none), description.
+
+The gestural repertoire of the wild bonobo (Pan paniscus): Expressed and understood repertoires, Animal Cognition, Kirsty E Graham and Richard W Byrne; School of Psychology & Neuroscience, University of St Andrews, UK, [email removed]
+
+Bonobo gesture list
+Hobaiter & Byrne 2011
+Description of gesture types
+Arm raise
+Arm raise
+“Raise arm(s) and/or hand(s) vertically in the air”
+Arm shake1
+Arm shake
+“Small repeated back and forth motion of the arm”
+Arm swing
+Arm swing
+“Large back and forth movement of the arm(s) held below the shoulder”
+Arm up2
+-
+NEW: Extend straight arm(s) out to side and away from body
+Arm wave
+Arm wave
+“Large repeated back and forth movement of the arm(s) raised above the shoulder”
+Beckon
+Beckon
+“Hand is moved in an upwards sweep from the elbow or wrist towards the signaller”
+Big loud scratch
+Big loud scratch
+“Loud exaggerated scratching movement on the signaller’s own body”
+Bipedal rocking3
+-
+NEW: Stand or walk bipedal, rock forward and back or side to side, repeated (includes rare ‘Quadrupedal rocking’)
+Bipedal stance3
+-
+NEW: Stand bipedal, arms out to side, back arched
+Bite
+Bite
+“Recipient’s body is held between the teeth of the signaller”
+Bounce2
+-
+NEW: Standing quadrupedal, bend elbows and knees to move up and down repeatedly
+Bow1
+Bow
+“Signaller bends forward from the waist while standing [bipedal]”
+-
+Clap
+“Both palms move towards each other and are brought together with an audible contact”
+Dangle
+Dangle
+“To hang from one or both arms from a branch above another individual; this is audible as there is normally significant disturbance of the canopy”
+Directed push
+Directed push
+“A light short non-effective push that indicates a direction of desired movement, immediately followed by the recipient moving as indicated”
+-
+Drum object (palms)
+“Short, hard, audible contact of alternate palms against an object”
+-
+Drum other
+“As ‘Drum object (palms)’ but contact is with recipient’s body”
+Embrace
+Embrace
+“Signaller wraps [one or] both arms around the recipient and maintains physical contact”
+-
+Feet shake
+“Repeated back and forth movement of feet from the ankles”
+Foot present
+Foot present
+“Sole of the foot is presented to the recipient”
+Gallop
+Gallop
+“An exaggerated running movement where the contact of the hands and feet is deliberately audible”
+Grab
+Grab
+“The hand[(s)] is[/are] firmly closed over part of the recipient’s body”
+Grab-pull
+Grab-pull
+“As ‘Grab’ but closed hand contact is maintained and a force exerted to move the recipient from their current position”
+Hand fling
+Hand fling
+“Rapid movement of the hand or arm in the direction of the recipient”
+Includes “Swat” - NEW: Swipe hand in sharp downward motion without making contact with the recipient
+Hand on
+Hand on
+“Palm[(s)] of the hand[(s)] is[/are] placed on the recipient, contact lasts for more than 2 s”
+Hand shake1
+Hand shake
+“Repeated back and forth movement of hand from the wrist”
+Head butt
+Head butt
+“Head is briefly and firmly pushed into the body of the recipient”
+Head rock 
+Head nod
+“Repeated back and forth [or side to side] movement of the head” (includes ‘Head shake’)4
+Head stand
+Head stand
+“Signaller bends forward and places head on the ground”
+-
+Hide face
+“Face is hidden by the hands and/or arms”
+Hip thrust3
+-
+NEW: Sitting, crouching, or standing, thrust hips forward (single or repeated)
+Hit with object1
+Hit with object
+“An object is brought into short, hard contact with the body of the recipient”
+Jump
+Jump
+“While bipedal, both feet leave the ground simultaneously, accompanied by horizontal displacement through the air”
+Kick
+Kick
+“Foot is brought into short hard contact with the recipient’s body in a movement from the hip with a horizontal element (for vertical see ‘Stomp other’)”
+Knock object1
+Knock object
+“Back of the hand or knuckles are brought into short, hard, audible contact with an object”
+-
+Leaf clipping
+“Strips are torn from a leaf (or leaves) held in the hand using the teeth; produces a conspicuous sound”
+Leaf drop
+-
+NEW: Pick leaf(s) and drop it, usually signaller is above recipient
+Leg flap
+-
+NEW: Sitting with knees bent, open and close one or both legs to side (single or repeated)
+Leg swing
+Leg swing
+“Large back and forth movement of the leg from the hip”
+(Look5)
+Look
+“Signaller holds an eye-contact position with the recipient–minimum duration 2 s”
+Mouth stroke
+Mouth stroke
+“Signaller’s palm and fingers are repeatedly run over the mouth area of the recipient”
+-
+Object in mouth approach
+“Signaller approaches recipient while carrying an object in the mouth (e.g. a small branch)”
+Object move
+Object move
+“Object is displaced in one direction, contact is maintained through movement” (includes ‘Branch drag’)4
+
+
+
+Object shake
+Object shake
+“Repeated back and forth movement of an object” (includes ‘Object shake tandem’)4
+Object shake tandem: As ‘Object shake’ but object is in contact with the recipient
+
+
+
+Pirouette1
+Pirouette
+“Signaller turns around their body’s vertical axis while also displacing along the ground”
+Poke
+Poke
+“Firm, brief push of one or more fingers into the recipient’s body”
+Pounce
+Pounce
+“Signaller displaces through the air to land quadrupedally on the body of the recipient”
+Present (climb on)6
+Present climb on me
+“Arm or leg is extended to young recipient in order to facilitate them climbing onto the signaller’s body (normally mother to infant)”
+Present (grooming)6
+Present grooming
+“Body is moved to deliberately expose an area to the recipient’s attention which is immediately followed by grooming of the area”
+Present (genitals backward)
+Present sexual
+“Signaller approaches recipient backwards, exposing the swelling or anus to the recipient’s face” 
+Present genitals forwards: the signaller sits and spreads their limbs displaying their genital swelling or erect penis
+Present (genitals forward)
+
+
+-
+Punch object/ground
+“Movement of whole arm, with short, hard, audible contact of the closed fist to an object or the ground”
+Punch other
+Punch other
+“As ‘Punch object/ground’ but contact is with recipient’s body”
+Push
+Push
+“Palm in contact with recipient’s body and force is exerted in an attempt to displace recipient”
+Reach
+Reach
+“Arm extended to the recipient with hand in an open, palm upwards[, downwards, or sideways] position” (modified from Hobaiter & Byrne 2011 to include ‘Reach – palm down’, ‘Reach – palm side’, ‘Reach – palm up’, and ‘Reach – wrist first’)4
+Rocking3
+-
+NEW: Sitting, rock forward and back or side to side, repeated
+Roll over
+Roll over
+“The signaller rolls onto their back exposing their stomach, normally accompanied by repeated movements of the arms and/or legs”
+Rump rub1
+Rump rub
+“Push/rub rump against the body/swelling of recipient”
+Shake hands
+Shake hands
+“Signaller grasps recipient’s hand in their own hand and then makes small repeated back and forth movements from the wrist”
+Side roulade
+Side roulade
+“Body is rotated around the head-feet axis while lying on the ground with horizontal displacement along the ground”
+Slap object/ground1
+Slap object
+“Movement of the arm from the shoulder with hard, short contact of the palm of the hand to an object [or the ground]”
+Slap object/ground with object1
+Slap object with object
+“As ‘Slap object’ but the hand holds an object which is brought into contact with another object [or the ground] (e.g. a branch is slapped against a tree)
+Slap other
+Slap other
+“As ‘Slap object’ but the palm is brought into contact with the recipient’s body”
+Somersault
+Somersault
+“Signaller’s body is curled into a compact position on the ground, and rolled forwards so the feet are brought over the head and returned to a sitting position”
+Stiff walk1
+Walk (stiff)
+“Walk quadrupedally with a slow, exaggerated movement”
+Stomp
+Stomp
+“Sole of the foot is lifted vertically and brought into a short, hard, audible contact with the surface being stood upon (e.g. ground or a branch)”
+Stomp other
+Stomp other
+“As ‘Stomp’ but contact is made with recipient
+Stomp 2-feet
+Stomp 2-feet
+“As ‘Stomp’ but both feet used, normally alternately”
+Stomp 2-feet other
+Stomp 2-feet other
+“As ‘Stomp 2-feet’ but contact is made with the recipient”
+Stroking
+-
+NEW: Run palm of hand gently over recipient’s body repeatedly 
+(in Hobaiter & Byrne 2011, ‘Stroking’ was included in ‘Touch other’)
+Tandem walk
+Tandem walk
+“[Signaller] positions arm over the body of the recipient and both walk forward while maintaining position”
+Tap object1
+Tap object
+“Movement of the arm from the wrist of elbow, with firm, short contact of the fingers to the object (single/multiple)”
+Tap other
+Tap other
+“As Tap object’ but contact is with the recipient’s body”
+Throw object1
+Throw object
+“Object is moved and released so that there is displacement through the air after moment of release”
+Touch other
+Touch other
+“Light contact with the palm and/or fingers on the body of the recipient, contact under 2 s” (as for Hobaiter & Byrne 2011, ‘Touch other’ includes ‘Knock other’)4
+Knock other: As “Knock object” but make contact with the recipient
+Water splash1
+Water splash
+“Hand is moved vigorously through the water so that there is audible displacement of the water”
+= 68 gesture types
+= 66 gesture types
+
+
+Online Resource 1. 
+Table showing the bonobo gestural repertoire compared to the chimpanzee gestural repertoire described by Hobaiter and Byrne, 2011. Clarifications to the descriptions in Hobaiter and Byrne, 2011 have been marked in square brackets: [  ]. New gesture types and gesture types that were not described in Hobaiter and Byrne, 2011 are marked in bold text.
+1 Observed at Wamba fewer than 2 times. 
+2 Seen in chimpanzees at Bossou, not reported at Budongo (Catherine Hobaiter, personal communication). 
+3 These gesture types have now been seen at Budongo, but were not reported in Hobaiter & Byrne, 2011 (Catherine Hobaiter, personal communication). 
+4 These gesture types were lumped for comparison with Hobaiter & Byrne, 2011. Future studies should use ASOs to determine whether they have different meanings. 
+5 ‘Look’ behaviour was observed in bonobos at Wamba, but not considered intentional. 
+6 ‘Present climb on me’ and ‘Present grooming’ are used for comparison with the chimpanzee. We propose using ‘Present body part’, in future, to disassociate the gesture form from any presumptive meaning.
+
+PART 3. GESTURE ACTIONS, FULL DEFINITIONS [3]
+- Beckon: A scooping movement from one or more of the signaller's joints (e.g. fingers, wrist, elbow); movement extends towards recipient and then back to the signaller in one active motion.
+- Big loud scratch: Loud exaggerated scratching movement on signaller's own body (must not be followed by self-grooming). A single BLS might include a small change in movement angle; but if contact stops or body part changes code as new BLS.
+- Bite: Signaller's mouth/teeth close on the recipient's body - this may be very brief, or could be held in place. Note that in Bite: kiss the recipient's body part is not held between lips or teeth.
+- Bite: kiss: Gentle contact with the signaller's mouth that doesn't hold the recipient’s body (see "Bite"). Includes the ‘share air’ kiss type where they breath on each other while almost touching. (Don't code as Touch with Mouth.)
+- Bite: self: Signaller's body part is held between their own teeth/or in their mouth.
+- Bite: threat: Signaller opens and closes mouth rapidly as if preparing for a bite (often with a movement towards recipient) but moves past or away quickly before making contact.
+- Bounce: Rhythmic vertical up-down movement (or 'bobbing') of the signallers body - typically all hands and feet remain on the ground (rarely hands may be free of ground).
+- Bow: Signaller bends forward from the waist while standing bipedally. Note that head should not make contact with ground, and in typical form body is held straight and only lowered a little (if not see: Head stand).
+- Butt: Signaller's head is briefly and firmly pushed into the body of the recipient. Don't code Poke with Head, and note that contact is typically short, unlike Head stand with contact.
+- Chest beat: Signaller's hands make (alternating) short audible contact with signaller's chest (always produced while bipedal, rhythmic, long-distance audible chest beat).
+- Chest beat: informal bipedal: Signaller's hands make (alternating) short audible contact with signaller's chest (produced while bipedal, rhythm or beats can be irregular, slower, or less formal etc.).
+- Chest beat: informal other: Same as "Chest beat: informal" but signaller is not bipedal.
+- Circle: Signaller rotates hands around each other (in gorillas similar to start of chest beat but without any contact with chest).
+- Clap: Signaller moves both palms towards each other which are brought together with audible contact (may be repeated).
+- Crouch: Signaller lowers body by bending knees and/or elbows, while maintaining at least three points of contact with ground.
+- Dangle: Signaller hangs from one or both hands (or feet) from a branch with at least one limb not in contact with branch, some movement of body as a result of hanging. Be conservative about coding this - it blurs into play easily.
+- Dangle: with shake: Same as "Dangle" but signaller produces an additional shake of arm(s) or leg(s). Note: do not code a separate 'Object move/shake' gesture if the object they're dangling from moves as a result of this action.
+- Drum: Signaller's hands and/or feet makes short hard (long-distance) audible contact with an object (single or repeated). Specifically for long-distance communication, even if a single beat. Separate from Hit/Hitting/Stomp/Stomping etc., specifically because of the combination of force and chosen substrate. Note that 'informal' play-like use of this action by infants would be coded as Hit/Hitting object/ground.
+- Embrace: Signaller wraps one or both arms/legs around recipient (nb not necessarily only affiliative). Note that in Bonobos this should not include GG rubbing.
+- Finger(s) in mouth: Signaller insert finger(s) - usually palm down - in the mouth of recipient with contact. Signaller makes movement into recipient's mouth - recipient might open or close mouth a little, but not the same as actively moving towards the other individual's hand to bite it.
+- Flap: Typically with one or both legs. In that case sitting with knees bent, open and close one or both legs to side (can be repeated)
+- Fling: Rapid movement of hand (from wrist) or arm (from elbow or shoulder; rarely with foot or head) away from the signaller's body, typically towards recipient. Energy of stroke is focused on way out away from signaller, more relaxed on way back.
+- Gaze stance: Signaller looks towards the recipient's face and 'holds' their gaze (moving their head if needed as the recipient moves theirs), holds for >2 seconds.
+- Grab: The signaller's hand or foot is firmly closed over part of the recipient's body or a handful of hair.
+- Grab hold: Same as "Grab" but hand/foot of signaller stays closed around recipient's body for >2 seconds
+- Head stand: Signaller bends forward and places head on or very near to ground and pauses, at least briefly, in this position. Contact may be made with recipient's body.
+- Hit object/ground: Signaller makes a short hard contact with the ground/object; energy in movement is focused on the way out, contact can be brief or remain in place for longer. Typically occurs in front of or to the side of the signaller's body (rather than straight up and down as in Stomp).
+- Hit recipient: See Hit object/ground, but signaller makes deliberate contact with recipient as part of action.
+- Hit self: See Hit object/ground, but signaller makes deliberate contact with own body as part of action.
+- Hit with object: object/ground: An object is brought into short hard contact with another object or ground.
+- Hit with object: recipient: An object is brought into short hard contact with the body of the recipient.
+- Hit object/ground: soft: See Hit object/ground but contact is gentle (as in tap, pat etc.). Note that what is 'gentle' varies for the individual - a Hit_soft by an adult, might qualify as a Hit from an infant where given with similar force.
+- Hit recipient: soft: See Hit_soft object/ground but contact is deliberatly made with recipient's body
+- Hit self: soft: See Hit_soft object/ground but contact is deliberatly made with signaller's body
+- Hit non recipient: See Hit recipient but contact is made with third party (not the recipient) while the communication is clearly only directed to the recipient and not as part of a triadic communication etc. Note that a single Hit can occur - code as 1 in the repetition section.
+- Jump: While bipedal both feet leave the ground simultaneously, while qudrapedal all four limbs free of ground simultaneously; accompanied by horizontal displacement.
+- Kick/Punch: Signaller makes a short hard contact with the recipient's body, typically with foot (occasionally with fist), unlike in Hit recipient, the energy is rapid on both the way to and from the recipient.
+- Kick/Punch at: See Kick/Punch - same action but signaller deliberatly avoids making contact with recipient's body.
+- Knock object: Signaller's knuckles (or rarely heel) brought into short hard audible contact with an object like a buttress to make a clear sound.
+- Leaf clipping: Signaller tears strips from leaf (or leaves), or across leaves, held with the hand/teeth using the teeth or hands to tear; produces conspicuous sound.
+- Leaf clipping: leaf drop: Leaf or leaves are plucked off stem with signaller's fingers or mouth and quitely dropped. May be pulled/torn at petiole. Note that there is little tearing action on the leaves as seen in Leaf Clipping.
+- Locomote: bipedal: Signaller stands bipedally and takes at least one step with each foot.
+- Locomote: gallop: An exaggerated running movement where the limbs movements are typically stiff (straightened).
+- Locomote: over: Signaller finishes a locomote gesture (bipedal, gallop, stiff walk) by moving over the body of the recipient; includes some contact.
+- Locomote: stiff walk: An exaggerated walking movement with stiff limbs and fore-limbs held in a straightened position.
+- Lunge: Signaller's body is rapidly thrust towards recipient. No contact is made.
+- Object in mouth: Signaller holds an object (e.g. small branch) in mouth. Hands should not normally be involved.
+- Object move: attached: See "Object move: detached" but object remains attached to the environment (e.g. sapling).
+- Object move: detached: Object is displaced, contact is maintained through movement. While movement may not be in a single direction it does not include the rapid back and forth of Object shake. Object is free to move and not attached to environment (e.g. fallen branch). Note that in rare cases a third-party may be used as the 'object' - communication should still be clearly directed to the recipient (so this should not be a triadic interaction).
+- Object on head: Signaller places detached object on their head and leaves it in place. Hand may remain in contact with object for balance.
+- Object shake: Repeated back and forth movement of an object (typically one still attached in the environment, e.g. sapling). New gesture begins if there is a clear pause or change in rhythm (e.g. to change direction of shake). Object movement must be controlled by the signallers hand/foot actively shaking the object and not a biproduct of the flexibility of the object.
+- Out: Typical form is "arm out". Signaller's arm is extended out from the shoulder to the side of the body, elbow and hand held in line.
+- Over stance: Signaller pauses while standing with at least one limb that has been moved into position and held over the recipient's body. In full form signaller's body forms a bridge over the recipient.
+- Poke: Short firm contact made with the signaller's fingers held straight and 'pushed' briefly into the recipient's body.
+- Present: Signaller moves body or body part to deliberately expose an area to the recipient's attention (excludes present fingers/hand/toes/foot in a 'reach' form -> use reach). Directedness can be marked. Directedness tier should be coded as 'Self' if the recipient directs attention to the signaller but not in the location that they presented. Otherwise, if the recipient directs attention to the body part presented afterwards we code 'Self:loc'. Note that it is impossible to distinguish failed "Present directed" gestures from "Present" gestures. Contact is sometimes (but rarely) made during this gesture.
+- Present: genitals backwards: Same as "Present", but signaller exposes swelling or groin area while facing away from the recipient. Directedness should be marked as 'Self' if the communication ends in copulation and 'Self:loc' if the communication results in inspection of signaller's genitals.
+- Present: genitals forwards: Same as "Present", but signaller exposes swelling or groin area while facing the recipient.
+- Pull: Same as "Push" but the contact between the signaller's hand/foot and the recipient's body part happens usually in a grab position, which is maintained and a force exerted away from the recipient's body, to move the recipient from their current position. Directedness can be marked as 'Location' or 'Other_ind' if the signaller displaces the recipient towards a specific target location or individual. Note that as for "Present directed", hard to distinguish failed directed actions from typical ones. This should not be effective in acheiving this goal.
+- Push: Signaller makes contact with recipient's body (typically hand or foot) and force is exerted into the recipient's body as if to displace recipient. Directedness can be marked as 'Location' or 'Other_ind' if the signaller displaces the recipient towards a specific target location or individual. Note that as for "Present directed", hard to distinguish failed directed actions from typical ones. This should not be effective in acheiving this goal.
+- Raise: Signaller raises body part (typically hand or arm) in a generally vertical movement, often with a brief pause near the top of the movement. Where elbow is raised above shoulder code Raise Arm, where elbow remains below shoulder code Raise Hand).
+- Rake ground/object: Signaller holds hands with fingers stiff and spread in order to displace objects towards their body, e.g. dry leaves.
+- Rake self: Signaller holds hands in distinctive position with fingers stiff and spread and pulls them over their body (e.g. over head, may be repeated code as a single gesture unless a clear break/change in movement). Rarely seen - often in association with temper 'tantrums'.
+- Reach: Signaller's body part (typically arm) extended towards the recipient (or in their direction) with no contact (not present fingers/hand). Note that there may be emphasis added with a small 'jiggle' movement, but this is coded as a single Reach gesture + emphasis.
+- Rocking: bipedal: Signaller moves body back and forth or side to side while standing bipedally. If there is a pause/change in rhythm code as new gesture.
+- Rocking: sitting: Signaller moves body back and forth, or side to side, while sitting (includes single/half 'Rock' movement where the signaller moves back and holds). If there is a pause/change in rhythm code as new gesture.
+- Roll over: Signaller rolls or rocks so that their back is on the object/ground exposing their stomach and holds position.
+- Rub: Signaller push/rubs body part up and down against body of recipient (typically with hands or genitals).
+- Rub self: Signaller push/rubs body part against part of their own body (typically with hands).
+- Shake: Signaller moves part of their body quickly and repeatedly back and forth (typically hand/arm or head). Movement is loose - very short versions may be confounded with Fling, but typical form has several repetitions.
+- Shake recipient: Signaller holds body part of other individual and moves it quickly and repeatedly back and forth.
+- Spin: All spin gesture actions need to include a full 360 degrees of turn, as this indicates that the movement is more than would be required for locomotion.
+- Spin: pirouette: Signaller stands and turns around their bodies vertical axis while also displacing along the ground.
+- Spin: side roulade: Signaller is lying down and turns around their bodies vertical axis while also displacing along the ground.
+- Spin: somersault: Signaller's body is curled into a compact position on the ground and rolled forward or backward so the feet are brought over the head and returned to sitting position.
+- Stance: bipedal: Signaller moves into bipedal stance and holds position (must not be in order to achieve other action e.g. standing to see something arriving).
+- Stiff stance: Signaller holds stiff quadrupedal body position with straight limbs forelimbs (often accompanied by 'tight lips' facial expression in gorillas).
+- Stomp object/ground: The signaller's foot (or sometimes hand) is lifted vertically and brought into short hard contact with the ground (or object). Usually this is the surface that the signaller is standing/sitting on. Note that when sitting the foot/hand should make contact in approximately the same place it was resting before being lifted up. Typically with sole of foot/flat of hand/fist
+- Stomp recipient: See Stomp object/ground but contact is deliberatly made on recipient's body. Note that typically occurs only when standing/sitting on top of someone, otherwise consider if Hit recipient a better fit.
+- Stroke: Active gentle movements of the signaller's palm and/or fingers (rarely other) on the recipient's body. May include movements in more than one direction.
+- Swing: Smooth continuous motion of signaller's body part (normally arm of leg) back and forth (may be repeated, code as one gesture as long as no change in rhythm or direction of movement). Can be directed, where direction of motion is used to draw attention to specific target (eg., travel direction, object, other individual). As for other "directed" gestures, directedness can only be recognised in succesful cases.
+- Throw object: Object is moved and released so that there is displacement of the object through the air after moment of release.
+- Throw threat: Object is lifted into position to throw it but is held in that position (typically raised above shoulder) without release.
+- Thrust: Signaller's groin is pushed forward towards recipient (may be repeated).
+- Touch: Light contact (typically of the signaller's fingers, knuckles, hand, or foot, rarely other) on the body of the recipient, contact <2 seconds. (Note excludes specific contact gesture action forms such as - Stroke, Hit, Hit_soft etc.).
+- Touch: long recipient: Same as "Touch" but contact is held for >2 seconds.
+- Touch: object/ground: Same as "Touch" but contact is made with a specific object/ground in a location between the signaller and recipient, and this location is typically involved in the subsequent behaviour.
+- Water splash: SIgnaller's limb (typcially hand) is moved vigorously through the water so that there is audible displacement of the water.
+- Wave: Large loose back and forth movements of the signaller's arms while raised above the shoulder. Similar to Raise but with additional movements.
+
+PART 4. GOALS, FULL DEFINITIONS [3]
+- Give me (signaller) object/food: Object/food is exchanged from the recipient to the signaller but it is unclear who takes the active role in the exchange
+- Give me (signaller) object/food: passive sharing: The signaller permits the receipient to access the food, but does not take any overt action to share it. For example they allow the recipient to approach and pick up food in their hands or mouth, but also food that is near them but within reach. Includes 'tolerated pilfering'.
+- Give me (signaller) object/food: active sharing: The signaller makes an active action to share food with the recipient, for example putting the food in their hands, passing the food to them, extending it towards them so that they can more easily take it, moving in order to drop it where the recipient can access it.
+- Give me (signaller) object/food: nurse: Recipient allows signaller to nurse after the signaller gesture toward recipient
+- Take object/food: Object/food is exchanged from the signaller to the recipient but it is unclear who takes the active role in the exchange
+- Take object/food: nurse from me (signaller): Recipient nurses from signaller, after the signaller gesture toward recipient
+- Affiliation direction/ body contact unclear: Affiliation but whether or not body contact occurs is unclear (initiation of affiliation behaviour can be by signaller or recipient)
+- Affiliate with contact: Affiliation with body contact (initiation of affiliation behaviour can be by signaller or recipient). Note that body contact that includes touching of genitals should be coded as socio-sexual.
+- Affiliate without contact: Affiliation without body contact (initiation of affiliation behaviour can be by signaller or recipient)
+- Affiliation: rest in contact: Signaller and recipient rest while making physical contact after a gesture(s)
+- Attend to me (signaller): Attend to me: Signaller requests that the recipient change their behaviour in order to visually monitor the behaviour of the signaller. Note that this is rarely ever an end goal for non-human apes, but could be used if there was a gesture with a theoretical 'attention getter' only function
+- Direct (your) attention: Normally used during social interactions (e.g. grooming, nursing) the recipient changes the location of this behaviur by focusing their attention on a different body part (e.g. grooms new body part, nurse from the other breast). The recipient must be actively engaged in the social behaviour before the signaller gestures and the recipient reacts by directing the same behaviour somewhere else.
+- Move (yourself) into a different position: Signaller is usually actively engaged in a social behaviour with the recipient (e.g. sgn grooms rcp/ sgn nurses from rcp). The signaller gestures for the recipient to change their position so that the signaller can continue their behaviour in a different location (i.e. groom the recipient at a different spot, nurse from the other nipple).
+- Climb on me (signaller): Recipient moves (climbs) onto the signaller, usually infant climbs onto mother or another individual
+- Climb on you (recipient): Recipient allows signaller to climb onto them, usually infant is the signaller and they climb onto mother or other individual
+- Follow me (signaller): Signaller requests that the recipient follow them in order to perform another activity in another location, for example move over here to groom, have sex, etc. Note that 1) the signaller must gesture before moving to the new area where the behaviour happens. 2) the signaller must be satisfied (ie. no more response waiting) by the 'following', if they continue to wait until - for example - grooming starts then the outcome that satisfies them would be grooming (not following). Note that this is not about 'travelling together' over longer distances, and also that 'Follow me' as a goal will often not be coded because the final behaviour is often something else (so it gets 'lost', but can be checked for later in combinations).
+- Grooming: Recipient and signaller start grooming together but unclear if the goal was to groom or be groomed. Note that if grooming is ongoing and a gestural request occurs consider whether or not this is a new grooming request, or a request to Direct (grooming) Attention to a new location.
+- Groom me (signaller): Recipient starts grooming the signaller
+- Groom you (recipient): Recipient allows signaller to start grooming them
+- Sexual attention: Behaviour linked to reproductive sexual activities (copulation, inspection, etc.). Note that this can be challenging to differentiate from affiliative and socio-sexual behaviour across some species (eg gorillas). In chimpanzees and bonobos sexual attention = penetration when female is in swelling, inspection (sniffing, tasting, poking) of female genitals at any stage by a male individual who is older than an infant. Gorillas: sexual attention = silverback plus mature female. In this generic goal the direction of subsequent behaviour is unclear. If there is a clear request to direct the behaviour to the signaller, or to the recipient considered the directional goals.
+- Sexual attention to me (signaller): Sexual attention to me (signaller)
+- Sexual attention to you (recipient): Sexual attention to you (recipient)
+- Move away: Receipient typically stops current behaviour and increases physical distance between themselves and signalller. Move away will typically be used when the signaller is stationary. Move away must include more than leaning away and more than 2-steps back (otherwise see: Stop that). For Bhv_Chg then code it as when it is clear that they started to move away (i.e. they have moved past 2 steps away). Note that Stop that is the broader category if in doubt. [Mtn Gorillas - as a highly tactile species moving a shorter distance away carries more weight than in Pan, so allowed to take less than 2-steps away if they clearly disengage with signaller].
+- Move closer: Physical distance between signaller and recipient decreases, normally because recipient moves closer.
+- Play - start: Play-start: Signaller is resting, engage in a non-play activity, or playing with a different individual and gestures to recipient to initiate play. Signaller may have been playing a short while before with the recipient but they must have changed their activity to another one (feeding, clearly resting without waiting etc.), if not consider Play-continue.
+- Play - continue: Signaller has been playing with recipient, but play was interupted by a third party, or there was a short break in which they continue to monitor each other. Signaller gestures in order to resume the play.
+- Play - change: Signaller gestures to recipient and the play-type changes, typically from contact (eg wrestle) to non-contact (eg. chase) or vice-versa.
+- Play - change: contact to chase
+- Play - change: chase to contact
+- Travel together (generic): Signaller gestures to another individual in the party, and response waits or checks back to recipient. Both travel in the same direction and within sight.
+- Travel with me (signaller): Signaller gestures to another individual in the party, and response waits or checks back to recipient until the recipient travels in the same direction as them and within sight of them. If signaller is already travelling, need evidence that they wait for recipient to also travel with them. If recipient is already travelling, need evidence that they changed their travel to move with the signaller (e.g. direction). Note - if there's no evidence that the signaller waits for the recipient or monitors them then this could not be coded as the goal. The goal would be unknown.
+- Travel with you (recipient): Rare. Signaller gestures to another individual in the party, and response waits or checks back to recipient until the recipient pauses to allow recipient to travel in the same direction as them and within sight of them. Note - if there's no evidence that the signaller waits for the recipient or monitors them then this could not be coded as the goal. The goal would be unknown.
+- Stay as you (recipient) are: Essentially there is no change in the recipient's behaviour but the signaller behaves as if they are satisfied with this outcome. This is a difficult one because it's a 'goal' with no visible change in behaviour. So rather than be dependent on the recipient, look to what the signaller does - do they seem satisfied (no persistence, extended response waiting) by the lack of response. Note that at the moment for analyses we don't use this goal as a true 'meaning' - so it's effectively the same as marking a gesture meaning as 'unknown' and we would not mix it with the main set of meanings. But it may be helpful for us to have a little more information on the apparent 'failures' so that we can ask about other possible types of meaning. In other words don't worry too much about this one and code it quite generously - it would always be a category that we would pull out to look at separately with a different hat on to usual.
+- Stop your behaviour: The recipient stops the behaviour they were in before the gesture, and doesn't change their behaviour to something that we have as a possible goal the signaller might be asking for. This typically means that they stop all activity and pause or rest for a (brief) time, often seen in contexts such as begging, but can be used across contexts.
+- Stop your behaviour: here (at this place): Recipient's behaviour does not completely stop but is continued at a different place. E.g. signaller and recipient are feeding on bark with heads close. Signaller gestures to Recipient and recipient moves a bit away and continues feeding at a different spot (so behaviour of rcp is the same as before the gesture but at a different spot - which seems to sufficiently satisfy the signaller).
+- Stop your behaviour: don’t leave: Signaller and recipient are near to each other, the recipient stands up as if to move away, the signaller gestures and the recipient does not leave but stays close.
+- Support: After the gestural interaction signaller and recipient direct behaviour - typically aggressive/agonistic - toward another individual. Aggression is one possible outcome. but other outcomes would be vocal support (bark), and the support should include behaviour that is directed to a third party. If positive behaviour is directed to the recipient see affiliation goals. Unclear who is giving who the support.
+- Support me (signaller): See Support but clear that recipient is the one to give subsequent support to signaller.
+- Support you (recipient): See Support but clear that signaller is the one to give subsequent support to recipient.
+- Other goal (not listed): Other goal (not listed)
+- Goal could not be defined: Unknown. Note that this by necessity means that the Goal_met tier should also be marked as Unknown.
+
+=== END OF DICTIONARY ===
+
+End your answer with exactly one line of JSON per recording and nothing after them:
+{"clip":"x00","movement":"...","signal":"yes","asking":"...","confidence":0,"recognised":"no"}

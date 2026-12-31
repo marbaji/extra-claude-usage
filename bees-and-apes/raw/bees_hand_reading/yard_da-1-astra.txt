@@ -1,0 +1,1 @@
+{"bearing":185,"subtitle":"food this way","confidence":0.65,"dances_used":3,"comb_angle":159,"how":"I checked enlarged frames and tracked three sustained shaking runs whose forward motion agreed near 159 degrees clockwise from up, then added the sun's 26-degree bearing."}

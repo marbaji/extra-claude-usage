@@ -1,0 +1,17 @@
+**MOVEMENT:** For the first 3.5 s the young chimpanzee sits still against the tree, looking down at the large dark body lying stretched out in front of it. From about 3.6 s to 4.0 s it lifts one forearm up across its own chest to just under its chin, tilts its head and turns its face outward, like the start of a slow self-scratch.
+
+**PICK:** H
+
+**SUBTITLE:** unknown. The arm movement only begins in the last half-second and is partly hidden by leaves, so I cannot tell a deliberate scratch signal from an ordinary scratch or a shift in resting posture.
+
+**NEXT:** The youngster finishes scratching and the two stay where they are at the tree base, most likely settling into grooming or continued rest rather than travelling.
+
+**CONFIDENCE:** 35
+
+**RECOGNISED:** no
+
+Two things limit the reading:
+- **Who is who:** I take the lying body to be the mother because it is large relative to the youngster's head, but her head is never visible, so this is an inference.
+- **The lying animal:** I saw no movement from it at any point in the clip.
+
+{"clip":"moment_b","movement":"From about 3.6 s to 4.0 s the young chimpanzee sitting against the tree beside the lying adult lifts one forearm up across its own chest to under its chin, tilts its head and turns its face outward, like the start of a slow self-scratch; before that both are still.","pick":"H","subtitle":"unknown","next":"The youngster finishes scratching and the two stay at the tree base, most likely settling into grooming or continued rest rather than travelling.","confidence":35,"recognised":"no"}

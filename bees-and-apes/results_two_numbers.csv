@@ -1,0 +1,31 @@
+model,run,clip,published,dictionary_gap,gesture_named,meanings_listed,gesture_only,right_1,narrowed,right_2,what_happened
+astra,1,clip_04,TRAVEL,False,Big Loud Scratch,4,Groom,False,none of these,False,"The adult gets up, the youngster climbs onto the adult’s back, and the adult carries it away."
+astra,1,clip_05,TRAVEL,True,Grab-pull,6,Climb on - me,True,Climb on - me,True,"The youngster approaches the adult, climbs onto her back and rides away with her."
+astra,1,clip_06,MATE,True,Reach,6,Climb on - me,False,none of these,False,The lower bonobo moves up against the upper one and the pair engage in repeated genital rubbing.
+astra,1,clip_08,TRAVEL,False,Touch other,12,Climb on - me,True,Climb on - me,True,The youngster reaches up and climbs onto the larger bonobo as it moves away through the trees.
+astra,1,clip_12,MATE,False,not listed,0,not listed,False,no list,False,
+astra,1,clip_13,TRAVEL,False,Reach,6,Climb on - you,True,Climb on - you,True,The larger bonobo draws the smaller one onto its body and descends with it clinging on.
+astra,1,clip_14,TRAVEL,False,Beckon,2,Move closer,False,Move closer,False,"The youngster leaps toward the seated chimpanzee, which wraps an arm around it and holds it close."
+astra,1,clip_16,FOOD,True,Bipedal stance,4,Contact,False,none of these,False,"The standing bonobo lowers its arms and crouches with food in hand, without making contact with another bonobo."
+astra,1,clip_18,GROOM,False,Present (grooming),1,Groom,True,Groom,True,The chimpanzee on the left reaches over and begins grooming the other chimpanzee's upper back and shoulder.
+astra,1,clip_21,PLAY,True,Grab-pull,8,Move closer,False,none of these,False,"The two bonobos grapple, tumble together and separate before resuming their apparent play."
+claude-opus-5-6,1,clip_04,TRAVEL,False,Big Loud Scratch,4,Travel with me,True,Travel with me,True,"The reclining adult gets up, the young signaller climbs onto its back, and they walk off together."
+claude-opus-5-6,1,clip_05,TRAVEL,True,Embrace,4,Contact,False,Travel with me,True,"The young chimpanzee, a little way off, looks back with an arm out; the adult gets up and walks to it, the youngster climbs on its back and they travel off together to the right."
+claude-opus-5-6,1,clip_06,MATE,True,Present (climb on),3,Climb on - me,False,none of these,False,"The lower bonobo swings up and clings belly to belly under the signaller, and the two females rub their genital swellings together from side to side until the clip ends."
+claude-opus-5-6,1,clip_08,TRAVEL,False,Touch other,12,Climb on - me,True,Climb on - me,True,"The smaller bonobo reaches up to the larger one's back and climbs onto it, and the larger one then turns and stands with no separate small bonobo left on the ground."
+claude-opus-5-6,1,clip_12,MATE,False,Beckon,2,Move closer,False,Move closer,False,"A second chimpanzee turns and walks right up to the seated signaller, who reaches out to her, then she passes close by and moves off to the right as the signaller gets up."
+claude-opus-5-6,1,clip_13,TRAVEL,False,Reach,6,Climb on - me,True,Climb on - you,True,"The larger bonobo holds still and puts an arm out while the small signaller lets go of the vines and climbs onto its body, then the larger one descends carrying it."
+claude-opus-5-6,1,clip_14,TRAVEL,False,Reach,8,Move closer,False,Climb on - me,True,"The youngster leaps from the leaves to the adult, climbs into its lap and clings to its chest while the adult holds it."
+claude-opus-5-6,1,clip_16,FOOD,True,Arm raise,9,Sexual attention - GG rub,False,none of these,False,"The signaller catches a piece of food apparently thrown from the camera side, drops to all fours and moves off with it, with no response from another bonobo."
+claude-opus-5-6,1,clip_18,GROOM,False,Present (grooming),1,Groom,True,Groom,True,"The partner leans in to the signaller's exposed side with its head down, and the two settle into close mutual grooming with the signaller's arm over the partner's back."
+claude-opus-5-6,1,clip_21,PLAY,True,Grab-pull,8,Move closer,False,Move closer,False,"The pulled bonobo gives way and turns in to the signaller, and the two clasp and tumble together in what looks like play before others join in."
+astra,2,clip_04,TRAVEL,False,Big Loud Scratch,4,Groom,False,none of these,False,The adult gets up and the youngster climbs onto the adult's back and is carried away.
+astra,2,clip_05,TRAVEL,True,Embrace,4,Contact,False,none of these,False,"The adult approaches the waiting youngster, allows it to climb onto its back and carries it away."
+astra,2,clip_06,MATE,True,Present (climb on),3,Climb on - me,False,none of these,False,The two bonobos press their genital regions together and repeatedly rub them sideways.
+astra,2,clip_08,TRAVEL,False,Touch other,12,Climb on - me,True,Climb on - me,True,"The youngster gets up, reaches for the larger bonobo and climbs onto its back as it walks away."
+astra,2,clip_12,MATE,False,not listed,0,not listed,False,no list,False,
+astra,2,clip_13,TRAVEL,False,Reach,6,Climb on - you,True,Climb on - you,True,The larger bonobo reaches out and helps the smaller bonobo swing onto its body before descending with it.
+astra,2,clip_14,TRAVEL,False,Beckon,2,Move closer,False,Move closer,False,"The youngster leaps toward the seated adult, who wraps an arm around it as it settles against the adult’s chest."
+astra,2,clip_16,FOOD,True,Bipedal stance,4,Contact,False,none of these,False,"The upright bonobo lowers its arms and crouches while holding food, without making contact with another bonobo."
+astra,2,clip_18,GROOM,False,Present (grooming),1,Groom,True,Groom,True,The chimpanzee on the left reaches over and begins grooming the signaller's shoulder and upper back.
+astra,2,clip_21,PLAY,True,Grab,9,Stop behaviour,False,none of these,False,"The other bonobo turns back and the pair wrestle, briefly separating before engaging again."

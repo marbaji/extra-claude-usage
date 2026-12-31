@@ -1,0 +1,527 @@
+[
+ {
+  "id": "U006",
+  "conv": "x22",
+  "before": "in the name of christ is this all about",
+  "A": "well what",
+  "B": "all that",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "it involves of course we have",
+  "choice": "A",
+  "votes": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "U007",
+  "conv": "x22",
+  "before": "had a job of work going on for several",
+  "A": "weeks",
+  "B": "years",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "but you can say that the",
+  "choice": "B",
+  "votes": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "U009",
+  "conv": "x23",
+  "before": "the grand jury was secret the grand jury was",
+  "A": "all",
+  "B": "ill",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "operative at that time sure p",
+  "choice": "A",
+  "votes": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "U033",
+  "conv": "x25",
+  "before": "regard to what we call the electronic uh stuff",
+  "A": "that occurred",
+  "B": "they heard",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "in what i have now have",
+  "choice": "A",
+  "votes": [
+   3,
+   0
+  ]
+ },
+ {
+  "id": "U061",
+  "conv": "779-002",
+  "before": "caught uh coming out with indictments and the civil",
+  "A": "case that is looking",
+  "B": "case'll do something",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "differently so would you like to",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U062",
+  "conv": "779-002",
+  "before": "delinquent state committees out uh right but it's done",
+  "A": "now",
+  "B": "huh",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "if they GAP have the paper",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U064",
+  "conv": "779-002",
+  "before": "in this first four years as you know that's",
+  "A": "true",
+  "B": "right",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "we have never used it we",
+  "choice": "A",
+  "votes": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "U066",
+  "conv": "779-002",
+  "before": "the story is i'll talk to cook oh i",
+  "A": "maybe",
+  "B": "think",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "ehrlichman should talk to him ehrlichman",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U067",
+  "conv": "882-012",
+  "before": "any part of it bob said i agree and",
+  "A": "he'll",
+  "B": "we'll",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "have no part of it that",
+  "choice": "B",
+  "votes": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "U075",
+  "conv": "886-008",
+  "before": "was coming from i don't really know if he",
+  "A": "was sir",
+  "B": "would",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "not necessarily not necessarily that not",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U089",
+  "conv": "886-008",
+  "before": "these things so that's that s that situation now",
+  "A": "we're at",
+  "B": "where are",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "the soft points how many people",
+  "choice": "B",
+  "votes": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "U090",
+  "conv": "886-008",
+  "before": "the soft points how many people know about this",
+  "A": "hell",
+  "B": "well",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "uh well let me go one",
+  "choice": "B",
+  "votes": [
+   0,
+   3
+  ]
+ },
+ {
+  "id": "U094",
+  "conv": "886-008",
+  "before": "they have i GAP dear uh you've got the",
+  "A": "trio",
+  "B": "two",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "lawyers over at the re election",
+  "choice": "B",
+  "votes": [
+   0,
+   3
+  ]
+ },
+ {
+  "id": "U099",
+  "conv": "886-008",
+  "before": "not there's nothing criminal about it it was private",
+  "A": "polls",
+  "B": "polled",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "it was pres ideal nothing uh",
+  "choice": "A",
+  "votes": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "U105",
+  "conv": "886-008",
+  "before": "well what they'll all say what are your feelings",
+  "A": "toward",
+  "B": "about",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "the options i am not confident",
+  "choice": "B",
+  "votes": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "U108",
+  "conv": "886-008",
+  "before": "of justice the obstruction of justice that's the only",
+  "A": "one",
+  "B": "thing",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "that bothers me well i don't",
+  "choice": "A",
+  "votes": [
+   3,
+   0
+  ]
+ },
+ {
+  "id": "U137",
+  "conv": "886-008",
+  "before": "moved to the point that we've certainly got to",
+  "A": "take",
+  "B": "make",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "a a harder look at the",
+  "choice": "B",
+  "votes": [
+   0,
+   3
+  ]
+ },
+ {
+  "id": "U141",
+  "conv": "421-018",
+  "before": "jury package was uh was uh to give immunity",
+  "A": "to whom",
+  "B": "you know",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "to various witnesses who go before",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U142",
+  "conv": "421-018",
+  "before": "holding on to it they are going to have",
+  "A": "uh",
+  "B": "rather",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "intense civil discovery they may well",
+  "choice": "B",
+  "votes": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "U144",
+  "conv": "421-018",
+  "before": "uh there are indications now that there are other",
+  "A": "trends",
+  "B": "things",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "and you'd like to get all",
+  "choice": "B",
+  "votes": [
+   0,
+   3
+  ]
+ },
+ {
+  "id": "U145",
+  "conv": "421-018",
+  "before": "good faith and it's obvious now the middle ground",
+  "A": "thing",
+  "B": "taken",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "would be i mean i've been",
+  "choice": "A",
+  "votes": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "U148",
+  "conv": "421-018",
+  "before": "say you have been and we've been the this",
+  "A": "the point is",
+  "B": "we want it",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "established anyway dean has given you",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U151",
+  "conv": "421-018",
+  "before": "be of any way the uh helping insofar as",
+  "A": "you",
+  "B": "cause if",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "you you must you think that",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U152",
+  "conv": "421-018",
+  "before": "must you think that over some more yes sir",
+  "A": "i see it as",
+  "B": "the idea is",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "the temporary answer i agree with",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U153",
+  "conv": "421-018",
+  "before": "spent looking into the god damn thing it's really",
+  "A": "and",
+  "B": "i mean",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "i've said it we we just",
+  "choice": "A",
+  "votes": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "U154",
+  "conv": "421-018",
+  "before": "tomorrow i'm not sure in the morning morning GAP",
+  "A": "maybe we'll",
+  "B": "we will",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "brood this out fine well sure",
+  "choice": "B",
+  "votes": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "U155",
+  "conv": "422-033",
+  "before": "us some wisdom on executive privilege which i believe",
+  "A": "basically",
+  "B": "technically",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "mr president i think the only",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U158",
+  "conv": "423-003",
+  "before": "drop the whole thing then as dean said i",
+  "A": "saw",
+  "B": "say",
+  "nameA": "trial version",
+  "nameB": "earlier official version",
+  "after": "a problem there and uh i",
+  "choice": "A",
+  "votes": [
+   3,
+   0
+  ]
+ },
+ {
+  "id": "U174",
+  "conv": "741-002",
+  "before": "set up beautifully to do it ah in that",
+  "A": "and that",
+  "B": "the net",
+  "nameA": "trial version",
+  "nameB": "Miller Center",
+  "after": "the only network that paid any",
+  "choice": "B",
+  "votes": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "U175",
+  "conv": "741-002",
+  "before": "this is ah business here we don't want you",
+  "A": "to go",
+  "B": "going",
+  "nameA": "trial version",
+  "nameB": "Miller Center",
+  "after": "any further on it that's not",
+  "choice": "B",
+  "votes": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "U176",
+  "conv": "741-002",
+  "before": "this is cia but they've traced the money to",
+  "A": "em",
+  "B": "whom",
+  "nameA": "trial version",
+  "nameB": "Miller Center",
+  "after": "well they have they've traced to",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U177",
+  "conv": "741-002",
+  "before": "to this to this guy barker maybe he's a",
+  "A": "bum",
+  "B": "well",
+  "nameA": "trial version",
+  "nameB": "Miller Center",
+  "after": "he didn't get this from the",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U178",
+  "conv": "741-002",
+  "before": "to the mexican bank which they can also trace",
+  "A": "to",
+  "B": "through",
+  "nameA": "trial version",
+  "nameB": "Miller Center",
+  "after": "the mexican bank they'll get their",
+  "choice": "B",
+  "votes": [
+   0,
+   3
+  ]
+ },
+ {
+  "id": "U179",
+  "conv": "741-002",
+  "before": "more people all the time that's the problem and",
+  "A": "ah they'll",
+  "B": "it does",
+  "nameA": "trial version",
+  "nameB": "Miller Center",
+  "after": "stop if we could if we",
+  "choice": null,
+  "votes": [
+   0,
+   0
+  ]
+ },
+ {
+  "id": "U181",
+  "conv": "741-002",
+  "before": "non political uh huh or it was a cuban",
+  "A": "thing",
+  "B": "the",
+  "nameA": "trial version",
+  "nameB": "Miller Center",
+  "after": "cubans and the cia and after",
+  "choice": "B",
+  "votes": [
+   0,
+   1
+  ]
+ }
+]

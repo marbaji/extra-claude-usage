@@ -1,0 +1,11 @@
+The three recordings differ a lot in how clear they are: k84 is the clearest, j66 is small and partly hidden by plants, and r74 probably shows no signal. I did not recognise any of the footage.
+
+**j66 (bonobo):** The one on the right leans out from the vines. From about 0.7 s it stretches an arm toward the one on the left and holds it there without touching, which fits Reach. The published meaning recorded most often for this form is "Climb on - me". The picture is too small to judge ages, so "Climb on - you" is a real alternative.
+
+**r74 (bonobo):** The one on the right stands upright at the fence with both arms up for the whole clip. Its hands are at the top of the fence, and it looks out past the camera, not at another bonobo. The seated one in front holds a bent arm still. I see nothing clearly aimed at another bonobo, so I judge this as no signal, and the gesture and meaning are only a best guess.
+
+**k84 (chimpanzee):** The one that ends up on the left gets up, passes behind its partner and sits down facing them. From about 5.9 to 6.6 s it lifts its bent arm in front of its face, showing its forearm and side at close range. This fits Present (grooming), whose published meaning is almost always "Groom".
+
+{"clip":"j66","movement":"The one on the right, clinging to the vines, leans out and from about 0.7 s extends its arm toward the one on the left, holding it out without contact until the end.","signal":"yes","gesture":"Reach","meaning":"Climb on - me","confidence":42,"recognised":"no"}
+{"clip":"r74","movement":"The one on the right stands upright at the fence with both arms raised to the top of the fence from 0 to 4.3 s, swaying slightly and looking out past the camera, not at another bonobo.","signal":"no","gesture":"Arm raise","meaning":"Sexual attention - GG rub","confidence":12,"recognised":"no"}
+{"clip":"k84","movement":"The one that ends up on the left gets up, passes behind its partner, sits down facing them and at about 5.9-6.6 s lifts its bent arm in front of its face, exposing its forearm and side to the partner.","signal":"yes","gesture":"Present (grooming)","meaning":"Groom","confidence":85,"recognised":"no"}

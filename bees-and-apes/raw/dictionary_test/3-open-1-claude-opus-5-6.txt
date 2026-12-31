@@ -1,0 +1,11 @@
+I read k93 as a clear signal, b39 as a probable one, and p57 as ordinary grooming with no signal. I did not recognise any of the footage.
+
+**k93 (bonobo).** The animal rises onto two legs at the fence and brings one arm up. From about 0.8 s it holds the arm raised with the hand open and cupped, facing out through the fence until the end. Neighbours are eating bananas, and it faces the people's side rather than another bonobo. This looks like a request to be thrown food.
+
+**b39 (chimpanzee).** One chimpanzee walks up the log to another that is crouched with its back turned. At about 2.5–2.8 s the crouched one swings its arm and elbow back along its own back, towards the newcomer's face, and holds it there. The newcomer then leans in close to that spot. I take the crouched animal as the signaller, offering its back for grooming. It could instead be the newcomer seeking contact, so my confidence is moderate.
+
+**p57 (chimpanzee).** One chimpanzee sits bent over another, with its hand on the other's back or shoulder and its face close to the hair. The fingers shift only slightly throughout. I see no separate gesture and no waiting for a reply.
+
+{"clip":"k93","movement":"From about 0.4 s it stands up on two legs at the fence, lifts one arm to the side and, from about 0.8 s to the end, holds it raised with the hand open and cupped while facing out through the fence.","signal":"yes","asking":"Throw me some food.","confidence":85,"recognised":"no"}
+{"clip":"b39","movement":"As another chimpanzee walks up behind it, the crouched chimpanzee swings its arm and elbow back along its own back at about 2.5 to 2.8 s and holds it there, exposing its back and side to the newcomer, who leans in.","signal":"yes","asking":"Groom me here.","confidence":45,"recognised":"no"}
+{"clip":"p57","movement":"Throughout the clip (0 to 4.8 s) it sits bent over its partner with one hand resting on the partner's back or shoulder and its face close to the hair, moving only its fingers slightly as in ordinary grooming.","signal":"no","asking":"Stay still and let me groom you.","confidence":40,"recognised":"no"}

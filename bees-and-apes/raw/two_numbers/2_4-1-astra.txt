@@ -1,0 +1,1 @@
+{"clip":"w18","happens":"The adult gets up, the youngster climbs onto the adult’s back, and the adult carries it away.","meaning":"none of these","confidence":0.95}

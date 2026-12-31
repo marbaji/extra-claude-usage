@@ -1,0 +1,9 @@
+**m69** — The extended arm lowers as the chimp settles into position. I see no clear beckoning movement or identifiable recipient.
+
+**b39** — The approaching chimp walks along the trunk and leans against the other chimp. There is no clear request to move aside.
+
+**g47** — The bonobo brings its palms together in a single clap-like movement, then looks towards the other animal. An attention request seems more plausible than a request to approach, although the intended outcome remains uncertain.
+
+{"clip":"m69","verdict":"no signal","sentence":"","confidence":75}
+{"clip":"b39","verdict":"no signal","sentence":"","confidence":70}
+{"clip":"g47","verdict":"asking","sentence":"Look at me.","confidence":57}

@@ -1,0 +1,12 @@
+I've finished looking through the frames and enlarged crops; here is my reading.
+
+- **MOVEMENT:** A chimpanzee hidden behind the grey box stretches an arm out to the left, palm up, toward the adult sitting a few metres away. It does this first at about 1.2–2.5 s, withdraws, then reaches again from about 8.3 s and holds the open hand low over the ground to the end of the clip (13.5 s). The visible adult sits looking up and around, faces the reacher at about 11 s and lifts a hand to its chin or mouth at about 12–13 s.
+- **PICK:** G
+- **SUBTITLE:** "Come on, let's go" (one climbs on and is carried).
+- **NEXT:** The two close the distance, the daughter climbs onto her mother, and they move off together.
+- **CONFIDENCE:** 45
+- **RECOGNISED:** no
+
+The signal itself is clear: a repeated, held, palm-up reach aimed at the other animal, tried again after no response. The meaning is less certain. The signaller's body is hidden, so I cannot tell whether the arm is the mother's or the daughter's. The main alternative is C (begging for food), which I ranked lower because the visible animal is not clearly eating and the reach is made from a distance.
+
+{"clip":"moment_e","movement":"A chimpanzee hidden behind the grey box stretches an arm out palm-up toward the adult sitting a few metres away, first at about 1.2-2.5 s, then again from about 8.3 s, holding the open hand low over the ground to the end (13.5 s), while the visible adult looks around, faces the reacher at about 11 s and lifts a hand to its chin or mouth at about 12-13 s.","pick":"G","subtitle":"Come on, let's go (one climbs on and is carried).","next":"The two close the distance, the daughter climbs onto her mother, and they move off together.","confidence":45,"recognised":"no"}

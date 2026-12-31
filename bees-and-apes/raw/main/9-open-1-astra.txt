@@ -1,0 +1,2 @@
+{"clip":"clip_08","movement":"At 0.8–2.3 s, the larger bonobo turns toward the smaller seated bonobo, rises and sweeps an arm across the smaller one's lap before drawing it back.","pick":"D","subtitle":"Come on, let's go","confidence":91,"recognised":"no"}
+{"clip":"clip_21","movement":"From 0.0–14.5 s, the seated bonobo grips the other's ankle with both hands and leans back, repeatedly bending and straightening its arms as the leg moves back and forth.","pick":"C","subtitle":"unknown","confidence":66,"recognised":"no"}

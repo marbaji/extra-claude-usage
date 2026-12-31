@@ -1,0 +1,2 @@
+{"clip":"w18","movement":"At 2.4–3.6 seconds, the adult rises, extends a hind leg toward the youngster and pauses with her back within reach.","signal":"yes","asking":"Climb onto my back.","confidence":96,"recognised":"no"}
+{"clip":"w67","movement":"At 0–1.5 seconds, the lower bonobo lifts and spreads her legs, bringing her pelvis up toward the other bonobo.","signal":"yes","asking":"Rub your genitals against mine.","confidence":92,"recognised":"no"}

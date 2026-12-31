@@ -1,0 +1,2 @@
+{"clip":"clip_07","movement":"At 0.2–1.2 s the foreground bonobo straightens, sweeps its right hand across its chest and raises it beside its head, then holds it there with curled fingers, lifting it slightly higher around 3.0 s.","pick":"C","subtitle":"Give me food.","confidence":94,"recognised":"no"}
+{"clip":"clip_20","movement":"From 0.0–3.4 s the chimpanzee on the right walks on all fours up the trunk, then leans forward and lowers its face against the curled chimpanzee's back at 3.6–4.5 s.","pick":"C","subtitle":"unknown","confidence":45,"recognised":"no"}

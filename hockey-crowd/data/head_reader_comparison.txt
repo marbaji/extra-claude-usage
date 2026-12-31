@@ -1,0 +1,10 @@
+118 nose offset (ours)   faces 1787 left-vs-frontal 0.83 frontal-vs-right 0.91 crowd agreement 0.96
+118 resnet18             faces 1787 left-vs-frontal 0.59 frontal-vs-right 0.75 crowd agreement 0.78
+118 mobilenetv3_large    faces 1787 left-vs-frontal 0.64 frontal-vs-right 0.77 crowd agreement 0.73
+118 resnet50             faces 1787 left-vs-frontal 0.71 frontal-vs-right 0.72 crowd agreement 0.85
+118 ours + resnet18      faces 1787 left-vs-frontal 0.75 frontal-vs-right 0.88 crowd agreement 0.94
+321 nose offset (ours)   faces 2265 left-vs-frontal 0.76 frontal-vs-right 0.89 crowd agreement 0.80
+321 resnet18             faces 2265 left-vs-frontal 0.55 frontal-vs-right 0.67 crowd agreement 0.45
+321 mobilenetv3_large    faces 2265 left-vs-frontal 0.65 frontal-vs-right 0.67 crowd agreement 0.55
+321 resnet50             faces 2265 left-vs-frontal 0.61 frontal-vs-right 0.69 crowd agreement 0.57
+321 ours + resnet18      faces 2265 left-vs-frontal 0.67 frontal-vs-right 0.85 crowd agreement 0.74

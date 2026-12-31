@@ -1,0 +1,2 @@
+{"clip":"clip_07","movement":"At 0.0–1.2 s the seated bonobo beside the grey box lowers a piece of banana from near its mouth, then turns its back to the camera by 3.2 s.","pick":"C","subtitle":"unknown","confidence":52,"recognised":"no"}
+{"clip":"clip_20","movement":"At 0.0–3.4 s the chimpanzee on the right walks up the log on all fours, then leans over and lowers its face to the reclining chimpanzee’s back by 4.4 s.","pick":"C","subtitle":"unknown","confidence":40,"recognised":"no"}

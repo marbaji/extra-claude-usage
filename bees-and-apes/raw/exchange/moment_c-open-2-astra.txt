@@ -1,0 +1,1 @@
+{"clip":"moment_c","movement":"At 0–1.4 s the mother rises onto all fours with her daughter clinging to her back, then at 1.5–3.8 s the daughter cups her mother's face with both hands as the mother turns her head to the right.","pick":"H","subtitle":"unknown","next":"The mother will walk away with her daughter riding on her back.","confidence":75,"recognised":"no"}

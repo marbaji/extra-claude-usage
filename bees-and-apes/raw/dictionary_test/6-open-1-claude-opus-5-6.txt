@@ -1,0 +1,13 @@
+I've finished going through close-up frames of all three recordings, so here are my readings.
+
+**s57:** Two bonobos sit apart in a tree. The left one keeps an arm up on a branch throughout. From about 4.3 s the right one lowers its head and rounds its back, holding that pose to the end. I read this as offering the back for grooming. The picture is dark and leafy, and both arms may simply be holding on, so this is a weak reading.
+
+**v65:** One bonobo walks in from the left. From about 1.5 s it turns its back to a seated bonobo and settles right in front of it. The seated one's hand is already coming up to its back as the clip ends. This looks like presenting the back for grooming.
+
+**z31:** A young chimpanzee sits beside a resting adult. At about 23–26 s it makes big scratching strokes on its arm, then on its head and shoulder, with its lips pushed forward. The adult raises its head, and the youngster then stays still as if waiting. Large scratches like this most often ask for grooming. A request to get up and travel is the main alternative.
+
+I did not recognise any of the footage.
+
+{"clip":"s57","movement":"From about 4.3 s to the end, the bonobo on the right lowers its head and rounds its back towards its neighbour, holding the pose with one arm stretched along the branch.","signal":"yes","asking":"Come over and groom me.","confidence":50,"recognised":"no"}
+{"clip":"v65","movement":"The bonobo walking in from the left swings round from about 1.5 s to 2.2 s and settles with its back right in front of the seated bonobo.","signal":"yes","asking":"Groom my back.","confidence":66,"recognised":"no"}
+{"clip":"z31","movement":"At about 23 to 26 s the young chimpanzee makes large scratching strokes on its arm, then its head and shoulder, beside the resting adult, and then sits still and waits.","signal":"yes","asking":"Groom me.","confidence":54,"recognised":"no"}

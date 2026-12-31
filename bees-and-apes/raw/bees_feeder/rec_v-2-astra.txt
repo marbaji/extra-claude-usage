@@ -1,0 +1,1 @@
+{"bearing":279,"subtitle":"food this way","confidence":0.92,"dances_used":28,"comb_angle":223,"how":"I reconstructed the shuffled frame order by matching neighboring images, verified 28 moving 13–15 Hz waggle runs in enlarged frames, and added their mean clockwise direction of 223° to the sun bearing of 56°."}

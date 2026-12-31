@@ -1,0 +1,15 @@
+**MOVEMENT:** From 0.0 to 3.0 s the adult female sits leaning against a tree trunk with one leg stretched out and her hand resting still on her raised knee, and only turns her head (about 0.5–2.0 s) from looking away behind the trunk to looking forward toward the camera side; the daughter is not in view.
+
+**PICK:** H
+
+**SUBTITLE:** unknown
+
+**NEXT:** The mother most likely stays seated against the tree, watching, while the daughter (off-screen to the left, where the camera is panning) comes back toward her for contact or grooming.
+
+**CONFIDENCE:** 15
+
+**RECOGNISED:** no
+
+I checked the hand on the knee frame by frame in stabilised close-ups: the fingers do not move, so there is no scratch, reach, or arm gesture. Her lips part slightly around 2.0 s, but with no sound I can't call that a signal. The only real movement is the head turn and the camera's own pan, so I see no gesture; H is a forced guess based on the relaxed resting posture.
+
+{"clip":"moment_d","movement":"From 0.0 to 3.0 s the adult female sits leaning against a tree with one leg stretched out and her hand resting still on her raised knee, only turning her head (about 0.5-2.0 s) from looking away behind the trunk to looking forward toward the camera side; the daughter is not in view.","pick":"H","subtitle":"unknown","next":"The mother most likely stays seated against the tree, watching, while the off-screen daughter comes back toward her for contact or grooming.","confidence":15,"recognised":"no"}

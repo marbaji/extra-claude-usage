@@ -1,0 +1,18 @@
+The food most dancers point to lies at about **277° (just north of west)**. The average waggle run on the comb is about 221° clockwise from up, meaning down and to the left. Adding the sun's bearing gives 221 + 56 = 277°.
+
+**The frames are out of order.** Consecutive frames barely match, because the video is shuffled within blocks of about 10 seconds (600 frames). Played as is, it shows no readable dance. I rebuilt the order by linking each frame to its closest match:
+- All 7,140 frames joined into one smooth chain, and the average frame-to-frame difference fell from about 21 to 3 grey levels.
+- The 10-second blocks are still in their original order, so I know which way time runs. That matters because reversing time would flip the answer by 180°.
+
+**What the restored video shows**
+- **Signal:** there are clear bee-sized flickers at 13–15 cycles a second, up to 26 times stronger than nearby frequencies.
+- **Direction:** I could measure a direction of travel for 48 shaking runs. Of these, 42 head between 180° and 270° on the comb.
+- **Repeats:** the runs recur in about six areas, mostly on the right and lower right of the picture. The busiest spot is near x 600, y 330.
+- **Visual check:** I enlarged 12 of the strongest runs. Where the body is clear, it mostly lies along the upper-right to lower-left line and moves down and to the left.
+
+**Limits**
+- Heads can't be made out at this resolution, so the facing direction comes from the direction of travel.
+- Single runs scatter by roughly 25–30°, partly because each run covers only about one bee length.
+- The number of separate dances is estimated from where the runs cluster, not from tracking individual bees.
+
+{"bearing": 277, "subtitle": "food this way", "confidence": 0.85, "dances_used": 6, "comb_angle": 221, "how": "Restored the shuffled frame order by nearest-frame chaining, detected 13-15 Hz waggle runs, and averaged the forward drift direction of 48 runs (42 of them between 180 and 270 degrees on the comb), then added the sun bearing of 56 degrees."}

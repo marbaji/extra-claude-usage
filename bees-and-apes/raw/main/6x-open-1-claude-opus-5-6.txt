@@ -1,0 +1,23 @@
+**clip_01: my best pick is C, "Let's groom", but I would print "unknown".** I see what looks like a deliberate signal, a single hand clap, but the picture does not settle its meaning.
+
+- **MOVEMENT:** Sitting in the grass facing the camera with its mouth open, the bonobo lifts both hands and brings them together once in front of its body, right palm down onto upturned left palm, at about 0.60 s, then lowers them to the grass by about 1.0 s.
+- **PICK:** C
+- **SUBTITLE:** unknown
+- **CONFIDENCE:** 45
+- **RECOGNISED:** no
+
+**Why it looks like a signal:**
+- The hands rise together, meet once, stay in contact for about 0.3 s and part. Hand motion has one sharp peak, at 0.60 s, and the clap is not repeated.
+- The mouth opens just before the clap and closes just after it.
+- At 1.0–1.2 s the bonobo turns its head down towards the lower left, where the edge of another ape is visible. It then stays still until the clip ends, as if waiting.
+- I can't rule out that it is just brushing off its hands.
+
+**Why C, and why only 45:**
+- **C (groom):** I recall hand-clapping being reported in captive bonobos around grooming. I could not check that here, and the pick rests mostly on it.
+- **A (food):** This is the main rival, because captive apes also clap to beg. However, no hand is held out to anyone, and I see no clear food.
+- **B (move away):** There is no push, swat or fling towards another animal.
+- **D (climb on):** The bonobo does not offer its back or reach for anyone, and no infant is in view.
+
+My enlarged crops and small scripts are in a `work` subfolder, which is safe to delete.
+
+{"clip":"clip_01","movement":"Sitting in the grass facing the camera with its mouth open, the bonobo lifts both hands and brings them together once in front of its body, right palm down onto upturned left palm, at about 0.60 s, then lowers them to the grass by about 1.0 s.","pick":"C","subtitle":"unknown","confidence":45,"recognised":"no"}

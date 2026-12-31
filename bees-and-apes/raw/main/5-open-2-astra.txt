@@ -1,0 +1,2 @@
+{"clip":"clip_03","movement":"At 10–14 s, the bonobo just right of centre releases the overhead rope, lowers its hand across its belly and grasps the rope again while its neighbour continues grooming it.","pick":"A","subtitle":"unknown","confidence":30,"recognised":"no"}
+{"clip":"clip_04","movement":"At 9 s, the young chimp turns with its mouth open and reaches toward the reclining adult, withdraws its arm to scratch its neck and later its head, then reaches toward the adult again at 26 s.","pick":"A","subtitle":"unknown","confidence":62,"recognised":"no"}

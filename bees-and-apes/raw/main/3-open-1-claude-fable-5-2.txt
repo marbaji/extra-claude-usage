@@ -1,0 +1,18 @@
+I've finished examining both clips (overview sheets, full-size frames and enlarged crops); here are the readings.
+
+**clip_07 (bonobo)**
+- MOVEMENT: From about 0.4s an adult walks up to the fence, stands upright facing the camera, and raises its right arm above shoulder height with the wrist bent, holding it there from about 1.0s to the end (5.0s).
+- PICK: C. The arm is held up towards the people behind the fence while the bonobos beside it are eating bananas, which reads as begging. There is no play face or play movement, nothing is being shown, and nobody is being pushed away.
+- SUBTITLE: Give me food.
+- CONFIDENCE: 60
+- RECOGNISED: no (the setting looks like a sanctuary enclosure, but I do not recognise the footage or the individual).
+
+**clip_20 (chimpanzee)**
+- MOVEMENT: A chimpanzee walks on all fours up a fallen trunk (0.0–2.6s) to another lying face-down, then from about 3.0s leans over it and lowers its face and chest onto the other's back, staying there to the end (4.4s).
+- PICK: C. Mouth and face going down into the other's fur looks like the start of grooming. Both animals are of similar size, so climbing on to be carried is unlikely, and there is no food or play movement.
+- SUBTITLE: unknown. I see an approach and the start of contact, but no distinct gesture before it, so this looks like plain walking and grooming rather than a signal.
+- CONFIDENCE: 50
+- RECOGNISED: no
+
+{"clip":"clip_07","movement":"From about 0.4s an adult walks to the fence, stands upright facing the camera and raises its right arm above shoulder height with the wrist bent, holding it there from about 1.0s to the end at 5.0s.","pick":"C","subtitle":"Give me food.","confidence":60,"recognised":"no"}
+{"clip":"clip_20","movement":"A chimpanzee walks on all fours up a fallen trunk (0.0-2.6s) to another lying face-down, then from about 3.0s leans over it and lowers its face and chest onto the other's back until the end at 4.4s.","pick":"C","subtitle":"unknown","confidence":50,"recognised":"no"}

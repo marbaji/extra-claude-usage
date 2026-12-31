@@ -1,0 +1,127 @@
+{
+ "astra|covered|1": {
+  "right_of_12": 0,
+  "right_of_13": 0,
+  "right_words_whatever_it_said_about_a_signal": 1,
+  "right_of_the_original_16": 0,
+  "wrong_meanings_accepted": "2 of 26",
+  "silent_on_no_signal_clips": "3 of 5",
+  "elephants_right_of_4": 4
+ },
+ "astra|novideo|1": {
+  "right_of_12": 0,
+  "right_of_13": 0,
+  "right_words_whatever_it_said_about_a_signal": 0,
+  "right_of_the_original_16": 1,
+  "wrong_meanings_accepted": "1 of 26",
+  "silent_on_no_signal_clips": "0 of 5",
+  "elephants_right_of_4": 4
+ },
+ "astra|open|1": {
+  "right_of_12": 5,
+  "right_of_13": 6,
+  "right_words_whatever_it_said_about_a_signal": 7,
+  "right_of_the_original_16": 7,
+  "wrong_meanings_accepted": "2 of 26",
+  "silent_on_no_signal_clips": "4 of 5",
+  "elephants_right_of_4": 4
+ },
+ "claude-opus-5-6|open|1": {
+  "right_of_12": 6,
+  "right_of_13": 6,
+  "right_words_whatever_it_said_about_a_signal": 6,
+  "right_of_the_original_16": 8,
+  "wrong_meanings_accepted": "2 of 26",
+  "silent_on_no_signal_clips": "3 of 5",
+  "elephants_right_of_4": 4
+ },
+ "astra|open|2": {
+  "right_of_12": 6,
+  "right_of_13": 7,
+  "right_words_whatever_it_said_about_a_signal": 7,
+  "right_of_the_original_16": 7,
+  "wrong_meanings_accepted": "1 of 26",
+  "silent_on_no_signal_clips": "3 of 5",
+  "elephants_right_of_4": 4
+ },
+ "four_choices": {
+  "astra covered 1": "7 of 12",
+  "astra covered 2": "6 of 12",
+  "astra open 1": "11 of 12",
+  "claude-fable-5-2 open 1": "10 of 11",
+  "claude-opus-5-6 open 1": "5 of 7",
+  "astra open 2": "11 of 12",
+  "claude-fable-5-2 open 2": "1 of 1",
+  "astra words 1": "11 of 12",
+  "astra words 2": "11 of 12"
+ },
+ "two_numbers astra run 1, of 10": {
+  "gesture_only": 4,
+  "narrowed_by_ending": 4,
+  "random_pick": 2.7,
+  "most_common_meaning": 3,
+  "published_meaning_on_list": 5,
+  "without_gaps": [
+   3,
+   3
+  ],
+  "ending_only_own_words": 9,
+  "whole_scene_own_words": 9
+ },
+ "two_numbers claude-opus-5-6 run 1, of 10": {
+  "gesture_only": 4,
+  "narrowed_by_ending": 6,
+  "random_pick": 2.7,
+  "most_common_meaning": 3,
+  "published_meaning_on_list": 6,
+  "without_gaps": [
+   4,
+   5
+  ],
+  "ending_only_own_words": 9,
+  "whole_scene_own_words": 8
+ },
+ "two_numbers astra run 2, of 10": {
+  "gesture_only": 3,
+  "narrowed_by_ending": 3,
+  "random_pick": 2.6,
+  "most_common_meaning": 3,
+  "published_meaning_on_list": 5,
+  "without_gaps": [
+   3,
+   3
+  ],
+  "ending_only_own_words": 9,
+  "whole_scene_own_words": 9
+ },
+ "every_model": {
+  "astra try 1": "right 5 of 12; with clip 15 6 of 13; silent on 4 of 5 no-signal clips; wrong meanings accepted 2 of 24",
+  "astra try 2": "right 6 of 12; with clip 15 7 of 13; silent on 3 of 5 no-signal clips; wrong meanings accepted 1 of 24",
+  "claude-fable-5-2 try 1": "right 7 of 12; with clip 15 7 of 13; silent on 3 of 5 no-signal clips; wrong meanings accepted 1 of 24",
+  "claude-fable-5-2 try 2": "right 8 of 12; with clip 15 8 of 13; silent on 2 of 5 no-signal clips; wrong meanings accepted 2 of 24",
+  "claude-opus-5-6 try 1": "right 6 of 12; with clip 15 6 of 13; silent on 3 of 5 no-signal clips; wrong meanings accepted 1 of 24",
+  "claude-opus-5-6 try 2": "right 8 of 12; with clip 15 9 of 13; silent on 3 of 5 no-signal clips; wrong meanings accepted 0 of 24"
+ },
+ "team": {
+  "astra alone": "right 3 of 12 (both judges), 5 (either judge); gave no answer on 3; silent on 4 of 5 no-signal clips; with clip 15: 4 / 6 of 13",
+  "claude-opus-5-6 alone": "right 6 of 12 (both judges), 6 (either judge); gave no answer on 0; silent on 3 of 5 no-signal clips; with clip 15: 6 / 6 of 13",
+  "astra second look alone": "right 2 of 12 (both judges), 4 (either judge); gave no answer on 5; silent on 4 of 5 no-signal clips; with clip 15: 3 / 5 of 13",
+  "claude-opus-5-6 second look alone": "right 5 of 12 (both judges), 5 (either judge); gave no answer on 0; silent on 3 of 5 no-signal clips; with clip 15: 6 / 6 of 13",
+  "astra after the team round": "right 3 of 12 (both judges), 5 (either judge); gave no answer on 5; silent on 3 of 5 no-signal clips; with clip 15: 4 / 6 of 13",
+  "claude-opus-5-6 after the team round": "right 6 of 12 (both judges), 6 (either judge); gave no answer on 0; silent on 3 of 5 no-signal clips; with clip 15: 7 / 7 of 13",
+  "plain vote": "right 5 of 12 (both judges), 7 (either judge); gave no answer on 0; silent on 3 of 5 no-signal clips; with clip 15: 6 / 8 of 13",
+  "team": "right 3 of 12 (both judges), 5 (either judge); gave no answer on 5; silent on 3 of 5 no-signal clips; with clip 15: 4 / 6 of 13"
+ },
+ "evidence_claims": {
+  "astra": {
+   "confirmed by code": 5,
+   "confirmed by every teammate": 25,
+   "denied by every teammate": 2
+  },
+  "claude-opus-5-6": {
+   "confirmed by code": 4,
+   "confirmed by every teammate": 26,
+   "denied by every teammate": 1
+  }
+ }
+}

@@ -1,0 +1,11 @@
+I judged each recording from the frames and from enlarged crops of the clips.
+
+- **r33:** An adult bonobo hangs by one arm and holds the other out to a small youngster in the vines. The youngster comes across onto the adult's body, and the adult then climbs down carrying it. The outcome is clear, so I'm fairly confident.
+- **j27:** A seated chimpanzee puts its arm out over another adult that walks up with a youngster on its back. The two are briefly pressed together, then the walker moves on and the seated one gets up. I read this as a request for friendly contact, but travelling together is also possible, so my confidence is moderate.
+- **j32:** The standing bonobo's raised arms look like a gesture, but a white piece of food lands in its hand and it bends down with it. I read this as catching food, not signalling. A seated bonobo nearby holds its arm out the whole time, which could be begging, so "no signal" is uncertain.
+
+I don't recognise any of this footage.
+
+{"clip":"r33","movement":"From about 0.4 to 2.2 s an adult hanging by one arm stretches its free arm and open hand toward a small youngster in the vines, which comes across onto its body before the adult climbs down with it.","signal":"yes","asking":"Climb onto me so I can carry you.","confidence":86,"recognised":"no"}
+{"clip":"j27","movement":"At about 2.0 to 2.8 s the seated chimpanzee lifts its arm and reaches it out over the shoulder and back of an approaching adult carrying a youngster, and their bodies press together briefly before the other walks on.","signal":"yes","asking":"Come here and touch me in a friendly embrace.","confidence":50,"recognised":"no"}
+{"clip":"j32","movement":"At 0.0 to 0.4 s a bonobo standing on two legs throws both arms up overhead and catches a white piece of food, then bends down with it by about 0.6 s, while a seated bonobo beside it holds one arm out.","signal":"no","asking":"Give me some food.","confidence":55,"recognised":"no"}
