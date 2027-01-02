@@ -4,7 +4,7 @@ Claude doubled everyone's usage for the holidays, so I used mine to see how well
 
 | Folder | The question | What happened |
 |---|---|---|
-| [silent-piano](silent-piano/page.md) | Can AI tell what a pianist is playing with the sound off? | On a 1937 film, the right piece came first on 7 of 9 silent shots, out of 1,276 recordings. 4 of 9 in a stricter version. It failed on a second pianist. |
+| [silent-piano](silent-piano/page.md) | Can AI tell what a pianist is playing with the sound off? | On a 1937 film, the right piece came first on 7 of 9 silent shots, out of 1,276 recordings. 4 of 9 in a stricter version. It failed on a second pianist. That was a specialist note reader with a library to match against. General AIs with no library named 9 of 14 clips (GPT-6.3 Astra and Claude Opus 5.6) and 8 (Claude Fable 5.2). |
 | [hockey-crowd](hockey-crowd/page.md) | Can AI find the puck by watching only the fans? | About 15 feet off on average, on one 18-second clip. It also called goals that never happened. |
 | [bee-location](bee-location/page.md) | Can AI watch bees dance and put a pin on their food? | All 15 pins landed 47 to 119 meters from food that was 230 meters away, 72 on average. The direction is steadier than the distance. |
 | [bees-and-apes](bees-and-apes/page.md) | Can AI translate ape gestures with the scientists' dictionary and no multiple choice? | Three models got 5 to 8 of 12 right, two tries each. With no video, the one model I tested got 0. (Also here: the bee test of direction only, where three models gave 25 answers, all within 21 degrees.) |

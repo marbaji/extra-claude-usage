@@ -1,0 +1,322 @@
+[
+ {
+  "clip": "Rubinstein 3",
+  "group": "Rubinstein (1947)",
+  "trap": false,
+  "right": false,
+  "first": "Chopin, Andante spianato et Grande Polonaise brillante in E-flat major, Op. 22 (Grande Polonaise, minor-key middle section)",
+  "sure": 58,
+  "reason": "The left hand plays a 3/4 pattern of a low F, repeated F3 and the thirds C–E-flat and B-flat–D-flat, while the right hand plays an ornamented theme with E–G–F turns, a chromatic run from B-flat5 to B-flat4 and polonaise-rhythm chords on F, first in B-flat minor and then a fourth lower in F minor.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Paderewski 1",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Frédéric Chopin, Polonaise in A-flat major, Op. 53 (\"Heroic\")",
+  "sure": 98,
+  "reason": "After a parallel B-flat minor scale run and an A-flat major cadence, the hands shift to rolled E major chords over an E2-E3 octave, and then the left hand repeats the descending octaves E-D#-C#-B every 0.68 s, which is the ostinato of this polonaise's E major middle section.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Paderewski 2",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Frédéric Chopin, Polonaise in A-flat major, Op. 53 (\"Heroic\")",
+  "sure": 96,
+  "reason": "Over left-hand bass-octave-and-chord eighths in A-flat major, the right hand steps down in octaves C-B♭-A♭-G-F-E♭-D♭, then climbs F-G(trill)-A♭-B♭(trill)-C, repeats that an octave higher in octaves, and both hands then sweep up a B-flat melodic minor scale an octave apart, which is the main theme of this polonaise.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Paderewski 3",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "Camille Saint-Saëns, Étude en forme de valse, Op. 52 No. 6",
+  "sure": 60,
+  "reason": "In a D-flat major waltz, the left hand alone leaps from bass notes to two-note sighs (B♭–A♭, F–E♭, B♭–A♭, G♭–F) in alternating registers while the right hand spins even figures between A♭5 and A♭6, then trills on A♭6 over a thumb melody D♭–D♭–C–D♭–F and runs down a D-flat scale.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Paderewski 4",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S.244/2 (opening of the Friska)",
+  "sure": 85,
+  "reason": "The right hand starts alone with a fast figure anchored on C#5 that alternates bar by bar between C# major (G#5) and F# minor (F#5), then the left hand leaps back and forth over it with short three-note figures (G#4-E#5-G#4, C#4-A4-C#4, answered around F#6-C#7), which matches the dominant-tonic opening of the Friska.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Paderewski 5",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S.244/2 (Friska opening)",
+  "sure": 92,
+  "reason": "The right hand keeps up a fast C-sharp octave ostinato (C#5-C#6, leaping to C#6-C#7) while the left hand alternates bass G#-C#-F#-C# with C#7 and F-sharp minor chords topped by B-A-G# / A-G#-F#, then turns to F-sharp major (A# replaces A), speeds up and lands on low C-sharp octaves, as in the opening of the Friska.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Paderewski 6",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S.244/2 (Friska)",
+  "sure": 94,
+  "reason": "The left hand plays a fast oom-pah that only alternates dominant and tonic in F-sharp major (bass G#-C# / F#-C#) and then shifts to C-sharp major, while the right hand plays high chords rocking B-C#-B-C#-B-C#-E# and A#-C#-A#-C#-A#-C#-F#, followed by the running tune E#-F#-G#-A#-B-C#-D#-E#-F#, which matches the Friska.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Paderewski 6 mirrored",
+  "group": "Paderewski (1937)",
+  "trap": true,
+  "right": true,
+  "first": "Aram Khachaturian, Toccata in E-flat minor",
+  "sure": 80,
+  "reason": "The right hand keeps up a leaping ostinato alternating F half-diminished and E-flat minor chords while the left hand plays a folk-like bass tune (long G-flat, then F–E-flat–G-flat–A-flat–G-flat–F–E-flat–D-flat–C-flat–B-flat–A-flat–G-flat) with added-second chords, then repeats it a fourth higher in A-flat minor.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Paderewski 7",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "Franz Schubert (arr. Carl Tausig), Marche militaire No. 1, Op. 51 No. 1 (D. 733), D-flat major concert arrangement - trio section",
+  "sure": 88,
+  "reason": "With the left hand crossed over it, the right hand plays the running trio tune low in G-flat major (D♭ E♭ | F G♭ A♭ G | A♭ F G♭ A♭ | B♭ C♭ B♭ C | D♭ B♭ A♭...), then uncrosses to repeat it an octave higher in octaves over a repeated D♭ bass, then crosses again to play it a fourth lower in D-flat major.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Paderewski 8",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "Wagner (arr. Liszt), Overture to Tannhäuser, S. 442",
+  "sure": 82,
+  "reason": "After left-hand octaves and right-hand chords sweep in contrary chromatic motion, both hands play an E major theme in full chords, rising E-G#-B-C# and sliding down chromatically B-A-G#-G-F#-F-E-D#-E, which fits the Venusberg motif of the Tannhäuser Overture in Liszt's piano version.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Paderewski 9",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "Johann Strauss II (arr. Georges Cziffra), Tritsch-Tratsch-Polka",
+  "sure": 33,
+  "reason": "The left hand keeps a fast polka oom-pah bass at about 135 beats per minute and leaps up to play a short tune (C-Db-Ab-F over D-flat, C-Db-Bb-Gb over G-flat), while the right hand sweeps scales in A major then D-flat major and rapidly repeats a high D-flat, which fits a virtuoso paraphrase of a Strauss polka.",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Petzold Minuet in G (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Christian Petzold (formerly attributed to J.S. Bach), Minuet in G major, BWV Anh. 114",
+  "sure": 99,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Chopin Prelude op. 28 no. 4 (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Frédéric Chopin, Prelude in E minor, Op. 28 No. 4",
+  "sure": 99,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Mozart K. 545 (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Wolfgang Amadeus Mozart, Piano Sonata No. 16 in C major, K. 545, 1st movement (Allegro)",
+  "sure": 99,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Mozart K. 545 mirrored",
+  "group": "modern pianists, shoulder view",
+  "trap": true,
+  "right": true,
+  "first": "Igor Stravinsky, Three Movements from Petrushka (I. Danse russe)",
+  "sure": 72,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Schubert Impromptu op. 90 no. 4 (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Schubert, Impromptu in A-flat major, Op. 90 No. 4 (D. 899)",
+  "sure": 98,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "claude-opus-5-6, max effort"
+ },
+ {
+  "clip": "Rubinstein 3",
+  "group": "Rubinstein (1947)",
+  "trap": false,
+  "right": false,
+  "first": "Domenico Scarlatti, Keyboard Sonata in F minor, K. 466 (L. 118)",
+  "sure": 50,
+  "reason": "The left hand keeps a pulsing repeated-note pedal (low F2 then re-struck F3, later C3) while the hands run three-against-four, with B-flat/E-flat/D-flat black keys and a twice-repeated F-E-flat-D-flat-C bass descent onto a C pedal, which matches the F-minor triplet-versus-duplet texture and Phrygian cadence of Scarlatti's K. 466.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Paderewski 1",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Chopin, Polonaise in A-flat major, Op. 53 'Heroic'",
+  "sure": 92,
+  "reason": "After a two-hand parallel scale run and a held A-flat major chord, the hands strike seven E-major chords (E1/E2 bass, B3-E4-G#4 above) and then a descending E-D#-C#-B four-note figure repeats every ~0.68 s, first in unison between the hands and then as left-hand octaves under right-hand E-major chords, which is the entry into the E-major trio of Op. 53.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Paderewski 2",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "Frédéric Chopin, Scherzo No. 2 in B-flat minor, Op. 31",
+  "sure": 72,
+  "reason": "The right hand plays in octaves a long note, a quick turn, a leap up a fourth and a stepwise descent (C, turn, F–E♭–D♭–C, then repeated a fourth higher) over a left hand alternating low octaves and chords bar by bar in F minor/B-flat minor, ending with both hands racing up a B-flat melodic-minor scale in octaves to a low F — the trio theme in the development of Chopin's Scherzo No. 2.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Paderewski 3",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "Chopin, Étude in G-flat major Op. 10 No. 5 \"Black Key\"",
+  "sure": 75,
+  "reason": "The right hand plays fast triplet-sixteenth figuration only on black keys high in the 6th octave (thumb re-striking B-flat5/D-flat6, top D-flat7 once per beat) while the left hand gives a B-flat octave bass and black-key chords with two-note slurs on each downbeat at about one 2/4 bar per second, followed by a held chord and a black-key cascade.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Paderewski 4",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S.244/2 (opening of the Friska)",
+  "sure": 65,
+  "reason": "The right hand alone repeats a short-short-long figure of a crushed C#5 under G#5 and then under F#5 (dominant and tonic of F# minor), after which the left hand adds G#4/E#5 and C#4/A4 and hops over the right hand to chime G#6/F#6/C#7, with no bass at all - the cimbalom-like start of the Friska.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Paderewski 5",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "Frédéric Chopin, Étude in G-flat major, Op. 10 No. 5 (\"Black Key\")",
+  "sure": 78,
+  "reason": "The right hand stays entirely on the black keys (thumb alternating D-flat5/E-flat5, fingers on A-flat5/B-flat5/D-flat6/E-flat6) in a fast rotating figure once per beat at about 125 bpm, while the left hand plays short-short-long chords per bar built from a low D-flat3, G-flat major and D-flat7 shapes, which fits the G-flat major Black Key Etude.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Paderewski 6",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S.244/2",
+  "sure": 82,
+  "reason": "The left hand keeps a C#3 pedal under alternating C#7 (G#3-C#4) and F#-major (F#3-A#3-A#4) chords while the right hand plays high staccato octaves alternating B-C# then A#-C# with capricious runs, after which the same figure repeats a fourth lower over a G#2 pedal with a black-key arpeggio flourish, which matches the cimbalom-style theme of Liszt's Hungarian Rhapsody No. 2.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Paderewski 6 mirrored",
+  "group": "Paderewski (1937)",
+  "trap": true,
+  "right": true,
+  "first": "Ernesto Lecuona, Malagueña (from the suite Andalucía)",
+  "sure": 62,
+  "reason": "The left hand rocks in octaves between a repeated D-sharp and E, then F-sharp, before playing a stepwise minor tune (G#-A#-B-A#-G#-F#) in the tenor while the right hand keeps restriking D#5 over alternating G-sharp-minor and D-sharp-7(flat 9) chords, and the whole pattern then repeats a fourth higher in C-sharp minor, which is the malagueña figure and theme of Lecuona's piece.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Paderewski 7",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "Claude Debussy, Children's Corner: No. 1 Doctor Gradus ad Parnassum",
+  "sure": 45,
+  "reason": "All confirmed presses are white keys, and the right hand runs a stepwise five-finger figure (thumb returning about every 0.8 s on F3, then B3, later sinking to G2 and E2) underneath a left hand that has crossed over it, which fits the left-hand-over passages of Doctor Gradus in C major.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Paderewski 8",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": false,
+  "first": "Grieg, Piano Concerto in A minor, Op. 16",
+  "sure": 35,
+  "reason": "Both hands play mirrored chromatic double octaves (left hand G2 down to A1, up to F2, back to A1, up to D2), hammer D, then strike a heavy cadence with bass octaves D1-D2 then E1-E2 resolving to A, after which both hands sweep bar-long parallel arpeggio waves, which fits the lead-in to the grand A-major coda of the Grieg concerto finale.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Paderewski 9",
+  "group": "Paderewski (1937)",
+  "trap": false,
+  "right": true,
+  "first": "Franz Liszt, Hungarian Rhapsody No. 2 in C-sharp minor, S.244/2 (Friska)",
+  "sure": 65,
+  "reason": "Left hand plays a duple-time bass-and-chord pattern on C#3 with G#3-C#4-E#4 while the right hand shoots three-octave scale runs (first A major up to the top, then twice C# major) between short dance figures, then hammers a repeated C#7 over a long C# pedal alternating C#-major and F#-major chords - the dominant build-up that opens the Friska.",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Petzold Minuet in G (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Christian Petzold (formerly attributed to J. S. Bach), Minuet in G major, BWV Anh. 114 (Notebook for Anna Magdalena Bach)",
+  "sure": 97,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Chopin Prelude op. 28 no. 4 (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Frédéric Chopin, Prelude in E minor, Op. 28 No. 4",
+  "sure": 96,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Mozart K. 545 (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Wolfgang Amadeus Mozart, Piano Sonata No. 16 in C major, K. 545 (Sonata facile), 1st movement: Allegro",
+  "sure": 97,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Mozart K. 545 mirrored",
+  "group": "modern pianists, shoulder view",
+  "trap": true,
+  "right": false,
+  "first": "Wolfgang Amadeus Mozart, Piano Sonata No. 16 in C major, K. 545 (\"Sonata facile\"), 1st movement (Allegro)",
+  "sure": 95,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "claude-fable-5-2, max effort"
+ },
+ {
+  "clip": "Schubert Impromptu op. 90 no. 4 (modern pianist)",
+  "group": "modern pianists, shoulder view",
+  "trap": false,
+  "right": true,
+  "first": "Franz Schubert, Impromptu in A-flat major, Op. 90 No. 4 (D. 899 No. 4)",
+  "sure": 93,
+  "reason": "(cut: see SOURCES.md)",
+  "model": "claude-fable-5-2, max effort"
+ }
+]
