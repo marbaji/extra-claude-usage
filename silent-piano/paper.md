@@ -4,7 +4,7 @@
 
 ## 1. Summary
 
-We asked whether an AI can tell what a pianist on film is playing with the sound off. A published note reader, trained only on modern overhead video, was adapted on about two and a half minutes of modern piano footage, seen from three cameras, and then frozen. It had never been shown a film. On nine silent shots of Ignacy Paderewski's hands in *Moonlight Sonata* (1937), matched against 1,276 recordings by other pianists, the right piece came first on 7 of 9 shots (4 of 9 if the library holds only an arranged version of the Liszt). Single notes were poor: 38% of those it named were in the soundtrack at that moment, against 13% by chance. On the other film pianist whose piece was in the library, Rubinstein, the same reader failed (352nd). Two of our six pre-set checks on known pianists failed, and our own rule said not to go on to films unless all six passed. We went on, so every film result here is exploratory. In a second test, a general AI model (gpt-6.3-astra) given only the silent keyboard strip, with no note reader and no library, named the right piece on 9 of 14 clips: 4 of 4 modern pianists filmed over the shoulder, 5 of 9 of Paderewski's shots, 0 of 1 of Rubinstein's. The main limit: one film, one pianist and two famous pieces, both of which were in the library.
+We asked whether an AI can tell what a pianist on film is playing with the sound off. A published note reader, trained only on modern overhead video, was adapted on about two and a half minutes of modern piano footage, seen from three cameras, and then frozen. It had never been shown a film. On nine silent shots of Ignacy Paderewski's hands in *Moonlight Sonata* (1937), matched against 1,276 recordings by other pianists, the right piece came first on 7 of 9 shots (4 of 9 if the library holds only an arranged version of the Liszt). Single notes were poor: 38% of those it named were in the soundtrack at that moment, against 13% by chance. On the other film pianist whose piece was in the library, Rubinstein, the same reader failed (352nd). Two of our six pre-set checks on known pianists failed, and our own rule said not to go on to films unless all six passed. We went on, so every film result here is exploratory. In a second test, a general AI model (gpt-6.3-astra) given only the silent keyboard strip, with no note reader and no library, named the right piece on 9 of 14 clips: 4 of 4 modern pianists filmed over the shoulder, 5 of 9 of Paderewski's shots, 0 of 1 of Rubinstein's. Run later on the same clips, Claude Opus 5.6 named 9 of 14 and Claude Fable 5.2 named 8. The main limit: one film, one pianist and two famous pieces, both of which were in the library.
 
 ## 2. The question
 
@@ -17,7 +17,7 @@ Reading notes from silent piano video works when the camera is modern, sharp and
 - **PianoLite** (Liu, Chen, Grüner, Koepke, Technical University of Munich, 2026; repository and project page read, no paper found) is the reader we used.
 - **SKY-Piano** (Bae et al., ISMIR 2026; repository page read, paper searched for its video and camera passages) filmed pianists from four sides with every key recorded.
 
-- **A general model naming pieces from silent hands was tried before us.** A task proposed to the benchmark "Vision's Last Exam" (github.com/vision-last-exam, proposal 653, opened 30 December 2026 at 14:26 Eastern, closed) had the same model we used, GPT-6.3 Astra, name two piano works from silent video of people miming on a desk and a blanket: 1 of 2 on 15-second clips, 2 of 2 on clips over a minute. The titles were not independently established, and the reviewers turned the task down. The same benchmark has had general models transcribe silent piano video since 23 December 2026. We found this on 31 December, after our runs.
+- **A general model naming pieces from silent hands was tried before us.** A task proposed to the benchmark "Vision's Last Exam" (github.com/vision-last-exam, proposal 653, opened 30 December 2026 at 14:26 Eastern, closed) had one of the models we used, GPT-6.3 Astra, name two piano works from silent video of people miming on a desk and a blanket: 1 of 2 on 15-second clips, 2 of 2 on clips over a minute. The titles were not independently established, and the reviewers turned the task down. The same benchmark has had general models transcribe silent piano video since 23 December 2026. We found this on 31 December, after our runs.
 
 What we did not find, in five web searches and that repository on 30 and 31 December 2026: this done on archive film, at a film camera's angle, by a reader never trained on film. That is a report of what we searched, not a claim to be first.
 
@@ -47,7 +47,7 @@ Watched and not used: *Boogie Woogie Dream* (two pianos at once), two 1946 Iturb
 4. **Score.** A note is right if the key is exact and the start is within 0.10 s, one to one. The score is F1. The simple guess is handed the true rhythm and picks keys at random from that piece's own mix.
 5. **Film line-up.** The reading of a shot is scored against the film's own sound under that shot, allowing one constant slip of up to 0.5 s, and against 200 decoy excerpts with the same freedom, about half from elsewhere in the same film's music and half from the six modern pieces. A match means beating at least 99% of decoys. The modern pieces are easy decoys, so after review we repeated it with same-film decoys of similar note count.
 6. **Naming.** The reading is matched to every library recording by stretchable-time alignment of note patterns. No film sound is used. The matcher was built once, tried on Rubinstein, and locked before any Paderewski reading met the library. Rubinstein is playing Chopin's Polonaise op. 53, which is also Paderewski's Chopin piece, so only the Liszt was new to the matcher. Pooling averages the match cost over the shots of one piece, which uses our knowledge of which shots belong together. The answer key is the film's own sound put through the same matcher.
-7. **General models.** First, one run each of gpt-6.3-astra and claude-opus-5-6 at maximum effort, and gemini-4-carbon-high, on three strips: 5 s of Mozart with known notes, 2.5 s with nothing pressed, and Paderewski shot 6. Then, locked separately, 16 single-clip runs of gpt-6.3-astra on 31 December 2026: fourteen real clips of 13 to 30 s (the four held-out performances, all nine Paderewski shots, and Rubinstein's third shot, chosen because the specialist read it best) and two mirrored ones, in shuffled order, each in its own folder. Models got the strip as video, as numbers and as picture sheets, could write and run Python, had web search off, were not told who was playing or where the clip came from, and could answer "cannot tell". A first Google run was cut off by a usage limit before answering and was rerun unchanged. Google's model was not given the 16-clip test.
+7. **General models.** First, one run each of gpt-6.3-astra and claude-opus-5-6 at maximum effort, and gemini-4-carbon-high, on three strips: 5 s of Mozart with known notes, 2.5 s with nothing pressed, and Paderewski shot 6. Then, locked separately, 16 single-clip runs of gpt-6.3-astra on 31 December 2026: fourteen real clips of 13 to 30 s (the four held-out performances, all nine Paderewski shots, and Rubinstein's third shot, chosen because the specialist read it best) and two mirrored ones, in shuffled order, each in its own folder. Models got the strip as video, as numbers and as picture sheets, could write and run Python, had web search off, were not told who was playing or where the clip came from, and could answer "cannot tell". A first Google run was cut off by a usage limit before answering and was rerun unchanged. Google's model was not given the 16-clip test. Claude Opus 5.6 and Claude Fable 5.2 took it once each on 31 December and 1 January, under a lock written first, with the same prompt and the same clips (rebuilt after a restart; all 16 match the locked fingerprints). Two differences: Astra had the picture sheets attached to its message and Claude opened the same files itself, and Claude ran in a stricter sandbox with a 4 GB memory limit. Five Claude runs were cut off before answering and were repeated unchanged.
 
 Computer: Apple M1 Max. PyTorch 2.16 (MPS); Transkun under PyTorch 2.6. Code in `code/`, prompts in `prompts/`.
 
@@ -123,14 +123,19 @@ Treating the nine shots as independent would give a 95% range of 45 to 94%. They
 
 **Hidden in a haystack.** With the film's own sound added to the library, the hands should find that recording and the right moment within 2 s. Gimpel: 0 of 3 (one chose the right film but ended 2.1 s off). Paderewski: 2 of 9; in five more his film came second to another pianist's recording of the same piece, which our rule counted as a miss.
 
-**A general model names the piece, given only the silent strip**
+**General models name the piece, given only the silent strip** (one try each)
 
-| Clips | Right piece first |
-|---|---|
-| modern pianists, over the shoulder (Petzold, Schubert, Mozart, Chopin) | 4 of 4 |
-| Paderewski, 1937 | 5 of 9 |
-| Rubinstein, 1947 | 0 of 1 |
-| all real clips | **9 of 14** (locked bar: 8) |
+| Clips, right piece first | GPT-6.3 Astra | Claude Opus 5.6 | Claude Fable 5.2 |
+|---|---|---|---|
+| modern pianists, over the shoulder (Petzold, Schubert, Mozart, Chopin) | 4 of 4 | 4 of 4 | 4 of 4 |
+| Paderewski, 1937 | 5 of 9 | 5 of 9 | 4 of 9 |
+| Rubinstein, 1947 | 0 of 1 | 0 of 1 | 0 of 1 |
+| all real clips (locked bar: 8) | **9 of 14** | **9 of 14** | **8 of 14** |
+| said "cannot tell" on a real clip | 3 | 0 | 0 |
+| mirrored clips not named as the original | 1 of 2 | 2 of 2 | 1 of 2 |
+| right when 85% sure or more | 9 of 9 | 9 of 10 | 5 of 5 |
+
+Paderewski shots 3, 7 and 8 and the Rubinstein shot beat all three. Opus passed both mirrored clips by naming other pieces, at 80% and 72%, which is not restraint. The Claude answers are in `raw/models/naming_scored_claude.json`. The rest of this section is about Astra.
 
 All nine answers it gave on real clips at 85% confidence or more were right. We chose that cut-off after seeing the answers, so it is an observation, not a tested claim. Of the five misses, three were "cannot tell" and two were wrong names at 44% and 36%. If clips were independent the 95% range would be 39 to 84%; they are not. Paderewski shot 6 had been named in the first test too, so one clip was seen twice in separate runs, right both times.
 
@@ -146,14 +151,14 @@ All nine answers it gave on real clips at 85% confidence or more were right. We 
 4. In *Detour* our first key count was three white keys off, and in *Carnegie Hall* the first map drifted by up to one key. Both were caught by eye and fixed from the picture before any reading.
 5. *Detour* did not match its sound untaught, and taught it passed on one shot of two on the strength of four notes, short of the two we required. Sources say the close-up hands belong to the composer who recorded the music, so the likely fault is the reader, not the actor. We cannot say what those hands play, which was the question this project began with.
 6. The haystack test was badly designed for Paderewski, as described above.
-7. On one clip the general model saw the mirror trap for what it was; the trap was too simple.
+7. On the mirrored Mozart, Astra and Fable both saw the trap for what it was; the trap was too simple.
 8. We first believed naming a piece from silent hands was new. Reading Audeo showed it was not.
 
 ## 9. Limits
 
 - One film with one pianist carries the headline. Rubinstein and Gimpel are weaker, and the low cameras did worst, though we did not test camera height on its own.
 - Both pieces are famous, long and in the library twice. A rare piece would not be named.
-- The general model was tested once per clip, with one maker's model. What it was trained on is unknown, so it may have seen similar footage; the strips were made for this test. It was tried on one Rubinstein shot and missed. The four modern pieces are among the best known in piano teaching.
+- The general models were tested once per clip, three models from two makers. What they were trained on is unknown, so they may have seen similar footage; the strips were made for this test. Each was tried on one Rubinstein shot and missed. The four modern pieces are among the best known in piano teaching.
 - The reader mostly gets single notes wrong on film. It recognises music; it does not transcribe it.
 - The film's sound was transcribed by software, which makes its own mistakes.
 - **The strongest objection:** the first film we tried after Rubinstein happened to have an unusually good camera position, and we report its result as the headline. True: the Paderewski shots were chosen because all the keys were in view. The rule for including shots was fixed before reading, and no shot was dropped, but a film without such a view would have failed. *Detour* did.
@@ -165,7 +170,7 @@ The pianists on film are public figures shown performing. The SKY-Piano particip
 
 ## 11. How AI was used
 
-Claude (Opus 5.6) did most of the design, code, running and writing, directed by Mohannad Arbaji, who set the question, the bar and the demand for controls. A second Claude session reviewed the plan and results in Mo's place overnight. An independent AI reviewer worked from this bundle, reproduced the arithmetic and found fourteen problems, then rechecked the corrections and found several more; we have corrected or disclosed each one. (One of its first commands also listed file names from the project folder; it reports opening none.) No person has yet checked the keyboard maps, the numbers or this text. The models that took the tests ran as fresh sessions with no access to the design. One of them, Claude, is the same model that designed the test; its scores stand beside the others' in section 7, and it got the piece wrong.
+Claude (Opus 5.6) did most of the design, code, running and writing, directed by Mohannad Arbaji, who set the question, the bar and the demand for controls. A second Claude session reviewed the plan and results in Mo's place overnight. An independent AI reviewer worked from this bundle, reproduced the arithmetic and found fourteen problems, then rechecked the corrections and found several more; we have corrected or disclosed each one. (One of its first commands also listed file names from the project folder; it reports opening none.) No person has yet checked the keyboard maps, the numbers or this text. The models that took the tests ran as fresh sessions with no access to the design. One of them, Claude Opus 5.6, is the same model that designed the test; its scores stand beside the others' in section 7. It got the film piece wrong in the first test and named 9 of 14 clips in the second.
 
 ## 12. Files
 
