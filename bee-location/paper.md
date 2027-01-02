@@ -105,6 +105,6 @@ Claude Opus 5.6, directed by Mo, did the design, code, running, scoring and writ
 
 ## 12. Files
 
-`python3 code/rebuild.py` rebuilds `results.csv` and every score from `raw/`. `code/score.py` is the locked original; `rebuild.py` is the same scoring, reading the hand times from a file. The full session logs are not in the bundle. `code/clip_pins.py`, `code/clip_pins2.py`, `code/extras.py`, `code/review_numbers.py`, `code/review_endmarks.py` and `code/feasibility.py` need the videos and database from Zenodo.
+`python3 code/rebuild.py` rebuilds `results.csv` and every score from `raw/`. `code/score.py` is the locked original; `rebuild.py` is the same scoring, reading the hand times from a file. The full session logs are not in the bundle. `code/clip_pins.py`, `code/clip_pins3.py`, `code/extras.py`, `code/review_numbers.py`, `code/review_endmarks.py` and `code/feasibility.py` need the videos and database from Zenodo.
 
 **Next step: confirm,** with several hives and several feeder distances unknown to whoever runs the test.

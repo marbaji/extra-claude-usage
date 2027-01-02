@@ -58,21 +58,7 @@ for i in range(int(T3*FPS)):
     if t>5.6: d.text((C[0],C[1]+34),'hive',font=F(34),fill=WH,anchor='ma')
     ct(d,235,'The rule biologists worked out:\nstraight up means toward the sun.' if t<4.0 else 'So turn the hive to match the real sun,\nand her dance becomes a map.',F(56),WH)
     ct(d,1490,f'her average direction over {nrun} runs',F(40,5),GR); ct(d,1735,'Dance direction measured from footage by Galopin, Richard & Touya 2024.',F(26,7),(160,166,161)); put(c)
-# 3b clock: the same directions on a clock face. One minute mark is 6 degrees; east is 3 o'clock.
-MB=cm(A); print('mean pin bearing',round(MB,1),'= minute mark',round(MB/6,2),'misses in marks',round(min(miss)/6,1),round(max(miss)/6,1)); G=(70,220,120)
-for i in range(int(8.2*FPS)):
-    t=i/FPS; c=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(c); d.ellipse((C[0]-430,C[1]-430,C[0]+430,C[1]+430),fill=(22,27,23),outline=(150,156,151),width=5)
-    for m in range(60): d.line((*pol(m*6,424),*pol(m*6,392 if m%5==0 else 408)),fill=(200,205,200) if m%5==0 else (130,136,131),width=7 if m%5==0 else 3)
-    for hh in range(1,13): d.text(pol(hh*30,345),str(hh),font=F(52,0) if hh==3 else F(44),fill=G if hh==3 and t>1.2 else (200,205,200),anchor='mm')
-    if t>3.2:
-        for b in A[:min(len(A),int((t-3.2)/.06)+1)]: d.line((*C,*pol(b,392)),fill=(120,102,40),width=3)
-    if t>1.2: d.line((*C,*pol(90,300*ease((t-1.2)/.6))),fill=G,width=12)
-    if t>4.4: d.line((*C,*pol(MB,392*ease((t-4.4)/.6))),fill=Y,width=12)
-    d.ellipse((C[0]-18,C[1]-18,C[0]+18,C[1]+18),fill=(235,235,230))
-    ct(d,235,'Now picture a clock.\nThe food is straight at 3.' if t<3.2 else 'Two AIs watched the dances.\nThey pointed here.',F(56),WH)
-    if t>5.4: ct(d,1455,'About 2 minute marks off.',F(64,0),Y)
-    if t>5.4: ct(d,1560,f'Thick line: average of {len(A)} answers. Thin lines: every answer.\nEach video was secretly turned, so nobody could look it up.',F(36,5),GR)
-    ct(d,1735,'Direction only. Hive and feeder: Galopin, Richard & Touya 2024.',F(26,7),(160,166,161)); put(c)
+G=(70,220,120)
 # 3c the map, from how far bees fly down to the pins. All three photos are centred on the hive.
 IM=[(16000,'wide16km'),(4000,'mid4km'),(800,'aerial')]; IM=[(w,np.clip(cv2.cvtColor(cv2.imread(f'map-2026-12-31/{n}.jpg'),cv2.COLOR_BGR2RGB).astype(np.float32)*1.22,0,255)) for w,n in IM]; PY,PH=400,1010
 S0,S1=1010/12900,2.35  # pixels a meter: the 6 km ring fits; 230 m is 540 px
