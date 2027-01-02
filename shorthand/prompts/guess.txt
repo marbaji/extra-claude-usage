@@ -1,4 +1,0 @@
-A nineteenth-century writer's shorthand notes were read by volunteers. You are not given the pictures. The passage is a letter or speech about a benefit society, a member's age and his annuity. It has 34 lines of about 8 words each. Without any tools or web search, write your best guess of the passage, trying to match as many actual words as possible.
-Finish with exactly one line per line of the passage and nothing after them:
-LINE 01: word word word
-LINE 02: ...
